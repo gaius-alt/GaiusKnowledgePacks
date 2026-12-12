@@ -2,8 +2,6 @@
 
 A bundle of 64 SkyrimNet knowledge packs covering vanilla Skyrim and DLCs. 1,748 entries: notable people of the nine cities and of the villages, farms, mills and camps around them, the people and places of Dawnguard and Solstheim, buildings, quests (each hold's own, plus the main story, the guilds, the civil war, Dawnguard and Solstheim), dungeons, mines, and Orc strongholds. Every entry is faction-scoped so it doesn't leak to NPCs who'd have no reason to know, and secrets are split so that the town gets the rumour and only the people who really know get the truth.
 
-(Depricated) Ships with a one-click **Bulk Importer** so you don't have to click *Import Pack* 64 times.
-
 ---
 
 ## Contents
@@ -12,7 +10,6 @@ A bundle of 64 SkyrimNet knowledge packs covering vanilla Skyrim and DLCs. 1,748
 - [Install the packs](#install-the-packs)
 - [How the packs are scoped](#how-the-packs-are-scoped)
 - [Stage-gated quest content](#stage-gated-quest-content)
-- [Bulk Importer tool](#bulk-importer-tool)
 - [Repository layout](#repository-layout)
 - [Compatibility and scope](#compatibility-and-scope)
 - [Changelog](#changelog)
@@ -42,11 +39,12 @@ A bundle of 64 SkyrimNet knowledge packs covering vanilla Skyrim and DLCs. 1,748
 
 ## Install the packs
 
-Three ways, listed best to worst:
+Download `Vanilla.Knowledge.Packs.zip` from the [latest release](https://github.com/gaius-alt/GaiusKnowledgePacks/releases/latest) and extract it, or use the files in `Knowledge Packs/Vanilla Knowledge Packs/`. Then either:
 
-1. (Depricated, do not use.) **Bulk Importer (recommended).** See [Bulk Importer tool](#bulk-importer-tool). Drag-and-drop a bookmarklet, pick the folder, done.
-2. **Tampermonkey userscript.** Adds a permanent **Bulk Import** button to the SkyrimNet web UI.
-3. **Manual.** Click **Import Pack** on the SkyrimNet web UI 64 times.
+1. **SkyrimNet's bulk import.** Import all 64 `.sknpack` files at once with SkyrimNet's own bulk importing tool.
+2. **Manual.** Click **Import Pack** on the SkyrimNet web UI 64 times.
+
+When updating, replace the old packs rather than adding duplicates.
 
 After import, packs appear in the web UI's Knowledge Packs list grouped under the `_VKP - ` prefix.
 
@@ -176,83 +174,6 @@ NPCs answer questions about active quests with current state, not stale pre-ques
 713 entries are stage-gated against 319 quests. Outside the quest packs that includes people whose situation a quest changes (Wuunferth, Thorald Gray-Mane, Vittoria Vici, the housecarls, who exist only once the player is Thane; Kodlak Whitemane, Savos Aren, Mercer Frey, Keeper Carcette and the Dark Brotherhood Family, who die or flee during their storylines; the Brotherhood's contract targets once the contract is done) and places a quest changes (Helgen, Kolskeggr Mine, Soljund's Sinkhole, Sanuarach Mine, Honningbrew Meadery). Quests with more than one ending test each ending explicitly, so a failed or alternative outcome is not reported as the happy one.
 
 ---
-## DEPRICATED. DO NOT USE. SKYRIMNET NOW HAS ITS OWN BULK IMPORTING TOOL!
-## Bulk Importer tool
-
-A small JavaScript snippet that drives the existing **Import Pack** button in the SkyrimNet web UI. Picks a folder via the File System Access API, feeds each `.sknpack` file through the same code path the manual button uses, optionally deletes existing same-named packs first.
-
-> **v1.2 critical safety fix.** v1.1 had a bug where Replace mode could delete unrelated packs because its DOM walk for the matching pack-card could land on a parent containing multiple cards' Delete buttons and pick the wrong one. v1.2 fixes this with three guards: pack-name matching is restricted to heading elements only, the ancestor scope must contain exactly one Delete button, and Replace mode now shows a dry-run list with a second confirmation before deleting anything. Default mode is safe Add-as-duplicate; you have to explicitly opt into Replace.
-
-### Install
-
-**Bookmarklet (no extension required):**
-
-1. Open [`install.html`](install.html) in Chrome or Edge.
-2. Click the green **Open Bookmarklet URL** button. A new tab opens with the bookmarklet URL.
-3. In the new tab, press <kbd>Ctrl</kbd>+<kbd>A</kbd> to select all, then <kbd>Ctrl</kbd>+<kbd>C</kbd> to copy.
-4. If your bookmarks bar isn't visible, press <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>B</kbd> to show it.
-5. Right-click the bookmarks bar. Choose **Add favorite** (Edge), **Add page** (Chrome), or **New Bookmark** (Firefox).
-6. Name it `Bulk Import`. In the URL field, delete what's there and paste (<kbd>Ctrl</kbd>+<kbd>V</kbd>) the URL you copied.
-7. Click **Save**. The bookmark now lives on your bookmarks bar.
-
-To use it: open the SkyrimNet web UI on the Knowledge Packs page, click your new Bulk Import bookmark, pick the folder of `.sknpack` files, answer the prompt (Cancel for safe first install), wait.
-
-**Tampermonkey userscript (permanent button on the page):**
-
-Modern browsers (Chrome, Edge, Firefox) block automatic userscript installs for security reasons. You'll see a popup that says "We can't add apps, extensions, or user scripts from this website". That's normal. Tampermonkey can still install the script, but you have to paste it in manually. Follow these steps:
-
-1. **Install Tampermonkey first.** Go to [tampermonkey.net](https://www.tampermonkey.net/) and click the install button for your browser. After installing, look at the top-right of your browser window. You should see a small icon shaped like two black-and-red squares. If you don't see it, click the puzzle-piece icon (also top-right) and pin Tampermonkey to your toolbar.
-
-2. **Open the Tampermonkey Dashboard.** Click the Tampermonkey icon. A small menu pops up. In that menu, click **Dashboard**. A new tab opens. This is the control panel.
-
-3. **Open the new-script editor.** At the top of the dashboard there's a row of tabs. Find the tab labeled with a **+** symbol and click it. The page switches to a code editor. Some placeholder text is already in the editor. Ignore it for now.
-
-4. **Clear the editor.** Click inside the code area. Press <kbd>Ctrl</kbd>+<kbd>A</kbd> (hold the Ctrl key, then tap A) to highlight everything. Press the <kbd>Delete</kbd> key. The editor is now empty.
-
-5. **Copy the script text.** Open [`skyrimnet-bulk-importer.user.js`](skyrimnet-bulk-importer.user.js):
-   - **On GitHub:** click the file to view it, then click the small "Copy raw file" icon in the top-right of the file content (it looks like two overlapping pages).
-   - **If you downloaded the ZIP:** find the file on your computer, right-click it, choose **Open with**, then **Notepad** (Windows) or **TextEdit** (Mac). Click anywhere in the text, then press <kbd>Ctrl</kbd>+<kbd>A</kbd> to select all, then <kbd>Ctrl</kbd>+<kbd>C</kbd> to copy.
-
-6. **Paste into the editor.** Switch back to the Tampermonkey editor tab. Click inside the empty editor area. Press <kbd>Ctrl</kbd>+<kbd>V</kbd> to paste. The script should appear; it starts with `// ==UserScript==` and is about 140 lines long.
-
-7. **Save.** Press <kbd>Ctrl</kbd>+<kbd>S</kbd>. Or click **File** at the top of the editor, then **Save**.
-
-8. **Test.** Reload your SkyrimNet web UI tab (`http://localhost:8080`). A green **Bulk Import** button should appear next to the existing **Import Pack** button. If it's there, you're done.
-
-**If the button doesn't appear:** open the Tampermonkey Dashboard again and check that "SkyrimNet Bulk Pack Importer" appears in the list of scripts with a blue toggle switched on. If it's off, click the toggle to enable it.
-
-### Replace-existing behavior
-
-Right after picking the folder, a confirm dialog appears:
-
-> Found *N* `.sknpack` files.
-> **REPLACE MODE:** click OK ONLY IF you want any existing pack with the same name DELETED before the new one is imported. This is destructive.
-> Click **CANCEL** to import safely (duplicates get `(1)` suffix). Recommended for first install.
-
-**Cancel (default, safe):** all files import as new packs. If a name collides, the new one gets a `(1)` suffix. Nothing is deleted.
-
-**OK (Replace mode):** a second dialog appears with a dry-run list of every pack that would be deleted and re-imported. You confirm again before anything is deleted. For each in-scope file:
-
-1. Read the pack `name` field from the `.sknpack` JSON.
-2. Find a heading element on the page whose text matches exactly. If zero or more than one match, abort the delete for this entry (the file imports as a duplicate).
-3. Walk up the DOM to the smallest ancestor that contains exactly one Delete button. If multiple Delete buttons or none, abort.
-4. Auto-accept the SkyrimNet delete dialog, click Delete, wait, then import.
-
-During the import loop the script also auto-accepts the post-import "Pack created" confirmation dialog so you don't have to click OK 45 times.
-
-The three guards above were added in v1.2 after the v1.1 bug. False negatives (a name doesn't match and the file gets a `(1)` suffix) are recoverable; false positives (wrong pack deleted) are not, so the importer errs heavily toward false negatives now.
-
-Progress overlay shows three counters: imported, replaced, failed.
-
-Full details in [`install.html`](install.html).
-
-### Limitations
-
-- Chrome and Edge only (Firefox does not yet support `showDirectoryPicker`).
-- Replace mode matches pack names exactly. If your existing pack has a different name (capitalisation, trailing whitespace, no `_VKP - ` prefix), it won't match and the file will fall through to duplicate-creation.
-- Default delay between imports is 2.5 s. Bump it in the userscript if your install is slow.
-
----
 
 ## Repository layout
 
@@ -260,17 +181,14 @@ Full details in [`install.html`](install.html).
 /
 ├── README.md
 ├── LICENSE
-├── install.html                            # bulk importer; one-page installer with draggable bookmarklet
-├── bookmarklet.txt                         # raw bookmarklet URL
 ├── quest-stage-reference.csv               # per-quest stage data behind the quest packs' gating
-├── skyrimnet-bulk-importer.user.js         # Tampermonkey userscript
 └── Knowledge Packs/
     ├── Vanilla Knowledge Packs.zip         # the same 64 packs as one download
-    └── Vanilla Knowledge Packs/            # the 64 .sknpack files (point the bulk importer here)
+    └── Vanilla Knowledge Packs/            # the 64 .sknpack files
         └── _VKP_-_*.sknpack
 ```
 
-Drop `_VKP_-_*.sknpack` files from `Knowledge Packs/Vanilla Knowledge Packs/` into the bulk importer.
+Import the `_VKP_-_*.sknpack` files from `Knowledge Packs/Vanilla Knowledge Packs/` with SkyrimNet's bulk importing tool, or download the same packs as a zip from the latest release.
 
 ---
 
@@ -286,6 +204,10 @@ If any specific entry's `condition_expr` doesn't fire on an NPC you expect, the 
 ---
 
 ## Changelog
+
+### Bulk Importer removed (2026-12-11)
+
+SkyrimNet now has its own bulk importing tool, so this repository's Bulk Importer is gone: `install.html`, `bookmarklet.txt` and `skyrimnet-bulk-importer.user.js` are deleted, along with their README section. Import the packs with SkyrimNet's tool instead. Pack content is unchanged.
 
 ### Lean prompts, Dawnguard and Solstheim people (2026-12-09)
 
@@ -486,7 +408,7 @@ This bundle was built as a collaboration between `_gaius` and Claude (Anthropic'
 - Applied the scoping rules to each entry: personal favors to `actorName` checks, hold-public events to `Town`/`Guard` factions, guild operations to guild faction, court intrigue to specific court rosters, Orc strongholds to `CrimeFactionOrcs`.
 - Cross-verified faction names against the SkyrimNet faction registry and live entry corpus; corrected several initial guesses before final export.
 - Wrote the conversion pipeline that wraps source data in the `.sknpack` schema.
-- Wrote the Bulk Importer (bookmarklet + Tampermonkey userscript), including the replace-existing flow.
+- Wrote the Bulk Importer (bookmarklet + Tampermonkey userscript), including the replace-existing flow. Retired in 2026-12, once SkyrimNet gained its own bulk import.
 - Wrote this README and the install documentation.
 
 ### Process
