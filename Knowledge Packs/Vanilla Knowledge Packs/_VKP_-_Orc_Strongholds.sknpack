@@ -1,64 +1,60 @@
 {
   "skyrimnet_knowledge_pack": {
     "author": "_gaius",
-    "description": "The four Orsimer strongholds of Skyrim — Largashbur, Mor Khazgur, Narzulbur, and Dushnikh Yal. Each is known to its surrounding hold, and to every Orc of the Code of Malacath.",
-    "entry_count": 5,
-    "exported_at": "2026-05-18T04:54:36Z",
+    "description": "The four Orc strongholds of Skyrim - Largashbur, Narzulbur, Dushnikh Yal and Mor Khazgur - as the people of their own hold and the Orcs know them, and the Code of Malacath that binds them.",
+    "entry_count": 10,
+    "exported_at": "2026-12-10T01:25:07Z",
     "format_version": 2,
     "name": "_VKP - Orc Strongholds",
     "npc_groups": [],
-    "version": "1.0.0",
+    "version": "1.1.0",
     "entries": [
       {
         "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"TownRiftenFaction\") or is_in_faction(actorUUID, \"GuardFactionRiften\") or is_in_faction(actorUUID, \"CrimeFactionOrcs\")",
-        "content": "Largashbur is the Orc stronghold in the southeastern Rift — long besieged by giants and once cursed by Malacath because Chief Yamarz could not defend his clan. Atub the wise woman tended the rite. The Volendrung passed through this stronghold and Gularzob now leads if the Cursed Tribe lifted its curse.",
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionRift\") or is_in_faction(actorUUID, \"CrimeFactionOrcs\")",
+        "content": "{% if get_quest_stage(\"DA06\", false) == 200 %}Largashbur is the Orc stronghold in the mountains southwest of Riften. For a long while its tribe shut itself behind its walls under its old chief, Yamarz. Yamarz is dead now, Gularzob leads the tribe, and its Orcs no longer keep to their walls.{% else %}Largashbur is the Orc stronghold in the mountains southwest of Riften, ruled by Chief Yamarz. Its tribe has shut itself behind its walls and turns outsiders away at the gate, and there is talk of some trouble there.{% endif %}",
         "display_name": "Largashbur - Stronghold (Rift)",
         "emotion": "",
-        "importance": 0.85,
+        "importance": 0.57,
         "knowledge_key": "orc.stronghold.largashbur",
         "location": "",
         "tags": [
           "Largashbur",
           "Orc stronghold",
           "Rift",
+          "Riften",
           "Yamarz",
-          "Gularzob",
-          "Atub",
-          "Malacath",
-          "Cursed Tribe",
-          "giants",
-          "Volendrung"
+          "Gularzob"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"TownSolitudeFaction\") or is_in_faction(actorUUID, \"GuardFactionHaafingar\") or is_in_faction(actorUUID, \"CrimeFactionOrcs\")",
-        "content": "Mor Khazgur is the Orc stronghold in the far northwestern mountains of Haafingar — Chief Larak rules, his clan works the moonstone mine inside the stronghold's walls. Visitors are tolerated only when they prove themselves Code-worthy.",
-        "display_name": "Mor Khazgur - Stronghold (Haafingar)",
+        "condition_expr": "is_in_faction(actorUUID, \"TownLargashburFaction\")",
+        "content": "{% if get_quest_stage(\"DA06\", false) == 200 %}Largashbur, the Orc stronghold southwest of Riften, is free of Malacath's curse. Yamarz was shown to be weak and false in Malacath's eyes and died at Fallowstone Cave. {{ playerName }} slew the giant that had taken the shrine there and carried Shagrol's Hammer home to Largashbur, and Malacath named Gularzob chief. The tribe no longer hides behind its walls.{% elif get_quest_stage(\"DA06\", false) >= 70 and get_quest_stage(\"DA06\", false) < 200 %}Largashbur, the Orc stronghold southwest of Riften, lies under Malacath's curse. Atub's rite, made with what {{ playerName }} brought her, reached Malacath. He rebuked the tribe for letting giants defile his shrine in Fallowstone Cave and commanded Chief Yamarz to go and reclaim it himself.{% else %}Largashbur, the Orc stronghold southwest of Riften, lies under Malacath's curse. Almost since Yamarz killed the old chief Shagrol and took his place he has been stricken and weak, and giants now attack the stronghold itself. Yamarz has ordered the tribe to stay inside the walls and keep outsiders away, while the wise woman Atub wants to petition Malacath for relief.{% endif %}",
+        "display_name": "Largashbur - The Curse",
         "emotion": "",
-        "importance": 0.8,
-        "knowledge_key": "orc.stronghold.mor_khazgur",
+        "importance": 0.76,
+        "knowledge_key": "orc.stronghold.largashbur",
         "location": "",
         "tags": [
-          "Mor Khazgur",
-          "Orc stronghold",
-          "Haafingar",
-          "Chief Larak",
-          "moonstone mine",
-          "Orsimer",
-          "far northwest"
+          "Largashbur",
+          "curse",
+          "Malacath",
+          "Yamarz",
+          "Atub",
+          "giants",
+          "Gularzob"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"TownWindhelmFaction\") or is_in_faction(actorUUID, \"GuardFactionWindhelm\") or is_in_faction(actorUUID, \"CrimeFactionOrcs\")",
-        "content": "Narzulbur is the Orc stronghold in eastern Eastmarch — Chief Mauhulakh leads, and the clan's wealth comes from the Gloombound ebony mine inside the walls. The stronghold has been quiet since Bolar's death, and the chief has yet to produce an heir.",
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionEastmarch\") or is_in_faction(actorUUID, \"CrimeFactionOrcs\")",
+        "content": "Narzulbur is the Orc stronghold in the mountains of Eastmarch, southeast of Windhelm and east of Kynesgrove. Chief Mauhulakh rules it, and its Orcs dig ebony from Gloombound Mine at the stronghold. Dushnamub, the chief's son, is its smith, and Bolar is its wise woman.",
         "display_name": "Narzulbur - Stronghold (Eastmarch)",
         "emotion": "",
-        "importance": 0.85,
+        "importance": 0.57,
         "knowledge_key": "orc.stronghold.narzulbur",
         "location": "",
         "tags": [
@@ -67,19 +63,56 @@
           "Eastmarch",
           "Chief Mauhulakh",
           "Gloombound Mine",
-          "ebony",
-          "Bolar",
-          "children"
+          "ebony"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"TownMarkarthFaction\") or is_in_faction(actorUUID, \"GuardFactionMarkarth\") or is_in_faction(actorUUID, \"CrimeFactionOrcs\")",
-        "content": "Dushnikh Yal is the Orc stronghold east of Markarth — Chief Burguk rules a clan with three Forge-Wives and a steady ebony mine beneath the stronghold. The Reach's Forsworn give Dushnikh wide berth; the Silver-Bloods have learned to do the same.",
+        "condition_expr": "is_in_faction(actorUUID, \"TownNarzulburFaction\")",
+        "content": "Every wife Chief Mauhulakh of Narzulbur has taken is dead. The mothers of his children Urog and Dushnamub died soon after giving birth, and he calls it ill fortune. His aunts Yatul and Bolar raised the children and dote on him. Dushnamub says no midwife loses every mother like that and finds his aunts' way with his father beyond strange, while Urog trusts Yatul and thinks her brother is spinning fantasies.",
+        "display_name": "Narzulbur - The Chief's Wives",
+        "emotion": "",
+        "importance": 0.64,
+        "knowledge_key": "orc.stronghold.narzulbur.wives",
+        "location": "",
+        "tags": [
+          "Narzulbur",
+          "Chief Mauhulakh",
+          "wives",
+          "Yatul",
+          "Bolar",
+          "Dushnamub",
+          "Urog"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Yatul\" or actorName == \"Bolar\"",
+        "content": "Yatul and Bolar, the aunts of Chief Mauhulakh of Narzulbur, want their nephew for themselves and are behind the deaths of his wives. Bolar would not harm a wife who was with child, which is the only reason Urog and Dushnamub were born. The two watch for any new bride he might bring home and mean to move quickly if he does. Mauhulakh will hear no ill of them.",
+        "display_name": "Narzulbur - What the Aunts Did",
+        "emotion": "",
+        "importance": 0.74,
+        "knowledge_key": "orc.stronghold.narzulbur.wives",
+        "location": "",
+        "tags": [
+          "Narzulbur",
+          "Yatul",
+          "Bolar",
+          "Chief Mauhulakh",
+          "wives",
+          "secret"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionReach\") or is_in_faction(actorUUID, \"CrimeFactionOrcs\") or actorName == \"Lurbuk\"",
+        "content": "Dushnikh Yal is the Orc stronghold in the hills southeast of Markarth. Chief Burguk rules it with his three wives, and its Orcs dig orichalcum from Dushnikh Mine at the stronghold. Gharol, his forge-wife, runs the forge and the mine, and his mother Murbul is the wise woman. Murbul calls theirs the strongest tribe in all the Reach.",
         "display_name": "Dushnikh Yal - Stronghold (Reach)",
         "emotion": "",
-        "importance": 0.85,
+        "importance": 0.57,
         "knowledge_key": "orc.stronghold.dushnikh_yal",
         "location": "",
         "tags": [
@@ -88,28 +121,85 @@
           "Reach",
           "Chief Burguk",
           "Dushnikh Mine",
-          "ebony",
-          "Forge-Wife"
+          "orichalcum",
+          "Gharol"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionReach\") or is_in_faction(actorUUID, \"CrimeFactionOrcs\")",
+        "content": "Mor Khazgur is the Orc stronghold in the mountains at the far northern edge of the Reach, north of Markarth and west of Dragon Bridge. Chief Larak rules it, a veteran of the Legion who holds to the old traditions. Its Orcs dig orichalcum from Mor Khazgur Mine at the stronghold. Shuftharz, his forge-wife, is the smith, and his mother Sharamph is the wise woman.",
+        "display_name": "Mor Khazgur - Stronghold (Reach)",
+        "emotion": "",
+        "importance": 0.55,
+        "knowledge_key": "orc.stronghold.mor_khazgur",
+        "location": "",
+        "tags": [
+          "Mor Khazgur",
+          "Orc stronghold",
+          "Reach",
+          "Chief Larak",
+          "Mor Khazgur Mine",
+          "orichalcum"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionOrcs\") or actorName == \"Moth gro-Bagol\" or actorName == \"Ghorza gra-Bagol\" or actorName == \"Urag gro-Shub\" or actorName == \"Gat gro-Shargakh\" or actorName == \"Grogmar gro-Burzag\" or actorName == \"Urzoga gra-Shugurz\" or actorName == \"Mulush gro-Shugurz\" or actorName == \"Borkul the Beast\" or actorName == \"Kharag gro-Shurkul\" or actorName == \"Balagog gro-Nolob\" or actorName == \"Lurbuk\" or actorName == \"Lash gra-Dushnikh\" or actorName == \"Durak\" or actorName == \"Mogrul\"",
+        "content": "The Code of Malacath is the unwritten law of the Orc strongholds. The strongest male rules as chief until another defeats him in combat, and he judges when the Code is satisfied. The women of a stronghold are the chief's wives and daughters, apart from the wise woman, who sees to healing and matters of the spirit, and daughters are married off to other chiefs. There are no jails: a wrong is paid for in goods or in blood, the Blood Price. Outsiders are distrusted unless the tribe names them Blood-Kin.",
+        "display_name": "The Code of Malacath",
+        "emotion": "",
+        "importance": 0.63,
+        "knowledge_key": "orc.stronghold.code_of_malacath",
+        "location": "",
+        "tags": [
+          "Code of Malacath",
+          "Malacath",
+          "Orc strongholds",
+          "chief",
+          "wise woman",
+          "Blood Price",
+          "Blood-Kin"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionOrcs\") or actorName == \"Moth gro-Bagol\" or actorName == \"Ghorza gra-Bagol\" or actorName == \"Urag gro-Shub\" or actorName == \"Gat gro-Shargakh\" or actorName == \"Grogmar gro-Burzag\" or actorName == \"Urzoga gra-Shugurz\" or actorName == \"Mulush gro-Shugurz\" or actorName == \"Borkul the Beast\" or actorName == \"Kharag gro-Shurkul\" or actorName == \"Balagog gro-Nolob\" or actorName == \"Lurbuk\" or actorName == \"Lash gra-Dushnikh\" or actorName == \"Durak\" or actorName == \"Mogrul\"",
+        "content": "Four Orc strongholds stand in Skyrim: Largashbur in the Rift, Narzulbur in Eastmarch, and Dushnikh Yal and Mor Khazgur in the Reach. Each is a walled camp that smiths its own weapons and armor, hunts its own food and lives by the Code of Malacath under its chief.",
+        "display_name": "The Strongholds of Skyrim",
+        "emotion": "",
+        "importance": 0.56,
+        "knowledge_key": "orc.stronghold.four_strongholds",
+        "location": "",
+        "tags": [
+          "Orc strongholds",
+          "Largashbur",
+          "Narzulbur",
+          "Dushnikh Yal",
+          "Mor Khazgur",
+          "Malacath"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
         "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionOrcs\")",
-        "content": "The Code of Malacath binds every stronghold — Chief rules until challenged in single combat, Forge-Wives carry the clan's lineage, blood-price settles every wrong. The four strongholds of Skyrim — Largashbur, Mor Khazgur, Narzulbur, Dushnikh Yal — recognize each other as kin under the Code, even when their chiefs would not raise a cup together.",
-        "display_name": "The Code of Malacath",
+        "content": "{% if get_quest_stage(\"FavorOrcsIntro\", false) >= 100 and get_quest_stage(\"FavorOrcsIntro\", false) < 200 %}{{ playerName }}, an outsider, brought the Forgemaster's Fingers to a stronghold chief: the enchanted gauntlets outsiders are sent to find, which no one had ever come back with before. By the Code of Malacath the chief named {{ playerName }} Blood-Kin to the Orcs, to be known among the strongholds as family, free to trade with the smiths, train with the warriors and buy poisons from the wise woman.{% else %}Outsiders are kept out of the Orc strongholds. One who asks to be let in may be told of the Forgemaster's Fingers, enchanted gauntlets hidden away and guarded by dangerous men, beasts or worse; whoever brings them to the chief will be judged worthy or not of being named Blood-Kin. No one has ever come back with them.{% endif %}",
+        "display_name": "The Forgemaster's Fingers",
         "emotion": "",
-        "importance": 0.85,
-        "knowledge_key": "orc.stronghold.code_of_malacath",
+        "importance": 0.6,
+        "knowledge_key": "orc.forgemasters_fingers",
         "location": "",
         "tags": [
-          "Code of Malacath",
-          "Orsimer",
-          "strongholds",
-          "Chief",
-          "Forge-Wife",
-          "blood-price",
-          "tribal Orcs"
+          "Forgemaster's Fingers",
+          "Blood-Kin",
+          "gauntlets",
+          "Orc stronghold",
+          "chief",
+          "Code of Malacath"
         ],
         "type": "KNOWLEDGE"
       }

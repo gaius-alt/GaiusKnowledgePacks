@@ -1,21 +1,21 @@
 {
   "skyrimnet_knowledge_pack": {
     "author": "_gaius",
-    "description": "Layouts of Solitude's major buildings — the Blue Palace, Castle Dour, the Bards College, the trade and temple districts, and the East Empire Company offices.",
+    "description": "Layouts of Solitude's major buildings - the Blue Palace, Castle Dour, the Bards College, the trade and temple districts, and the East Empire Company offices.",
     "entry_count": 12,
-    "exported_at": "2026-05-18T04:54:36Z",
+    "exported_at": "2026-12-10T01:25:07Z",
     "format_version": 2,
     "name": "_VKP - Buildings In Solitude",
     "npc_groups": [],
-    "version": "1.0.0",
+    "version": "1.1.0",
     "entries": [
       {
         "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"SolitudeBluePalaceFaction\") or is_in_faction(actorUUID, \"TownSolitudeFaction\")",
-        "content": "The Blue Palace stands at the top of Solitude, the seat of the High Queen-presumptive. Through the front doors is a grand circular hall with a sweeping staircase climbing each side to the upper gallery. Elisif's throne sits raised on the far side, with her court arrayed around it — Falk Firebeard the steward, Bryling and Erikur the thanes, and Sybille Stentor the court mage. The royal quarters and the Pelagius Wing lie up the stairs.",
+        "condition_expr": "(is_in_faction(actorUUID, \"TownSolitudeFaction\") or is_in_faction(actorUUID, \"GuardFactionSolitude\") or actorName == \"Thaer\") or is_in_faction(actorUUID, \"SolitudeBluePalaceFaction\")",
+        "content": "The Blue Palace is the seat of the court of Haafingar in Solitude. It holds a throne, an arcane enchanter and about a dozen beds. Elisif the Fair, Falk Firebeard the steward and Sybille Stentor the court wizard live here, along with Bolgeir Bearclaw, Erdi, Odar and Una. A door leads to the Pelagius Wing.",
         "display_name": "Blue Palace - Layout",
         "emotion": "",
-        "importance": 0.9,
+        "importance": 0.66,
         "knowledge_key": "haafingar.building.blue_palace",
         "location": "",
         "tags": [
@@ -23,21 +23,20 @@
           "Solitude",
           "Elisif the Fair",
           "Falk Firebeard",
-          "Bryling",
-          "Erikur",
           "Sybille Stentor",
           "court",
-          "throne"
+          "throne",
+          "Pelagius Wing"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"SolitudeCastleDourFaction\") or is_in_faction(actorUUID, \"TownSolitudeFaction\")",
-        "content": "Castle Dour is the Imperial military seat in Solitude — a fortress of grey stone overlooking the city. The main hall serves as Tullius's war room, with maps of Skyrim spread across a great table. Legate Rikke and the Legion officers gather here. The adjacent Hall of Talos (now disused per the White-Gold Concordat) connects through a side passage. The Solitude Hall of the Dead occupies the lower levels.",
+        "condition_expr": "(is_in_faction(actorUUID, \"TownSolitudeFaction\") or is_in_faction(actorUUID, \"GuardFactionSolitude\") or actorName == \"Thaer\") or is_in_faction(actorUUID, \"SolitudeCastleDourFaction\")",
+        "content": "Castle Dour is the Imperial Legion's stronghold in Solitude. General Tullius and Legate Rikke have long commanded the Legion from its hall, which has racks of weapons, an arcane enchanter, an alchemy lab and beds for the garrison. A door leads down to the Castle Dour dungeon, the city's jail.",
         "display_name": "Castle Dour - Layout",
         "emotion": "",
-        "importance": 0.85,
+        "importance": 0.63,
         "knowledge_key": "haafingar.building.castle_dour",
         "location": "",
         "tags": [
@@ -46,18 +45,18 @@
           "Tullius",
           "Rikke",
           "Imperial Legion",
-          "Hall of Talos",
-          "Hall of the Dead"
+          "jail",
+          "dungeon"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"SolitudeWinkingSkeeverFaction\") or is_in_faction(actorUUID, \"TownSolitudeFaction\")",
-        "content": "The Winking Skeever is Solitude's main inn, just inside the gates. The common room has a long bar against the back where Corpulus Vinius works, with his son Sorex serving tables. Vivienne Onis manages the wine cellar. Lisette plays as the resident bard. Stairs against the side wall lead up to the rented rooms.",
+        "condition_expr": "(is_in_faction(actorUUID, \"TownSolitudeFaction\") or is_in_faction(actorUUID, \"GuardFactionSolitude\") or actorName == \"Thaer\") or is_in_faction(actorUUID, \"SolitudeWinkingSkeeverFaction\")",
+        "content": "The Winking Skeever is Solitude's inn, with a large common room of tables, a bar and three beds to rent. Corpulus Vinius keeps the inn, with Sorex Vinius and Minette Vinius, and Lisette plays and sings for the patrons.",
         "display_name": "The Winking Skeever - Layout",
         "emotion": "",
-        "importance": 0.75,
+        "importance": 0.59,
         "knowledge_key": "haafingar.building.winking_skeever",
         "location": "",
         "tags": [
@@ -65,7 +64,7 @@
           "Solitude",
           "Corpulus Vinius",
           "Sorex Vinius",
-          "Vivienne Onis",
+          "Minette Vinius",
           "Lisette",
           "inn",
           "tavern"
@@ -74,33 +73,32 @@
       },
       {
         "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"SolitudeBardsCollegeFaction\") or is_in_faction(actorUUID, \"TownSolitudeFaction\")",
-        "content": "The Bards College is a tall stone building near the Blue Palace, the only college of its kind left in Tamriel. The main hall is a grand stage and audience chamber where lectures and performances are held. Viarmo the headmaster has his office to the side; Inge teaches the lute, Pantea the voice, and Giraud history. Students Jorn and Aia Arria study among others in the dormitories upstairs.",
+        "condition_expr": "(is_in_faction(actorUUID, \"TownSolitudeFaction\") or is_in_faction(actorUUID, \"GuardFactionSolitude\") or actorName == \"Thaer\") or is_in_faction(actorUUID, \"SolitudeBardsCollegeFaction\")",
+        "content": "The Bards College in Solitude is a large hall of benches and chairs with nine beds for those who study there. Viarmo, Inge Six Fingers, Pantea Ateia, Giraud Gemane, Illdi, Ataf, Bendt, Jorn and Aia Arria are all placed here. Giraud teaches Speechcraft.",
         "display_name": "Bards College - Layout",
         "emotion": "",
-        "importance": 0.85,
+        "importance": 0.63,
         "knowledge_key": "haafingar.building.bards_college",
         "location": "",
         "tags": [
           "Bards College",
           "Solitude",
           "Viarmo",
-          "Inge Six-Fingers",
+          "Inge Six Fingers",
           "Pantea Ateia",
           "Giraud Gemane",
           "Jorn",
-          "Aia Arria",
-          "bards"
+          "Aia Arria"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"SolitudeRadiantRaimentsFaction\") or is_in_faction(actorUUID, \"TownSolitudeFaction\")",
-        "content": "Radiant Raiment is the upscale clothier on Solitude's main avenue. Through the front door is a high-ceilinged showroom with mannequins displaying finery, racks of robes and dresses, and a counter at the back where the Altmer sisters Taarie and Endarie work. They live in modest quarters upstairs.",
+        "condition_expr": "(is_in_faction(actorUUID, \"TownSolitudeFaction\") or is_in_faction(actorUUID, \"GuardFactionSolitude\") or actorName == \"Thaer\") or is_in_faction(actorUUID, \"SolitudeRadiantRaimentsFaction\")",
+        "content": "Radiant Raiment is the tailor's shop in Solitude, run by Taarie and Endarie. It has a sales counter with a ledger and three beds for the people who work and live there.",
         "display_name": "Radiant Raiment - Layout",
         "emotion": "",
-        "importance": 0.7,
+        "importance": 0.56,
         "knowledge_key": "haafingar.building.radiant_raiment",
         "location": "",
         "tags": [
@@ -109,23 +107,24 @@
           "Taarie",
           "Endarie",
           "clothier",
-          "Altmer"
+          "tailor"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"SolitudeAngelinesAromaticsFaction\") or is_in_faction(actorUUID, \"TownSolitudeFaction\")",
-        "content": "Angeline's Aromatics is the small apothecary shop on Solitude's main road. A counter sits opposite the door where Angeline Morrard tends customers; shelves of dried reagents and bottled potions climb every wall. The shop smells of lavender and dried mountain flowers. Angeline lives upstairs above the shop.",
+        "condition_expr": "(is_in_faction(actorUUID, \"TownSolitudeFaction\") or is_in_faction(actorUUID, \"GuardFactionSolitude\") or actorName == \"Thaer\") or is_in_faction(actorUUID, \"SolitudeAngelinesAromaticsFaction\")",
+        "content": "Angeline's Aromatics is an apothecary in Solitude with an alchemy lab, a counter and two beds. Angeline Morrard keeps the shop, and Vivienne Onis also works there as an apothecary.",
         "display_name": "Angeline's Aromatics - Layout",
         "emotion": "",
-        "importance": 0.7,
+        "importance": 0.56,
         "knowledge_key": "haafingar.building.angelines_aromatics",
         "location": "",
         "tags": [
           "Angeline's Aromatics",
           "Solitude",
           "Angeline Morrard",
+          "Vivienne Onis",
           "apothecary",
           "alchemy"
         ],
@@ -133,19 +132,19 @@
       },
       {
         "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"EastEmpireCompanyFaction\") or is_in_faction(actorUUID, \"TownSolitudeFaction\")",
-        "content": "The East Empire Company's Solitude offices sit at the docks just outside the city. The main warehouse is a vast wooden hall stacked with crates and barrels of goods; Orthus Endario manages operations from a small office to the side. Vittoria Vici handles trade negotiations for the Emperor's cousin from a small counter. The pier outside is where ships moor for unloading.",
+        "condition_expr": "(is_in_faction(actorUUID, \"TownSolitudeFaction\") or is_in_faction(actorUUID, \"GuardFactionSolitude\") or actorName == \"Thaer\") or is_in_faction(actorUUID, \"TG04EastEmpireFaction\") or is_in_faction(actorUUID, \"ServicesSolitudeEastEmpireCompany\")",
+        "content": "The East Empire Company does business in Solitude through Vittoria Vici and Aquillius Aeresius, who trade for it. Its warehouse is worked by a dockmaster and dockworkers.",
         "display_name": "East Empire Company - Layout",
         "emotion": "",
-        "importance": 0.75,
+        "importance": 0.59,
         "knowledge_key": "haafingar.building.east_empire_company",
         "location": "",
         "tags": [
           "East Empire Company",
           "Solitude",
           "Vittoria Vici",
-          "Orthus Endario",
-          "Erikur",
+          "Aquillius Aeresius",
+          "warehouse",
           "docks",
           "trade"
         ],
@@ -153,29 +152,30 @@
       },
       {
         "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"PlayerHouseProudspireFaction\")",
-        "content": "Proudspire Manor is the most expensive purchasable house in Skyrim — three stories of stone and timber at the heart of Solitude. Through the front door is a wide entrance hall with a kitchen and dining table. A staircase climbs to the upper bedrooms and a third-floor library. Falk Firebeard handles the sale for 25,000 septims.",
+        "condition_expr": "is_in_faction(actorUUID, \"TownSolitudeFaction\") or is_in_faction(actorUUID, \"GuardFactionSolitude\") or actorName == \"Thaer\"",
+        "content": "Proudspire Manor is a grand house in Solitude. The guards say it is up for sale and that anyone interested should speak to the steward at the palace. Inside are five beds, twenty bookshelves, racks for weapons, mannequins and play space for children.",
         "display_name": "Proudspire Manor - Layout",
         "emotion": "",
-        "importance": 0.65,
+        "importance": 0.54,
         "knowledge_key": "haafingar.building.proudspire_manor",
         "location": "",
         "tags": [
           "Proudspire Manor",
           "Solitude",
-          "player home",
-          "Falk Firebeard",
-          "high-end"
+          "house",
+          "for sale",
+          "steward",
+          "Falk Firebeard"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"SolitudeTempleOfTheDivinesFaction\") or is_in_faction(actorUUID, \"TownSolitudeFaction\")",
-        "content": "The Temple of the Divines in Solitude is a long stone hall ringing the inner city. Eight shrines line the walls — one for each Divine, with the Talos alcove conspicuously empty per the White-Gold Concordat. Rorlund the priest tends the altar at the far end; his wife Freir helps. The grounds connect through a back door to the Hall of the Dead, where Styrr keeps watch.",
+        "condition_expr": "(is_in_faction(actorUUID, \"TownSolitudeFaction\") or is_in_faction(actorUUID, \"GuardFactionSolitude\") or actorName == \"Thaer\") or is_in_faction(actorUUID, \"SolitudeTempleoftheDivinesFaction\")",
+        "content": "The Temple of the Divines in Solitude has long rows of benches and a shrine to each of the Eight: Akatosh, Arkay, Dibella, Julianos, Kynareth, Mara, Stendarr and Zenithar. Rorlund is the high priest, with his wife Freir and Silana Petreia serving the temple. The beggar Dervenin shelters here as well.",
         "display_name": "Temple of the Divines - Layout",
         "emotion": "",
-        "importance": 0.75,
+        "importance": 0.59,
         "knowledge_key": "haafingar.building.temple_of_the_divines",
         "location": "",
         "tags": [
@@ -183,26 +183,27 @@
           "Solitude",
           "Rorlund",
           "Freir",
-          "Styrr",
+          "Silana Petreia",
+          "Dervenin",
           "shrines",
-          "Talos alcove"
+          "priest"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"SolitudeSawmillFaction\") or is_in_faction(actorUUID, \"TownSolitudeFaction\")",
-        "content": "Solitude's sawmill sits at the bottom of the cliff just past the city's docks — a small mill with a water-wheel turning beside the river. Hjorunn runs the operation; his daughter Aeri lives nearby. The mill cuts the timber that supplies most of Haafingar.",
+        "condition_expr": "(is_in_faction(actorUUID, \"TownSolitudeFaction\") or is_in_faction(actorUUID, \"GuardFactionSolitude\") or actorName == \"Thaer\") or is_in_faction(actorUUID, \"SolitudeSawmillFaction\")",
+        "content": "Solitude's sawmill stands outside the city walls, where the guards do not come nosing around. Hjorunn, a Nord, works it with his business partner Kharag gro-Shurkul. Someone once tried to set the mill on fire, but they dealt with her.",
         "display_name": "Solitude Sawmill - Layout",
         "emotion": "",
-        "importance": 0.6,
+        "importance": 0.52,
         "knowledge_key": "haafingar.building.solitude_sawmill",
         "location": "",
         "tags": [
           "Solitude Sawmill",
           "Solitude",
           "Hjorunn",
-          "Aeri",
+          "Kharag gro-Shurkul",
           "sawmill",
           "lumber"
         ],
@@ -210,18 +211,20 @@
       },
       {
         "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"SolitudeStablesFaction\") or is_in_faction(actorUUID, \"TownSolitudeFaction\")",
-        "content": "The Solitude Stables sit on the long winding road below the cliff city. A small wooden barn and corral house the horses; Geimund the stablemaster works the place with his hand Jala. The carriage waits at the gate for travelers heading to Whiterun and the other holds.",
+        "condition_expr": "(is_in_faction(actorUUID, \"TownSolitudeFaction\") or is_in_faction(actorUUID, \"GuardFactionSolitude\") or actorName == \"Thaer\") or is_in_faction(actorUUID, \"SolitudeStablesFaction\")",
+        "content": "The Solitude Stables stand outside the city, with a stable house of three beds and a ledger. Geimund and Horm are the hostlers there, and Fridrika lives with them. Thaer drives a carriage for travelers.",
         "display_name": "Solitude Stables - Layout",
         "emotion": "",
-        "importance": 0.6,
+        "importance": 0.52,
         "knowledge_key": "haafingar.building.solitude_stables",
         "location": "",
         "tags": [
           "Solitude Stables",
           "Solitude",
           "Geimund",
-          "Jala",
+          "Horm",
+          "Fridrika",
+          "Thaer",
           "carriage",
           "horses"
         ],
@@ -229,17 +232,19 @@
       },
       {
         "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"SolitudeBitsAndPiecesFaction\") or is_in_faction(actorUUID, \"TownSolitudeFaction\")",
-        "content": "Bits and Pieces is the small general store on Solitude's market square. The single room has a counter against the back wall where Sayma stands, with shelves of household goods, food, and miscellaneous wares climbing the walls. She lives in a tiny room behind the shop.",
+        "condition_expr": "(is_in_faction(actorUUID, \"TownSolitudeFaction\") or is_in_faction(actorUUID, \"GuardFactionSolitude\") or actorName == \"Thaer\") or is_in_faction(actorUUID, \"SolitudeBitsAndPiecesFaction\")",
+        "content": "Bits and Pieces is a general store in Solitude run by Sayma. It has a counter with a ledger and two beds, and Beirand and Kayd live there too.",
         "display_name": "Bits and Pieces - Layout",
         "emotion": "",
-        "importance": 0.6,
+        "importance": 0.52,
         "knowledge_key": "haafingar.building.bits_and_pieces",
         "location": "",
         "tags": [
           "Bits and Pieces",
           "Solitude",
           "Sayma",
+          "Beirand",
+          "Kayd",
           "general store"
         ],
         "type": "KNOWLEDGE"

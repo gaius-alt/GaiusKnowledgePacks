@@ -1,102 +1,233 @@
 {
   "skyrimnet_knowledge_pack": {
     "author": "_gaius",
-    "description": "Quests in Falkreath Hold — personal favors scoped to their NPCs, public events scoped to the hold.",
-    "entry_count": 5,
-    "exported_at": "2026-05-18T04:54:36Z",
+    "description": "Quests in Falkreath Hold - personal favors scoped to their NPCs, public events scoped to the hold.",
+    "entry_count": 12,
+    "exported_at": "2026-12-10T01:25:07Z",
     "format_version": 2,
     "name": "_VKP - Falkreath Quests",
     "npc_groups": [],
-    "version": "1.0.0",
+    "version": "1.1.0",
     "entries": [
       {
         "always_inject": false,
-        "condition_expr": "actorName == \"Dengeir of Stuhn\" or actorName == \"Helvard\"",
-        "content": "{% if get_quest_stage(\"FreeformFalkreathQuest03\", false) == 0 %}Old Dengeir of Stuhn in Falkreath is plagued by visions of his ancestor Vighar — he insists the old vampire still walks the family crypt, though most write it off as the ramblings of a deposed Jarl.{% elif get_quest_stage(\"FreeformFalkreathQuest03\", false) < 200 %}{{ playerName }} agreed to investigate Vighar's crypt for Dengeir. The old man waits to hear what comes back.{% else %}{{ playerName }} put Dengeir's vampire ancestor Vighar to rest. The old Jarl can sleep easier — though some still doubt Vighar was ever more than a paranoid old man's nightmare.{% endif %}",
-        "display_name": "Dark Ancestor",
+        "condition_expr": "is_in_faction(actorUUID, \"TownFalkreathFaction\") or is_in_faction(actorUUID, \"GuardFactionFalkreath\")",
+        "content": "A grave in Falkreath's graveyard lies open. Most of the townsfolk think it is the work of a corpse thief.",
+        "display_name": "Dark Ancestor - The Open Grave",
         "emotion": "",
-        "importance": 0.7,
+        "importance": 0.55,
         "knowledge_key": "quest.falkreath.dark_ancestor",
         "location": "",
         "tags": [
-          "falkreath",
-          "investigation",
-          "jarl_court",
+          "open grave",
+          "graveyard",
+          "corpse thief",
+          "Falkreath"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Dengeir of Stuhn\"",
+        "content": "{% if get_quest_stage(\"FreeformFalkreathQuest03\", false) < 10 %}The open grave in Falkreath's graveyard was that of Vighar, an ancestor of Dengeir of Stuhn, dead for centuries - and a vampire. Dengeir's family is entrusted with keeping him buried, but someone stole the wardstone and Vighar escaped. Dengeir wants him destroyed, for his family would suffer great shame if this got out, while most of the townsfolk blame a corpse thief.{% elif get_quest_stage(\"FreeformFalkreathQuest03\", false) < 200 %}{{ playerName }} has promised Dengeir of Stuhn to destroy Vighar, his centuries-dead vampire ancestor, who escaped his grave in Falkreath's graveyard when the wardstone was stolen. Dengeir believes Vighar has fled to gather others of his kind, and waits for word that he is dead.{% else %}{{ playerName }} destroyed Vighar, the vampire ancestor of Dengeir of Stuhn who had escaped his grave in Falkreath's graveyard, and brought Dengeir the news. Dengeir gave thanks on behalf of his family and paid {{ playerName }} in gold.{% endif %}",
+        "display_name": "Dark Ancestor",
+        "emotion": "",
+        "importance": 0.64,
+        "knowledge_key": "quest.falkreath.dark_ancestor",
+        "location": "",
+        "tags": [
+          "Dengeir",
+          "Vighar",
           "vampire",
-          "dreams"
+          "ancestor",
+          "wardstone",
+          "open grave"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Kust\" or actorName == \"Mathies\" or actorName == \"Indara Caerellia\"",
+        "content": "Runil, the High Elf priest of Arkay in Falkreath, is a troubled man, and his friends Kust, Mathies and Indara Caerellia have noticed it. He says openly that he came into Arkay's light after the Great War, in which many died by his hands and his magic.",
+        "display_name": "Runil's Dark Past - His Friends",
+        "emotion": "",
+        "importance": 0.58,
+        "knowledge_key": "quest.falkreath.runils_dark_past",
+        "location": "",
+        "tags": [
+          "Runil",
+          "priest of Arkay",
+          "troubled",
+          "Great War",
+          "Kust"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
         "condition_expr": "actorName == \"Runil\"",
-        "content": "{% if get_quest_stage(\"FreeformFalkreathQuest02\", false) == 0 %}Runil, Falkreath's priest of Arkay, has misplaced an old journal in a cave. It holds a past as a Thalmor battlemage that he would rather keep buried — but cannot let go of.{% elif get_quest_stage(\"FreeformFalkreathQuest02\", false) < 20 %}{{ playerName }} agreed to retrieve Runil's journal from the cave where he lost it.{% else %}{{ playerName }} brought Runil his old journal back. He can finally lay his Thalmor past to rest, though the memories will never fully fade.{% endif %}",
+        "content": "{% if get_quest_stage(\"FreeformFalkreathQuest02\", false) < 10 %}Runil, the High Elf priest of Arkay in Falkreath, hides what he was before he came to Arkay after the Great War. Chosen by the Thalmor for his powerful magic, he fought the Empire as a Thalmor battlemage and destroyed whole villages, sparing no man, woman or child. He still dreams of those days, and fears what his friends would think, since many of the Empire's soldiers were Nords and some could have come from around Falkreath.{% else %}Runil, the High Elf priest of Arkay in Falkreath, has confessed to {{ playerName }} what he hides from the town: that in the Great War he was a Thalmor battlemage who destroyed whole villages, sparing no man, woman or child. He still dreams of those days, and fears what his friends in Falkreath would think of him if they knew.{% endif %}",
         "display_name": "Runil's Dark Past",
         "emotion": "",
-        "importance": 0.7,
+        "importance": 0.64,
         "knowledge_key": "quest.falkreath.runils_dark_past",
         "location": "",
         "tags": [
-          "falkreath",
-          "fetch",
-          "thalmor",
-          "favor",
-          "misc_quest"
+          "Runil",
+          "Thalmor",
+          "battlemage",
+          "Great War",
+          "secret",
+          "priest of Arkay"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionFalkreath\") or is_in_faction(actorUUID, \"TownFalkreathFaction\")",
-        "content": "{% if get_quest_stage(\"Favor258\", false) == 0 %}The Jarl of Falkreath may grant the title of Thane to those who prove themselves to the hold. It takes more than swinging a sword — the people of Falkreath have to know your name first.{% elif get_quest_stage(\"Favor258\", false) < 200 %}The Jarl asked {{ playerName }} to do more for the hold before any thaneship could be granted.{% else %}{{ playerName }} has been named Thane of Falkreath by the Jarl. Falkreath's people answer to them now, within reason.{% endif %}",
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionFalkreath\")",
+        "content": "{% if get_quest_stage(\"Favor258\", false) < 25 %}The Jarl of Falkreath can name as Thane someone who has helped the people of the hold. The title comes with a weapon from the Jarl's armory as a badge of office, and the guards are told of it so that they do not take a Thane for common rabble.{% else %}{{ playerName }} has been named Thane of Falkreath by the Jarl for helping the people of the hold. The Jarl gave {{ playerName }} a weapon from the armory as a badge of office and told the guards of the new title.{% endif %}",
         "display_name": "Thane of Falkreath",
         "emotion": "",
-        "importance": 0.85,
+        "importance": 0.68,
         "knowledge_key": "quest.falkreath.thane_of_falkreath",
         "location": "",
         "tags": [
-          "falkreath",
-          "thane",
-          "jarl_court",
-          "favor",
-          "misc_quest"
+          "Thane",
+          "Thane of Falkreath",
+          "Jarl",
+          "Falkreath",
+          "title"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
-        "condition_expr": "actorName == \"Lod\" or actorName == \"Barbas\" or actorName == \"Clavicus Vile\"",
-        "content": "{% if get_quest_stage(\"DA03\", false) < 25 %}A talking dog called Barbas has been seen near Falkreath. He claims to be the servant of Clavicus Vile, the Daedric Prince of Wishes — and he wants to be reunited with his master.{% elif get_quest_stage(\"DA03\", false) < 50 %}{{ playerName }} is traveling with Barbas the talking dog toward the shrine of Clavicus Vile.{% elif get_quest_stage(\"DA03\", false) < 100 %}{{ playerName }} is hunting the Rueful Axe with Barbas at Rimerock Burrow — Clavicus Vile's price for taking the dog back.{% elif get_quest_stage(\"DA03\", false) < 200 %}{{ playerName }} brought the Rueful Axe back to Clavicus Vile's shrine. The Prince is deciding whether to forgive Barbas — or whether the axe finds a different target.{% else %}{{ playerName }} settled Barbas's quarrel with Clavicus Vile — by returning Barbas with the Rueful Axe, or by killing him with it.{% endif %}",
-        "display_name": "A Daedra's Best Friend",
+        "condition_expr": "actorName == \"Lod\" or (is_in_faction(actorUUID, \"CrimeFactionFalkreath\") and is_in_faction(actorUUID, \"IsGuardFaction\"))",
+        "content": "{% if get_quest_stage(\"DA03Start\", false) < 10 %}Lod, the blacksmith of Falkreath, has seen a fine, strong hound wandering alone on the road just outside town and wants it as a fierce, loyal beast to keep him company. He cannot afford to chase it down himself, so he has asked the gate guards to look for it, and he offers gold and fresh meat for bait to anyone willing to catch it.{% elif get_quest_stage(\"DA03Start\", false) < 20 %}{{ playerName }} has agreed to catch the stray hound that Lod, the blacksmith of Falkreath, wants for company. Lod handed over fresh meat to lure it out on the road just outside town, and promised gold once he has his dog.{% else %}{{ playerName }} went after the stray hound that Lod, the blacksmith of Falkreath, wanted for company, but Lod never got his dog. He paid {{ playerName }} a little gold for the trouble and considers the matter done.{% endif %}",
+        "display_name": "A Daedra's Best Friend - Lod's Stray Hound",
         "emotion": "",
-        "importance": 0.8,
+        "importance": 0.64,
         "knowledge_key": "quest.falkreath.daedras_best_friend",
         "location": "",
         "tags": [
-          "falkreath",
-          "fetch",
-          "daedric",
-          "Barbas",
-          "Clavicus Vile"
+          "Lod",
+          "dog",
+          "hound",
+          "stray",
+          "blacksmith",
+          "Falkreath road"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionFalkreath\") or is_in_faction(actorUUID, \"TownFalkreathFaction\") or is_in_faction(actorUUID, \"DA05HuntersOfHircineFaction\")",
-        "content": "{% if get_quest_stage(\"DA05\", false) < 20 %}A man named Sinding sits in Falkreath's jail for killing little Lavinia of Corpselight Farm — but the truth is darker. Sinding is a werewolf who stole the Ring of Hircine, and Hircine is not finished with him.{% elif get_quest_stage(\"DA05\", false) < 50 %}{{ playerName }} spoke with Sinding in his cell. The Hunt has begun — Hircine wants a great beast slain in his name.{% elif get_quest_stage(\"DA05\", false) < 100 %}{{ playerName }} faces the choice at the heart of Sinding's hunt: kill the cursed werewolf for Hircine's favor, or aid him against the hunters sent to take him.{% else %}The Hunt is over. {{ playerName }} earned Hircine's reward — the Ring of Hircine or the Savior's Hide — and the matter of Sinding is closed.{% endif %}",
+        "condition_expr": "actorName == \"Barbas\" or actorName == \"Clavicus Vile\"",
+        "content": "{% if get_quest_stage(\"DA03\", false) < 15 %}Barbas is a talking hound whose master is Clavicus Vile, the Daedric Prince of wishes. After a heated quarrel Vile banished him from his domain until he finds someone to settle their disagreement. The two are part of each other, and Vile is much weaker while they are apart. Barbas wanders the road outside Falkreath looking for the right person.{% elif get_quest_stage(\"DA03\", false) < 50 %}Barbas, the talking hound banished by his master Clavicus Vile, the Daedric Prince of wishes, has asked {{ playerName }} to help settle their falling out. He means to meet {{ playerName }} outside Haemar's Shame in Falkreath Hold.{% elif get_quest_stage(\"DA03\", false) < 70 %}{{ playerName }} has joined Barbas outside Haemar's Shame and is travelling with him to the shrine of Clavicus Vile, to ask the Daedric Prince of wishes to take his hound back.{% elif get_quest_stage(\"DA03\", false) < 100 %}Clavicus Vile has struck a bargain with {{ playerName }}: bring him the Rueful Axe from Rimerock Burrow and he will take Barbas back. Barbas is leading {{ playerName }} to the axe.{% elif get_quest_stage(\"DA03\", false) < 110 %}{{ playerName }} and Barbas have recovered the Rueful Axe from Rimerock Burrow and are bringing it back to the shrine of Clavicus Vile, who promised to take Barbas back in exchange for it.{% elif get_quest_stage(\"DA03\", false) < 150 %}{{ playerName }} has brought the Rueful Axe to the shrine of Clavicus Vile. The Prince now offers a choice: hand over the axe and see Barbas reunited with his master, or keep the axe by using it to kill Barbas.{% elif get_quest_stage(\"DA03\", false) == 155 or get_quest_stage(\"DA03\", false) == 205 %}{{ playerName }} killed Barbas with the Rueful Axe and kept the weapon, as Clavicus Vile proposed. Vile took back his hound's spirit and with it his full power, and expects Barbas to return in a century or two.{% else %}{{ playerName }} gave the Rueful Axe to Clavicus Vile, and the Daedric Prince of wishes took his hound Barbas back. In return {{ playerName }} received the Masque of Clavicus Vile.{% endif %}",
+        "display_name": "A Daedra's Best Friend",
+        "emotion": "",
+        "importance": 0.69,
+        "knowledge_key": "quest.falkreath.daedras_best_friend",
+        "location": "",
+        "tags": [
+          "Barbas",
+          "Clavicus Vile",
+          "talking dog",
+          "Rueful Axe",
+          "Haemar's Shame",
+          "Rimerock Burrow"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownFalkreathFaction\") or is_in_faction(actorUUID, \"GuardFactionFalkreath\")",
+        "content": "{% if get_quest_stage(\"DA05\", false) < 20 %}Falkreath mourns Lavinia, the young daughter of Mathies and Indara Caerellia of Corpselight Farm, who had not seen her tenth winter. She was torn apart by Sinding, a laborer passing through who had seemed a decent man. He sits in the pit of Falkreath's jail while the town works out what to do with him, and no one believes his talk of having lost control.{% else %}Lavinia, the young daughter of Mathies and Indara Caerellia of Corpselight Farm, was torn apart by Sinding, a laborer passing through who had seemed a decent man. He was held in the pit of Falkreath's jail but has escaped, and the guards suspect {{ playerName }}, who was seen talking with him beforehand, of having a part in it.{% endif %}",
         "display_name": "Ill Met By Moonlight",
         "emotion": "",
-        "importance": 0.85,
+        "importance": 0.68,
         "knowledge_key": "quest.falkreath.ill_met_by_moonlight",
         "location": "",
         "tags": [
-          "falkreath",
-          "investigation",
-          "daedric",
+          "Sinding",
+          "Lavinia",
+          "murder",
+          "Mathies",
+          "Corpselight Farm",
+          "Falkreath jail"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"DA05HuntersOfHircineFaction\")",
+        "content": "Hircine, the Daedric Lord of the Hunt, has sent his hunters to Bloated Man's Grotto in Falkreath Hold to end the life of the werewolf Sinding.",
+        "display_name": "Ill Met By Moonlight - Hircine's Hunters",
+        "emotion": "",
+        "importance": 0.7,
+        "knowledge_key": "quest.falkreath.ill_met_by_moonlight",
+        "location": "",
+        "tags": [
+          "Hircine",
+          "hunters",
+          "Sinding",
           "werewolf",
-          "cursed",
-          "prison"
+          "Bloated Man's Grotto"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Sinding\"",
+        "content": "{% if get_quest_stage(\"DA05\", false) < 20 %}Sinding is a werewolf, which is his secret and his shame. He took the Ring of Hircine believing it would let him control his transformations, but Hircine cursed it and the changes came on him without warning - and so he tore apart the girl Lavinia in Falkreath. He told his jailers he lost control, and none believe him. He hopes to return the ring and beg forgiveness: it is said Hircine communes with whoever slays a great beast that roams these woods.{% elif get_quest_stage(\"DA05\", false) < 50 %}Sinding, a werewolf cursed by Hircine for taking his ring, gave the Ring of Hircine to {{ playerName }} in Falkreath's jail. {{ playerName }} offered to take it to the Daedric Lord of the Hunt by bringing down the great beast that roams these woods. Sinding then fled the jail, promising to remember the kindness.{% elif get_quest_stage(\"DA05\", false) < 100 %}Sinding, the werewolf who killed the girl Lavinia in Falkreath, has fled to Bloated Man's Grotto. Hircine has sent hunters to end his life there and has told {{ playerName }} to kill him. Sinding swears that if he is spared he will never return to live among people.{% elif get_quest_stage(\"DA05\", false) == 105 %}{{ playerName }} defended Sinding at Bloated Man's Grotto until the last of the hunters Hircine sent was dead. Sinding, the werewolf who killed the girl Lavinia in Falkreath, has made the grotto his home, away from anyone he might hurt.{% else %}The hunt that Hircine called on Sinding, the werewolf who killed the girl Lavinia in Falkreath, came to its end at Bloated Man's Grotto.{% endif %}",
+        "display_name": "Ill Met By Moonlight - Sinding's Secret",
+        "emotion": "",
+        "importance": 0.77,
+        "knowledge_key": "quest.falkreath.ill_met_by_moonlight",
+        "location": "",
+        "tags": [
+          "Sinding",
+          "werewolf",
+          "Ring of Hircine",
+          "Hircine",
+          "Lavinia",
+          "Bloated Man's Grotto"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Lod\" and get_quest_stage(\"FreeformFalkreathQuest01\", false) >= 10",
+        "content": "{% if get_quest_stage(\"FreeformFalkreathQuest01\", false) == 200 %}Lod offered {{ playerName }}, free, a book he took from one of the graves in Falkreath, asking that it stay between them and that Kust not hear of it, and {{ playerName }} took it. Lod says to come back later, when he will have other things.{% else %}Lod offered {{ playerName }}, free, a book he took from one of the graves in Falkreath, saying the dead will not miss their things, and asked {{ playerName }} to keep it between them and not tell Kust.{% endif %}",
+        "display_name": "Lod's Lot",
+        "emotion": "",
+        "importance": 0.56,
+        "knowledge_key": "quest.falkreath.lods_lot",
+        "location": "",
+        "tags": [
+          "Lod",
+          "book",
+          "graves",
+          "Kust",
+          "Falkreath"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Kust\" and get_quest_stage(\"FreeformFalkreathQuest01\", false) == 255",
+        "content": "{{ playerName }} told Kust that Lod has a book he stole from a grave in Falkreath. Kust had sensed something was up and means to make sure Lod stops disrespecting the place, and he thanked {{ playerName }} for an honesty he finds rare these days.",
+        "display_name": "Lod's Lot - Kust",
+        "emotion": "",
+        "importance": 0.58,
+        "knowledge_key": "quest.falkreath.lods_lot",
+        "location": "",
+        "tags": [
+          "Kust",
+          "Lod",
+          "grave robbing",
+          "book",
+          "Falkreath",
+          "cemetery"
         ],
         "type": "KNOWLEDGE"
       }

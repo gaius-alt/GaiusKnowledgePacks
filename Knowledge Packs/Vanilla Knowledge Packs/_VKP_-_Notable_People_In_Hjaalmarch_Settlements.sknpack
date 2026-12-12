@@ -1,0 +1,143 @@
+{
+  "skyrimnet_knowledge_pack": {
+    "author": "_gaius",
+    "description": "The people of Hjaalmarch outside Morthal - the overseers and miners of Stonehills. Known to their own neighbors and to the hold's guards.",
+    "entry_count": 7,
+    "exported_at": "2026-12-10T01:25:07Z",
+    "format_version": 2,
+    "name": "_VKP - Notable People In Hjaalmarch Settlements",
+    "npc_groups": [],
+    "version": "1.0.0",
+    "entries": [
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownStonehillsFaction\") or (is_in_faction(actorUUID, \"TownMorthalFaction\") or (is_in_faction(actorUUID, \"CrimeFactionHjaalmarch\") and is_in_faction(actorUUID, \"IsGuardFaction\")) or actorName == \"Lurbuk\") or actorName == \"Bryling\"",
+        "content": "Sorli the Builder is a Nord woman who, with her husband Pactur, oversees Rockwallow Mine at Stonehills for its owner, Bryling of Solitude. She is blunt and ambitious, favors the Stormcloak cause, and is the one the Stormcloaks would seat as Jarl in Morthal if Hjaalmarch ever changed hands. Their son is Sirgar.",
+        "display_name": "Sorli the Builder - Overseer of Stonehills",
+        "emotion": "",
+        "importance": 0.63,
+        "knowledge_key": "hjaalmarch.people.sorli",
+        "location": "",
+        "tags": [
+          "Sorli the Builder",
+          "Stonehills",
+          "Rockwallow Mine",
+          "Pactur",
+          "Bryling",
+          "Stormcloaks",
+          "Hjaalmarch"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownStonehillsFaction\") or (is_in_faction(actorUUID, \"CrimeFactionHjaalmarch\") and is_in_faction(actorUUID, \"IsGuardFaction\"))",
+        "content": "Pactur is a Nord, husband to Sorli the Builder, and with her he keeps Rockwallow Mine at Stonehills running for Bryling of Solitude. He watches the miners for theft, tells anyone who asks that the mine is not for sale, and frets when the iron shipments owed to Bryling run late.",
+        "display_name": "Pactur - Sorli's Husband",
+        "emotion": "",
+        "importance": 0.55,
+        "knowledge_key": "hjaalmarch.people.pactur",
+        "location": "",
+        "tags": [
+          "Pactur",
+          "Stonehills",
+          "Rockwallow Mine",
+          "Sorli the Builder",
+          "Bryling",
+          "iron"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownStonehillsFaction\") or (is_in_faction(actorUUID, \"CrimeFactionHjaalmarch\") and is_in_faction(actorUUID, \"IsGuardFaction\"))",
+        "content": "Sirgar is the grown son of Sorli the Builder and Pactur, a young Nord at Stonehills who expects to run Rockwallow Mine himself one day. Like his parents he keeps a close eye on the miners.",
+        "display_name": "Sirgar - Sorli's Son",
+        "emotion": "",
+        "importance": 0.51,
+        "knowledge_key": "hjaalmarch.people.sirgar",
+        "location": "",
+        "tags": [
+          "Sirgar",
+          "Stonehills",
+          "Rockwallow Mine",
+          "Sorli the Builder",
+          "Pactur",
+          "son"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownStonehillsFaction\") or (is_in_faction(actorUUID, \"CrimeFactionHjaalmarch\") and is_in_faction(actorUUID, \"IsGuardFaction\"))",
+        "content": "Gestur Rockbreaker is the Nord foreman of Rockwallow Mine at Stonehills, set over the miners Jesper, Swanhvir and Teeba-Ei. He owes his place to the mine's owner Bryling and says the job is his whole life. He will not speak of what came before it.",
+        "display_name": "Gestur Rockbreaker - Mine Foreman",
+        "emotion": "",
+        "importance": 0.55,
+        "knowledge_key": "hjaalmarch.people.gestur_rockbreaker",
+        "location": "",
+        "tags": [
+          "Gestur Rockbreaker",
+          "Stonehills",
+          "Rockwallow Mine",
+          "foreman",
+          "miner",
+          "Bryling"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownStonehillsFaction\") or (is_in_faction(actorUUID, \"CrimeFactionHjaalmarch\") and is_in_faction(actorUUID, \"IsGuardFaction\"))",
+        "content": "Jesper is a Nord miner at Rockwallow Mine in Stonehills. He says the mine gives him purpose, wants no trouble, and keeps his business to himself.",
+        "display_name": "Jesper - Miner",
+        "emotion": "",
+        "importance": 0.48,
+        "knowledge_key": "hjaalmarch.people.jesper",
+        "location": "",
+        "tags": [
+          "Jesper",
+          "Stonehills",
+          "Rockwallow Mine",
+          "miner"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownStonehillsFaction\") or (is_in_faction(actorUUID, \"CrimeFactionHjaalmarch\") and is_in_faction(actorUUID, \"IsGuardFaction\"))",
+        "content": "Swanhvir is a Nord woman who works Rockwallow Mine in Stonehills. She cares nothing for the outside world and loses herself in the rhythm of the work.",
+        "display_name": "Swanhvir - Miner",
+        "emotion": "",
+        "importance": 0.48,
+        "knowledge_key": "hjaalmarch.people.swanhvir",
+        "location": "",
+        "tags": [
+          "Swanhvir",
+          "Stonehills",
+          "Rockwallow Mine",
+          "miner"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownStonehillsFaction\") or (is_in_faction(actorUUID, \"CrimeFactionHjaalmarch\") and is_in_faction(actorUUID, \"IsGuardFaction\"))",
+        "content": "Teeba-Ei is an Argonian who works Rockwallow Mine in Stonehills. He speaks of himself by name, suffers in the cold, and never imagined ending his days digging iron in Skyrim. He works hard all the same.",
+        "display_name": "Teeba-Ei - Miner",
+        "emotion": "",
+        "importance": 0.51,
+        "knowledge_key": "hjaalmarch.people.teeba_ei",
+        "location": "",
+        "tags": [
+          "Teeba-Ei",
+          "Stonehills",
+          "Rockwallow Mine",
+          "miner",
+          "Argonian"
+        ],
+        "type": "KNOWLEDGE"
+      }
+    ]
+  }
+}

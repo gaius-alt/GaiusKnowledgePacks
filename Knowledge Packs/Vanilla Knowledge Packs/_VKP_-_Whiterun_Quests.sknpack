@@ -1,173 +1,693 @@
 {
   "skyrimnet_knowledge_pack": {
     "author": "_gaius",
-    "description": "Quests in Whiterun Hold — Balgruuf's court, Jorrvaskr's neighbors, and the favors that bind the city. Per-quest scopes so personal favors don't reach every guard.",
-    "entry_count": 9,
-    "exported_at": "2026-05-18T04:54:36Z",
+    "description": "Quests in Whiterun Hold - Balgruuf's court, Jorrvaskr's neighbors, and the favors that bind the city. Per-quest scopes so personal favors don't reach every guard.",
+    "entry_count": 37,
+    "exported_at": "2026-12-10T01:25:07Z",
     "format_version": 2,
     "name": "_VKP - Whiterun Quests",
     "npc_groups": [],
-    "version": "1.0.0",
+    "version": "1.1.0",
     "entries": [
       {
         "always_inject": false,
-        "condition_expr": "actorName == \"Lars Battle-Born\" or actorName == \"Braith\" or actorName == \"Mila Valentia\" or actorName == \"Olfrid Battle-Born\" or actorName == \"Idolaf Battle-Born\" or actorName == \"Amren\"",
-        "content": "{% if get_quest_stage(\"FreeformWhiterunQuest01\", false) < 200 %}Braith bullies poor Lars Battle-Born in front of the Gildergreen most days. Anyone with a voice could probably talk her out of it.{% else %}{{ playerName }} got Braith to stop tormenting Lars Battle-Born.{% endif %}",
+        "condition_expr": "actorName == \"Alfhild Battle-Born\" or actorName == \"Bergritte Battle-Born\"",
+        "content": "{% if get_quest_stage(\"FreeformWhiterunQuest01\", false) < 200 %}Lars Battle-Born, a boy of Clan Battle-Born in Whiterun, is being bullied by a girl named Braith and does not fight back. Alfhild Battle-Born complains that the boy is getting beaten senseless, and by a girl no less. His grandmother Bergritte has a mind to speak with Braith's mother, but Lars begs her not to and will not talk about it.{% else %}Braith, the girl who used to beat up young Lars Battle-Born of Whiterun, has stopped fighting him and now leaves him alone.{% endif %}",
         "display_name": "Braith Bullying Lars",
         "emotion": "",
-        "importance": 0.5,
+        "importance": 0.53,
         "knowledge_key": "quest.whiterun.braith_and_lars",
         "location": "",
         "tags": [
-          "whiterun",
-          "persuasion",
-          "favor",
-          "misc_quest",
-          "side_quest"
+          "Braith",
+          "Lars Battle-Born",
+          "bullying",
+          "Whiterun",
+          "children"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
-        "condition_expr": "actorName == \"Brenuin\"",
-        "content": "{% if get_quest_stage(\"FreeformWhiterunQuest02\", false) < 200 %}Brenuin, the drunk who haunts the gates of Whiterun, has been begging for a bottle of Argonian Bloodwine. The Bannered Mare keeps it locked up.{% else %}{{ playerName }} got the Bloodwine to Brenuin one way or another.{% endif %}",
-        "display_name": "Argonian Bloodwine for Brenuin",
+        "condition_expr": "actorName == \"Braith\"",
+        "content": "{% if get_quest_stage(\"FreeformWhiterunQuest01\", false) < 200 %}Braith, a Redguard girl of Whiterun, fights Lars Battle-Born almost every day, though it is not much of a fight because he never fights back. She calls him baby Battle-Born, demands his septims and threatens to bloody his nose. Her secret is that she likes him: if he would only kiss her, she would not have to beat him up all the time.{% else %}Braith, a Redguard girl of Whiterun, used to fight Lars Battle-Born almost every day. {{ playerName }} talked her out of it, and she has promised to leave him alone, saying she was only kidding around. Her secret is that she likes him: if he had only kissed her, she would not have had to beat him up all the time.{% endif %}",
+        "display_name": "Braith Bullying Lars - Braith's Side",
         "emotion": "",
-        "importance": 0.5,
+        "importance": 0.56,
+        "knowledge_key": "quest.whiterun.braith_and_lars",
+        "location": "",
+        "tags": [
+          "Braith",
+          "Lars Battle-Born",
+          "bullying",
+          "Whiterun",
+          "fight"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Lars Battle-Born\"",
+        "content": "{% if get_quest_stage(\"FreeformWhiterunQuest01\", false) < 10 %}Lars Battle-Born, a Nord boy of Whiterun, is bullied by Braith all the time. She calls him baby Battle-Born, demands septims and threatens to bloody his nose, and he cannot fight, not even a little. He feels that his family and all the elders think him a milk drinker and that nobody ever helps. He would give his whole life's savings, two septims, to anyone who got Braith to leave him alone.{% elif get_quest_stage(\"FreeformWhiterunQuest01\", false) < 200 %}Lars Battle-Born, a Nord boy of Whiterun, is bullied by Braith all the time and cannot fight back. {{ playerName }} has promised to talk to her, and Lars paid his whole life's savings of two septims for it. He is sure she will listen.{% else %}Braith used to bully Lars Battle-Born, a Nord boy of Whiterun, all the time. Lars does not know what {{ playerName }} did, but now Braith will not even look at him, and he is grateful.{% endif %}",
+        "display_name": "Braith Bullying Lars - Lars's Side",
+        "emotion": "",
+        "importance": 0.58,
+        "knowledge_key": "quest.whiterun.braith_and_lars",
+        "location": "",
+        "tags": [
+          "Lars Battle-Born",
+          "Braith",
+          "bullying",
+          "Whiterun",
+          "milk drinker"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Brenuin\" and get_quest_stage(\"FreeformWhiterunQuest02\", false) <= 200",
+        "content": "{% if get_quest_stage(\"FreeformWhiterunQuest02\", false) < 10 %}Brenuin of Whiterun is drunk whenever he can help it, and right now he is almost sober. He has his heart set on a bottle of Argonian Ale, the good stuff, that is kept in the Bannered Mare. He wants someone to fetch it for him and is sure nobody there would even know it was gone.{% elif get_quest_stage(\"FreeformWhiterunQuest02\", false) < 200 %}Brenuin of Whiterun is drunk whenever he can help it. {{ playerName }} has promised to bring him the bottle of Argonian Ale that is kept in the Bannered Mare, and he can almost taste it.{% else %}{{ playerName }} brought Brenuin of Whiterun the bottle of Argonian Ale he craved from the Bannered Mare. In thanks Brenuin handed over a healing potion that he says he found in the temple.{% endif %}",
+        "display_name": "Argonian Ale for Brenuin",
+        "emotion": "",
+        "importance": 0.53,
         "knowledge_key": "quest.whiterun.argonian_ale",
         "location": "",
         "tags": [
-          "whiterun",
-          "drink",
-          "favor",
-          "misc_quest",
-          "side_quest"
+          "Brenuin",
+          "Argonian Ale",
+          "Bannered Mare",
+          "Whiterun",
+          "drunk"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
-        "condition_expr": "actorName == \"Eorlund Gray-Mane\" or actorName == \"Proventus Avenicci\"",
-        "content": "{% if get_quest_stage(\"FreeformWhiterunQuest03\", false) < 200 %}Eorlund Gray-Mane has finished a sword for Jarl Balgruuf — it needs delivering to Proventus Avenicci in Dragonsreach.{% else %}{{ playerName }} delivered Eorlund's blade to Proventus Avenicci for the Jarl.{% endif %}",
-        "display_name": "Greatsword for Balgruuf",
+        "condition_expr": "actorName == \"Adrianne Avenicci\" and get_quest_stage(\"FreeformWhiterunQuest03\", false) <= 200",
+        "content": "{% if get_quest_stage(\"FreeformWhiterunQuest03\", false) < 10 %}Adrianne Avenicci works her forge in Whiterun all day, hoping to be as good as Eorlund Gray-Mane some day. She has just finished her best piece of work, a sword made as a surprise for Balgruuf the Greater, and does not know if he will accept it. She wants it carried to her father Proventus Avenicci, his steward, who will know the right time to present it.{% elif get_quest_stage(\"FreeformWhiterunQuest03\", false) < 200 %}Adrianne Avenicci has finished her best piece of work, a sword made as a surprise for Balgruuf the Greater. She has given it to {{ playerName }} to carry to her father Proventus Avenicci, his steward, who will know the right time to present it.{% else %}{{ playerName }} carried the sword that Adrianne Avenicci forged as a surprise for Balgruuf the Greater to her father Proventus Avenicci, his steward, who will choose the right time to present it.{% endif %}",
+        "display_name": "A Sword for the Jarl",
         "emotion": "",
-        "importance": 0.6,
+        "importance": 0.58,
         "knowledge_key": "quest.whiterun.greatsword_for_balgruuf",
         "location": "",
         "tags": [
-          "whiterun",
-          "delivery",
-          "jarl_court",
-          "Eorlund Gray-Mane",
-          "favor"
+          "Adrianne Avenicci",
+          "sword",
+          "Balgruuf",
+          "Proventus Avenicci",
+          "forge"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
-        "condition_expr": "actorName == \"Andurs\"",
-        "content": "{% if get_quest_stage(\"FreeformWhiterunQuest04\", false) < 200 %}Andurs, priest of Arkay in the Hall of the Dead, has lost his amulet to the skeevers in the catacombs. He won't go down to retrieve it himself.{% else %}{{ playerName }} recovered Andurs' Amulet of Arkay from the Hall of the Dead catacombs.{% endif %}",
+        "condition_expr": "actorName == \"Proventus Avenicci\" and get_quest_stage(\"FreeformWhiterunQuest03\", false) == 200",
+        "content": "{{ playerName }} brought Proventus Avenicci a sword that his daughter Adrianne forged for Balgruuf the Greater. He thinks the poor girl is too eager to prove herself, and he means to present the weapon when Balgruuf's mood is agreeable.",
+        "display_name": "A Sword for the Jarl - Proventus",
+        "emotion": "",
+        "importance": 0.61,
+        "knowledge_key": "quest.whiterun.greatsword_for_balgruuf",
+        "location": "",
+        "tags": [
+          "Proventus Avenicci",
+          "Adrianne Avenicci",
+          "sword",
+          "Balgruuf",
+          "steward"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Andurs\" and get_quest_stage(\"FreeformWhiterunQuest04\", false) < 300",
+        "content": "{% if get_quest_stage(\"FreeformWhiterunQuest04\", false) < 10 %}Andurs, a priest of Arkay in Whiterun, has misplaced his Amulet of Arkay in the catacombs. It is the source of his divine powers and his sacred badge of office. He has been hearing noises down there and fears the dead have become restless, and without the amulet he is powerless to confront them, so he hopes someone will search for it.{% elif get_quest_stage(\"FreeformWhiterunQuest04\", false) < 200 %}Andurs, a priest of Arkay in Whiterun, misplaced his Amulet of Arkay in the catacombs, where he fears the dead have become restless. Without it he is powerless to confront them. {{ playerName }} has agreed to search the catacombs for the amulet.{% else %}{{ playerName }} searched the catacombs and returned the Amulet of Arkay that Andurs, a priest of Arkay in Whiterun, had misplaced there. It is the source of his divine powers and his badge of office, and he paid a little gold in thanks.{% endif %}",
         "display_name": "Recover Andurs' Amulet",
         "emotion": "",
-        "importance": 0.55,
+        "importance": 0.56,
         "knowledge_key": "quest.whiterun.amulet_of_arkay",
         "location": "",
         "tags": [
-          "whiterun",
-          "fetch",
-          "favor",
-          "misc_quest",
-          "side_quest"
+          "Andurs",
+          "Amulet of Arkay",
+          "catacombs",
+          "Arkay",
+          "Whiterun"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
-        "condition_expr": "actorName == \"Arcadia\"",
-        "content": "{% if get_quest_stage(\"FreeformWhiterunQuest05\", false) < 200 %}Arcadia is out of frost salts at her cauldron and needs someone to fetch a fresh batch.{% else %}{{ playerName }} brought Arcadia her frost salts.{% endif %}",
+        "condition_expr": "actorName == \"Farengar Secret-Fire\" and get_quest_stage(\"FreeformWhiterunQuest05\", false) <= 200",
+        "content": "{% if get_quest_stage(\"FreeformWhiterunQuest05\", false) < 10 %}Arcadia, the alchemist of Whiterun, asked the wizard Farengar Secret-Fire to obtain frost salts for one of her potions. He has them now, but he thinks carrying them over is too menial a task for himself and wants someone else to deliver them. He expects Arcadia will offer some recompense.{% elif get_quest_stage(\"FreeformWhiterunQuest05\", false) < 200 %}Arcadia, the alchemist of Whiterun, asked the wizard Farengar Secret-Fire to obtain frost salts for one of her potions. He has handed them to {{ playerName }} to deliver to her, a task he thinks too menial for himself.{% else %}{{ playerName }} delivered to Arcadia, the alchemist of Whiterun, the frost salts that the wizard Farengar Secret-Fire obtained for one of her potions.{% endif %}",
         "display_name": "Frost Salts for Arcadia",
         "emotion": "",
-        "importance": 0.55,
+        "importance": 0.56,
         "knowledge_key": "quest.whiterun.frost_salts_for_arcadia",
         "location": "",
         "tags": [
-          "whiterun",
-          "fetch",
-          "favor",
-          "misc_quest",
-          "side_quest"
+          "Farengar Secret-Fire",
+          "Arcadia",
+          "frost salts",
+          "alchemist",
+          "delivery"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
-        "condition_expr": "actorName == \"Balgruuf the Greater\" or actorName == \"Proventus Avenicci\" or actorName == \"Farengar Secret-Fire\" or actorName == \"Irileth\" or actorName == \"Hrongar\" or actorName == \"Nelkir\"",
-        "content": "{% if get_quest_stage(\"DA08\", false) < 10 %}Jarl Balgruuf's youngest, Nelkir, has been seen lingering near a door in the Dragonsreach undercroft. The door whispers to him — and the Jarl wishes someone would find out what is on the other side.{% elif get_quest_stage(\"DA08\", false) < 60 %}{{ playerName }} is doing the door's bidding to earn its trust — or pretending to.{% else %}The whispering door is open. Mephala's Ebony Blade has been claimed. The Jarl's son will remember the voice that taught him.{% endif %}",
-        "display_name": "The Whispering Door",
+        "condition_expr": "actorName == \"Arcadia\" and get_quest_stage(\"FreeformWhiterunQuest05\", false) <= 200",
+        "content": "{% if get_quest_stage(\"FreeformWhiterunQuest05\", false) < 200 %}Arcadia, the alchemist of Whiterun, has asked the court wizard Farengar Secret-Fire to obtain frost salts for her. She needs them for a special brew she is working on, a love elixir like none other, and she has idly thought of testing it on Farengar first.{% else %}{{ playerName }} brought Arcadia, the alchemist of Whiterun, the frost salts from Farengar Secret-Fire, and she paid with a few potions. The salts are for a special brew she is working on, a love elixir like none other, and she has idly thought of testing it on Farengar first.{% endif %}",
+        "display_name": "Frost Salts for Arcadia - Arcadia's Brew",
         "emotion": "",
-        "importance": 0.85,
+        "importance": 0.58,
+        "knowledge_key": "quest.whiterun.frost_salts_for_arcadia",
+        "location": "",
+        "tags": [
+          "Arcadia",
+          "frost salts",
+          "Farengar",
+          "love elixir",
+          "potion"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "((is_in_faction(actorUUID, \"TownWhiterunFaction\") or is_in_faction(actorUUID, \"GuardFactionWhiterun\") or actorName == \"Jenassa\" or actorName == \"Bjorlam\")) and not (actorName == \"Frothar\" or actorName == \"Dagny\")",
+        "content": "Strange tales go around Whiterun about the Jarl's children. It is said that one of them is turning wicked and that the others have an ill-favored look, and that it is best to keep clear of them.",
+        "display_name": "The Whispering Door - Rumors About the Jarl's Children",
+        "emotion": "",
+        "importance": 0.56,
         "knowledge_key": "quest.whiterun.whispering_door",
         "location": "",
         "tags": [
-          "whiterun",
-          "investigation",
-          "daedric",
-          "jarl_court",
-          "favor"
+          "Jarl's children",
+          "Nelkir",
+          "rumor",
+          "Dragonsreach",
+          "Whiterun"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
-        "condition_expr": "actorName == \"Saadia\" or actorName == \"Kematu\" or actorName == \"Hulda\" or actorName == \"Saadia\" or is_in_faction(actorUUID, \"CrimeFactionWhiterun\") or is_in_faction(actorUUID, \"TownWhiterunFaction\")",
-        "content": "{% if get_quest_stage(\"MS08\", false) < 25 %}A Redguard woman calling herself Saadia hides at the Bannered Mare in Whiterun. A pair of mercenaries — Kematu and his Alik'r — have been turned away at the gate, claiming she is no merchant's wife but a fugitive noble.{% elif get_quest_stage(\"MS08\", false) < 200 %}{{ playerName }} is weighing both sides — Saadia's plea for protection and the Alik'r claim that she betrayed Hammerfell to the Aldmeri Dominion.{% else %}{{ playerName }} decided Saadia's fate — either turned her over to the Alik'r in Swindler's Den, or killed Kematu and bought her flight.{% endif %}",
-        "display_name": "In My Time of Need",
+        "condition_expr": "actorName == \"Proventus Avenicci\"",
+        "content": "Nelkir, a young son of Balgruuf the Greater, has been acting increasingly peculiar, more so than is normal for him. Proventus Avenicci has told Balgruuf that something really should be done about the boy.",
+        "display_name": "The Whispering Door - The Steward's Worry",
         "emotion": "",
-        "importance": 0.85,
+        "importance": 0.69,
+        "knowledge_key": "quest.whiterun.whispering_door",
+        "location": "",
+        "tags": [
+          "Nelkir",
+          "Balgruuf",
+          "Proventus Avenicci",
+          "Dragonsreach",
+          "son"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Farengar Secret-Fire\"",
+        "content": "Farengar Secret-Fire, the court wizard, is one of only two people who can open a certain locked door in the basement of Dragonsreach; Balgruuf the Greater is the other. Behind it the Ebony Blade was shut away, never to be used: a weapon said to be the work of a foul daedra, which corrupts those who wield it and which not even the Skyforge could melt. The room and the blade are not to be spoken of to anyone.",
+        "display_name": "The Whispering Door",
+        "emotion": "",
+        "importance": 0.72,
+        "knowledge_key": "quest.whiterun.whispering_door",
+        "location": "",
+        "tags": [
+          "whispering door",
+          "Ebony Blade",
+          "Dragonsreach",
+          "basement",
+          "Farengar"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Balgruuf the Greater\"",
+        "content": "Balgruuf the Greater's young son Nelkir is a troubled boy who has been acting increasingly peculiar, and the steward Proventus Avenicci has urged that something be done.{% if get_quest_stage(\"DA08\", false) >= 10 %} Balgruuf has asked {{ playerName }} to help the boy.{% endif %} Balgruuf also keeps an old secret: the Ebony Blade, a weapon said to be the work of a foul daedra that corrupts those who wield it, was locked away deep within Dragonsreach, never to be used. Only he and his wizard Farengar are meant to enter that room, and it is not to be spoken of.",
+        "display_name": "The Whispering Door - The Jarl's Son and the Sealed Room",
+        "emotion": "",
+        "importance": 0.74,
+        "knowledge_key": "quest.whiterun.whispering_door",
+        "location": "",
+        "tags": [
+          "Nelkir",
+          "Balgruuf",
+          "Ebony Blade",
+          "Dragonsreach",
+          "whispering door"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Nelkir\"",
+        "content": "Nelkir, a Nord boy and a son of Balgruuf the Greater, listens at keyholes in the forgotten corners of Dragonsreach. At a door in the basement a voice he calls the Whispering Lady tells him secrets; she will not give her name, and only his father and the court wizard Farengar can open the door. He has learned that his father still worships Talos, hates the Thalmor, fears being chased from Whiterun, and that Nelkir does not share a mother with his brother and sister.{% if get_quest_stage(\"DA08\", false) >= 25 %} He can tell that {{ playerName }} knows the Whispering Lady too.{% elif get_quest_stage(\"DA08\", false) >= 20 %} He has told {{ playerName }} where the door is.{% endif %}",
+        "display_name": "The Whispering Door - Nelkir's Secret",
+        "emotion": "",
+        "importance": 0.77,
+        "knowledge_key": "quest.whiterun.whispering_door",
+        "location": "",
+        "tags": [
+          "Nelkir",
+          "Whispering Lady",
+          "whispering door",
+          "Dragonsreach",
+          "secrets"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"WhiterunBanneredMareFaction\") and (get_quest_stage(\"MS08\", false) == 201 or get_quest_stage(\"MS08\", false) == 255)",
+        "content": "Saadia, the Redguard woman who served food and drink at the Bannered Mare under Hulda, has left the inn and has not come back.",
+        "display_name": "In My Time of Need - Saadia Gone",
+        "emotion": "",
+        "importance": 0.69,
         "knowledge_key": "quest.whiterun.in_my_time_of_need",
         "location": "",
         "tags": [
-          "whiterun",
-          "assassination",
-          "alikr",
-          "Kematu",
-          "Saadia"
+          "Saadia",
+          "Bannered Mare",
+          "Hulda",
+          "Redguard",
+          "missing"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"ThievesGuildFaction\") or actorName == \"Maven Black-Briar\"",
-        "content": "{% if get_quest_stage(\"TG03\", false) < 200 %}Maven Black-Briar wants the Honningbrew Meadery — the upstart competitor to Black-Briar — quietly ruined.{% else %}{{ playerName }} sabotaged the Honningbrew Meadery for Maven Black-Briar. Sabjorn is finished as a brewer.{% endif %}",
-        "display_name": "Dampened Spirits",
+        "condition_expr": "is_in_faction(actorUUID, \"GuardFactionWhiterun\") and get_quest_stage(\"MS08\", false) >= 10 and get_quest_stage(\"MS08\", false) < 160",
+        "content": "Redguard warriors calling themselves the Alik'r have been asking after a fugitive Redguard woman from Hammerfell who they think is somewhere in Whiterun. They are not allowed within the city.",
+        "display_name": "In My Time of Need",
         "emotion": "",
         "importance": 0.7,
+        "knowledge_key": "quest.whiterun.in_my_time_of_need",
+        "location": "",
+        "tags": [
+          "Alik'r",
+          "Redguard woman",
+          "Hammerfell",
+          "fugitive",
+          "Whiterun"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Alik'r Warrior\" and get_quest_stage(\"MS08\", false) < 160",
+        "content": "The Alik'r are Redguard warriors, led by Kematu, who are hunting a fugitive Redguard woman from Hammerfell. She may be hiding somewhere in Whiterun, but the Alik'r are not allowed within the city.",
+        "display_name": "In My Time of Need - The Alik'r Hunt",
+        "emotion": "",
+        "importance": 0.73,
+        "knowledge_key": "quest.whiterun.in_my_time_of_need",
+        "location": "",
+        "tags": [
+          "Alik'r",
+          "Kematu",
+          "Redguard woman",
+          "Hammerfell",
+          "fugitive"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Kematu\" and get_quest_stage(\"MS08\", false) < 300",
+        "content": "Kematu is a Redguard who leads the Alik'r warriors hunting a fugitive who goes by names such as Shazra or Saadia. By his account she is wanted by the noble houses of Taneth for treason, having sold the city out to the Aldmeri Dominion, and his men were hired to bring her back to Hammerfell alive - they are no assassins.{% if get_quest_stage(\"MS08\", false) == 175 or get_quest_stage(\"MS08\", false) == 199 %} {{ playerName }} has agreed to lead her to the stables outside Whiterun, where Kematu will be waiting to take her into custody.{% elif get_quest_stage(\"MS08\", false) == 201 or get_quest_stage(\"MS08\", false) == 255 %} {{ playerName }} led her to the stables outside Whiterun, where Kematu took her into custody and paid over a share of the bounty.{% else %} He and his men keep their hideout in Swindler's Den.{% endif %}",
+        "display_name": "In My Time of Need - Kematu's Account",
+        "emotion": "",
+        "importance": 0.74,
+        "knowledge_key": "quest.whiterun.in_my_time_of_need",
+        "location": "",
+        "tags": [
+          "Kematu",
+          "Alik'r",
+          "Saadia",
+          "Taneth",
+          "Hammerfell",
+          "treason"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Saadia\" and get_quest_stage(\"MS08\", false) < 300",
+        "content": "{% if get_quest_stage(\"MS08\", false) < 25 %}Saadia serves at the Bannered Mare under Hulda, but she is not who the people of Whiterun think she is. Her real name is Iman, and she is a noble of House Suda in Hammerfell, hiding from the Alik'r who hunt her. By her account they are assassins paid by the Aldmeri Dominion because she spoke out against it, and they would drag her back to Hammerfell for execution. She trusts no one in the city, not even the guards.{% elif get_quest_stage(\"MS08\", false) < 200 %}Saadia of the Bannered Mare has confided in {{ playerName }} that she is really Iman, a noble of House Suda in Hammerfell, hunted by the Alik'r. By her account they are assassins paid by the Aldmeri Dominion because she spoke out against it. She trusts no one else in Whiterun, not even the guards, and has asked {{ playerName }} to root the Alik'r out before they find her.{% elif get_quest_stage(\"MS08\", false) == 200 %}{{ playerName }} defeated Kematu, the leader of the Alik'r hunting Saadia, and she believes the rest will scatter. She paid a reward from the wealth she smuggled out of Hammerfell. She is really Iman, a noble of House Suda, and for now she keeps up her ruse as a server at the Bannered Mare.{% else %}{{ playerName }} led Saadia to the stables outside Whiterun, where Kematu and his Alik'r were waiting and took her into custody to carry her back to Hammerfell. She is really Iman, a noble of House Suda, whom the Alik'r accuse of treason.{% endif %}",
+        "display_name": "In My Time of Need - Saadia's Secret",
+        "emotion": "",
+        "importance": 0.77,
+        "knowledge_key": "quest.whiterun.in_my_time_of_need",
+        "location": "",
+        "tags": [
+          "Saadia",
+          "Iman",
+          "House Suda",
+          "Alik'r",
+          "Hammerfell",
+          "Bannered Mare"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"CrimeFactionWhiterun\")) and get_quest_stage(\"TG03\", false) >= 80",
+        "content": "{% if get_quest_stage(\"TG03\", false) < 90 %}Honningbrew Meadery near Whiterun is closed. Its owner Sabjorn was carted off to jail after Whiterun's Captain of the Guard was stricken ill by the new Honningbrew Reserve at a tasting.{% else %}Sabjorn, who owned Honningbrew Meadery near Whiterun, was carted off to jail after Whiterun's Captain of the Guard was stricken ill by his new Honningbrew Reserve at a tasting. Mallus Maccius, who used to work for him, is now the meadery's owner.{% endif %}",
+        "display_name": "Dampened Spirits - Honningbrew Changes Hands",
+        "emotion": "",
+        "importance": 0.48,
         "knowledge_key": "quest.whiterun.dampened_spirits",
         "location": "",
         "tags": [
-          "whiterun",
-          "infiltration",
-          "black_briar",
-          "Maven Black-Briar",
-          "favor"
+          "Honningbrew Meadery",
+          "Sabjorn",
+          "Mallus Maccius",
+          "mead",
+          "jail"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionWhiterun\") or is_in_faction(actorUUID, \"TownWhiterunFaction\")",
-        "content": "{% if get_quest_stage(\"Favor253\", false) == 0 %}Jarl Balgruuf the Greater may grant the title of Thane to those who serve Whiterun and prove themselves to its people.{% elif get_quest_stage(\"Favor253\", false) < 200 %}The Jarl asked {{ playerName }} to do more for Whiterun's people before any thaneship could be granted.{% else %}{{ playerName }} has been named Thane of Whiterun by Jarl Balgruuf — or whoever holds Dragonsreach after the war.{% endif %}",
+        "condition_expr": "actorName == \"Sabjorn\" and get_quest_stage(\"TG03\", false) >= 30",
+        "content": "{% if get_quest_stage(\"TG03\", false) < 60 %}Sabjorn, the Nord owner of Honningbrew Meadery near Whiterun, has pests overrunning his meadery just when he is to hold a tasting of his new Honningbrew Reserve for the Captain of the Guard. If the captain sees the place in this state, he fears he will be ruined.{% elif get_quest_stage(\"TG03\", false) < 80 %}Sabjorn, the Nord owner of Honningbrew Meadery near Whiterun, gave {{ playerName }} poison to clear out the pests that overran his meadery. Now he must get on with the tasting of his new Honningbrew Reserve for the Captain of the Guard, who is not a patient man.{% elif get_quest_stage(\"TG03\", false) < 110 %}Sabjorn, the Nord who owned Honningbrew Meadery near Whiterun, was carted off to jail after the Captain of the Guard was stricken ill by the Honningbrew Reserve at his tasting. He swears it is not what it seems and does not understand what went wrong.{% else %}Sabjorn, the Nord who owned Honningbrew Meadery near Whiterun, was carted off to jail after the Captain of the Guard was stricken ill by the Honningbrew Reserve at his tasting. He is sure that {{ playerName }} did this to him and means to get even.{% endif %}",
+        "display_name": "Dampened Spirits - Sabjorn's Troubles",
+        "emotion": "",
+        "importance": 0.61,
+        "knowledge_key": "quest.whiterun.dampened_spirits",
+        "location": "",
+        "tags": [
+          "Sabjorn",
+          "Honningbrew Meadery",
+          "Honningbrew Reserve",
+          "tasting",
+          "jail"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Maven Black-Briar\" or actorName == \"Mallus Maccius\" or (actorName == \"Brynjolf\" and get_quest_stage(\"TG03\", false) >= 200)",
+        "content": "{% if get_quest_stage(\"TG03\", false) < 20 %}Maven Black-Briar means to bring down Honningbrew Meadery near Whiterun, a competitor to her own Black-Briar Meadery, and to learn where its owner Sabjorn got the gold to take her on. Mallus Maccius, who is working off a debt to Sabjorn at the meadery, is her man there.{% elif get_quest_stage(\"TG03\", false) < 80 %}Maven Black-Briar has sent {{ playerName }} to Mallus Maccius to bring down Honningbrew Meadery near Whiterun. The plan: Mallus lets pests into the meadery, {{ playerName }} offers Sabjorn a helping hand, and the poison Sabjorn hands over for the pests also goes into the brewing vat before his tasting for Whiterun's Captain of the Guard.{% elif get_quest_stage(\"TG03\", false) < 200 %}Maven Black-Briar's plan against Honningbrew Meadery worked. {{ playerName }} poisoned the vat, the Captain of the Guard was stricken ill at Sabjorn's tasting, and Sabjorn was carted off to jail. Mallus Maccius takes over the meadery, and Maven wants Sabjorn's silent partner hunted down through his papers.{% else %}Maven Black-Briar's plan against Honningbrew Meadery worked. {{ playerName }} poisoned the vat on her orders, the Captain of the Guard was stricken ill at Sabjorn's tasting, and Sabjorn was carted off to jail. Mallus Maccius, her man inside, is now the meadery's owner.{% endif %}",
+        "display_name": "Dampened Spirits",
+        "emotion": "",
+        "importance": 0.64,
+        "knowledge_key": "quest.whiterun.dampened_spirits",
+        "location": "",
+        "tags": [
+          "Maven Black-Briar",
+          "Honningbrew Meadery",
+          "Mallus Maccius",
+          "Sabjorn",
+          "poison"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"TownWhiterunFaction\") or is_in_faction(actorUUID, \"GuardFactionWhiterun\") or actorName == \"Jenassa\" or actorName == \"Bjorlam\") or (is_in_faction(actorUUID, \"CrimeFactionWhiterun\") and is_in_faction(actorUUID, \"IsGuardFaction\"))",
+        "content": "{% if get_quest_stage(\"MQ104\", false) >= 160 or get_quest_stage(\"Favor253\", false) >= 25 %}The Jarl has named {{ playerName }} Thane of Whiterun. With the title came a personal housecarl and a weapon from the Jarl's armory as a badge of office, and the guards have been told of the new title.{% else %}The Jarl of Whiterun can name as Thane someone who has done great service to the hold. The title is an honor that marks a person of great importance: a Thane is granted a personal housecarl and a weapon from the Jarl's armory as a badge of office, and the guards are told of the title.{% endif %}",
         "display_name": "Thane of Whiterun",
         "emotion": "",
-        "importance": 0.85,
+        "importance": 0.63,
         "knowledge_key": "quest.whiterun.thane_of_whiterun",
         "location": "",
         "tags": [
-          "whiterun",
-          "thane",
-          "jarl_court",
-          "favor",
-          "misc_quest"
+          "Thane",
+          "Whiterun",
+          "Jarl",
+          "housecarl",
+          "title"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"TownWhiterunFaction\") or is_in_faction(actorUUID, \"GuardFactionWhiterun\") or actorName == \"Jenassa\" or actorName == \"Bjorlam\") and not (actorName == \"Thorald Gray-Mane\")",
+        "content": "Fralia Gray-Mane has quarreled in the streets of Whiterun with Olfrid and Idolaf Battle-Born over her son Thorald, who went to fight for the Stormcloaks and never came home. She will not accept his death and demands to know where the Battle-Borns are holding him. Olfrid called Thorald a dead Stormcloak traitor and sneered that he keeps him prisoner in his cellar, and Idolaf told her Thorald chose his side poorly and she should accept his loss.",
+        "display_name": "Missing In Action",
+        "emotion": "",
+        "importance": 0.52,
+        "knowledge_key": "quest.whiterun.missing_in_action",
+        "location": "",
+        "tags": [
+          "Thorald Gray-Mane",
+          "Fralia Gray-Mane",
+          "Olfrid Battle-Born",
+          "Idolaf Battle-Born",
+          "Gray-Mane",
+          "Battle-Born",
+          "feud"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"MS09NorthwatchFaction\") and get_quest_stage(\"MS09\", false) >= 20 and get_quest_stage(\"MS09\", false) <= 201",
+        "content": "{% if get_quest_stage(\"MS09\", false) < 60 %}The Thalmor keep a prisoner in Northwatch Keep: Thorald Gray-Mane, a Nord of Whiterun they accuse of being a Stormcloak and a secret Talos worshipper, and from whom they want a confession. Anyone who comes asking after him is told nothing, and that even if there were such a prisoner, only an order of the Imperial Legion could release him.{% else %}Thorald Gray-Mane, a Nord of Whiterun the Thalmor held prisoner in Northwatch Keep, has been taken out of the keep by {{ playerName }}.{% endif %}",
+        "display_name": "Missing In Action - Northwatch Keep",
+        "emotion": "",
+        "importance": 0.59,
+        "knowledge_key": "quest.whiterun.missing_in_action",
+        "location": "",
+        "tags": [
+          "Northwatch Keep",
+          "Thalmor",
+          "Thorald Gray-Mane",
+          "prisoner",
+          "Imperial Legion"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Jon Battle-Born\" and get_quest_stage(\"MS09\", false) == 25",
+        "content": "{{ playerName }} found Jon Battle-Born's secret letter to Olfina Gray-Mane and threatened to show it to his father. To keep it quiet, Jon admitted that Idolaf had asked after Thorald Gray-Mane, was told to stop asking, and got a letter from the Legion about him. Jon promised to bring {{ playerName }} that letter at the statue of Talos, as long as no one hears of it.",
+        "display_name": "Missing In Action - Jon's Bargain",
+        "emotion": "",
+        "importance": 0.6,
+        "knowledge_key": "quest.whiterun.missing_in_action",
+        "location": "",
+        "tags": [
+          "Jon Battle-Born",
+          "Olfina Gray-Mane",
+          "letter",
+          "Thorald Gray-Mane",
+          "statue of Talos",
+          "Idolaf"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"MS09PlayerAllyFaction\") and get_quest_stage(\"MS09\", false) >= 50 and get_quest_stage(\"MS09\", false) <= 201",
+        "content": "{% if get_quest_stage(\"MS09\", false) < 60 %}Avulstein Gray-Mane has gathered men loyal to him and his brother Thorald to storm Northwatch Keep in Haafingar, where the Thalmor hold Thorald, and {{ playerName }} has joined the assault. They mean to kill every Thalmor between them and Thorald and bring him out alive.{% else %}Avulstein Gray-Mane and his men stormed Northwatch Keep in Haafingar alongside {{ playerName }} to free his brother Thorald from the Thalmor, and Thorald is out of his cell.{% endif %}",
+        "display_name": "Missing In Action - The Rescuers",
+        "emotion": "",
+        "importance": 0.61,
+        "knowledge_key": "quest.whiterun.missing_in_action",
+        "location": "",
+        "tags": [
+          "Avulstein Gray-Mane",
+          "Thorald Gray-Mane",
+          "Northwatch Keep",
+          "Thalmor",
+          "rescue"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(actorName == \"Fralia Gray-Mane\" or actorName == \"Avulstein Gray-Mane\") and get_quest_stage(\"MS09\", false) >= 10 and get_quest_stage(\"MS09\", false) <= 201",
+        "content": "{% if get_quest_stage(\"MS09\", false) == 10 %}Fralia Gray-Mane is sure her son Thorald is alive and held captive with the Battle-Borns' knowledge. She has asked {{ playerName }} to come to the Gray-Mane house to talk privately, away from watching eyes, hoping for help for Avulstein, who will not leave the house for fear of being taken too.{% elif get_quest_stage(\"MS09\", false) <= 30 %}{{ playerName }} has agreed to help the Gray-Manes find Thorald. Avulstein is sure the Imperials captured him and that the Battle-Borns, with their ties to the Legion, hide proof of it, so {{ playerName }} is looking for that proof among the Battle-Borns while Avulstein stays hidden in the house.{% elif get_quest_stage(\"MS09\", false) == 40 %}{{ playerName }} brought proof, a letter from the Legion that Idolaf Battle-Born had kept, that the Thalmor hold Thorald in Northwatch Keep in Haafingar. {{ playerName }} has gone to free him alone, hoping to avoid bloodshed. Avulstein agreed to wait, but if {{ playerName }} fails, he will go himself.{% elif get_quest_stage(\"MS09\", false) <= 55 %}{{ playerName }} brought proof, a letter from the Legion that Idolaf Battle-Born had kept, that the Thalmor hold Thorald in Northwatch Keep in Haafingar. Avulstein gathered what men he could and set out with {{ playerName }} to storm the keep and bring Thorald out.{% elif get_quest_stage(\"MS09\", false) <= 110 %}{{ playerName }} brought proof, a letter from the Legion that Idolaf Battle-Born had kept, that the Thalmor hold Thorald in Northwatch Keep in Haafingar, and went there to free him.{% elif get_quest_stage(\"MS09\", false) == 200 %}{{ playerName }} freed Thorald from the Thalmor at Northwatch Keep. He cannot safely come home, but he sent Fralia his words, \"Suffer the winter's cold wind, for it bears aloft next summer's seeds,\" and for now it is enough for her to know he lives. She gave {{ playerName }} the gift Eorlund had forged for Thorald's return, meaning to make another for the day the war ends.{% else %}{{ playerName }} freed Thorald from the Thalmor at Northwatch Keep. He cannot safely come home, but he sent Fralia his words, \"Suffer the winter's cold wind, for it bears aloft next summer's seeds,\" and for now it is enough for her to know he lives. With Eorlund gone, she had little to give {{ playerName }} in thanks, but gave what she could.{% endif %}",
+        "display_name": "Missing In Action - The Gray-Manes' Search",
+        "emotion": "",
+        "importance": 0.62,
+        "knowledge_key": "quest.whiterun.missing_in_action",
+        "location": "",
+        "tags": [
+          "Thorald Gray-Mane",
+          "Fralia Gray-Mane",
+          "Avulstein Gray-Mane",
+          "Northwatch Keep",
+          "Thalmor",
+          "proof",
+          "Battle-Born"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Thorald Gray-Mane\" and get_quest_stage(\"MS09\", false) >= 60 and get_quest_stage(\"MS09\", false) <= 110",
+        "content": "{% if get_quest_stage(\"MS09\", false) == 60 %}{{ playerName }} has broken Thorald Gray-Mane out of his cell in Northwatch Keep, where the Thalmor kept him in chains for more days than he can count, trying to break him and use him against the rest of the Gray-Mane family. They must get as far from the keep as they can, fast.{% elif get_quest_stage(\"MS09\", false) == 100 %}{{ playerName }} got Thorald Gray-Mane out of Northwatch Keep alive, after the Thalmor held him in chains there. He cannot go back to Whiterun, the first place they will search for him.{% else %}{{ playerName }} got Thorald Gray-Mane out of Northwatch Keep alive, after the Thalmor held him in chains there. He cannot go back to Whiterun, the first place they will search, and has asked {{ playerName }} to tell his mother Fralia, \"Suffer the winter's cold wind, for it bears aloft next summer's seeds.\" She will know what it means.{% endif %}",
+        "display_name": "Missing In Action - Thorald Freed",
+        "emotion": "",
+        "importance": 0.64,
+        "knowledge_key": "quest.whiterun.missing_in_action",
+        "location": "",
+        "tags": [
+          "Thorald Gray-Mane",
+          "Northwatch Keep",
+          "Thalmor",
+          "Fralia",
+          "message",
+          "Whiterun"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Lucan Valerius\" or actorName == \"Camilla Valerius\"",
+        "content": "{% if get_quest_stage(\"MS13\", false) < 10 %}Thieves broke into the Riverwood Trader and took only one thing, the golden claw: a solid gold ornament shaped like a dragon's claw, leaving the shelves and the coin alone. Lucan Valerius found it about a year after he opened the store and never quite explained where he got it. The thieves are up in Bleak Falls Barrow, northeast of Riverwood, and Lucan and his sister Camilla have been arguing over what to do.{% elif get_quest_stage(\"MS13\", false) == 10 %}{{ playerName }} has agreed to bring back the golden claw that thieves stole from the Riverwood Trader, and will be paid for it. The thieves are hiding in Bleak Falls Barrow, up the mountain path northeast of Riverwood, past the old watchtower.{% elif get_quest_stage(\"MS13\", false) <= 60 %}The golden claw stolen from the Riverwood Trader has not come back yet. The thieves took it up to Bleak Falls Barrow, northeast of Riverwood, and whoever brings it back will be paid for it.{% elif get_quest_stage(\"MS13\", false) == 100 %}{{ playerName }} brought the golden claw back from Bleak Falls Barrow to Lucan Valerius, who paid for it and put it back where it belongs in the Riverwood Trader.{% elif get_quest_stage(\"MS13\", false) == 110 %}Lucan Valerius is dead. {{ playerName }} brought the golden claw back from Bleak Falls Barrow to his sister Camilla, who now runs the Riverwood Trader, and she paid for it and keeps it in the shop.{% else %}The golden claw stolen from the Riverwood Trader was never brought back to the Valerius family.{% endif %}",
+        "display_name": "The Golden Claw",
+        "emotion": "",
+        "importance": 0.58,
+        "knowledge_key": "quest.whiterun.golden_claw",
+        "location": "",
+        "tags": [
+          "golden claw",
+          "Lucan Valerius",
+          "Camilla Valerius",
+          "Riverwood Trader",
+          "Bleak Falls Barrow",
+          "thieves"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Arvel the Swift\"",
+        "content": "Arvel the Swift is a Dark Elf thief who ran with Harknir, Bjorn and Soling, the gang that stole the golden claw from Lucan Valerius's shop in Riverwood. Lucan kept it as a shop decoration, never knowing it is the key to Bleak Falls Barrow, and Arvel knows how the claw, the markings and the door in the Hall of Stories fit together. He has gone ahead of the others into the barrow with the claw and means to share the ancient Nords' treasure with no one.",
+        "display_name": "The Golden Claw - Arvel the Swift",
+        "emotion": "",
+        "importance": 0.59,
+        "knowledge_key": "quest.whiterun.golden_claw",
+        "location": "",
+        "tags": [
+          "Arvel the Swift",
+          "golden claw",
+          "Bleak Falls Barrow",
+          "Hall of Stories",
+          "Harknir",
+          "treasure"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownWhiterunFaction\") or is_in_faction(actorUUID, \"GuardFactionWhiterun\") or actorName == \"Jenassa\" or actorName == \"Bjorlam\"",
+        "content": "{% if get_quest_stage(\"T03\", false) < 200 %}The Gildergreen, the great tree in the Wind District that belongs to the Temple of Kynareth, stands burnt after a lightning strike. It was planted as a seedling in Whiterun's early years and drew disciples of Kynareth from far away, but few pilgrims come now. People want Danica Pure-Spring to do something about it, though she says she has her hands full with the wounded from the war.{% else %}The Gildergreen, the sacred tree of the Temple of Kynareth in Whiterun's Wind District, was burnt by lightning. {{ playerName }} helped Danica Pure-Spring see to it, and the city guards say that, thanks to {{ playerName }}, the Gildergreen will bloom again.{% endif %}",
+        "display_name": "The Blessings of Nature",
+        "emotion": "",
+        "importance": 0.52,
+        "knowledge_key": "quest.whiterun.blessings_of_nature",
+        "location": "",
+        "tags": [
+          "Gildergreen",
+          "Temple of Kynareth",
+          "Danica Pure-Spring",
+          "Wind District",
+          "lightning",
+          "pilgrims"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Danica Pure-Spring\"",
+        "content": "{% if get_quest_stage(\"T03\", false) < 20 %}Danica Pure-Spring believes the burnt Gildergreen only slumbers and could be woken with sap from its parent tree, the Eldergleam, the oldest living thing in Skyrim, in a hidden grove east of Whiterun. No normal metal can cut the Eldergleam. Only Nettlebane might, a blade the hagravens made for sacrificing spriggans, kept in their nest at Orphan Rock, and the hags terrify her too much to go herself.{% elif get_quest_stage(\"T03\", false) <= 30 %}{{ playerName }} has agreed to help Danica Pure-Spring restore the Gildergreen and has gone to take Nettlebane, a hagraven blade made for sacrificing spriggans, from the hags' nest at Orphan Rock. With it, sap could be drawn from the Eldergleam, the Gildergreen's parent tree, to wake the burnt tree.{% elif get_quest_stage(\"T03\", false) <= 75 %}{{ playerName }} brought Nettlebane back from the hagravens of Orphan Rock, though Danica Pure-Spring would rather not touch the thing, and has gone to the Eldergleam's hidden grove east of Whiterun to draw the sap she needs to wake the Gildergreen.{% else %}The Gildergreen will live again thanks to {{ playerName }}, who took Nettlebane from the hagravens of Orphan Rock and went to the Eldergleam for Danica Pure-Spring.{% endif %}",
+        "display_name": "The Blessings of Nature - Danica's Plan",
+        "emotion": "",
+        "importance": 0.62,
+        "knowledge_key": "quest.whiterun.blessings_of_nature",
+        "location": "",
+        "tags": [
+          "Danica Pure-Spring",
+          "Gildergreen",
+          "Eldergleam",
+          "Nettlebane",
+          "Orphan Rock",
+          "hagravens",
+          "sap"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Maurice Jondrelle\"",
+        "content": "{% if get_quest_stage(\"T03\", false) < 40 %}Maurice Jondrelle is a Breton pilgrim who follows the voice of Kynareth. He traveled far to worship beneath the Gildergreen in Whiterun and found it burnt, which he calls a travesty and a disgrace, and he has dreamed for years of seeing the Eldergleam, its parent tree.{% elif get_quest_stage(\"T03\", false) == 40 %}Maurice Jondrelle, a Breton pilgrim of Kynareth, heard that {{ playerName }} is traveling to the Eldergleam's grove and wants to go along. He has dreamed of seeing the ancient tree for years.{% elif get_quest_stage(\"T03\", false) == 50 %}At the Eldergleam's grove, Maurice Jondrelle was appalled that {{ playerName }} meant to cut the tree for sap to fix the Gildergreen. He is leading {{ playerName }} to it, sure he can convince the tree to help instead.{% elif get_quest_stage(\"T03\", false) == 70 %}{{ playerName }} cut into the Eldergleam with Nettlebane to draw its sap for the Gildergreen in Whiterun. Maurice Jondrelle, a Breton pilgrim of Kynareth, calls it abominable and barbaric, and warns that nature has a way of finding vengeance.{% elif get_quest_stage(\"T03\", false) == 55 or get_quest_stage(\"T03\", false) == 75 %}At the Eldergleam's grove, Maurice Jondrelle would not let the tree be cut for sap. The Eldergleam blessed him and {{ playerName }} with a sapling instead, and he told {{ playerName }} to take it to Danica Pure-Spring in Whiterun, since the true blessings of nature lie in renewal, not slavish maintenance.{% else %}Maurice Jondrelle is a Breton pilgrim who follows the voice of Kynareth, and he has long dreamed of the Eldergleam, the parent tree of the Gildergreen in Whiterun.{% endif %}",
+        "display_name": "The Blessings of Nature - Maurice Jondrelle",
+        "emotion": "",
+        "importance": 0.6,
+        "knowledge_key": "quest.whiterun.blessings_of_nature",
+        "location": "",
+        "tags": [
+          "Maurice Jondrelle",
+          "Eldergleam",
+          "Gildergreen",
+          "Kynareth",
+          "sapling",
+          "pilgrim"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Faendal\" and (get_quest_stage(\"FreeformRiverwood01\", false) == 10 or get_quest_stage(\"FreeformRiverwood01\", false) == 120 or get_quest_stage(\"FreeformRiverwood01\", false) == 220 or get_quest_stage(\"FreeformRiverwood01\", false) == 230 or get_quest_stage(\"FreeformRiverwood01\", false) >= 310)",
+        "content": "{% if get_quest_stage(\"FreeformRiverwood01\", false) == 10 %}Faendal wrote Camilla Valerius a letter meant to sound like Sven, matching what he calls that Nord's lack of cleverness, and gave it to {{ playerName }} to hand her as if it came from Sven, so she will see the bard for what he is.{% elif get_quest_stage(\"FreeformRiverwood01\", false) == 120 %}{{ playerName }} told Faendal that Sven had handed over a letter to pass to Camilla Valerius as if Faendal wrote it. Faendal gave {{ playerName }} a letter of his own to hand her in turn, as if it came from Sven, to see what she thinks of him after reading it.{% elif get_quest_stage(\"FreeformRiverwood01\", false) == 310 %}{{ playerName }} told Faendal that Camilla Valerius will not be spending any more time with Sven after the business of the letters, and Faendal paid {{ playerName }} with gold he saved from working at the mill.{% else %}Camilla Valerius has turned against Faendal over a letter {{ playerName }} brought her, and wants him to stop coming around the Riverwood Trader.{% endif %}",
+        "display_name": "A Lovely Letter - Faendal's Side",
+        "emotion": "",
+        "importance": 0.56,
+        "knowledge_key": "quest.whiterun.a_lovely_letter",
+        "location": "",
+        "tags": [
+          "Faendal",
+          "Sven",
+          "Camilla Valerius",
+          "letter",
+          "Riverwood",
+          "rivals"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Sven\" and (get_quest_stage(\"FreeformRiverwood01\", false) == 20 or get_quest_stage(\"FreeformRiverwood01\", false) == 110 or get_quest_stage(\"FreeformRiverwood01\", false) == 210 or get_quest_stage(\"FreeformRiverwood01\", false) == 240 or get_quest_stage(\"FreeformRiverwood01\", false) >= 310)",
+        "content": "{% if get_quest_stage(\"FreeformRiverwood01\", false) == 20 %}{{ playerName }} told Sven that Faendal had written Camilla Valerius a letter to be passed off as one of Sven's. Sven wrote one back in simple words, to hand Camilla as if it came from Faendal and turn her against the elf.{% elif get_quest_stage(\"FreeformRiverwood01\", false) == 110 %}Sven gave {{ playerName }} a particularly venomous letter to hand Camilla Valerius as if Faendal had written it, so that she stops inviting the elf over.{% elif get_quest_stage(\"FreeformRiverwood01\", false) == 320 %}{{ playerName }} told Sven that Camilla Valerius will not be spending any more time with Faendal after the business of the letters, and Sven paid {{ playerName }} out of his tips at the inn.{% else %}Camilla Valerius has stopped speaking to Sven over a letter {{ playerName }} brought her.{% endif %}",
+        "display_name": "A Lovely Letter - Sven's Side",
+        "emotion": "",
+        "importance": 0.57,
+        "knowledge_key": "quest.whiterun.a_lovely_letter",
+        "location": "",
+        "tags": [
+          "Sven",
+          "Faendal",
+          "Camilla Valerius",
+          "letter",
+          "Riverwood",
+          "rivals"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Camilla Valerius\" and get_quest_stage(\"FreeformRiverwood01\", false) >= 210",
+        "content": "{% if get_quest_stage(\"FreeformRiverwood01\", false) == 210 %}{{ playerName }} brought Camilla Valerius a letter said to be from Sven. She expected another of his poems, but it read as if he only wants her to stay in his filthy house and clean, so she has told him he already has a mother and she is not speaking to him anymore.{% elif get_quest_stage(\"FreeformRiverwood01\", false) == 240 %}{{ playerName }} showed Camilla Valerius a letter Sven wrote to look as if it came from Faendal, to turn her against him. She is done with Sven and thinks Faendal deserves thanks for having his name defended.{% elif get_quest_stage(\"FreeformRiverwood01\", false) == 220 %}{{ playerName }} told Camilla Valerius that Faendal wrote her a letter meant to look as if it came from Sven, so she would never see Sven again. She calls Faendal a jealous idiot and thinks Sven deserves thanks for having his name defended.{% elif get_quest_stage(\"FreeformRiverwood01\", false) == 230 %}{{ playerName }} brought Camilla Valerius a letter said to be from Faendal, who had never written to her before. Its venomous words hurt her, and she wants him to stop coming around the store.{% elif get_quest_stage(\"FreeformRiverwood01\", false) == 310 %}Camilla Valerius has stopped speaking to Sven over a letter.{% else %}Camilla Valerius wants nothing more to do with Faendal over a letter.{% endif %}",
+        "display_name": "A Lovely Letter - Camilla's Side",
+        "emotion": "",
+        "importance": 0.58,
+        "knowledge_key": "quest.whiterun.a_lovely_letter",
+        "location": "",
+        "tags": [
+          "Camilla Valerius",
+          "Sven",
+          "Faendal",
+          "letter",
+          "Riverwood Trader"
         ],
         "type": "KNOWLEDGE"
       }

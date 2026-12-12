@@ -1,42 +1,40 @@
 {
   "skyrimnet_knowledge_pack": {
     "author": "_gaius",
-    "description": "Layouts of Morthal's major buildings — Highmoon Hall, Moorside Inn, Falion's house, and the marsh-town's few merchants.",
-    "entry_count": 6,
-    "exported_at": "2026-05-18T04:54:36Z",
+    "description": "Morthal's buildings - Highmoon Hall, the Moorside Inn, the Thaumaturgist's Hut, the guardhouse and the homes that matter to the town's troubles. Private interiors are known only to those who live in them.",
+    "entry_count": 9,
+    "exported_at": "2026-12-10T01:25:07Z",
     "format_version": 2,
     "name": "_VKP - Buildings In Morthal",
     "npc_groups": [],
-    "version": "1.0.0",
+    "version": "1.1.0",
     "entries": [
       {
         "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"MorthalHighmoonHallFaction\") or is_in_faction(actorUUID, \"TownMorthalFaction\")",
-        "content": "Highmoon Hall is Morthal's Jarl-seat — a modest two-story timber hall raised on stilts above the marsh. The front door opens onto the main hall with a long fire pit down the middle and the Jarl's chair set at the far end. Idgrod Ravencrone holds court with her husband Aslfur as steward; their children Joric and Idgrod the Younger keep to the upper floor.",
+        "condition_expr": "(is_in_faction(actorUUID, \"TownMorthalFaction\") or (is_in_faction(actorUUID, \"CrimeFactionHjaalmarch\") and is_in_faction(actorUUID, \"IsGuardFaction\")) or actorName == \"Lurbuk\") or is_in_faction(actorUUID, \"MorthalLonghouseFaction\")",
+        "content": "Highmoon Hall is the longhouse in Morthal from which the Jarl of Hjaalmarch rules. The front door opens onto the main hall, with the Jarl's seat at the far end and a war map table kept inside. The ruling household lives under the same roof: under Jarl Idgrod Ravencrone that means her husband and steward Aslfur, their children Idgrod the Younger and Joric, and the housecarl Gorm.",
         "display_name": "Highmoon Hall - Layout",
         "emotion": "",
-        "importance": 0.85,
+        "importance": 0.68,
         "knowledge_key": "morthal.building.highmoon_hall",
         "location": "",
         "tags": [
           "Highmoon Hall",
           "Morthal",
-          "Idgrod Ravencrone",
-          "Aslfur",
-          "Joric",
-          "Idgrod the Younger",
+          "Jarl",
+          "longhouse",
           "court",
-          "Jarl"
+          "Idgrod Ravencrone"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"MorthalMoorsideInnFaction\") or is_in_faction(actorUUID, \"TownMorthalFaction\")",
-        "content": "The Moorside Inn is Morthal's only tavern — a small wooden building on the main road through town. Through the front door is a single common room: bar against the back wall where Jonna serves, a fire pit in the center, and a handful of tables. A rented room or two open off the side. The orc bard Lurbuk plays the same dirges every night.",
+        "condition_expr": "is_in_faction(actorUUID, \"TownMorthalFaction\") or (is_in_faction(actorUUID, \"CrimeFactionHjaalmarch\") and is_in_faction(actorUUID, \"IsGuardFaction\")) or actorName == \"Lurbuk\"",
+        "content": "The Moorside Inn is Morthal's only inn, owned and run by Jonna. It is a single timber building: a common room with benches and the serving counter, and a few small bedrooms for the keeper and her lodgers. The Orc Lurbuk rents a room and performs for whoever will sit still. Custom is thin and the place is often empty.",
         "display_name": "Moorside Inn - Layout",
         "emotion": "",
-        "importance": 0.75,
+        "importance": 0.63,
         "knowledge_key": "morthal.building.moorside_inn",
         "location": "",
         "tags": [
@@ -44,37 +42,37 @@
           "Morthal",
           "Jonna",
           "inn",
-          "tavern",
-          "Lurbuk"
+          "Lurbuk",
+          "rooms"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
         "condition_expr": "is_in_faction(actorUUID, \"MorthalFalionsHouseFaction\")",
-        "content": "Falion's house in Morthal is a small two-room timber building set apart from the others. The front room serves as workshop and dining room — alchemy table to the side, books stacked on every flat surface. The bedroom in the back is shared with the orphan girl Agni, whom Falion has taken in. He keeps a summoning circle drawn on the floor of the marsh nearby for his nightly work.",
+        "content": "Falion's house in Morthal is a small timber home that he shares with his ward Agni. It holds two beds, a cooking pot, a table and chairs, and the arcane enchanter Falion uses for his work.",
         "display_name": "Falion's House - Layout",
         "emotion": "",
-        "importance": 0.75,
+        "importance": 0.66,
         "knowledge_key": "morthal.building.falions_house",
         "location": "",
         "tags": [
-          "Falion",
+          "Falion's House",
           "Morthal",
+          "Falion",
           "Agni",
-          "Redguard",
-          "mage",
-          "necromancy"
+          "arcane enchanter",
+          "home"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"MorthalThaumaturgistsHutFaction\") or is_in_faction(actorUUID, \"TownMorthalFaction\")",
-        "content": "The Thaumaturgist's Hut is the small apothecary on Morthal's main path. A counter sits opposite the door where Lami the alchemist mixes potions and sells reagents. Shelves of bottled potions and ingredients fill the back wall. Lami sleeps in a small bedroom off the shop.",
+        "condition_expr": "is_in_faction(actorUUID, \"TownMorthalFaction\") or (is_in_faction(actorUUID, \"CrimeFactionHjaalmarch\") and is_in_faction(actorUUID, \"IsGuardFaction\")) or actorName == \"Lurbuk\"",
+        "content": "The Thaumaturgist's Hut is Lami's alchemy shop in Morthal. It is one small room with a counter, a table and her alchemy lab. Nobody sleeps there: when the day is done Lami goes home to the house she shares with Jorgen.",
         "display_name": "Thaumaturgist's Hut - Layout",
         "emotion": "",
-        "importance": 0.7,
+        "importance": 0.6,
         "knowledge_key": "morthal.building.thaumaturgists_hut",
         "location": "",
         "tags": [
@@ -82,45 +80,102 @@
           "Morthal",
           "Lami",
           "alchemy",
-          "apothecary"
+          "shop",
+          "alchemy lab"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"TownMorthalFaction\")",
-        "content": "Hroggar's house — or what's left of it — sits as a blackened ruin at the south end of Morthal. The fire consumed the roof and most of the upper story, leaving charred timbers and ash. Hroggar still walks the ruin some nights; his daughter Helgi's ghost has been seen in the ash. The townsfolk whisper about who Hroggar took up with the day after the fire.",
-        "display_name": "Hroggar's House - Layout",
+        "condition_expr": "is_in_faction(actorUUID, \"TownMorthalFaction\") or (is_in_faction(actorUUID, \"CrimeFactionHjaalmarch\") and is_in_faction(actorUUID, \"IsGuardFaction\")) or actorName == \"Lurbuk\"",
+        "content": "Hroggar's house in Morthal is a burned-out shell. His wife and daughter Helgi died in the fire, and their screams woke half the town. Most folk believe the ruin is cursed and will not go near it. Hroggar himself now lives in Alva's house.",
+        "display_name": "Hroggar's House - Burned Ruin",
         "emotion": "",
-        "importance": 0.65,
+        "importance": 0.58,
         "knowledge_key": "morthal.building.hroggars_house",
         "location": "",
         "tags": [
           "Hroggar's House",
           "Morthal",
-          "Hroggar",
-          "Alva",
-          "Helgi",
           "burned house",
-          "fire"
+          "fire",
+          "Helgi",
+          "cursed ruin"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"MorthalLumberMillFaction\") or is_in_faction(actorUUID, \"TownMorthalFaction\")",
-        "content": "The lumber mill sits on the marsh's edge just outside Morthal — a wooden saw-shed with the water-wheel turning behind it. Jorgen runs the mill, cutting logs floated down from the surrounding bogs. The mill produces most of the timber that keeps Morthal's stilted buildings from sinking into the marsh.",
-        "display_name": "Morthal Lumber Mill - Layout",
+        "condition_expr": "is_in_faction(actorUUID, \"TownMorthalFaction\") or (is_in_faction(actorUUID, \"CrimeFactionHjaalmarch\") and is_in_faction(actorUUID, \"IsGuardFaction\")) or actorName == \"Lurbuk\"",
+        "content": "Morthal's sawmill stands at the water's edge by the town. Jorgen works it, and the lumberjacks Hroggar and Thonnir cut wood for a living as well.",
+        "display_name": "Morthal Lumber Mill",
         "emotion": "",
-        "importance": 0.6,
+        "importance": 0.55,
         "knowledge_key": "morthal.building.lumber_mill",
         "location": "",
         "tags": [
           "Morthal Lumber Mill",
           "Morthal",
+          "sawmill",
           "Jorgen",
-          "mill",
-          "sawmill"
+          "Hroggar",
+          "Thonnir"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownMorthalFaction\") or (is_in_faction(actorUUID, \"CrimeFactionHjaalmarch\") and is_in_faction(actorUUID, \"IsGuardFaction\")) or actorName == \"Lurbuk\"",
+        "content": "The guardhouse is the barracks of Morthal's guards, with four beds, a table and chairs. A door inside leads to the town jail, which has its own way out to the street. Benor, who hopes to be made a guard, sleeps in the guardhouse.",
+        "display_name": "Morthal Guardhouse - Layout",
+        "emotion": "",
+        "importance": 0.55,
+        "knowledge_key": "morthal.building.guardhouse",
+        "location": "",
+        "tags": [
+          "Guardhouse",
+          "Morthal",
+          "guards",
+          "jail",
+          "Benor",
+          "barracks"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownMorthalFaction\") or (is_in_faction(actorUUID, \"CrimeFactionHjaalmarch\") and is_in_faction(actorUUID, \"IsGuardFaction\")) or actorName == \"Lurbuk\"",
+        "content": "{% if get_quest_stage(\"MS14\", false) < 100 %}Alva's house is a small home in Morthal where Alva lives with Hroggar, who moved in the day after his own house burned.{% else %}Alva's house is the small home in Morthal that Alva shared with Hroggar. A cellar beneath it held the coffin where the vampire slept by day.{% endif %}",
+        "display_name": "Alva's House",
+        "emotion": "",
+        "importance": 0.55,
+        "knowledge_key": "morthal.building.alvas_house",
+        "location": "",
+        "tags": [
+          "Alva's House",
+          "Morthal",
+          "Alva",
+          "Hroggar",
+          "home"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"MS14AlvaAndHroggar\")",
+        "content": "Alva's house in Morthal has two beds, a table and a cooking pot on the main floor, where Hroggar lives with her. A door inside leads down to a cellar that holds nothing but Alva's coffin, where she lies through the daylight hours.",
+        "display_name": "Alva's House - Cellar",
+        "emotion": "",
+        "importance": 0.64,
+        "knowledge_key": "morthal.building.alvas_house",
+        "location": "",
+        "tags": [
+          "Alva's House",
+          "Morthal",
+          "Alva",
+          "Hroggar",
+          "cellar",
+          "coffin"
         ],
         "type": "KNOWLEDGE"
       }

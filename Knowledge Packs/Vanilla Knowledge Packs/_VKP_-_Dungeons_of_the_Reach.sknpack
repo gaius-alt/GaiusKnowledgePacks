@@ -1,313 +1,282 @@
 {
   "skyrimnet_knowledge_pack": {
     "author": "_gaius",
-    "description": "Forsworn redoubts, Dwemer ruins, Nordic tombs, and mines of the Reach — Karthspire, Nchuand-Zel, Bthardamz, and the gold mines of Kolskeggr.",
-    "entry_count": 16,
-    "exported_at": "2026-05-18T04:54:36Z",
+    "description": "Forsworn redoubts, Dwemer ruins, Nordic tombs, and mines of the Reach - Karthspire, Nchuand-Zel, Bthardamz, and the gold mines of Kolskeggr.",
+    "entry_count": 15,
+    "exported_at": "2026-12-10T01:25:07Z",
     "format_version": 2,
     "name": "_VKP - Dungeons of the Reach",
     "npc_groups": [],
-    "version": "1.0.0",
+    "version": "1.1.0",
     "entries": [
       {
         "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"TownMarkarthFaction\") or is_in_faction(actorUUID, \"GuardFactionMarkarth\")",
-        "content": "Karthspire is the Forsworn redoubt south of Markarth that conceals Sky Haven Temple beneath it. The Blades' refuge and Alduin's Wall lie behind a Dragonblood-keyed door.",
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionReach\")",
+        "content": "Karthspire is a Forsworn redoubt in the mountains east of Markarth, south of Karthwasten. A Forsworn camp stands just beside it.",
         "display_name": "Karthspire",
         "emotion": "",
-        "importance": 0.85,
+        "importance": 0.63,
         "knowledge_key": "dungeon.reach.karthspire",
         "location": "",
         "tags": [
           "Karthspire",
           "Forsworn",
-          "Reach",
-          "Sky Haven Temple",
-          "Blades",
-          "Alduin's Wall",
-          "Esbern"
+          "redoubt",
+          "Karthwasten",
+          "Reach"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"TownMarkarthFaction\") or is_in_faction(actorUUID, \"GuardFactionMarkarth\")",
-        "content": "Bthardamz is the great Dwemer ruin west of Markarth, now inhabited by the Afflicted — Peryite's plague-touched followers — led by the Daedric priest Orchendor.",
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionReach\")",
+        "content": "Bthardamz is a great Dwemer ruin north of Markarth, west of Karthwasten. It is now home to the Afflicted, sick folk who follow Peryite and look to Orchendor, a Wood Elf, to lead them.",
         "display_name": "Bthardamz",
         "emotion": "",
-        "importance": 0.85,
+        "importance": 0.63,
         "knowledge_key": "dungeon.reach.bthardamz",
         "location": "",
         "tags": [
           "Bthardamz",
           "Dwemer ruin",
-          "Reach",
-          "Orchendor",
-          "Peryite",
           "Afflicted",
-          "plague"
+          "Peryite",
+          "Orchendor",
+          "Karthwasten"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"TownMarkarthFaction\") or is_in_faction(actorUUID, \"GuardFactionMarkarth\")",
-        "content": "Nchuand-Zel is the vast Dwemer ruin beneath Markarth itself — Calcelmo has been excavating the upper levels for decades. The Falmer hold what he hasn't reached yet.",
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionReach\")",
+        "content": "Nchuand-Zel is a Dwemer ruin beneath Markarth. Its excavation site opens into Understone Keep.",
         "display_name": "Nchuand-Zel",
         "emotion": "",
-        "importance": 0.8,
+        "importance": 0.61,
         "knowledge_key": "dungeon.reach.nchuand_zel",
         "location": "",
         "tags": [
           "Nchuand-Zel",
           "Dwemer ruin",
-          "Reach",
           "Markarth",
-          "Calcelmo",
-          "Falmer",
-          "dig"
+          "Understone Keep",
+          "excavation"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"TownMarkarthFaction\") or is_in_faction(actorUUID, \"GuardFactionMarkarth\")",
-        "content": "Kolskeggr Mine is the largest gold mine in Skyrim — Forsworn killed most of the miners and now hold the works. Pavo Attius escaped and is asking for someone to take it back.",
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionReach\")",
+        "content": "{% if get_quest_stage(\"FreeformKolskeggrA\", false) < 100 %}Kolskeggr Mine is a gold mine a short way east of Markarth, and the Forsworn have taken hold of it.{% else %}Kolskeggr Mine is a gold mine a short way east of Markarth. The Forsworn have been driven out of it, and Pavo Attius and his miners have opened it again.{% endif %}",
         "display_name": "Kolskeggr Mine",
         "emotion": "",
-        "importance": 0.7,
+        "importance": 0.56,
         "knowledge_key": "dungeon.reach.kolskeggr_mine",
         "location": "",
         "tags": [
           "Kolskeggr Mine",
           "gold mine",
-          "Reach",
-          "Pavo Attius",
           "Forsworn",
-          "richest mine"
+          "Pavo Attius",
+          "Karthwasten"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"TownMarkarthFaction\") or is_in_faction(actorUUID, \"GuardFactionMarkarth\")",
-        "content": "Soljund's Sinkhole is a moonstone mine in the western Reach. The miners broke through into an old Nordic crypt and woke the draugr inside — Perth wants it cleared so his men can return.",
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionReach\")",
+        "content": "{% if get_quest_stage(\"FreeformSoljundsSinkholeA\", false) < 100 %}Soljund's Sinkhole is a moonstone mine well east of Markarth, near Old Hroldan. An old crypt lies beneath it, and Perth keeps the mine closed until the draugr in the crypt are cleared out.{% else %}Soljund's Sinkhole is a moonstone mine well east of Markarth, near Old Hroldan with an old crypt beneath it. The draugr have been cleared from it, and Perth and the miners are back at work.{% endif %}",
         "display_name": "Soljund's Sinkhole",
         "emotion": "",
-        "importance": 0.6,
+        "importance": 0.52,
         "knowledge_key": "dungeon.reach.soljunds_sinkhole",
         "location": "",
         "tags": [
           "Soljund's Sinkhole",
           "moonstone mine",
-          "Reach",
           "Perth",
           "draugr",
-          "sinkhole"
+          "crypt",
+          "Rorikstead"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"TownMarkarthFaction\") or is_in_faction(actorUUID, \"GuardFactionMarkarth\")",
-        "content": "Left Hand Mine is a Silver-Blood-owned silver mine outside Markarth — a small but steady operation, manned by miners with little choice in the matter.",
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionReach\")",
+        "content": "Left Hand Mine is a small iron mine just southeast of Markarth, with a settlement of miners beside it. Skaggi Scar-Face is in charge of it.",
         "display_name": "Left Hand Mine",
         "emotion": "",
-        "importance": 0.55,
+        "importance": 0.49,
         "knowledge_key": "dungeon.reach.left_hand_mine",
         "location": "",
         "tags": [
           "Left Hand Mine",
-          "silver",
-          "Reach",
-          "Silver-Blood",
-          "Lash gra-Dushnikh"
+          "iron mine",
+          "Karthwasten",
+          "miners",
+          "Reach"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"TownMarkarthFaction\") or is_in_faction(actorUUID, \"GuardFactionMarkarth\")",
-        "content": "Druadach Redoubt is a major Forsworn stronghold in the western Reach — a Hagraven leads the camp, and Briarheart warriors guard her ritual.",
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionReach\")",
+        "content": "Druadach Redoubt is a Forsworn camp in a cave well north of Markarth, northwest of Karthwasten. The Forsworn there keep their own forge.",
         "display_name": "Druadach Redoubt",
         "emotion": "",
-        "importance": 0.75,
+        "importance": 0.59,
         "knowledge_key": "dungeon.reach.druadach_redoubt",
         "location": "",
         "tags": [
           "Druadach Redoubt",
           "Forsworn",
-          "Reach",
-          "Briarheart",
-          "Madanach",
-          "Hagraven"
+          "redoubt",
+          "Karthwasten",
+          "quicksilver"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"TownMarkarthFaction\") or is_in_faction(actorUUID, \"GuardFactionMarkarth\")",
-        "content": "Hag Rock Redoubt is the Forsworn camp built into the ruins on a high cliff — another Hagraven holds court here, and the path up is well-defended.",
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionReach\")",
+        "content": "Hag Rock Redoubt is a Forsworn camp in an old ruin in the far southwest of the Reach, a short way south of Markarth.",
         "display_name": "Hag Rock Redoubt",
         "emotion": "",
-        "importance": 0.7,
+        "importance": 0.56,
         "knowledge_key": "dungeon.reach.hag_rock_redoubt",
         "location": "",
         "tags": [
           "Hag Rock Redoubt",
           "Forsworn",
-          "Reach",
-          "Hagraven",
-          "Briarheart"
+          "redoubt",
+          "alchemy lab",
+          "Reach"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"TownMarkarthFaction\") or is_in_faction(actorUUID, \"GuardFactionMarkarth\")",
-        "content": "Lost Valley Redoubt is a Forsworn-held canyon in the eastern Reach — a Word Wall waits at the top of the falls, and a ghostly Nord guides the wise to it.",
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionReach\")",
+        "content": "Lost Valley Redoubt is a hagraven nest in the hills south of Rorikstead, on the far side of the Reach from Markarth. Hagravens are witches of the Reach, and travelers keep away from their nests.",
         "display_name": "Lost Valley Redoubt",
         "emotion": "",
-        "importance": 0.7,
+        "importance": 0.56,
         "knowledge_key": "dungeon.reach.lost_valley_redoubt",
         "location": "",
         "tags": [
           "Lost Valley Redoubt",
-          "Forsworn",
-          "Reach",
-          "Word of Power",
-          "waterfall",
-          "ghost",
-          "Slow Time"
+          "hagraven",
+          "nest",
+          "Rorikstead",
+          "Reach"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"TownMarkarthFaction\") or is_in_faction(actorUUID, \"GuardFactionMarkarth\")",
-        "content": "Hag's End is the Hagraven-held ruin at the top of a mountain in the Reach. Their queen rules from the deep chamber at the peak — few who climb to it return.",
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionReach\")",
+        "content": "Hag's End is an old Nordic ruin held by a hagraven, entered by way of Deepwood Redoubt. It is thick with traps set against intruders.",
         "display_name": "Hag's End",
         "emotion": "",
-        "importance": 0.75,
+        "importance": 0.59,
         "knowledge_key": "dungeon.reach.hags_end",
         "location": "",
         "tags": [
           "Hag's End",
-          "Forsworn",
-          "Reach",
-          "Hagraven",
-          "mountaintop"
+          "hagraven",
+          "Deepwood Redoubt",
+          "Nordic ruin",
+          "Reach"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"TownMarkarthFaction\") or is_in_faction(actorUUID, \"GuardFactionMarkarth\")",
-        "content": "Liar's Retreat is a bandit-held cave in the eastern Reach — a fortified network ruled by Rahd. Local merchants pay tribute or stop running their routes.",
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionReach\")",
+        "content": "Liar's Retreat is a cave northeast of Karthwasten and south of Dragon Bridge, held by bandits.",
         "display_name": "Liar's Retreat",
         "emotion": "",
-        "importance": 0.6,
+        "importance": 0.52,
         "knowledge_key": "dungeon.reach.liars_retreat",
         "location": "",
         "tags": [
           "Liar's Retreat",
           "bandits",
-          "Reach",
-          "Rahd",
-          "fortified cave"
+          "cave",
+          "Karthwasten",
+          "Dragon Bridge"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"TownMarkarthFaction\") or is_in_faction(actorUUID, \"GuardFactionMarkarth\")",
-        "content": "Reachwater Rock is the Nordic tomb where the three Gauldur brothers' amulet fragments are reunited at last — Jyrik Gauldurson and his brothers rise here when the seal breaks.",
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionReach\")",
+        "content": "Reachwater Rock is an old Nordic tomb east of Markarth, a short way west of Old Hroldan, said to be haunted by its restless dead.",
         "display_name": "Reachwater Rock",
         "emotion": "",
-        "importance": 0.85,
+        "importance": 0.63,
         "knowledge_key": "dungeon.reach.reachwater_rock",
         "location": "",
         "tags": [
           "Reachwater Rock",
-          "Nordic ruin",
-          "Reach",
-          "Forbidden Legend",
-          "Gauldur Amulet",
-          "Jyrik Gauldurson"
+          "Nordic tomb",
+          "Karthwasten"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"TownMarkarthFaction\") or is_in_faction(actorUUID, \"GuardFactionMarkarth\")",
-        "content": "The outer mining shafts in Markarth's lower city feed Cidhna's deeper veins — Silver-Blood foremen manage the work, and the miners rarely leave until they're carried out.",
-        "display_name": "Markarth Outer Mine",
-        "emotion": "",
-        "importance": 0.55,
-        "knowledge_key": "dungeon.reach.markarth_smelter_yard",
-        "location": "",
-        "tags": [
-          "Markarth Outer Mine",
-          "Reach",
-          "Silver-Blood",
-          "Cidhna",
-          "outer mining"
-        ],
-        "type": "KNOWLEDGE"
-      },
-      {
-        "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"TownMarkarthFaction\") or is_in_faction(actorUUID, \"GuardFactionMarkarth\")",
-        "content": "Old Hroldan Inn stands on the road east of Markarth — Tiber Septim slept here as Hjalti Early-Beard, and the ghost of a man he killed in a duel still walks the upper rooms.",
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionReach\")",
+        "content": "Old Hroldan Inn stands at the settlement of Old Hroldan, well east of Markarth and southwest of Rorikstead. Eydis keeps the inn with her young son Skuli and rents rooms to travelers.",
         "display_name": "Old Hroldan Inn",
         "emotion": "",
-        "importance": 0.6,
+        "importance": 0.52,
         "knowledge_key": "dungeon.reach.old_hroldan",
         "location": "",
         "tags": [
           "Old Hroldan Inn",
-          "Reach",
+          "Old Hroldan",
           "Eydis",
-          "Tiber Septim",
-          "ghost",
-          "Hjalti"
+          "Skuli",
+          "Leontius Salvius",
+          "inn"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"TownMarkarthFaction\") or is_in_faction(actorUUID, \"GuardFactionMarkarth\")",
-        "content": "Bards Leap Summit is a high cliff in the Reach — bards claim a long-dead colleague jumped from it and survived. Most who try since have not.",
-        "display_name": "Bards Leap Summit",
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionReach\")",
+        "content": "Bard's Leap Summit is a hagraven nest high in the hills south of Rorikstead. Hagravens are witches of the Reach, and travelers keep away from their nests.",
+        "display_name": "Bard's Leap Summit",
         "emotion": "",
-        "importance": 0.6,
+        "importance": 0.52,
         "knowledge_key": "dungeon.reach.bards_leap_summit",
         "location": "",
         "tags": [
           "Bards Leap Summit",
-          "Reach",
-          "mountain",
-          "bards",
-          "ghost",
-          "leap"
+          "hagraven",
+          "nest",
+          "Rorikstead",
+          "Reach"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"TownMarkarthFaction\") or is_in_faction(actorUUID, \"GuardFactionMarkarth\")",
-        "content": "Mor Khazgur is an Orc stronghold in the far western Reach. Chief Larak leads the clan — visitors are tolerated only if they prove themselves Code-worthy.",
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionReach\")",
+        "content": "Mor Khazgur is an Orc stronghold in the mountains well north of Markarth, west of Dragon Bridge. Chief Larak, an Orc, leads it from his longhouse, and its Orcs mine orichalcum.",
         "display_name": "Mor Khazgur",
         "emotion": "",
-        "importance": 0.7,
+        "importance": 0.56,
         "knowledge_key": "dungeon.reach.mor_khazgur",
         "location": "",
         "tags": [
           "Mor Khazgur",
           "Orc stronghold",
-          "Reach",
           "Chief Larak",
-          "orichalcum"
+          "orichalcum",
+          "Karthwasten"
         ],
         "type": "KNOWLEDGE"
       }

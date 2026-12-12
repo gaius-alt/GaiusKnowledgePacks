@@ -1,216 +1,227 @@
 {
   "skyrimnet_knowledge_pack": {
     "author": "_gaius",
-    "description": "Nordic ruins, Dwemer cities, and ice caves of Winterhold Hold — Saarthal, Alftand, and the snow-buried tombs of the north.",
-    "entry_count": 11,
-    "exported_at": "2026-05-18T04:54:36Z",
+    "description": "Nordic ruins, Dwemer cities, and ice caves of Winterhold Hold - Saarthal, Alftand, and the snow-buried tombs of the north.",
+    "entry_count": 12,
+    "exported_at": "2026-12-10T01:25:07Z",
     "format_version": 2,
     "name": "_VKP - Dungeons of Winterhold Hold",
     "npc_groups": [],
-    "version": "1.0.0",
+    "version": "1.1.0",
     "entries": [
       {
         "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"TownWinterholdFaction\") or is_in_faction(actorUUID, \"GuardFactionWinterhold\")",
-        "content": "Saarthal is the ancient Atmoran city buried near Winterhold — the site of the Night of Tears, and where the College of Winterhold's apprentices recently uncovered something they were not ready for.",
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionWinterhold\")",
+        "content": "Saarthal is an ancient Nordic ruin a short way southwest of Winterhold. Mages of the College have been digging out its upper halls.",
         "display_name": "Saarthal",
         "emotion": "",
-        "importance": 0.85,
+        "importance": 0.63,
         "knowledge_key": "dungeon.winterhold.saarthal",
         "location": "",
         "tags": [
           "Saarthal",
           "Nordic ruin",
           "Winterhold",
-          "Tolfdir",
-          "Eye of Magnus",
-          "Jyrik Gauldurson"
+          "Jyrik Gauldurson",
+          "excavation",
+          "draugr"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"TownWinterholdFaction\") or is_in_faction(actorUUID, \"GuardFactionWinterhold\")",
-        "content": "Alftand is the Dwemer ruin in northern Winterhold. The upper levels hold the corpses of a skooma-addled expedition; deeper, the Falmer rule, and below them lies the descent to Blackreach itself.",
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionWinterhold\")",
+        "content": "Alftand is a Dwemer ruin in the ice far southwest of Winterhold, north of Nightgate Inn.",
         "display_name": "Alftand",
         "emotion": "",
-        "importance": 0.9,
+        "importance": 0.66,
         "knowledge_key": "dungeon.winterhold.alftand",
         "location": "",
         "tags": [
           "Alftand",
           "Dwemer ruin",
           "Winterhold",
-          "Septimus Signus",
-          "Elder Scroll",
-          "Falmer",
-          "skooma"
+          "Nightgate Inn"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"TownWinterholdFaction\") or is_in_faction(actorUUID, \"GuardFactionWinterhold\")",
-        "content": "Yngol Barrow is the Nordic tomb on Winterhold's coast — burial place of one of Ysgramor's sons. Draugr keep the central chamber; his helm rests on the stone bier inside.",
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionWinterhold\")",
+        "content": "Yngol Barrow is an old Nordic tomb southeast of Winterhold and northeast of Kynesgrove. The dead in it are said not to rest.",
         "display_name": "Yngol Barrow",
         "emotion": "",
-        "importance": 0.7,
+        "importance": 0.56,
         "knowledge_key": "dungeon.winterhold.yngol_barrow",
         "location": "",
         "tags": [
           "Yngol Barrow",
-          "Nordic ruin",
+          "Nordic tomb",
           "Winterhold",
           "draugr",
-          "helm",
-          "Ysgramor"
+          "Kynesgrove"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"TownWinterholdFaction\") or is_in_faction(actorUUID, \"GuardFactionWinterhold\")",
-        "content": "Hob's Fall Cave is a sea-cliff cave on Winterhold's coast — necromancers have made the place their workshop, raising skeletons from the bones of fishermen.",
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionWinterhold\")",
+        "content": "Hob's Fall Cave is an ice cave west of Winterhold, on the way toward Dawnstar, that mages or necromancers have made their lair.",
         "display_name": "Hob's Fall Cave",
         "emotion": "",
-        "importance": 0.65,
+        "importance": 0.54,
         "knowledge_key": "dungeon.winterhold.hobs_fall_cave",
         "location": "",
         "tags": [
           "Hob's Fall Cave",
           "Winterhold",
           "necromancers",
-          "skeletons",
-          "ice"
-        ],
-        "type": "KNOWLEDGE"
-      },
-      {
-        "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"TownWinterholdFaction\") or is_in_faction(actorUUID, \"GuardFactionWinterhold\")",
-        "content": "Sightless Pit is a deep cave in the Winterhold mountains held by Falmer — accessible from a hole in the snow, with a steep descent and chaurus brood at the bottom.",
-        "display_name": "Sightless Pit",
-        "emotion": "",
-        "importance": 0.7,
-        "knowledge_key": "dungeon.winterhold.sightless_pit",
-        "location": "",
-        "tags": [
-          "Sightless Pit",
-          "Falmer",
-          "Winterhold",
-          "ice",
-          "chaurus",
+          "Dawnstar",
           "cave"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"TownWinterholdFaction\") or is_in_faction(actorUUID, \"GuardFactionWinterhold\")",
-        "content": "Septimus Signus's Outpost is a tiny ice cave on Winterhold's north coast — the mad mage Septimus Signus lives here alone with a great sealed Dwemer lockbox he believes holds the secrets of the Heart of Lorkhan.",
-        "display_name": "Septimus Signus's Outpost",
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionWinterhold\")",
+        "content": "Sightless Pit is a hole in the ice south of Winterhold that drops into a Falmer hive. Sensible folk stay away from it.",
+        "display_name": "Sightless Pit",
         "emotion": "",
-        "importance": 0.85,
-        "knowledge_key": "dungeon.winterhold.septimus_outpost",
+        "importance": 0.56,
+        "knowledge_key": "dungeon.winterhold.sightless_pit",
         "location": "",
         "tags": [
-          "Septimus Signus's Outpost",
+          "Sightless Pit",
+          "Falmer",
           "Winterhold",
-          "Dwemer lockbox",
-          "Elder Scroll",
-          "mad scholar"
+          "Temple of Xrib",
+          "cave"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"TownWinterholdFaction\") or is_in_faction(actorUUID, \"GuardFactionWinterhold\")",
-        "content": "Driftshade Refuge is a Silver Hand stronghold in southern Winterhold — werewolf hunters camp here in the snow, gathering silver-armed enemies of the Companions.",
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionWinterhold\")",
+        "content": "Septimus Signus's Outpost lies out on the ice north of Winterhold. An old scholar named Septimus Signus lives there alone.",
+        "display_name": "Septimus Signus's Outpost",
+        "emotion": "",
+        "importance": 0.63,
+        "knowledge_key": "dungeon.winterhold.septimus_outpost",
+        "location": "",
+        "tags": [
+          "Septimus Signus's Outpost",
+          "Septimus Signus",
+          "Winterhold",
+          "north coast",
+          "hermit"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionWinterhold\")",
+        "content": "Driftshade Refuge is an old fort southeast of Dawnstar and northwest of Nightgate Inn, held by an armed band who call themselves the Silver Hand.",
         "display_name": "Driftshade Refuge",
         "emotion": "",
-        "importance": 0.75,
+        "importance": 0.59,
         "knowledge_key": "dungeon.winterhold.driftshade_refuge",
         "location": "",
         "tags": [
           "Driftshade Refuge",
           "Silver Hand",
           "Winterhold",
-          "werewolf hunters",
-          "Companions"
+          "Dawnstar",
+          "Nightgate Inn"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"TownWinterholdFaction\") or is_in_faction(actorUUID, \"GuardFactionWinterhold\")",
-        "content": "Snow Veil Sanctum is a Nordic tomb on the Winterhold–Eastmarch border. Mercer Frey of the Thieves Guild walked into it once with Gallus Desidenius — only one of them came back.",
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionWinterhold\")",
+        "content": "Snow Veil Sanctum is an old Nordic tomb far southeast of Winterhold, north of Kynesgrove. The dead in it are said not to rest.",
         "display_name": "Snow Veil Sanctum",
         "emotion": "",
-        "importance": 0.85,
+        "importance": 0.63,
         "knowledge_key": "dungeon.winterhold.snow_veil_sanctum",
         "location": "",
         "tags": [
           "Snow Veil Sanctum",
-          "Nordic ruin",
-          "Winterhold",
-          "Mercer Frey",
-          "Karliah",
-          "Thieves Guild",
-          "Nightingale"
-        ],
-        "type": "KNOWLEDGE"
-      },
-      {
-        "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"TownWinterholdFaction\") or is_in_faction(actorUUID, \"GuardFactionWinterhold\")",
-        "content": "Ironbind Barrow is the Nordic tomb of Gathrik the Wraith, in the southern Winterhold mountains. A small adventurer party has been camped at its entrance for weeks, trying to clear it.",
-        "display_name": "Ironbind Barrow",
-        "emotion": "",
-        "importance": 0.7,
-        "knowledge_key": "dungeon.winterhold.ironbind_barrow",
-        "location": "",
-        "tags": [
-          "Ironbind Barrow",
-          "Nordic ruin",
+          "Nordic tomb",
           "Winterhold",
           "draugr",
-          "Gathrik",
-          "adventurers"
+          "Kynesgrove"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"TownWinterholdFaction\") or is_in_faction(actorUUID, \"GuardFactionWinterhold\")",
-        "content": "Frostflow Lighthouse stands on the Winterhold coast — its keepers' bodies lie in the keeper's house and in the cellar workings beneath. A chaurus reaper hunts in the tunnels they dug.",
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionWinterhold\")",
+        "content": "Frostflow Lighthouse stands southeast of Dawnstar and north of Nightgate Inn. Falmer and chaurus are said to have overrun it.",
         "display_name": "Frostflow Lighthouse",
         "emotion": "",
-        "importance": 0.7,
+        "importance": 0.56,
         "knowledge_key": "dungeon.winterhold.frostflow_lighthouse",
         "location": "",
         "tags": [
           "Frostflow Lighthouse",
           "Winterhold",
-          "Habd",
-          "chaurus reaper",
-          "family tragedy"
+          "chaurus",
+          "Falmer",
+          "Frostflow Abyss"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"TownWinterholdFaction\") or is_in_faction(actorUUID, \"GuardFactionWinterhold\")",
-        "content": "Journeyman's Nook is a tiny one-room shelter on Winterhold's western mountain road — used by travelers caught in storms when the road is impassable.",
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionWinterhold\")",
+        "content": "Journeyman's Nook is a small out-of-the-way shelter southeast of Winterhold, northeast of Nightgate Inn.",
         "display_name": "Journeyman's Nook",
         "emotion": "",
-        "importance": 0.5,
+        "importance": 0.47,
         "knowledge_key": "dungeon.winterhold.journeymans_nook",
         "location": "",
         "tags": [
           "Journeyman's Nook",
           "Winterhold",
-          "shelter",
-          "fishing"
+          "Nightgate Inn",
+          "shelter"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionWinterhold\")",
+        "content": "Yngvild is an old Nordic ruin between Dawnstar and Winterhold that a necromancer has made his lair.",
+        "display_name": "Yngvild",
+        "emotion": "",
+        "importance": 0.56,
+        "knowledge_key": "dungeon.winterhold.yngvild",
+        "location": "",
+        "tags": [
+          "Yngvild",
+          "Arondil",
+          "necromancer",
+          "Winterhold",
+          "Dawnstar",
+          "ghost"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionWinterhold\")",
+        "content": "Ironbind Barrow is an old Nordic tomb in the mountains southwest of Winterhold, toward Dawnstar. It is said to be the tomb of one Gathrik, and the dead in it do not rest.",
+        "display_name": "Ironbind Barrow",
+        "emotion": "",
+        "importance": 0.54,
+        "knowledge_key": "dungeon.winterhold.ironbind_barrow",
+        "location": "",
+        "tags": [
+          "Ironbind Barrow",
+          "Nordic tomb",
+          "Winterhold",
+          "Gathrik",
+          "draugr"
         ],
         "type": "KNOWLEDGE"
       }

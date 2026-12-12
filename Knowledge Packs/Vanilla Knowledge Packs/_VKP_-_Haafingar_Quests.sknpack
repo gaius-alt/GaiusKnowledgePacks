@@ -1,246 +1,575 @@
 {
   "skyrimnet_knowledge_pack": {
     "author": "_gaius",
-    "description": "Quests in Haafingar — Solitude's court, the Bards College, and the Daedric attentions of Pelagius and Meridia. Personal favors scoped to NPCs; court intrigue scoped to court members.",
-    "entry_count": 13,
-    "exported_at": "2026-05-18T04:54:36Z",
+    "description": "Quests in Haafingar - Solitude's court, the Bards College, and the Daedric attentions of Pelagius and Meridia. Personal favors scoped to NPCs; court intrigue scoped to court members.",
+    "entry_count": 30,
+    "exported_at": "2026-12-10T01:25:07Z",
     "format_version": 2,
     "name": "_VKP - Haafingar Quests",
     "npc_groups": [],
-    "version": "1.0.0",
+    "version": "1.1.0",
     "entries": [
       {
         "always_inject": false,
-        "condition_expr": "actorName == \"Vittoria Vici\"",
-        "content": "{% if get_quest_stage(\"SolitudeFreeform01\", false) < 200 %}Vittoria Vici at the East Empire Company in Solitude has an envelope that needs delivering.{% else %}{{ playerName }} delivered the envelope for Vittoria Vici.{% endif %}",
+        "condition_expr": "actorName == \"Angeline Morrard\" or actorName == \"Vivienne Onis\"",
+        "content": "{% if get_quest_stage(\"SolitudeFreeform01\", false) < 10 %}Angeline Morrard of Angeline's Aromatics in Solitude has had no word lately from her daughter Fura, who joined the Imperial Army and was assigned to Whiterun. She has tried asking Captain Aldis, but he has been no help, so she asks travelers whether they have come from Whiterun and met her.{% elif get_quest_stage(\"SolitudeFreeform01\", false) < 30 %}Angeline Morrard of Angeline's Aromatics in Solitude has had no word lately from her daughter Fura, who joined the Imperial Army and was assigned to Whiterun. Captain Aldis has been no help to her, so {{ playerName }} has offered to get news of Fura out of him.{% elif get_quest_stage(\"SolitudeFreeform01\", false) < 200 %}Angeline Morrard of Angeline's Aromatics in Solitude has learned that her daughter Fura, a soldier of the Imperial Army assigned to Whiterun, is dead. {{ playerName }} got the news from Captain Aldis and brought it to her. Angeline had warned Fura that the army would get her killed and that the war was no affair of theirs, but Fura would not hear it.{% else %}Angeline Morrard's daughter Fura joined the Imperial Army against her mother's warnings and was assigned to Whiterun, where the skirmishes have been violent.{% endif %}",
         "display_name": "No News is Good News",
         "emotion": "",
-        "importance": 0.55,
+        "importance": 0.56,
         "knowledge_key": "quest.haafingar.no_news_is_good_news",
         "location": "",
         "tags": [
-          "haafingar",
-          "delivery",
-          "favor",
-          "misc_quest",
-          "side_quest"
+          "Angeline Morrard",
+          "Fura",
+          "Captain Aldis",
+          "Whiterun",
+          "daughter",
+          "Imperial Army"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
-        "condition_expr": "actorName == \"Taarie\" or actorName == \"Endarie\" or actorName == \"Elisif the Fair\"",
-        "content": "{% if get_quest_stage(\"SolitudeFreeform02\", false) < 200 %}Taarie at Radiant Raiment in Solitude wants Jarl Elisif's opinion on the shop's wares — for the right kind of attention.{% else %}{{ playerName }} brought Taarie's clothes to Elisif's attention.{% endif %}",
+        "condition_expr": "actorName == \"Captain Aldis\"",
+        "content": "{% if get_quest_stage(\"SolitudeFreeform01\", false) < 20 %}Captain Aldis knows what Angeline Morrard has not been told: her daughter Fura, a private in the Legion, is dead. Fura was sent to Whiterun, where the Legate sent out a party to scout the Stormcloak positions; they happened upon a large force and none of them came back. Postings are need-to-know, and Aldis has been trying to find the time and place to tell Angeline.{% elif get_quest_stage(\"SolitudeFreeform01\", false) < 200 %}Captain Aldis has told {{ playerName }}, who came asking on Angeline Morrard's behalf, that her daughter Fura is dead. Private Morrard was sent to Whiterun and went out with a party scouting the Stormcloak positions; they happened upon a large force and none of them came back. Aldis holds that Angeline needs to be told.{% else %}Captain Aldis knows that Angeline Morrard's daughter Fura, a private in the Legion, was lost with a scouting party sent out at Whiterun to find the Stormcloak positions. They happened upon a large force and none of them came back.{% endif %}",
+        "display_name": "No News is Good News - What Aldis Knows",
+        "emotion": "",
+        "importance": 0.61,
+        "knowledge_key": "quest.haafingar.no_news_is_good_news",
+        "location": "",
+        "tags": [
+          "Fura Morrard",
+          "Angeline Morrard",
+          "Captain Aldis",
+          "Whiterun",
+          "scouting party",
+          "Legion"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Taarie\" or actorName == \"Endarie\"",
+        "content": "{% if get_quest_stage(\"SolitudeFreeform02\", false) < 10 %}Taarie, who keeps the tailor's shop Radiant Raiment in Solitude with her sister Endarie, sees an opportunity in anyone bound for the Blue Palace. She will pay such a visitor to wear one of the shop's outfits before Jarl Elisif, and let them keep it, in the hope that the Jarl likes it and learns who made it.{% elif get_quest_stage(\"SolitudeFreeform02\", false) < 200 %}Taarie of Radiant Raiment in Solitude has given {{ playerName }} one of the shop's outfits to wear before Jarl Elisif at the Blue Palace. {{ playerName }} is to get the Jarl's opinion of it and, if she likes it, mention that it comes from Radiant Raiment.{% else %}{{ playerName }} wore one of Radiant Raiment's outfits before Jarl Elisif, who liked it and said she would be placing an order with the shop soon. Taarie called it a great service to the shop, let {{ playerName }} keep the outfit and paid for the trouble.{% endif %}",
         "display_name": "Fit for a Jarl",
         "emotion": "",
-        "importance": 0.55,
+        "importance": 0.56,
         "knowledge_key": "quest.haafingar.fit_for_a_jarl",
         "location": "",
         "tags": [
-          "haafingar",
-          "fetch",
-          "jarl_court",
-          "favor",
-          "misc_quest"
+          "Taarie",
+          "Radiant Raiment",
+          "outfit",
+          "Elisif",
+          "Blue Palace",
+          "Endarie"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Elisif the Fair\" and get_quest_stage(\"SolitudeFreeform02\", false) >= 20",
+        "content": "Jarl Elisif admired an outfit that {{ playerName }} wore to the Blue Palace, finding it quite fetching and its craftsmanship excellent. On hearing that it was made by Radiant Raiment, she said she would be asking the shop for a few dresses quite soon.",
+        "display_name": "Fit for a Jarl - Elisif's Opinion",
+        "emotion": "",
+        "importance": 0.58,
+        "knowledge_key": "quest.haafingar.fit_for_a_jarl",
+        "location": "",
+        "tags": [
+          "Radiant Raiment",
+          "outfit",
+          "Elisif",
+          "dresses",
+          "Taarie"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Svari\" or actorName == \"Addvar\"",
+        "content": "{% if get_quest_stage(\"SolitudeFreeform03\", false) < 10 %}Greta of Solitude says little since her brother Roggvir was executed, and she no longer goes to the Temple of the Divines. Her daughter Svari, a child, wishes she would go back, so that she would at least have people to talk to. Svari's father Addvar says Greta may just need time.{% elif get_quest_stage(\"SolitudeFreeform03\", false) < 200 %}Greta of Solitude says little since her brother Roggvir was executed, and she no longer goes to the Temple of the Divines. Her daughter Svari, a child, has asked {{ playerName }} to convince her to go back.{% else %}Greta has gone back to the Temple of the Divines in Solitude, which she had stopped attending after her brother Roggvir was executed. Her daughter Svari had asked {{ playerName }} to talk to her about it.{% endif %}",
+        "display_name": "Return to Grace",
+        "emotion": "",
+        "importance": 0.56,
+        "knowledge_key": "quest.haafingar.return_to_grace",
+        "location": "",
+        "tags": [
+          "Greta",
+          "Svari",
+          "Roggvir",
+          "Temple of the Divines",
+          "Addvar",
+          "mourning"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
         "condition_expr": "actorName == \"Greta\"",
-        "content": "{% if get_quest_stage(\"SolitudeFreeform03\", false) < 200 %}Greta in Solitude is mourning her brother Roggvir, executed at the city gate for letting Ulfric Stormcloak escape after killing High King Torygg. She wants his Amulet of Talos returned — discreetly, with the Thalmor watching.{% else %}{{ playerName }} returned Roggvir's amulet to Greta in Solitude.{% endif %}",
-        "display_name": "Return to Grace",
+        "content": "{% if get_quest_stage(\"SolitudeFreeform03\", false) < 20 %}Greta has stayed away from the Temple of the Divines since her brother Roggvir was executed. She wants to go back, but would not feel right there without a tie to Talos, whose worship is outlawed in the Empire. Roggvir wore a symbol of Talos hidden on his person, and she cannot bring herself to go near his body to take it.{% elif get_quest_stage(\"SolitudeFreeform03\", false) < 200 %}Greta wants to return to the Temple of the Divines, but would not feel right there without a tie to Talos, whose worship is outlawed in the Empire. Her executed brother Roggvir wore an amulet of Talos hidden on his person. She cannot go near his body, so {{ playerName }} has agreed to get it back for her.{% else %}{{ playerName }} brought Greta the amulet of Talos that her executed brother Roggvir had worn hidden on his person. With that tie to Talos, whose worship is outlawed in the Empire, Greta felt able to return to the Temple of the Divines.{% endif %}",
+        "display_name": "Return to Grace - Greta's Reason",
         "emotion": "",
-        "importance": 0.55,
+        "importance": 0.61,
         "knowledge_key": "quest.haafingar.return_to_grace",
         "location": "",
         "tags": [
-          "haafingar",
-          "fetch",
-          "thalmor",
-          "favor",
-          "misc_quest"
+          "Greta",
+          "Roggvir",
+          "amulet of Talos",
+          "Talos",
+          "Temple of the Divines"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
-        "condition_expr": "actorName == \"Angeline Morrard\" or actorName == \"Falion\"",
-        "content": "{% if get_quest_stage(\"SolitudeFreeform04\", false) < 200 %}Angeline Morrard at Angeline's Aromatics in Solitude has a delivery for a friend — Falion in Morthal.{% else %}{{ playerName }} delivered Angeline's package to Falion in Morthal.{% endif %}",
-        "display_name": "Delivery to Falion",
+        "condition_expr": "actorName == \"Sorex Vinius\" or actorName == \"Falk Firebeard\"",
+        "content": "{% if get_quest_stage(\"SolitudeFreeform04\", false) < 10 %}Falk Firebeard, Jarl Elisif's steward, has ordered a special bottle of Stros M'Kai Rum; he developed a taste for it after a fair-weather trip to Hammerfell. Sorex Vinius has yet to make the delivery to him at the Blue Palace.{% elif get_quest_stage(\"SolitudeFreeform04\", false) < 20 %}Falk Firebeard, Jarl Elisif's steward, has ordered a special bottle of Stros M'Kai Rum. Sorex Vinius has handed the bottle to {{ playerName }} to take to him at the Blue Palace.{% elif get_quest_stage(\"SolitudeFreeform04\", false) < 200 %}{{ playerName }} carried to the Blue Palace the special bottle of Stros M'Kai Rum that Falk Firebeard had ordered and Sorex Vinius was meant to deliver. Falk, who developed a taste for the rum after a trip to Hammerfell, paid {{ playerName }} for the errand.{% else %}Falk Firebeard, Jarl Elisif's steward, developed a taste for Stros M'Kai Rum after a fair-weather trip to Hammerfell, and ordered a special bottle of it that Sorex Vinius was to deliver to the Blue Palace.{% endif %}",
+        "display_name": "Delivery to Falk Firebeard",
         "emotion": "",
-        "importance": 0.55,
+        "importance": 0.56,
         "knowledge_key": "quest.haafingar.delivery",
         "location": "",
         "tags": [
-          "haafingar",
+          "Sorex Vinius",
+          "Falk Firebeard",
+          "Stros M'Kai Rum",
+          "rum",
           "delivery",
-          "Falion",
-          "favor",
-          "misc_quest"
+          "Blue Palace"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
-        "condition_expr": "actorName == \"Vivienne Onis\" or actorName == \"Corpulus Vinius\" or actorName == \"Sorex Vinius\"",
-        "content": "{% if get_quest_stage(\"SolitudeFreeform06\", false) < 200 %}A shipment of spiced wine has been delayed bound for Solitude — someone needs to find out where it went.{% else %}{{ playerName }} retrieved the missing spiced wine shipment for Solitude.{% endif %}",
+        "condition_expr": "actorName == \"Evette San\" or actorName == \"Vittoria Vici\"",
+        "content": "{% if get_quest_stage(\"SolitudeFreeform06\", false) < 10 %}Evette San, who sells her family's spiced wine from a stand in Solitude, has a shipment of spices held up at the docks by the East Empire Company. Vittoria Vici will release it only for a tariff of two thousand gold, and Evette is looking for someone to go down to the docks and convince the Company to let it go.{% elif get_quest_stage(\"SolitudeFreeform06\", false) < 20 %}Evette San, who sells her family's spiced wine from a stand in Solitude, has a shipment of spices held up at the docks by the East Empire Company, where Vittoria Vici wants a tariff of two thousand gold for it. Evette has sent {{ playerName }} down to the docks to convince the Company to release it.{% elif get_quest_stage(\"SolitudeFreeform06\", false) < 30 %}Vittoria Vici of the East Empire Company has agreed with {{ playerName }} to release Evette San's shipment of spices, which the Company had been holding at the Solitude docks for a tariff of two thousand gold. It is to be brought up to Solitude shortly.{% elif get_quest_stage(\"SolitudeFreeform06\", false) < 200 %}{{ playerName }} got Vittoria Vici of the East Empire Company to release Evette San's shipment of spices, which the Company had been holding at the Solitude docks for a tariff of two thousand gold. Evette paid {{ playerName }} for the trouble; she says it is a fight with the Company over every shipment.{% else %}Evette San sells her family's spiced wine from a stand in Solitude and has her spices shipped in through the East Empire Company at the docks. Vittoria Vici of the Company likes the wine, but Evette says it is a fight with them over every shipment.{% endif %}",
         "display_name": "The Spiced Wine",
         "emotion": "",
-        "importance": 0.55,
+        "importance": 0.56,
         "knowledge_key": "quest.haafingar.spiced_wine",
         "location": "",
         "tags": [
-          "haafingar",
-          "investigation",
-          "drink",
-          "favor",
-          "misc_quest"
+          "Evette San",
+          "spiced wine",
+          "spices",
+          "East Empire Company",
+          "Vittoria Vici",
+          "tariff"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
-        "condition_expr": "actorName == \"Elisif the Fair\" or actorName == \"Bolgeir Bearclaw\"",
-        "content": "{% if get_quest_stage(\"SolitudeFreeform07\", false) < 200 %}Jarl Elisif the Fair wants a tribute placed at the Shrine of Talos for her late husband Torygg — discreetly, since Talos worship is banned by the Empire.{% else %}{{ playerName }} placed Elisif's tribute at the Shrine of Talos. The Thalmor must not learn of it.{% endif %}",
+        "condition_expr": "actorName == \"Elisif the Fair\"",
+        "content": "{% if get_quest_stage(\"SolitudeFreeform07\", false) < 10 %}When her husband High King Torygg was buried, Jarl Elisif made offerings to all the gods except Talos, whose worship is outlawed in the Empire. She does not worship Talos herself, but Torygg would have wanted a proper Nord burial. It is a personal matter: she hopes someone she can trust will take his war horn, handed down from his father, and place it at a Shrine of Talos.{% elif get_quest_stage(\"SolitudeFreeform07\", false) < 30 %}When her husband High King Torygg was buried, Jarl Elisif made offerings to all the gods except Talos, whose worship is outlawed in the Empire. She has now entrusted {{ playerName }} with Torygg's war horn, handed down from his father, to place at a Shrine of Talos. Falk Firebeard told her {{ playerName }} could be trusted after the trouble at Wolfskull Cave.{% elif get_quest_stage(\"SolitudeFreeform07\", false) < 200 %}{{ playerName }} placed High King Torygg's war horn at a Shrine of Talos for Jarl Elisif - the one offering she had not made at her husband's burial, because Talos worship is outlawed in the Empire. In thanks Elisif said {{ playerName }} had more than earned the right to buy property in Solitude and take the next step toward becoming a Thane.{% else %}When her husband High King Torygg was buried, Jarl Elisif made offerings to all the gods except Talos, whose worship is outlawed in the Empire. She does not worship Talos herself, but believes Torygg would have wanted a proper Nord burial.{% endif %}",
         "display_name": "Elisif's Tribute",
         "emotion": "",
-        "importance": 0.75,
+        "importance": 0.66,
         "knowledge_key": "quest.haafingar.elisifs_tribute",
         "location": "",
         "tags": [
-          "haafingar",
-          "jarl_court",
-          "thalmor",
-          "favor",
-          "misc_quest"
+          "Elisif",
+          "Torygg",
+          "war horn",
+          "Shrine of Talos",
+          "Talos",
+          "burial"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
-        "condition_expr": "actorName == \"Elisif the Fair\" or actorName == \"Falk Firebeard\" or actorName == \"Bryling\" or actorName == \"Erikur\" or actorName == \"Sybille Stentor\" or actorName == \"Bolgeir Bearclaw\"",
-        "content": "{% if get_quest_stage(\"MS06Start\", false) < 250 %}Falk Firebeard in Solitude wants Wolfskull Cave investigated — necromancers have been seen near it, and an old ritual stirs.{% else %}{{ playerName }} interrupted the ritual at Wolfskull Cave. The Wolf Queen's followers were trying to call her back from Sovngarde.{% endif %}",
+        "condition_expr": "(is_in_faction(actorUUID, \"TownSolitudeFaction\") or is_in_faction(actorUUID, \"GuardFactionSolitude\") or actorName == \"Thaer\") or is_in_faction(actorUUID, \"TownDragonBridgeFaction\")",
+        "content": "{% if get_quest_stage(\"MS06Start\", false) < 250 %}Varnius Junius of Dragon Bridge has come to the Blue Palace in Solitude to appeal to the court for help: he swears that strange noises and lights are coming from Wolfskull Cave, north of Dragon Bridge. The cave has a bad history - Potema the Wolf Queen is said to have used it for necromantic rituals some five hundred years ago, and folk have always been convinced it is haunted.{% else %}People say {{ playerName }} helped the court with the problems at Wolfskull Cave, north of Dragon Bridge, after Varnius Junius came to the Blue Palace swearing that strange noises and lights were coming from it. The cave has always been thought haunted, since Potema the Wolf Queen is said to have used it for necromantic rituals some five hundred years ago.{% endif %}",
         "display_name": "The Man Who Cried Wolf",
         "emotion": "",
-        "importance": 0.85,
+        "importance": 0.56,
         "knowledge_key": "quest.haafingar.man_who_cried_wolf",
         "location": "",
         "tags": [
-          "haafingar",
-          "investigation",
-          "necromancy",
-          "favor",
-          "misc_quest"
+          "Wolfskull Cave",
+          "Varnius Junius",
+          "Dragon Bridge",
+          "Falk Firebeard",
+          "strange lights",
+          "Potema"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
-        "condition_expr": "actorName == \"Elisif the Fair\" or actorName == \"Falk Firebeard\" or actorName == \"Bryling\" or actorName == \"Erikur\" or actorName == \"Sybille Stentor\" or actorName == \"Bolgeir Bearclaw\" or actorName == \"Styrr\"",
-        "content": "{% if get_quest_stage(\"MS06\", false) < 50 %}Styrr at the Hall of the Dead in Solitude believes the Wolf Queen Potema is reaching back from death. He wants her cleansed before she walks again.{% elif get_quest_stage(\"MS06\", false) < 250 %}{{ playerName }} is searching the catacombs beneath Solitude for Potema's remains.{% else %}Potema, the Wolf Queen of Solitude, is gone for good. {{ playerName }} put her ashes to rest beneath the Temple of the Divines.{% endif %}",
+        "condition_expr": "actorName == \"Bryling\" or actorName == \"Erikur\" or actorName == \"Sybille Stentor\" or actorName == \"Bolgeir Bearclaw\" or actorName == \"Varnius Junius\"",
+        "content": "{% if get_quest_stage(\"MS06Start\", false) < 10 %}Varnius Junius of Dragon Bridge is before Jarl Elisif's court at the Blue Palace, swearing that unnatural magics, strange noises and lights are coming from Wolfskull Cave and begging for someone to investigate.{% elif get_quest_stage(\"MS06Start\", false) < 250 %}Varnius Junius of Dragon Bridge came before the court swearing that unnatural magics, strange noises and lights were coming from Wolfskull Cave. Jarl Elisif wanted to send a legion, but Sybille Stentor's scrying showed nothing there and Falk Firebeard urged a more tempered reaction. Elisif had Captain Aldis assign a few extra soldiers to Dragon Bridge, and Falk promised to have someone take care of the cave.{% else %}After Varnius Junius of Dragon Bridge swore to the court that unnatural magics were coming from Wolfskull Cave, Jarl Elisif had a few extra soldiers assigned to Dragon Bridge and Falk Firebeard promised to have someone take care of the cave. People say {{ playerName }} has since helped the court with the problems there.{% endif %}",
+        "display_name": "The Man Who Cried Wolf - The Court's Hearing",
+        "emotion": "",
+        "importance": 0.72,
+        "knowledge_key": "quest.haafingar.man_who_cried_wolf",
+        "location": "",
+        "tags": [
+          "Wolfskull Cave",
+          "Varnius Junius",
+          "Dragon Bridge",
+          "court",
+          "Sybille Stentor",
+          "Falk Firebeard"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Falk Firebeard\" or actorName == \"Elisif the Fair\"",
+        "content": "{% if get_quest_stage(\"MS06Start\", false) < 10 %}Varnius Junius of Dragon Bridge is before Jarl Elisif's court at the Blue Palace, swearing that unnatural magics, strange noises and lights are coming from Wolfskull Cave and begging for someone to investigate.{% elif get_quest_stage(\"MS06Start\", false) < 50 %}After Varnius Junius of Dragon Bridge swore to the court that unnatural magics were coming from Wolfskull Cave, Jarl Elisif had a few extra soldiers assigned to Dragon Bridge and left the cave to Falk Firebeard. There are reports of travelers disappearing and odd lights near it. Falk suspects wild animals or bandits and thinks it hardly worth the court's time with the war going on, but he will repay anyone who clears the cave out.{% elif get_quest_stage(\"MS06Start\", false) < 250 %}After Varnius Junius of Dragon Bridge swore to the court that unnatural magics were coming from Wolfskull Cave, Jarl Elisif had a few extra soldiers assigned to Dragon Bridge and left the cave to Falk Firebeard. Falk, who suspects wild animals or bandits, has asked {{ playerName }} to clear the cave out and promised to repay the work.{% else %}{{ playerName }} went to Wolfskull Cave for Falk Firebeard and found necromancers trying to summon and bind Potema the Wolf Queen. {{ playerName }} interrupted their ritual, which Falk calls a larger service to the realm than anyone could know, and was rewarded. Falk told Jarl Elisif, who now counts {{ playerName }} as someone the court can trust.{% endif %}",
+        "display_name": "The Man Who Cried Wolf - Falk's Task",
+        "emotion": "",
+        "importance": 0.74,
+        "knowledge_key": "quest.haafingar.man_who_cried_wolf",
+        "location": "",
+        "tags": [
+          "Wolfskull Cave",
+          "Falk Firebeard",
+          "Varnius Junius",
+          "necromancers",
+          "Potema",
+          "Wolf Queen"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(actorName == \"Falk Firebeard\" or actorName == \"Styrr\" or actorName == \"Elisif the Fair\") and get_quest_stage(\"MS06\", false) >= 10",
+        "content": "{% if get_quest_stage(\"MS06\", false) < 50 %}Potema the Wolf Queen escaped when her binding at Wolfskull Cave was broken up, and some of her minions have since been encountered. Styrr, Solitude's priest of Arkay, is the one who worked out that she is still about; he says she is only in spirit form so far. Falk Firebeard has sent a courier to call {{ playerName }} back to the Blue Palace.{% elif get_quest_stage(\"MS06\", false) < 100 %}Potema the Wolf Queen escaped in spirit form when her binding at Wolfskull Cave was broken up. She has retreated to her old Catacombs, and a few days ago one of her servants broke through a wall into the Temple of the Divines. Falk Firebeard has sent {{ playerName }} to Styrr, Solitude's priest of Arkay, to learn what must be done.{% elif get_quest_stage(\"MS06\", false) < 160 %}Potema the Wolf Queen, summoned in spirit form, has retreated to her old Catacombs, a place full of dead eager to serve her. Styrr, Solitude's priest of Arkay, has given {{ playerName }} the key and sent {{ playerName }} in to find what is left of her body and bring it back to be sanctified by Arkay, before she can return to the living.{% elif get_quest_stage(\"MS06\", false) < 250 %}{{ playerName }} has defeated Potema the Wolf Queen in her Catacombs and come back with her remains, which Styrr, Solitude's priest of Arkay, is to sanctify. Jarl Elisif very much wants Potema's return kept quiet.{% else %}Potema the Wolf Queen, summoned back in spirit form, has been defeated. {{ playerName }} went into her Catacombs, overcame her and brought out her remains, which Styrr sanctified in Arkay's name. Falk Firebeard paid {{ playerName }} and considers {{ playerName }} a protector of Solitude, but Jarl Elisif very much wants Potema's return kept quiet.{% endif %}",
         "display_name": "The Wolf Queen Awakened",
         "emotion": "",
-        "importance": 0.85,
+        "importance": 0.72,
         "knowledge_key": "quest.haafingar.wolf_queen_awakened",
         "location": "",
         "tags": [
-          "haafingar",
-          "investigation",
-          "favor",
-          "misc_quest",
-          "side_quest"
+          "Potema",
+          "Wolf Queen",
+          "Styrr",
+          "Catacombs",
+          "Falk Firebeard",
+          "Arkay"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
-        "condition_expr": "actorName == \"Dervenin\" or actorName == \"Sheogorath\" or actorName == \"Pelagius III\" or actorName == \"Elisif the Fair\" or actorName == \"Falk Firebeard\" or actorName == \"Bryling\" or actorName == \"Erikur\" or actorName == \"Sybille Stentor\" or actorName == \"Bolgeir Bearclaw\"",
-        "content": "{% if get_quest_stage(\"DA15\", false) < 200 %}A madman named Dervenin wanders Solitude looking for his master. He gestures at the statue of Pelagius the Mad in the Blue Palace courtyard and claims Sheogorath himself lives inside it.{% else %}{{ playerName }} walked the mind of Pelagius the Mad with Sheogorath, won the Wabbajack, and came out — different. Solitude has its statue back, and its madman gone.{% endif %}",
+        "condition_expr": "is_in_faction(actorUUID, \"TownSolitudeFaction\") or is_in_faction(actorUUID, \"GuardFactionSolitude\") or actorName == \"Thaer\"",
+        "content": "{% if get_quest_stage(\"DA15\", false) < 200 %}A Wood Elf beggar named Dervenin wanders the streets of Solitude near the Blue Palace, distressed and making little sense. He calls himself an old madman and pleads with passers-by to help him bring back his master, who he says is lost between worlds. Most people turn their heads and ignore him.{% else %}Dervenin, the mad Wood Elf beggar who used to wander near the Blue Palace pleading for help to bring back his master, is no longer seen in Solitude.{% endif %}",
         "display_name": "The Mind of Madness",
         "emotion": "",
-        "importance": 0.85,
+        "importance": 0.52,
         "knowledge_key": "quest.haafingar.mind_of_madness",
         "location": "",
         "tags": [
-          "haafingar",
-          "daedric",
-          "Pelagius",
-          "Sheogorath",
-          "favor"
+          "Dervenin",
+          "madman",
+          "beggar",
+          "Blue Palace",
+          "his master"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
-        "condition_expr": "actorName == \"Meridia\" or is_in_faction(actorUUID, \"CrimeFactionHaafingar\") or is_in_faction(actorUUID, \"TownSolitudeFaction\")",
-        "content": "{% if get_quest_stage(\"DA09\", false) < 500 %}A voice calls from the statue of Meridia on the cliff west of Solitude. She wants her temple cleansed of necromancers — Malkoran chief among them.{% else %}{{ playerName }} cleared Kilkreath Ruins for Meridia and was rewarded with Dawnbreaker. The undead in the area should sleep more soundly.{% endif %}",
+        "condition_expr": "actorName == \"Falk Firebeard\" or actorName == \"Una\" or actorName == \"Erdi\"",
+        "content": "{% if get_quest_stage(\"DA15\", false) < 200 %}A mad Wood Elf beggar named Dervenin wanders near the Blue Palace pleading for help to bring back his master. The palace's Pelagius Wing has been sealed for hundreds of years, and they say the ghost of Pelagius the Mad still haunts it. Falk Firebeard lets no one in, holding that reminders of that dark rule are best left buried; only the maids Una and Erdi enter, once a year, to clean out the spiders.{% else %}The Pelagius Wing of the Blue Palace has been sealed for hundreds of years, and they say the ghost of Pelagius the Mad still haunts it. Falk Firebeard holds that reminders of that dark rule are best left buried; only the maids Una and Erdi enter, once a year, to clean out the spiders. Dervenin, the mad beggar who used to wander near the palace, is no longer seen.{% endif %}",
+        "display_name": "The Mind of Madness - The Pelagius Wing",
+        "emotion": "",
+        "importance": 0.66,
+        "knowledge_key": "quest.haafingar.mind_of_madness",
+        "location": "",
+        "tags": [
+          "Pelagius Wing",
+          "Pelagius the Mad",
+          "Blue Palace",
+          "ghost",
+          "Dervenin",
+          "Falk Firebeard"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Sheogorath\"",
+        "content": "{% if get_quest_stage(\"DA15\", false) < 100 %}Sheogorath, Daedric Prince of Madness, is on holiday from the Shivering Isles inside the mind of Emperor Pelagius III, Pelagius the Mad, where the two of them take tea. He refuses to see his servant Dervenin, who keeps begging him to come home to his people.{% elif get_quest_stage(\"DA15\", false) < 200 %}Sheogorath, Daedric Prince of Madness, has been on holiday inside the mind of Emperor Pelagius III. {{ playerName }} came with a plea from his servant Dervenin that he return home, and Sheogorath has agreed to leave on one condition: {{ playerName }} must first find the way out of Pelagius's mind, with the Wabbajack to help.{% else %}{{ playerName }} found the way out of the mind of Pelagius the Mad, so Sheogorath ended his holiday there, took his servant Dervenin back and returned to the Shivering Isles. He let {{ playerName }} keep the Wabbajack.{% endif %}",
+        "display_name": "The Mind of Madness - Sheogorath's Holiday",
+        "emotion": "",
+        "importance": 0.72,
+        "knowledge_key": "quest.haafingar.mind_of_madness",
+        "location": "",
+        "tags": [
+          "Sheogorath",
+          "Pelagius",
+          "Wabbajack",
+          "Dervenin",
+          "Shivering Isles",
+          "madness"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Dervenin\"",
+        "content": "{% if get_quest_stage(\"DA15\", false) < 10 %}Dervenin serves Sheogorath, the Daedric Prince of Madness, who has forbidden him to say his name. His master has abandoned his people for a vacation in the sealed Pelagius Wing of the Blue Palace and refuses even to see him, saying Dervenin interrupts it. Without his guidance their homeland is falling apart, so Dervenin wanders Solitude begging someone to help bring him back.{% elif get_quest_stage(\"DA15\", false) < 200 %}Dervenin serves Sheogorath, the Daedric Prince of Madness, who has forbidden him to say his name and refuses to see him. {{ playerName }} has agreed to go to the Pelagius Wing of the Blue Palace, where his master is on vacation, and urge him to come home. The doors are locked and only Falk Firebeard can grant entry, though Dervenin has heard that the maids Una and Erdi go in to clean.{% else %}Sheogorath has ended his vacation and taken his servant Dervenin back, after {{ playerName }} carried Dervenin's plea to him.{% endif %}",
+        "display_name": "The Mind of Madness - Dervenin's Master",
+        "emotion": "",
+        "importance": 0.74,
+        "knowledge_key": "quest.haafingar.mind_of_madness",
+        "location": "",
+        "tags": [
+          "Dervenin",
+          "Sheogorath",
+          "his master",
+          "Pelagius Wing",
+          "vacation"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Meridia\"",
+        "content": "{% if get_quest_stage(\"DA09\", false) < 50 %}Meridia's temple below her statue on Mount Kilkreath lies in ruins, and the necromancer Malkoran defiles it: he traps the lost souls left in the wake of the war and fuels his work with the power of her own artifact, the blade Dawnbreaker. Meridia waits for a worthy soul to find her beacon and return it to her statue, so that she can make that mortal her champion.{% elif get_quest_stage(\"DA09\", false) < 300 %}Meridia has commanded {{ playerName }} to find her beacon and return it to her statue on Mount Kilkreath. Her temple there lies in ruins and is defiled by the necromancer Malkoran, who traps lost souls and draws on the power of her artifact Dawnbreaker. She means to make {{ playerName }} the instrument of her cleansing light.{% elif get_quest_stage(\"DA09\", false) < 500 %}Meridia has made {{ playerName }} her champion and commanded {{ playerName }} to enter her temple at Kilkreath Ruins, guide her ray of light through it to open the doors Malkoran forced shut, destroy the necromancer and retrieve the blade Dawnbreaker.{% else %}The necromancer Malkoran is destroyed and Meridia's temple at Kilkreath is cleansed, so that Skyrim's dead remain at rest. {{ playerName }} did this as her champion, guiding her light through the ruins, and Meridia has bestowed the blade Dawnbreaker on {{ playerName }}.{% endif %}",
         "display_name": "The Break of Dawn",
         "emotion": "",
-        "importance": 0.8,
+        "importance": 0.69,
         "knowledge_key": "quest.haafingar.break_of_dawn",
         "location": "",
         "tags": [
-          "haafingar",
-          "infiltration",
-          "daedric",
-          "necromancy",
-          "undead",
-          "Meridia"
+          "Meridia",
+          "Dawnbreaker",
+          "Malkoran",
+          "Kilkreath",
+          "beacon",
+          "Mount Kilkreath"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
-        "condition_expr": "actorName == \"Jaree-Ra\" or actorName == \"Deeja\" or actorName == \"Ma'jhad\" or actorName == \"Sabine Nytte\"",
-        "content": "{% if get_quest_stage(\"MS07\", false) < 250 %}Jaree-Ra in Solitude is offering coin to anyone willing to put out the Solitude Lighthouse — for reasons he won't explain. Wreckers, probably.{% else %}{{ playerName }} chose between Jaree-Ra's wreckers and the lighthouse keeper. Either coin or a clean conscience.{% endif %}",
+        "condition_expr": "is_in_faction(actorUUID, \"TownSolitudeFaction\") or is_in_faction(actorUUID, \"GuardFactionSolitude\") or actorName == \"Thaer\"",
+        "content": "{% if get_quest_stage(\"MS07\", false) < 100 %}Jaree-Ra, an Argonian new to Solitude, hangs around the Wells District looking for new blood to hire and talking of easy gold. He keeps offering Sorex Vinius work, and Sorex keeps turning him down. His sister Deeja keeps to the docks and has no words for strangers.{% elif get_quest_stage(\"MS07\", false) < 250 %}The fire of the Solitude Lighthouse has gone out, and the Icerunner, a ship due at the Solitude docks, has failed to arrive. Jaree-Ra, an Argonian new to the city, had been hanging around the Wells District looking for new blood to hire.{% else %}The ship Icerunner was attacked by the Blackblood Marauders after the fire of the Solitude Lighthouse went out. The Marauders have not been seen since, and shipments into Solitude have become more regular. Jaree-Ra and his sister Deeja, the Argonians who used to hang about the city looking for hired hands, are no longer seen.{% endif %}",
         "display_name": "Lights Out!",
         "emotion": "",
-        "importance": 0.7,
+        "importance": 0.52,
         "knowledge_key": "quest.haafingar.lights_out",
         "location": "",
         "tags": [
-          "haafingar",
-          "maritime",
           "Jaree-Ra",
-          "favor",
-          "misc_quest"
+          "Deeja",
+          "Solitude Lighthouse",
+          "Icerunner",
+          "Blackblood Marauders",
+          "Wells District"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
-        "condition_expr": "actorName == \"Viarmo\" or actorName == \"Inge Six-Fingers\" or actorName == \"Pantea Ateia\" or actorName == \"Giraud Gemane\" or actorName == \"Jorn\" or actorName == \"Aia Arria\"",
-        "content": "{% if get_quest_stage(\"MS05\", false) < 300 %}The Bards College in Solitude prepares for the Burning of King Olaf, but the Verse of Olaf is missing. Viarmo wants it found before the festival can take place.{% else %}{{ playerName }} recovered King Olaf's Verse from Dead Men's Respite. The Burning of King Olaf can go on, with the Jarl's blessing or fight.{% endif %}",
+        "condition_expr": "actorName == \"Jaree-Ra\" or actorName == \"Deeja\"",
+        "content": "{% if get_quest_stage(\"MS07\", false) < 50 %}Jaree-Ra and his sister Deeja call themselves treasure hunters, but they speak for the Blackblood Marauders in Solitude, since none of the Blackbloods can show themselves without being arrested. They want the Icerunner, a ship loaded with weapons and pay: if the fire of the Solitude Lighthouse went out, she would run aground. Jaree-Ra is looking for an outsider to put it out, so nobody thinks the Blackbloods are growing bold.{% elif get_quest_stage(\"MS07\", false) < 100 %}Jaree-Ra and his sister Deeja speak for the Blackblood Marauders in Solitude. Jaree-Ra has put it to {{ playerName }} that if the fire of the Solitude Lighthouse went out, the Icerunner, a ship loaded with weapons and pay, would run aground, and that whoever put it out and then met him on the docks would be shown to a share of the loot.{% elif get_quest_stage(\"MS07\", false) < 150 %}{{ playerName }} put out the fire of the Solitude Lighthouse for Jaree-Ra, and the Icerunner has run aground on the coast east of Solitude. Deeja waits in the hold of the wreck with the Blackblood Marauders. The loot has already been moved, and the two of them mean to give {{ playerName }} a quick death instead of a share.{% elif get_quest_stage(\"MS07\", false) < 250 %}{{ playerName }} put out the fire of the Solitude Lighthouse and the Icerunner ran aground, but Deeja turned on {{ playerName }} at the wreck instead of sharing the loot. Jaree-Ra has taken the loot to the Blackblood Marauders' camp at Broken Oar Grotto.{% else %}Jaree-Ra and Deeja had {{ playerName }} put out the fire of the Solitude Lighthouse so that the Icerunner would run aground, then tried to kill {{ playerName }} to keep the loot. {{ playerName }} defeated Deeja at the wreck and Jaree-Ra and his Blackblood Marauders at Broken Oar Grotto.{% endif %}",
+        "display_name": "Lights Out! - The Wreckers' Plan",
+        "emotion": "",
+        "importance": 0.64,
+        "knowledge_key": "quest.haafingar.lights_out",
+        "location": "",
+        "tags": [
+          "Jaree-Ra",
+          "Deeja",
+          "Blackblood Marauders",
+          "Icerunner",
+          "Solitude Lighthouse",
+          "Broken Oar Grotto"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"TownSolitudeFaction\") or is_in_faction(actorUUID, \"GuardFactionSolitude\") or actorName == \"Thaer\") or actorName == \"Elisif the Fair\" or actorName == \"Falk Firebeard\"",
+        "content": "{% if get_quest_stage(\"MS05\", false) < 175 %}Jarl Elisif has forbidden the Burning of King Olaf, the festival the Bards College in Solitude has held for centuries, at which King Olaf is burned in effigy. Her husband High King Torygg was recently killed and she finds a festival that burns a king distasteful. Viarmo, the headmaster of the college, is trying to change her mind.{% elif get_quest_stage(\"MS05\", false) < 300 %}Jarl Elisif has lifted her ban on the Burning of King Olaf. Viarmo, headmaster of the Bards College, read King Olaf's Verse, a long-lost part of the Poetic Edda, before her court, and she agreed that the festival celebrates Solitude and condemns false kings. The bards are preparing the festival.{% else %}The Burning of King Olaf has been held again outside the Bards College in Solitude, and Jarl Elisif has declared it should become a weekly event. {{ playerName }}, who recovered the long-lost King Olaf's Verse that won the Jarl over, was inducted into the Bards College at the festival.{% endif %}",
         "display_name": "Tending the Flames",
         "emotion": "",
-        "importance": 0.75,
+        "importance": 0.54,
         "knowledge_key": "quest.haafingar.tending_the_flames",
         "location": "",
         "tags": [
-          "haafingar",
-          "fetch",
-          "jarl_court",
-          "bards_college",
-          "Viarmo"
+          "Burning of King Olaf",
+          "Bards College",
+          "Viarmo",
+          "festival",
+          "King Olaf's Verse",
+          "Elisif"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionHaafingar\") or is_in_faction(actorUUID, \"TownSolitudeFaction\")",
-        "content": "{% if get_quest_stage(\"Favor252\", false) == 0 %}Jarl Elisif the Fair — or General Tullius's chosen if the Empire keeps Solitude — may grant the title of Thane to those who serve Haafingar.{% elif get_quest_stage(\"Favor252\", false) < 200 %}The Jarl asked {{ playerName }} to do more for Haafingar before any thaneship could be granted.{% else %}{{ playerName }} has been named Thane of Haafingar.{% endif %}",
+        "condition_expr": "is_in_faction(actorUUID, \"SolitudeBardsCollegeFaction\") or actorName == \"Viarmo\" or actorName == \"Giraud Gemane\" or actorName == \"Jorn\" or actorName == \"Inge Six Fingers\" or actorName == \"Pantea Ateia\" or actorName == \"Aia Arria\" or actorName == \"Ataf\" or actorName == \"Illdi\"",
+        "content": "{% if get_quest_stage(\"MS05\", false) < 75 %}Jarl Elisif has forbidden the Burning of King Olaf, the festival the Bards College has held for centuries. Headmaster Viarmo means to change her mind by reading her King Olaf's Verse, a part of the Poetic Edda lost long ago. Giraud Gemane, the college's keeper of histories, believes it survives in Dead Men's Respite, buried with Svaknir, the bard King Olaf put to death for it. Viarmo sets applicants to the college tasks it needs done.{% elif get_quest_stage(\"MS05\", false) < 100 %}Jarl Elisif has forbidden the Burning of King Olaf, the Bards College's festival. Headmaster Viarmo has sent {{ playerName }}, an applicant to the college, to Dead Men's Respite, southwest of Morthal, to retrieve King Olaf's Verse, the lost part of the Poetic Edda he hopes will change her mind. Giraud Gemane believes it lies there with Svaknir, the bard King Olaf put to death for it.{% elif get_quest_stage(\"MS05\", false) < 175 %}{{ playerName }}, an applicant to the Bards College, has brought King Olaf's Verse back from Dead Men's Respite. Headmaster Viarmo is to read it before Jarl Elisif's court at the Blue Palace, hoping to convince her to allow the Burning of King Olaf again.{% elif get_quest_stage(\"MS05\", false) < 300 %}Viarmo read King Olaf's Verse before the court, and Jarl Elisif has allowed the Burning of King Olaf again and promised the college a payment of patronage. Jorn has been preparing the effigy of King Olaf, and {{ playerName }}, who recovered the verse, is to be inducted into the Bards College at the festival.{% else %}The Burning of King Olaf has been held again outside the Bards College, and Jarl Elisif has declared it should become a weekly event. {{ playerName }}, who recovered King Olaf's Verse from Dead Men's Respite and so restored the festival, is now a full member of the college.{% endif %}",
+        "display_name": "Tending the Flames - The College's Plan",
+        "emotion": "",
+        "importance": 0.66,
+        "knowledge_key": "quest.haafingar.tending_the_flames",
+        "location": "",
+        "tags": [
+          "Burning of King Olaf",
+          "King Olaf's Verse",
+          "Viarmo",
+          "Giraud Gemane",
+          "Dead Men's Respite",
+          "Poetic Edda",
+          "Svaknir"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Viarmo\" and get_quest_stage(\"MS05\", false) >= 125",
+        "content": "{% if get_quest_stage(\"MS05\", false) < 175 %}The copy of King Olaf's Verse that {{ playerName }} brought back from Dead Men's Respite is incomplete, aged until parts cannot be read. Without the verse Viarmo cannot convince Jarl Elisif to allow the Burning of King Olaf again, so at {{ playerName }}'s suggestion he is filling the gaps with lines of his own, copying the old style, and will present the result to the court as the lost verse.{% elif get_quest_stage(\"MS05\", false) < 300 %}The court accepted King Olaf's Verse, and Jarl Elisif has allowed the Burning of King Olaf again and promised the college a payment of patronage. Viarmo presented the verse as recovered from the bard's tomb; in truth the copy was incomplete, and he and {{ playerName }} made up the missing lines. Jorn has been preparing the effigy, and {{ playerName }} is to be inducted into the Bards College at the festival.{% else %}The Burning of King Olaf has been held again, {{ playerName }} is a full member of the Bards College, and Jarl Elisif has declared the festival should become a weekly event. Viarmo presented King Olaf's Verse to the court as recovered from the bard's tomb; in truth the copy was incomplete, and he and {{ playerName }} made up the missing lines.{% endif %}",
+        "display_name": "Tending the Flames - Viarmo's Verse",
+        "emotion": "",
+        "importance": 0.72,
+        "knowledge_key": "quest.haafingar.tending_the_flames",
+        "location": "",
+        "tags": [
+          "King Olaf's Verse",
+          "Viarmo",
+          "missing lines",
+          "Burning of King Olaf",
+          "Bards College",
+          "court"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionHaafingar\") or (is_in_faction(actorUUID, \"TownSolitudeFaction\") or is_in_faction(actorUUID, \"GuardFactionSolitude\") or actorName == \"Thaer\")",
+        "content": "{% if get_quest_stage(\"Favor252\", false) < 25 %}The Jarl of Haafingar can name a Thane. It is mainly an honorary title, granted only to someone who is known throughout the hold for helping its people and who owns property in Solitude. A Thane is given a personal housecarl and a weapon from the Jarl's armory as a badge of office, and the guards are told of the title.{% else %}{{ playerName }} has been named Thane of Haafingar by the Jarl, for helping the people of the hold. {{ playerName }} owns a house in Solitude, has been granted a personal housecarl and a weapon from the Jarl's armory as a badge of office, and the guards have been told of the new title.{% endif %}",
         "display_name": "Thane of Haafingar",
         "emotion": "",
-        "importance": 0.85,
+        "importance": 0.57,
         "knowledge_key": "quest.haafingar.thane_of_haafingar",
         "location": "",
         "tags": [
-          "haafingar",
-          "thane",
-          "jarl_court",
-          "favor",
-          "misc_quest"
+          "Thane",
+          "Thane of Haafingar",
+          "Jarl",
+          "housecarl",
+          "title",
+          "Solitude"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Elisif the Fair\" and get_quest_stage(\"Favor252\", false) >= 10 and get_quest_stage(\"Favor252\", false) < 25",
+        "content": "{% if get_quest_stage(\"Favor252\", false) < 15 %}The Jarl has told {{ playerName }} that there is room at court for a new Thane - mainly an honorary title, granted only to someone known throughout the hold who owns property in Solitude. {{ playerName }} has taken up the offer and must help the people of Haafingar and buy a house in the city.{% elif get_quest_stage(\"Favor252\", false) < 20 %}The Jarl has offered to name {{ playerName }} Thane of Haafingar, a title granted only to someone known throughout the hold who owns property in Solitude. {{ playerName }} now owns a house in the city, but has not yet done enough for the people of the hold.{% else %}The Jarl has offered to name {{ playerName }} Thane of Haafingar, a title granted only to someone known throughout the hold who owns property in Solitude. {{ playerName }} now owns a house in the city and has helped the people of the hold, and has only to come before the Jarl to be given the title.{% endif %}",
+        "display_name": "Thane of Haafingar - The Jarl's Offer",
+        "emotion": "",
+        "importance": 0.74,
+        "knowledge_key": "quest.haafingar.thane_of_haafingar",
+        "location": "",
+        "tags": [
+          "Thane",
+          "Thane of Haafingar",
+          "Jarl",
+          "house in Solitude",
+          "title"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Inge Six Fingers\"",
+        "content": "{% if get_quest_stage(\"BardsCollegeLute\", false) < 20 %}Over a year ago thieves broke into the Bards College and made off with gold, silver and Finn's Lute, the original eight-course lute of Finn, the bard who found a way to string the extra courses when bards had only six. Inge Six Fingers doubts the thieves even know its true value. The college has just learned where the bandits fled, and she very much wants the lute back.{% elif get_quest_stage(\"BardsCollegeLute\", false) < 200 %}Over a year ago thieves broke into the Bards College and made off with gold, silver and Finn's Lute, the original eight-course lute of Finn, the bard who invented it. Inge Six Fingers has asked {{ playerName }} to recover it from the bandits' stronghold at Stony Creek Cave in Eastmarch.{% else %}{{ playerName }} recovered Finn's Lute, the original eight-course lute stolen from the Bards College by thieves over a year ago, and gave it back to Inge Six Fingers. She says she could never pay what it is worth, so she taught {{ playerName }} some tricks she has learned over the years instead.{% endif %}",
+        "display_name": "Finn's Lute",
+        "emotion": "",
+        "importance": 0.58,
+        "knowledge_key": "quest.haafingar.finns_lute",
+        "location": "",
+        "tags": [
+          "Finn's Lute",
+          "Inge Six Fingers",
+          "Bards College",
+          "Stony Creek Cave",
+          "eight-course lute",
+          "thieves"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Pantea Ateia\"",
+        "content": "{% if get_quest_stage(\"BardsCollegeFlute\", false) < 20 %}Pantea Ateia's flute, handed down for seventeen generations, was stolen by her student Larina, a fool who sold it to a necromancer by telling him it could make the dead dance. It is just a flute, very old and valuable, and Pantea has now received a ransom note for it. She could wring Larina's neck.{% elif get_quest_stage(\"BardsCollegeFlute\", false) < 200 %}Pantea Ateia's flute, handed down for seventeen generations, was stolen by her student Larina and sold to a necromancer with a story that it could make the dead dance. Pantea got a ransom note for it and has sent {{ playerName }} after it, to Hob's Fall Cave in the hold of Winterhold.{% else %}{{ playerName }} recovered Pantea Ateia's flute, handed down for seventeen generations, which her student Larina stole and sold to a necromancer. Pantea had no money to give, so she showed {{ playerName }} some tricks she learned playing for the wizards of Winterhold.{% endif %}",
+        "display_name": "Pantea's Flute",
+        "emotion": "",
+        "importance": 0.58,
+        "knowledge_key": "quest.haafingar.panteas_flute",
+        "location": "",
+        "tags": [
+          "Pantea's Flute",
+          "Pantea Ateia",
+          "Larina",
+          "necromancer",
+          "Hob's Fall Cave",
+          "ransom"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Giraud Gemane\"",
+        "content": "{% if get_quest_stage(\"BardsCollegeDrum\", false) < 20 %}Giraud Gemane has searched twenty years for the drum of Rjorn, the most famous battle drummer of the Second Age, among bards at least; it went through half a dozen famous battles and is priceless. No one knew where Rjorn died, but now the missing clue has turned up: he was writing a lay about Halldir when he vanished, entered Halldir's Cairn in secret, and presumably died there.{% elif get_quest_stage(\"BardsCollegeDrum\", false) < 200 %}Giraud Gemane has searched twenty years for the drum of Rjorn, the most famous battle drummer of the Second Age among bards. Rjorn vanished while writing a lay about Halldir and presumably died inside Halldir's Cairn, in Falkreath hold, and Giraud has sent {{ playerName }} there to bring the drum back.{% else %}{{ playerName }} brought Giraud Gemane the drum of Rjorn, the most famous battle drummer of the Second Age among bards, from Halldir's Cairn, ending a search of twenty years. The college treasury being thin, Giraud showed {{ playerName }} some tricks from his days with the army instead.{% endif %}",
+        "display_name": "Rjorn's Drum",
+        "emotion": "",
+        "importance": 0.58,
+        "knowledge_key": "quest.haafingar.rjorns_drum",
+        "location": "",
+        "tags": [
+          "Rjorn's Drum",
+          "Giraud Gemane",
+          "Halldir's Cairn",
+          "Rjorn",
+          "battle drummer",
+          "Bards College"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Giraud Gemane\" and get_quest_stage(\"BardsCollegePoeticEdda\", false) >= 10",
+        "content": "{% if get_quest_stage(\"BardsCollegePoeticEdda\", false) < 200 %}The Poetic Edda is never truly complete: it is a living history of Skyrim, and bards keep adding to it. Giraud Gemane pays for parts of the Edda gathered from bards outside the college, and {{ playerName }} has taken on collecting their verses for him.{% else %}{{ playerName }} has collected every last verse of the Poetic Edda that Giraud Gemane wanted from bards outside the college, and he paid a special bonus for it.{% endif %}",
+        "display_name": "Collecting the Edda",
+        "emotion": "",
+        "importance": 0.57,
+        "knowledge_key": "quest.haafingar.collecting_the_edda",
+        "location": "",
+        "tags": [
+          "Poetic Edda",
+          "Giraud Gemane",
+          "verses",
+          "bards",
+          "Bards College"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"JobBardFaction\") and not (actorName == \"Hero of Sovngarde\")",
+        "content": "{% if get_quest_stage(\"BardsCollegePoeticEdda\", false) == 10 %}Bards keep adding their own verses to the Poetic Edda, the living history of Skyrim, and Giraud Gemane of the Bards College in Solitude gathers them from bards outside the college. {{ playerName }} is going from bard to bard collecting verses for him.{% else %}Bards keep adding their own verses to the Poetic Edda, the living history of Skyrim, and Giraud Gemane of the Bards College in Solitude gathers them from bards outside the college.{% endif %}",
+        "display_name": "Collecting the Edda - The Bards",
+        "emotion": "",
+        "importance": 0.53,
+        "knowledge_key": "quest.haafingar.collecting_the_edda",
+        "location": "",
+        "tags": [
+          "Poetic Edda",
+          "verse",
+          "Giraud Gemane",
+          "bards",
+          "Bards College"
         ],
         "type": "KNOWLEDGE"
       }

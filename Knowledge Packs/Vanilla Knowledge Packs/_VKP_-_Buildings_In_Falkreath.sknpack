@@ -1,61 +1,79 @@
 {
   "skyrimnet_knowledge_pack": {
     "author": "_gaius",
-    "description": "Layouts of the major buildings of Falkreath — Siddgeir's longhouse, Dead Man's Drink, and the shops along the road.",
-    "entry_count": 7,
-    "exported_at": "2026-05-18T04:54:36Z",
+    "description": "Layouts of the major buildings of Falkreath - Siddgeir's longhouse, Dead Man's Drink, and the shops along the road.",
+    "entry_count": 10,
+    "exported_at": "2026-12-10T01:25:07Z",
     "format_version": 2,
     "name": "_VKP - Buildings In Falkreath",
     "npc_groups": [],
-    "version": "1.0.0",
+    "version": "1.1.0",
     "entries": [
       {
         "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"FalkreathDengeirsHallFaction\") or is_in_faction(actorUUID, \"TownFalkreathFaction\")",
-        "content": "The Falkreath Jarl's Longhouse stands at the south end of town — a smaller, more modest hall than Whiterun or Solitude could boast. Through the front doors is the main hall: a long table, a fire pit, and the Jarl's chair raised on a low dais at the far end. The Jarl (Siddgeir for the Empire, Dengeir for the Stormcloaks) holds court here with steward Nenya. A back room serves as private quarters; the housecarl Helvard usually stands nearby.",
+        "condition_expr": "is_in_faction(actorUUID, \"TownFalkreathFaction\") or is_in_faction(actorUUID, \"GuardFactionFalkreath\") or is_in_faction(actorUUID, \"FalkreathJarlsLonghouseFaction\")",
+        "content": "The Jarl's Longhouse is the seat of the Jarl of Falkreath. Inside are a throne, benches and chairs, racks of weapons along the walls, three beds and a cot, and an arcane enchanter. Siddgeir the Nord holds the Jarl's seat in the Empire's name, and Nenya the High Elf serves as steward. The Nord warrior Helvard keeps watch over the hall.",
         "display_name": "Falkreath Jarl's Longhouse - Layout",
         "emotion": "",
-        "importance": 0.85,
+        "importance": 0.68,
         "knowledge_key": "falkreath.building.jarls_longhouse",
         "location": "",
         "tags": [
           "Jarl's Longhouse",
           "Falkreath",
           "Siddgeir",
-          "Dengeir",
-          "Helvard",
           "Nenya",
-          "court",
-          "throne"
+          "Helvard",
+          "throne",
+          "steward"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"FalkreathDeadMansDrinkFaction\") or is_in_faction(actorUUID, \"TownFalkreathFaction\")",
-        "content": "Dead Man's Drink sits in the heart of Falkreath. Step through the front door and you're in the common room — a long bar to the right where Valga Vinicia pours drinks, a fire pit in the center surrounded by tables, and stairs at the back leading up to the rented rooms. Narri waits tables for guests; the bard usually sets up near the fire.",
+        "condition_expr": "is_in_faction(actorUUID, \"FalkreathDengeirsHallFaction\")",
+        "content": "Dengeir's House is the home of old Dengeir of Stuhn, an old Nord man who would be Jarl if Falkreath sided with the Stormcloaks. Dengeir shares it with Tekla, a Nord woman, and with his brother Thadgeir. It holds four chairs and three beds.",
+        "display_name": "Dengeir's House - Layout",
+        "emotion": "",
+        "importance": 0.64,
+        "knowledge_key": "falkreath.building.dengeirs_house",
+        "location": "",
+        "tags": [
+          "Dengeir's House",
+          "Falkreath",
+          "Dengeir of Stuhn",
+          "Tekla",
+          "Thadgeir"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownFalkreathFaction\") or is_in_faction(actorUUID, \"GuardFactionFalkreath\") or is_in_faction(actorUUID, \"FalkreathDeadMansDrinkFaction\")",
+        "content": "Dead Man's Drink is the inn of Falkreath, kept by Valga Vinicia, an Imperial woman who rents out rooms. Narri, a Nord woman, serves the tables, and Delacourt, a Breton man, sings for the patrons. The common room has benches and chairs, a bar to lean on, and an alchemy lab; three beds are inside.",
         "display_name": "Dead Man's Drink - Layout",
         "emotion": "",
-        "importance": 0.75,
+        "importance": 0.63,
         "knowledge_key": "falkreath.building.dead_mans_drink",
         "location": "",
         "tags": [
           "Dead Man's Drink",
           "Falkreath",
           "Valga Vinicia",
+          "Narri",
+          "Delacourt",
           "inn",
-          "tavern",
-          "Narri"
+          "tavern"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"FalkreathGrayPineGoodsFaction\") or is_in_faction(actorUUID, \"TownFalkreathFaction\")",
-        "content": "Gray Pine Goods is the general store on Falkreath's main road. A single counter sits opposite the door, with shelves of food and supplies climbing both walls; a small workshop area is tucked at the back. Solaf — or his brother Bolund, depending on Civil War allegiances — minds the shop.",
+        "condition_expr": "is_in_faction(actorUUID, \"TownFalkreathFaction\") or is_in_faction(actorUUID, \"GuardFactionFalkreath\") or is_in_faction(actorUUID, \"FalkreathGrayPineGoodsFaction\")",
+        "content": "Gray Pine Goods is a shop in Falkreath run by two Nord brothers, Solaf and Bolund. A counter stands inside with two chairs and two beds, so the brothers live as well as trade here.",
         "display_name": "Gray Pine Goods - Layout",
         "emotion": "",
-        "importance": 0.65,
+        "importance": 0.58,
         "knowledge_key": "falkreath.building.gray_pine_goods",
         "location": "",
         "tags": [
@@ -63,63 +81,99 @@
           "Falkreath",
           "Solaf",
           "Bolund",
-          "general store"
+          "shop",
+          "brothers"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"FalkreathLodsHouseFaction\") or is_in_faction(actorUUID, \"TownFalkreathFaction\")",
-        "content": "Lod the blacksmith works from a forge yard on the main road in Falkreath — anvil, grindstone, and tempering barrel set in the open near the gate. His small house adjoins the forge, with a single room serving as both workshop counter and living quarters.",
-        "display_name": "Lod's Smithy - Layout",
+        "condition_expr": "is_in_faction(actorUUID, \"TownFalkreathFaction\") or is_in_faction(actorUUID, \"GuardFactionFalkreath\")",
+        "content": "Lod is a Nord blacksmith of Falkreath who sells smithing goods. His small house is his own, with a bed, a cooking pot and five chairs.",
+        "display_name": "Lod's House - Layout",
         "emotion": "",
-        "importance": 0.65,
+        "importance": 0.58,
         "knowledge_key": "falkreath.building.lods_smithy",
         "location": "",
         "tags": [
           "Lod",
           "Falkreath",
           "blacksmith",
-          "forge",
-          "smithy"
+          "smith",
+          "house"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"FalkreathHallOfTheDeadFaction\") or is_in_faction(actorUUID, \"TownFalkreathFaction\")",
-        "content": "Falkreath's Hall of the Dead overlooks the largest cemetery in Skyrim. The front room is a quiet shrine to Arkay where Kust the priest tends to mourners. A door at the back leads down to the catacombs — winding passages of stone vaults where the dead of Falkreath are interred. Old Dengeir's ancestor Vighar rests somewhere in these tunnels.",
+        "condition_expr": "is_in_faction(actorUUID, \"TownFalkreathFaction\") or is_in_faction(actorUUID, \"GuardFactionFalkreath\")",
+        "content": "Grave Concoctions is the alchemy shop of Falkreath, run by Zaria, a Redguard woman. A counter and an alchemy lab stand inside, with two chairs and one bed.",
+        "display_name": "Grave Concoctions - Layout",
+        "emotion": "",
+        "importance": 0.55,
+        "knowledge_key": "falkreath.building.grave_concoctions",
+        "location": "",
+        "tags": [
+          "Grave Concoctions",
+          "Falkreath",
+          "Zaria",
+          "alchemy",
+          "potions"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownFalkreathFaction\") or is_in_faction(actorUUID, \"GuardFactionFalkreath\")",
+        "content": "The Falkreath barracks is the guards' quarters, with chairs, benches and three beds. A door inside leads down to the jail, where Sinding, a laborer accused of killing a child at Corpselight Farm, is held in a pit.",
+        "display_name": "Falkreath Barracks and Jail - Layout",
+        "emotion": "",
+        "importance": 0.53,
+        "knowledge_key": "falkreath.building.barracks",
+        "location": "",
+        "tags": [
+          "Falkreath barracks",
+          "Falkreath jail",
+          "guards",
+          "Sinding",
+          "prisoner"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownFalkreathFaction\") or is_in_faction(actorUUID, \"GuardFactionFalkreath\") or is_in_faction(actorUUID, \"FalkreathHouseofArkayFaction\")",
+        "content": "The Hall of the Dead is Falkreath's house of Arkay, with a shrine of Arkay, a table, chairs, benches and two beds. Kust, a Nord man, and Runil, a High Elf, tend it and the graves of Falkreath.",
         "display_name": "Falkreath Hall of the Dead - Layout",
         "emotion": "",
-        "importance": 0.7,
+        "importance": 0.6,
         "knowledge_key": "falkreath.building.hall_of_the_dead",
         "location": "",
         "tags": [
           "Falkreath Hall of the Dead",
           "Falkreath",
           "Kust",
+          "Runil",
           "Arkay",
-          "cemetery",
-          "Vighar",
-          "catacombs"
+          "shrine"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"TownFalkreathFaction\")",
-        "content": "Falkreath's cemetery is the largest in Skyrim — rows on rows of headstones spreading west from the road. Runil the Altmer priest walks among them most days, tending graves and reading rites. A new stone marks Lavinia of Corpselight Farm, killed by a werewolf. Mourners come from all the holds to bury their dead here.",
+        "condition_expr": "is_in_faction(actorUUID, \"TownFalkreathFaction\") or is_in_faction(actorUUID, \"GuardFactionFalkreath\")",
+        "content": "Falkreath's cemetery holds the town's dead, and Kust and Runil of the Hall of the Dead look after it. Runil, an old High Elf, has spoken rites for Lavinia, the little girl who died at Corpselight Farm.",
         "display_name": "Falkreath Cemetery - Layout",
         "emotion": "",
-        "importance": 0.7,
+        "importance": 0.6,
         "knowledge_key": "falkreath.building.runils_cemetery",
         "location": "",
         "tags": [
           "Falkreath Cemetery",
           "Falkreath",
           "Runil",
+          "Kust",
           "graveyard",
-          "Arkay",
           "Lavinia"
         ],
         "type": "KNOWLEDGE"
@@ -127,10 +181,10 @@
       {
         "always_inject": false,
         "condition_expr": "is_in_faction(actorUUID, \"FalkreathCorpselightFarmFaction\")",
-        "content": "Corpselight Farm sits on the east edge of Falkreath — a small Imperial homestead with a wheat field and a single timber farmhouse. Mathies and his wife Indara still work the field, though their grief is plain. Lavinia, their nine-year-old daughter, was killed by the werewolf Sinding here.",
+        "content": "Corpselight Farm is the home of Mathies, a Nord farmer who gathers wheat, and his wife Indara Caerellia, an Imperial woman. Their house has one bed, a cooking pot, a bench and a chair. Their daughter, who had not seen her tenth winter, was killed, and Mathies names Sinding, a laborer they had taken on, as the one who did it.",
         "display_name": "Corpselight Farm - Layout",
         "emotion": "",
-        "importance": 0.6,
+        "importance": 0.58,
         "knowledge_key": "falkreath.building.corpselight_farm",
         "location": "",
         "tags": [
@@ -139,7 +193,8 @@
           "Mathies",
           "Indara Caerellia",
           "Lavinia",
-          "farm"
+          "farm",
+          "Sinding"
         ],
         "type": "KNOWLEDGE"
       }

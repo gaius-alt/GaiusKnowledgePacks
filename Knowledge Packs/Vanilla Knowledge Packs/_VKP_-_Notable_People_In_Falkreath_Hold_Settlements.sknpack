@@ -1,0 +1,85 @@
+{
+  "skyrimnet_knowledge_pack": {
+    "author": "_gaius",
+    "description": "The people of Falkreath Hold who live outside Falkreath - villages, farms, mills, mines, inns and strongholds - as their neighbours and the hold's guards know them.",
+    "entry_count": 4,
+    "exported_at": "2026-12-10T01:25:07Z",
+    "format_version": 2,
+    "name": "_VKP - Notable People In Falkreath Hold Settlements",
+    "npc_groups": [],
+    "version": "1.0.0",
+    "entries": [
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"TownHalfMoonMillFaction\")) and get_quest_stage(\"DBSideContract04\", false) < 20",
+        "content": "Hern is a Nord lumberjack at Half-Moon Mill and the husband of Hert. Folk wonder at the odd pair, and he is quick to warn lone travelers that the woods are treacherous.",
+        "display_name": "Hern - Half-Moon Mill Lumberjack",
+        "emotion": "",
+        "importance": 0.53,
+        "knowledge_key": "falkreath_hold.people.hern",
+        "location": "",
+        "tags": [
+          "Hern",
+          "Hert",
+          "Half-Moon Mill",
+          "lumberjack"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Hern\" or actorName == \"Hert\"",
+        "content": "Hern is a vampire, as is his wife Hert. He has blended into human society for years at Half-Moon Mill, and the pair feed on the occasional traveler who stops there.",
+        "display_name": "Hern - His Secret",
+        "emotion": "",
+        "importance": 0.58,
+        "knowledge_key": "falkreath_hold.people.hern",
+        "location": "",
+        "tags": [
+          "Hern",
+          "Hert",
+          "vampire",
+          "Half-Moon Mill",
+          "secret"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownHalfMoonMillFaction\")",
+        "content": "Hert is a Nord woman who cuts timber at Half-Moon Mill with her husband Hern. The mill supplies Falkreath with wood, and the pair are overly fond of guests; locals joke that her stare leaves a man unsure whether she wants him or wants to eat him.",
+        "display_name": "Hert - Half-Moon Mill Lumberjack",
+        "emotion": "",
+        "importance": 0.53,
+        "knowledge_key": "falkreath_hold.people.hert",
+        "location": "",
+        "tags": [
+          "Hert",
+          "Hern",
+          "Half-Moon Mill",
+          "lumber",
+          "mill"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Hert\" or actorName == \"Hern\"",
+        "content": "Hert is a vampire, as is her husband Hern. She prefers the isolation of Half-Moon Mill because she and Hern can get all they need from the occasional traveler, and she resents the guards' patrols.",
+        "display_name": "Hert - Her Secret",
+        "emotion": "",
+        "importance": 0.58,
+        "knowledge_key": "falkreath_hold.people.hert",
+        "location": "",
+        "tags": [
+          "Hert",
+          "Hern",
+          "vampire",
+          "Half-Moon Mill",
+          "secret"
+        ],
+        "type": "KNOWLEDGE"
+      }
+    ]
+  }
+}

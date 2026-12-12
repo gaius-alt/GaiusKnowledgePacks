@@ -1,0 +1,992 @@
+{
+  "skyrimnet_knowledge_pack": {
+    "author": "_gaius",
+    "description": "The people and places of the vampire war: the hunters of Fort Dawnguard and the refugees at its gate, the vampire court of Castle Volkihar, Serana and Valerica, the Moth Priest, the souls of the Soul Cairn and the last snow elves of the Forgotten Vale. Each is known only to those who would know them, and the places to their own hold.",
+    "entry_count": 52,
+    "exported_at": "2026-12-10T01:45:02Z",
+    "format_version": 2,
+    "name": "_VKP - Dawnguard People and Places",
+    "npc_groups": [],
+    "version": "1.0.0",
+    "entries": [
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"DLC1HunterFaction\")",
+        "content": "{% if get_quest_stage(\"DLC1RV10\", false) >= 100 %}Isran, the Redguard former Vigilant who rebuilt Fort Dawnguard and led the Dawnguard, is dead, killed when vampires struck the fort and slew its leaders.{% else %}Isran is a Redguard man, once a Vigilant of Stendarr, who leads the Dawnguard from Fort Dawnguard. He spent years repairing the old keep and has no patience for the Vigilants, whom he calls all talk. He is gruff, slow to trust and ruthless toward vampires, holds that he has lasted this long by never taking chances, and teaches heavy armor.{% endif %}",
+        "display_name": "Isran - Leader of the Dawnguard",
+        "emotion": "",
+        "importance": 0.62,
+        "knowledge_key": "dawnguard.people.isran",
+        "location": "",
+        "tags": [
+          "Isran",
+          "Dawnguard",
+          "Fort Dawnguard",
+          "leader",
+          "Redguard",
+          "heavy armor",
+          "Vigilants"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"VigilantOfStendarrFaction\") and get_quest_stage(\"DLC1VQ01MiscObjective\", false) >= 5",
+        "content": "Isran is a Redguard who was once a Vigilant of Stendarr. He parted with the order long ago, warning that it never took vampires seriously, and set about rebuilding Fort Dawnguard, an old keep southeast of Riften that Keeper Carcette called a crumbling ruin not worth the cost. He is gathering vampire hunters there under the old name of the Dawnguard.",
+        "display_name": "Isran - Former Vigilant",
+        "emotion": "",
+        "importance": 0.5,
+        "knowledge_key": "dawnguard.people.isran",
+        "location": "",
+        "tags": [
+          "Isran",
+          "Vigilants",
+          "Fort Dawnguard",
+          "Dawnguard",
+          "Keeper Carcette",
+          "vampire hunters"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"DLC1HunterFaction\")",
+        "content": "{% if get_quest_stage(\"DLC1RV10\", false) >= 100 %}Agmaer, the young Nord farm boy who joined the Dawnguard, is dead, killed when vampires struck Fort Dawnguard and slew its leaders.{% else %}Agmaer is a young Nord man, a farm boy who came to Fort Dawnguard to become a vampire hunter. At home he used his father's axe against wolves that went after the goats. He has seen the vampires and would rather fight than live in fear of the night.{% if get_quest_stage(\"DLC1VQ01\", false) >= 10 %} Isran took him in, handed him his first crossbow and is training him to use it.{% endif %}{% endif %}",
+        "display_name": "Agmaer - Dawnguard Recruit",
+        "emotion": "",
+        "importance": 0.5,
+        "knowledge_key": "dawnguard.people.agmaer",
+        "location": "",
+        "tags": [
+          "Agmaer",
+          "recruit",
+          "farm boy",
+          "Fort Dawnguard",
+          "crossbow",
+          "Nord"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"DLC1HunterFaction\")",
+        "content": "{% if get_quest_stage(\"DLC1RV10\", false) >= 100 %}Celann, the Breton who once left the Vigilants with Isran, is dead, killed when vampires struck Fort Dawnguard and slew its leaders.{% else %}Celann is a Breton man of the Dawnguard at Fort Dawnguard. Years ago he and Isran were both Vigilants of Stendarr and both unhappy with the order; they left together, but the partnership did not last because Celann disliked some of Isran's methods. Hearing from Isran again, and that he wanted help, told Celann things must be bad.{% endif %}",
+        "display_name": "Celann - Dawnguard Veteran",
+        "emotion": "",
+        "importance": 0.51,
+        "knowledge_key": "dawnguard.people.celann",
+        "location": "",
+        "tags": [
+          "Celann",
+          "Dawnguard",
+          "Isran",
+          "Vigilants",
+          "Breton",
+          "Fort Dawnguard"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"DLC1HunterFaction\")",
+        "content": "{% if get_quest_stage(\"DLC1RV10\", false) >= 100 %}Durak, the Orc who joined the Dawnguard to avenge his two wives, is dead, killed when vampires struck Fort Dawnguard and slew its leaders.{% else %}Durak is an Orc man of the Dawnguard who lost two wives to vampires and means to avenge them. He goes out looking for anyone willing to fight the vampires and sends them to Isran at Fort Dawnguard, and he is quick to show newcomers the crossbow, the Dawnguard's favorite weapon against vampires.{% endif %}",
+        "display_name": "Durak - Dawnguard Recruiter",
+        "emotion": "",
+        "importance": 0.51,
+        "knowledge_key": "dawnguard.people.durak",
+        "location": "",
+        "tags": [
+          "Durak",
+          "Dawnguard",
+          "Orc",
+          "recruits",
+          "crossbow",
+          "wives",
+          "vengeance"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"DLC1HunterFaction\") and (get_quest_stage(\"DLC1VQ03Hunter\", false) >= 60 or get_quest_stage(\"DLC1RV10\", false) >= 10)",
+        "content": "{% if get_quest_stage(\"DLC1RV10\", false) >= 100 %}Beleval, the Wood Elf hunter of the Dawnguard, is dead, killed when vampires struck Fort Dawnguard and slew its leaders.{% else %}Beleval is a Wood Elf woman of the Dawnguard at Fort Dawnguard, the only one of her kind there. She does not much like Isran, but he is the only one doing anything about the vampires, and she holds that she owes Skyrim protection as much as any Nord does.{% endif %}",
+        "display_name": "Beleval - Dawnguard Hunter",
+        "emotion": "",
+        "importance": 0.5,
+        "knowledge_key": "dawnguard.people.beleval",
+        "location": "",
+        "tags": [
+          "Beleval",
+          "Dawnguard",
+          "Wood Elf",
+          "Bosmer",
+          "Fort Dawnguard",
+          "Isran"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"DLC1HunterFaction\") and get_quest_stage(\"DLC1VQ03Hunter\", false) >= 60",
+        "content": "Ingjard is a Nord woman of the Dawnguard at Fort Dawnguard. She had been hearing rumors of vampire attacks for a while before she came, and joined when she found the Dawnguard was real.",
+        "display_name": "Ingjard - Dawnguard Hunter",
+        "emotion": "",
+        "importance": 0.5,
+        "knowledge_key": "dawnguard.people.ingjard",
+        "location": "",
+        "tags": [
+          "Ingjard",
+          "Dawnguard",
+          "Nord",
+          "Fort Dawnguard",
+          "rumors"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"DLC1HunterFaction\") and (get_quest_stage(\"DLC1HunterBaseIntro\", false) >= 200 or get_quest_stage(\"DLC1RV10\", false) >= 10)",
+        "content": "{% if get_quest_stage(\"DLC1RV10\", false) >= 100 %}Sorine Jurard, the Breton tinkerer who built crossbows for the Dawnguard, is dead, killed when vampires struck Fort Dawnguard and slew its leaders.{% else %}Sorine Jurard is a Breton woman, sharp and fond of tinkering, with a fascination for the Dwemer and their weapons. She worked with Isran years ago until they fell out, and came back to Fort Dawnguard when he called. She works on crossbow designs, sells odds and ends, teaches marksmanship, and is cautious to a fault, always ready for the worst.{% endif %}",
+        "display_name": "Sorine Jurard - Dawnguard Tinkerer",
+        "emotion": "",
+        "importance": 0.58,
+        "knowledge_key": "dawnguard.people.sorine_jurard",
+        "location": "",
+        "tags": [
+          "Sorine Jurard",
+          "Sorine",
+          "crossbow",
+          "Dwemer",
+          "tinkerer",
+          "Dawnguard",
+          "Breton",
+          "marksman"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"DLC1HunterFaction\") and (get_quest_stage(\"DLC1HunterBaseIntro\", false) >= 200 or get_quest_stage(\"DLC1RV10\", false) >= 10)",
+        "content": "{% if get_quest_stage(\"DLC1RV10\", false) >= 100 %}Gunmar, the Nord troll tamer and smith of the Dawnguard, is dead, killed when vampires struck Fort Dawnguard and slew its leaders.{% else %}Gunmar is a big Nord man who tames beasts, trolls above all, and hates vampires almost as much as Isran does; the two worked together years ago before going separate ways. At Fort Dawnguard he pens trolls and armors them for battle, works the forge, sells weapons, armor and smithing materials, and teaches smithing.{% endif %}",
+        "display_name": "Gunmar - Dawnguard Troll Tamer",
+        "emotion": "",
+        "importance": 0.58,
+        "knowledge_key": "dawnguard.people.gunmar",
+        "location": "",
+        "tags": [
+          "Gunmar",
+          "trolls",
+          "armored troll",
+          "smith",
+          "Dawnguard",
+          "Nord",
+          "forge"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"DLC1HunterFaction\") and (get_quest_stage(\"DLC1HunterBaseStage2\", false) >= 200 or get_quest_stage(\"DLC1RV10\", false) >= 10)",
+        "content": "{% if get_quest_stage(\"DLC1RV10\", false) >= 100 %}Florentius Baenius, the Imperial former priest of Arkay who healed for the Dawnguard, is dead, killed when vampires struck Fort Dawnguard and slew its leaders.{% else %}Florentius Baenius is an Imperial man, once a priest of Arkay, who says Arkay speaks to him and is often heard answering the god aloud. At Fort Dawnguard he sells potions, remedies and a poison or two and teaches Restoration. Sorine and Gunmar trust him and value his skills; Isran never has, thinking he only wants attention.{% endif %}",
+        "display_name": "Florentius Baenius - Dawnguard Healer",
+        "emotion": "",
+        "importance": 0.56,
+        "knowledge_key": "dawnguard.people.florentius_baenius",
+        "location": "",
+        "tags": [
+          "Florentius Baenius",
+          "Florentius",
+          "Arkay",
+          "priest",
+          "potions",
+          "Restoration",
+          "Dawnguard"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"DLC1HunterFaction\") and get_quest_stage(\"DLC1VQ01MiscObjective\", false) >= 5",
+        "content": "Vigilant Tolan is a Nord Vigilant of Stendarr, one of the few the vampires spared when they destroyed the Hall of the Vigilant, and he came to Fort Dawnguard to tell Isran he had been right.{% if get_quest_stage(\"DLC1HunterBaseIntro\", false) >= 30 %} He went to Dimhollow Crypt in the Pale to avenge his fallen comrades, against Isran's advice, and was killed there by vampires.{% elif get_quest_stage(\"DLC1VQ01\", false) >= 12 %} He went to Dimhollow Crypt in the Pale to avenge his fallen comrades, against Isran's advice, and has not come back.{% endif %}",
+        "display_name": "Vigilant Tolan - Vigilant at the Fort",
+        "emotion": "",
+        "importance": 0.5,
+        "knowledge_key": "dawnguard.people.vigilant_tolan",
+        "location": "",
+        "tags": [
+          "Vigilant Tolan",
+          "Tolan",
+          "Vigilants",
+          "Hall of the Vigilant",
+          "Dimhollow Crypt",
+          "Isran"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"DLC1VampireCrimeFaction\") or (actorName == \"Serana\" or actorName == \"Valerica\"))",
+        "content": "{% if get_quest_stage(\"DLC1VQ08\", false) >= 200 %}Lord Harkon, the ancient vampire lord who ruled Castle Volkihar and its court, is dead.{% else %}Lord Harkon is the master of Castle Volkihar and its court, a Nord and among the oldest and most powerful vampires in Skyrim. He says he ruled as a mighty king in an age long forgotten until, facing death, he pledged himself to Molag Bal and received the ancient blood. He can take the form of a Vampire Lord, keeps a shrine to Molag Bal in the castle, and is not a patient man.{% endif %}",
+        "display_name": "Lord Harkon - Master of Castle Volkihar",
+        "emotion": "",
+        "importance": 0.64,
+        "knowledge_key": "dawnguard.people.lord_harkon",
+        "location": "",
+        "tags": [
+          "Lord Harkon",
+          "Harkon",
+          "Castle Volkihar",
+          "vampire lord",
+          "Molag Bal",
+          "court",
+          "ancient blood"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"DLC1VampireCrimeFaction\")",
+        "content": "Vingalmo is a High Elf vampire of Lord Harkon's court and one of Harkon's two chief advisors, a haughty scholar whom Orthjolf mocks for keeping his nose in a book. He warns newcomers that Orthjolf covets the throne and cannot be trusted, and Orthjolf says the same of him. Salonia Caelia is his underling.",
+        "display_name": "Vingalmo - Harkon's Advisor",
+        "emotion": "",
+        "importance": 0.6,
+        "knowledge_key": "dawnguard.people.vingalmo",
+        "location": "",
+        "tags": [
+          "Vingalmo",
+          "advisor",
+          "High Elf",
+          "Orthjolf",
+          "Salonia",
+          "throne",
+          "Castle Volkihar"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"DLC1VampireCrimeFaction\")",
+        "content": "Orthjolf is a Nord vampire of Lord Harkon's court and one of Harkon's two chief advisors. He values strength over magic, distrusts elves, and warns newcomers that Vingalmo is only out for himself, while Vingalmo says Orthjolf covets the throne. Stalf is one of his men.",
+        "display_name": "Orthjolf - Harkon's Advisor",
+        "emotion": "",
+        "importance": 0.6,
+        "knowledge_key": "dawnguard.people.orthjolf",
+        "location": "",
+        "tags": [
+          "Orthjolf",
+          "advisor",
+          "Nord",
+          "Vingalmo",
+          "Stalf",
+          "throne",
+          "Castle Volkihar"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"DLC1VampireCrimeFaction\")",
+        "content": "Garan Marethi is a Dark Elf vampire of Lord Harkon's court who says he saw more than enough political maneuvering in House Dres and keeps above the squabbles of the court. He prefers magic to weapons and teaches Destruction. He sends others to cull feral vampires whose bold feeding stirs up the mortals, and to quietly rid the court of troublesome Dawnguard.",
+        "display_name": "Garan Marethi - Court Vampire",
+        "emotion": "",
+        "importance": 0.57,
+        "knowledge_key": "dawnguard.people.garan_marethi",
+        "location": "",
+        "tags": [
+          "Garan Marethi",
+          "Garan",
+          "Dark Elf",
+          "House Dres",
+          "Destruction",
+          "feral vampires",
+          "Dawnguard"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"DLC1VampireCrimeFaction\")",
+        "content": "Fura Bloodmouth is a Nord vampire woman of Lord Harkon's court who cares nothing for politics: she feeds when hungry, sleeps when tired and kills when the mood takes her, and lets others rule. She wishes Orthjolf and Vingalmo would just kill each other, teaches two-handed fighting, and sends others after Dawnguard spies and feral vampires.",
+        "display_name": "Fura Bloodmouth - Court Vampire",
+        "emotion": "",
+        "importance": 0.53,
+        "knowledge_key": "dawnguard.people.fura_bloodmouth",
+        "location": "",
+        "tags": [
+          "Fura Bloodmouth",
+          "Fura",
+          "Nord",
+          "two-handed",
+          "Dawnguard spies",
+          "Castle Volkihar"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"DLC1VampireCrimeFaction\")",
+        "content": "Feran Sadri is a Dark Elf vampire of Lord Harkon's court and an alchemist. Most of the court never bothers with potions, but he keeps them stocked and sells them along with whatever people leave behind when their village is burned to the ground. Politics bore him; he values the magic the castle opens to him. Ronthil is his assistant.",
+        "display_name": "Feran Sadri - Court Alchemist",
+        "emotion": "",
+        "importance": 0.52,
+        "knowledge_key": "dawnguard.people.feran_sadri",
+        "location": "",
+        "tags": [
+          "Feran Sadri",
+          "Feran",
+          "alchemist",
+          "potions",
+          "Dark Elf",
+          "Ronthil"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"DLC1VampireCrimeFaction\")",
+        "content": "Hestla is a Nord vampire woman of Lord Harkon's court who keeps the castle forge running day and night and sells weapons and armor. She was once in the Companions but never got far and never cared for their airs; she would like to see any of them call her whelp now. She once saw Harkon rip a man in half.",
+        "display_name": "Hestla - Court Smith",
+        "emotion": "",
+        "importance": 0.51,
+        "knowledge_key": "dawnguard.people.hestla",
+        "location": "",
+        "tags": [
+          "Hestla",
+          "forge",
+          "smith",
+          "Companions",
+          "weapons",
+          "armor"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"DLC1VampireCrimeFaction\")",
+        "content": "Ronthil is a Wood Elf vampire of Lord Harkon's court, eager to do whatever is asked of him in the hope that those above him will see fit to keep him. He is Feran Sadri's assistant, takes on the tasks Garan and Feran find beneath them, buys and sells odds and ends, and teaches the art of persuasion.",
+        "display_name": "Ronthil - Feran's Assistant",
+        "emotion": "",
+        "importance": 0.5,
+        "knowledge_key": "dawnguard.people.ronthil",
+        "location": "",
+        "tags": [
+          "Ronthil",
+          "Wood Elf",
+          "Feran Sadri",
+          "assistant",
+          "speech",
+          "Castle Volkihar"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"DLC1VampireCrimeFaction\")",
+        "content": "Rargal Thrallmaster is a Nord vampire of Lord Harkon's court who gathers thralls from all over Skyrim, most of them unwilling, so that no one in the castle need go hungry. Anyone may feed on the thralls as much as they like, but whoever kills one answers to him.",
+        "display_name": "Rargal Thrallmaster - Keeper of Thralls",
+        "emotion": "",
+        "importance": 0.52,
+        "knowledge_key": "dawnguard.people.rargal_thrallmaster",
+        "location": "",
+        "tags": [
+          "Rargal Thrallmaster",
+          "Rargal",
+          "thralls",
+          "feeding",
+          "Nord",
+          "Castle Volkihar"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"DLC1VampireCrimeFaction\")",
+        "content": "Salonia Caelia is an Imperial vampire woman of Lord Harkon's court and an underling of Vingalmo.{% if get_quest_stage(\"DLC1VampireBaseIntro\", false) >= 200 %} Not long ago she left the castle and never came back.{% endif %}",
+        "display_name": "Salonia Caelia - Vingalmo's Underling",
+        "emotion": "",
+        "importance": 0.49,
+        "knowledge_key": "dawnguard.people.salonia_caelia",
+        "location": "",
+        "tags": [
+          "Salonia Caelia",
+          "Salonia",
+          "Vingalmo",
+          "Imperial",
+          "Castle Volkihar"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"DLC1VampireCrimeFaction\")",
+        "content": "Stalf is a Nord vampire of Lord Harkon's court and one of Orthjolf's men, curt with anyone who bothers him.{% if get_quest_stage(\"DLC1VampireBaseIntro\", false) >= 200 %} Not long ago he left the castle and never came back.{% endif %}",
+        "display_name": "Stalf - Orthjolf's Man",
+        "emotion": "",
+        "importance": 0.49,
+        "knowledge_key": "dawnguard.people.stalf",
+        "location": "",
+        "tags": [
+          "Stalf",
+          "Orthjolf",
+          "Nord",
+          "Castle Volkihar"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"DLC1VampireCrimeFaction\") and get_quest_stage(\"DLC1VQ02\", false) >= 200",
+        "content": "Modhna is a Breton vampire woman of Lord Harkon's court who leaves politics to others and serves the lord of the castle. She keeps a thrall of her own, says she has everything she needs, and wants to be left in peace.",
+        "display_name": "Modhna - Court Vampire",
+        "emotion": "",
+        "importance": 0.48,
+        "knowledge_key": "dawnguard.people.modhna",
+        "location": "",
+        "tags": [
+          "Modhna",
+          "Breton",
+          "thrall",
+          "feast",
+          "Castle Volkihar"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"DLC1VampireCrimeFaction\") and get_quest_stage(\"DLC1VQ02\", false) >= 200",
+        "content": "Namasur is a Redguard vampire of Lord Harkon's court, a loyal servant of the lord of the castle and nothing more, who says the feast never ends in Castle Volkihar and there is plenty for all.",
+        "display_name": "Namasur - Court Vampire",
+        "emotion": "",
+        "importance": 0.48,
+        "knowledge_key": "dawnguard.people.namasur",
+        "location": "",
+        "tags": [
+          "Namasur",
+          "Redguard",
+          "feast",
+          "Castle Volkihar"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"DLC1VampireCrimeFaction\") and get_quest_stage(\"DLC1VQ02\", false) >= 10",
+        "content": "Serana is Lord Harkon's daughter, a vampire of the ancient blood, who vanished from Castle Volkihar with her mother Valerica long ago while the whole court searched for them in vain. She came home after centuries, and like her father she can pass the ancient blood on to others.",
+        "display_name": "Serana - Harkon's Daughter",
+        "emotion": "",
+        "importance": 0.6,
+        "knowledge_key": "dawnguard.people.serana",
+        "location": "",
+        "tags": [
+          "Serana",
+          "Harkon",
+          "daughter",
+          "Valerica",
+          "Castle Volkihar",
+          "ancient blood"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"DLC1VampireCrimeFaction\")",
+        "content": "Valerica is Lord Harkon's wife and Serana's mother, a vampire who vanished from Castle Volkihar long ago. Harkon is sure she took Serana away from him; he set the whole court searching for them for centuries without success, and calls her a traitor.",
+        "display_name": "Valerica - Harkon's Wife",
+        "emotion": "",
+        "importance": 0.5,
+        "knowledge_key": "dawnguard.people.valerica",
+        "location": "",
+        "tags": [
+          "Valerica",
+          "Harkon",
+          "Serana",
+          "traitor",
+          "wife",
+          "Castle Volkihar"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(actorName == \"Serana\" or actorName == \"Valerica\")",
+        "content": "{% if get_quest_stage(\"DLC1VQ05\", false) < 30 %}Valerica is Serana's mother and Lord Harkon's wife, a vampire and a skilled alchemist who tended a garden in the castle courtyard for hundreds of years and studied soul gems and the Soul Cairn. When Harkon lost himself in his prophecy, she and Serana tried to stop him: Serana was sealed away with one of his Elder Scrolls, and Valerica fled the castle.{% else %}Valerica is Serana's mother and Lord Harkon's estranged wife. Like Serana she is a Daughter of Coldharbour, a pure-blooded vampire made when she was offered to Molag Bal. She fled Castle Volkihar with two Elder Scrolls and took refuge in the Soul Cairn, where the Ideal Masters turned on her and walled her in behind a barrier.{% if get_quest_stage(\"DLC1VQ05\", false) >= 200 %} She means to stay and finish her research there, and would only think of returning to Tamriel once Harkon is destroyed.{% endif %}{% endif %}",
+        "display_name": "Valerica - Serana's Mother",
+        "emotion": "",
+        "importance": 0.58,
+        "knowledge_key": "dawnguard.people.valerica",
+        "location": "",
+        "tags": [
+          "Valerica",
+          "Serana",
+          "mother",
+          "Daughter of Coldharbour",
+          "Soul Cairn",
+          "alchemist",
+          "Harkon"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"DLC1HunterFaction\") and get_quest_stage(\"DLC1VQ03Hunter\", false) >= 90",
+        "content": "Dexion Evicus is an old Imperial man, a Moth Priest of the White Gold Tower who has spent decades studying the Elder Scrolls. The Dawnguard rescued him from vampires, and he now stays at Fort Dawnguard, which he calls a remarkable fortress, to read an Elder Scroll for them.{% if get_quest_stage(\"DLC1VQElder\", false) >= 40 %} He has gone blind, having rushed to read the first scroll without the careful preparation it requires.{% endif %}",
+        "display_name": "Dexion Evicus - Moth Priest at the Fort",
+        "emotion": "",
+        "importance": 0.56,
+        "knowledge_key": "dawnguard.people.dexion_evicus",
+        "location": "",
+        "tags": [
+          "Dexion Evicus",
+          "Dexion",
+          "Moth Priest",
+          "White Gold Tower",
+          "Elder Scrolls",
+          "blind"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"DLC1VampireCrimeFaction\") and get_quest_stage(\"DLC1VQ03Vampire\", false) >= 100",
+        "content": "Dexion Evicus is an old Imperial man, a Moth Priest of the White Gold Tower who has spent decades studying the Elder Scrolls. Taken from the rival vampires who seized him on the road, he was made a thrall and sent to Castle Volkihar to read the Elder Scrolls for Lord Harkon.{% if get_quest_stage(\"DLC1VQElder\", false) >= 40 %} He has gone blind, having rushed to read the first scroll without the careful preparation it requires.{% endif %}",
+        "display_name": "Dexion Evicus - Moth Priest at the Castle",
+        "emotion": "",
+        "importance": 0.55,
+        "knowledge_key": "dawnguard.people.dexion_evicus",
+        "location": "",
+        "tags": [
+          "Dexion Evicus",
+          "Dexion",
+          "Moth Priest",
+          "thrall",
+          "Elder Scrolls",
+          "blind"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "((actorName == \"Alvide\" or actorName == \"Jayri\" or actorName == \"Sern\") or (actorName == \"Barknar\" and not is_in_faction(actorUUID, \"TownIvarsteadFaction\"))) and get_quest_stage(\"DLC1VQ05\", false) >= 20",
+        "content": "Alvide is a Nord woman camped outside the walls of Fort Dawnguard with Barknar, among the refugees fleeing the vampires. Barknar insisted they would be safe there, and inside the walls; she does not like it and hopes they can go home soon.",
+        "display_name": "Alvide - Refugee at Fort Dawnguard",
+        "emotion": "",
+        "importance": 0.48,
+        "knowledge_key": "dawnguard.people.alvide",
+        "location": "",
+        "tags": [
+          "Alvide",
+          "refugee",
+          "Barknar",
+          "Fort Dawnguard",
+          "camp",
+          "Nord"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "((actorName == \"Alvide\" or actorName == \"Jayri\" or actorName == \"Sern\") or (actorName == \"Barknar\" and not is_in_faction(actorUUID, \"TownIvarsteadFaction\"))) and get_quest_stage(\"DLC1VQ05\", false) >= 20",
+        "content": "Barknar is a Nord man camped outside Fort Dawnguard with Alvide, among the refugees fleeing the vampires. He brought her there because he cannot protect her on his own, and cannot see why the Dawnguard will not let them in.",
+        "display_name": "Barknar - Refugee at Fort Dawnguard",
+        "emotion": "",
+        "importance": 0.48,
+        "knowledge_key": "dawnguard.people.barknar",
+        "location": "",
+        "tags": [
+          "Barknar",
+          "refugee",
+          "Alvide",
+          "Fort Dawnguard",
+          "camp",
+          "Nord"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "((actorName == \"Alvide\" or actorName == \"Jayri\" or actorName == \"Sern\") or (actorName == \"Barknar\" and not is_in_faction(actorUUID, \"TownIvarsteadFaction\"))) and get_quest_stage(\"DLC1VQ05\", false) >= 20",
+        "content": "Jayri is a Redguard woman camped among the refugees outside Fort Dawnguard. She fled the creatures attacking towns in the night and worries it will never be safe to go home.",
+        "display_name": "Jayri - Refugee at Fort Dawnguard",
+        "emotion": "",
+        "importance": 0.48,
+        "knowledge_key": "dawnguard.people.jayri",
+        "location": "",
+        "tags": [
+          "Jayri",
+          "refugee",
+          "Fort Dawnguard",
+          "camp",
+          "Redguard"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "((actorName == \"Alvide\" or actorName == \"Jayri\" or actorName == \"Sern\") or (actorName == \"Barknar\" and not is_in_faction(actorUUID, \"TownIvarsteadFaction\"))) and get_quest_stage(\"DLC1VQ05\", false) >= 20",
+        "content": "Sern is a grumpy old man camped among the refugees outside Fort Dawnguard. He is sour that the Dawnguard will not let them in or feed a few extra mouths, and he will not beg Isran for protection.",
+        "display_name": "Sern - Refugee at Fort Dawnguard",
+        "emotion": "",
+        "importance": 0.48,
+        "knowledge_key": "dawnguard.people.sern",
+        "location": "",
+        "tags": [
+          "Sern",
+          "refugee",
+          "Fort Dawnguard",
+          "camp",
+          "Isran"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"SoulCairnSoulFaction\") or is_in_faction(actorUUID, \"SoulCairnSpecialFaction\") or (actorName == \"Jiub\" or actorName == \"Morven Stroud\"))",
+        "content": "Jiub is the soul of a Dark Elf from Morrowind, where people called him Saint Jiub for ridding the skies of cliff racers. He had settled in Kvatch to write his memoirs when a dremora and its minions burst into his home and caught him with a spell from a strange black crystal. He is still writing the story of his life, and means to publish it.",
+        "display_name": "Jiub - Lost Soul and Memoirist",
+        "emotion": "",
+        "importance": 0.5,
+        "knowledge_key": "dawnguard.people.jiub",
+        "location": "",
+        "tags": [
+          "Jiub",
+          "Saint Jiub",
+          "Dark Elf",
+          "memoirs",
+          "cliff racers",
+          "Morrowind"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"SoulCairnSoulFaction\") or is_in_faction(actorUUID, \"SoulCairnSpecialFaction\") or (actorName == \"Jiub\" or actorName == \"Morven Stroud\"))",
+        "content": "Morven Stroud is the soul of a Breton who says he was once one of the best traders in High Rock. He was dropped among the souls, horse, wagon and all, after selling phony ingredients to a man who turned out to work for a coven of necromancers. Gold wins no friends there, so he trades his old wares only for soul husks.",
+        "display_name": "Morven Stroud - Soul Husk Trader",
+        "emotion": "",
+        "importance": 0.5,
+        "knowledge_key": "dawnguard.people.morven_stroud",
+        "location": "",
+        "tags": [
+          "Morven Stroud",
+          "Morven",
+          "trader",
+          "soul husks",
+          "Breton",
+          "necromancers"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "((actorName == \"Arch-Curate Vyrthur\") or (actorName == \"Serana\" and get_quest_stage(\"DLC1VQ07\", false) >= 50))",
+        "content": "Knight-Paladin Gelebor is a snow elf, Arch-Curate Vyrthur's brother, sworn as a Knight-Paladin of Auri-El to protect the Great Chantry of Auri-El and its vale until he dies. He led its small band of paladins when the Betrayed overran it, and has stood as its sentinel for thousands of years since. He prefers to be called a snow elf, not Falmer.",
+        "display_name": "Knight-Paladin Gelebor - Sentinel of the Chantry",
+        "emotion": "",
+        "importance": 0.6,
+        "knowledge_key": "dawnguard.people.knight_paladin_gelebor",
+        "location": "",
+        "tags": [
+          "Knight-Paladin Gelebor",
+          "Gelebor",
+          "snow elf",
+          "Chantry of Auri-El",
+          "paladin",
+          "Vyrthur"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(actorName == \"Knight-Paladin Gelebor\")",
+        "content": "{% if get_quest_stage(\"DLC1VQ07\", false) >= 140 %}Arch-Curate Vyrthur, Gelebor's brother and the last Arch-Curate of the Chantry of Auri-El, is dead, and the wayshrines he held from his Inner Sanctum are restored.{% else %}Arch-Curate Vyrthur is Gelebor's brother, a snow elf and the Arch-Curate of the Chantry of Auri-El, whom Initiates came to see in the Inner Sanctum at the end of their pilgrimage. Gelebor believes the Betrayed corrupted him when they breached the Sanctum; he is no longer the brother Gelebor knew, and only stands and watches, as though waiting.{% endif %}",
+        "display_name": "Arch-Curate Vyrthur - Arch-Curate of Auri-El",
+        "emotion": "",
+        "importance": 0.6,
+        "knowledge_key": "dawnguard.people.arch_curate_vyrthur",
+        "location": "",
+        "tags": [
+          "Arch-Curate Vyrthur",
+          "Vyrthur",
+          "Arch-Curate",
+          "Inner Sanctum",
+          "Chantry of Auri-El",
+          "Gelebor"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"CrimeFactionRift\"))",
+        "content": "Fort Dawnguard is an old keep in Dayspring Canyon, southeast of Riften. A Jarl of Riften built it back in the Second Era, and it is something of a black mark on the hold's history; for years it stood as a crumbling ruin.",
+        "display_name": "Fort Dawnguard",
+        "emotion": "",
+        "importance": 0.48,
+        "knowledge_key": "dawnguard.place.fort_dawnguard",
+        "location": "",
+        "tags": [
+          "Fort Dawnguard",
+          "Dayspring Canyon",
+          "Riften",
+          "keep",
+          "Second Era",
+          "ruin"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"DLC1VampireCrimeFaction\") and get_quest_stage(\"DLC1VQ01MiscObjective\", false) >= 5",
+        "content": "The Dawnguard are a splinter of the Vigilants of Stendarr, more ambitious than the rest and bent on exterminating vampires, noble and brute alike, from an old fort they have made their own. The court does not count them a serious threat, but will not leave them unchecked.{% if get_quest_stage(\"DLC1RV10\", false) >= 100 %} Their leaders have since been slain in their own fort, though the rest may writhe a while longer.{% endif %}",
+        "display_name": "Fort Dawnguard - The Court's View",
+        "emotion": "",
+        "importance": 0.53,
+        "knowledge_key": "dawnguard.place.fort_dawnguard",
+        "location": "",
+        "tags": [
+          "Dawnguard",
+          "Fort Dawnguard",
+          "vampire hunters",
+          "Vigilants",
+          "threat"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"DLC1HunterFaction\")",
+        "content": "Fort Dawnguard, in Dayspring Canyon southeast of Riften, is the Dawnguard's stronghold, an old keep Isran spent years repairing. Isran tells that a Jarl of Riften built it in the Second Era to hold his son, turned vampire, and that its guards, once forced to put him down, were banished and went on hunting vampires. Sorine has heard that they became vampires themselves instead and preyed on the Rift.{% if get_quest_stage(\"DLC1VQ05\", false) >= 20 %} Refugees fleeing the vampires now camp outside the walls, though Isran will not let them in.{% endif %}",
+        "display_name": "Fort Dawnguard - Stronghold of the Dawnguard",
+        "emotion": "",
+        "importance": 0.57,
+        "knowledge_key": "dawnguard.place.fort_dawnguard",
+        "location": "",
+        "tags": [
+          "Fort Dawnguard",
+          "Dawnguard",
+          "Isran",
+          "Dayspring Canyon",
+          "old Dawnguard",
+          "refugees"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"CrimeFactionHaafingar\"))",
+        "content": "Castle Volkihar is a ruined castle on an island off the northern coast, due west of Solitude toward the border with High Rock. Sailors call the place cursed and steer well clear of it.",
+        "display_name": "Castle Volkihar",
+        "emotion": "",
+        "importance": 0.45,
+        "knowledge_key": "dawnguard.place.castle_volkihar",
+        "location": "",
+        "tags": [
+          "Castle Volkihar",
+          "castle",
+          "island",
+          "cursed",
+          "coast",
+          "Haafingar"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"DLC1VampireCrimeFaction\") or (actorName == \"Serana\" or actorName == \"Valerica\"))",
+        "content": "Castle Volkihar, on an island off the northern coast west of Solitude and reached by boat, is the seat of Lord Harkon's court of vampires and Serana's family home. A watchman keeps the gate and drives off trespassers. Within, the court feeds on the thralls Rargal gathers, Hestla keeps the forge burning, and there is a shrine to Molag Bal. Valerica's old garden in the courtyard has lain in ruin since she fled.",
+        "display_name": "Castle Volkihar - Seat of the Court",
+        "emotion": "",
+        "importance": 0.55,
+        "knowledge_key": "dawnguard.place.castle_volkihar",
+        "location": "",
+        "tags": [
+          "Castle Volkihar",
+          "court",
+          "island",
+          "thralls",
+          "feast",
+          "Molag Bal",
+          "courtyard"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"CrimeFactionHaafingar\"))",
+        "content": "Icewater Jetty is a jetty on the coast northwest of Dragon Bridge.",
+        "display_name": "Icewater Jetty",
+        "emotion": "",
+        "importance": 0.44,
+        "knowledge_key": "dawnguard.place.icewater_jetty",
+        "location": "",
+        "tags": [
+          "Icewater Jetty",
+          "jetty",
+          "coast",
+          "Haafingar",
+          "Dragon Bridge"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"CrimeFactionHaafingar\"))",
+        "content": "Forebears' Holdout is a cave a short way southeast of Dragon Bridge.",
+        "display_name": "Forebears' Holdout",
+        "emotion": "",
+        "importance": 0.44,
+        "knowledge_key": "dawnguard.place.forebears_holdout",
+        "location": "",
+        "tags": [
+          "Forebears' Holdout",
+          "cave",
+          "Dragon Bridge",
+          "Haafingar"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"CrimeFactionPale\"))",
+        "content": "Dimhollow Crypt is an old crypt a short way east of Stonehills, in the Pale.",
+        "display_name": "Dimhollow Crypt",
+        "emotion": "",
+        "importance": 0.44,
+        "knowledge_key": "dawnguard.place.dimhollow_crypt",
+        "location": "",
+        "tags": [
+          "Dimhollow Crypt",
+          "crypt",
+          "Stonehills",
+          "the Pale"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"CrimeFactionRift\"))",
+        "content": "Redwater Den lies in the Rift, southwest of Shor's Stone.",
+        "display_name": "Redwater Den",
+        "emotion": "",
+        "importance": 0.44,
+        "knowledge_key": "dawnguard.place.redwater_den",
+        "location": "",
+        "tags": [
+          "Redwater Den",
+          "Redwater",
+          "Shor's Stone",
+          "Rift"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"CrimeFactionRift\"))",
+        "content": "Ruunvald Excavation is a dig a short way east of Shor's Stone.",
+        "display_name": "Ruunvald Excavation",
+        "emotion": "",
+        "importance": 0.44,
+        "knowledge_key": "dawnguard.place.ruunvald_excavation",
+        "location": "",
+        "tags": [
+          "Ruunvald Excavation",
+          "Ruunvald",
+          "excavation",
+          "Shor's Stone",
+          "Rift"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"CrimeFactionWhiterun\"))",
+        "content": "Moldering Ruins is an old ruin a short way west of Rorikstead.",
+        "display_name": "Moldering Ruins",
+        "emotion": "",
+        "importance": 0.44,
+        "knowledge_key": "dawnguard.place.moldering_ruins",
+        "location": "",
+        "tags": [
+          "Moldering Ruins",
+          "ruins",
+          "Rorikstead",
+          "Whiterun Hold"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"CrimeFactionFalkreath\"))",
+        "content": "Arkngthamz is a Dwarven ruin in the far northwest of Falkreath Hold, south of Karthwasten.",
+        "display_name": "Arkngthamz",
+        "emotion": "",
+        "importance": 0.44,
+        "knowledge_key": "dawnguard.place.arkngthamz",
+        "location": "",
+        "tags": [
+          "Arkngthamz",
+          "Dwarven ruin",
+          "Dwemer",
+          "Falkreath Hold",
+          "Karthwasten"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"CrimeFactionReach\"))",
+        "content": "Darkfall Cave is a cave in the mountains northwest of Karthwasten.",
+        "display_name": "Darkfall Cave",
+        "emotion": "",
+        "importance": 0.44,
+        "knowledge_key": "dawnguard.place.darkfall_cave",
+        "location": "",
+        "tags": [
+          "Darkfall Cave",
+          "cave",
+          "Karthwasten",
+          "Reach"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"SoulCairnSoulFaction\") or is_in_faction(actorUUID, \"SoulCairnSpecialFaction\") or (actorName == \"Morven Stroud\" or actorName == \"Valerica\" or actorName == \"Durnehviir\" or actorName == \"Serana\"))",
+        "content": "The Soul Cairn is a sliver of Oblivion ruled by unseen beings called the Ideal Masters, who hunger for souls. The souls caught in black soul gems end up there, and necromancers trade the Masters souls for the power to summon its undead, though those who break a bargain with them pay dearly. Its Keepers and its undead dragon Durnehviir serve the Masters.",
+        "display_name": "Soul Cairn",
+        "emotion": "",
+        "importance": 0.58,
+        "knowledge_key": "dawnguard.place.soul_cairn",
+        "location": "",
+        "tags": [
+          "Soul Cairn",
+          "Ideal Masters",
+          "souls",
+          "black soul gems",
+          "necromancers",
+          "Keepers",
+          "Oblivion"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "((actorName == \"Knight-Paladin Gelebor\" or actorName == \"Arch-Curate Vyrthur\") or (actorName == \"Serana\" and get_quest_stage(\"DLC1VQ07\", false) >= 50))",
+        "content": "The Forgotten Vale, reached through Darkfall Cave, holds the Great Chantry of Auri-El, the heart of the snow elves' faith, built near the beginning of the First Era as a retreat for those seeking enlightenment. Initiates walked from wayshrine to wayshrine, five in all, each tended by a Prelate, toward the Inner Sanctum. The Betrayed overran it long ago and slaughtered its people.{% if get_quest_stage(\"DLC1VQ07\", false) >= 140 %} With Vyrthur dead, Gelebor alone keeps watch over it.{% endif %}",
+        "display_name": "Forgotten Vale",
+        "emotion": "",
+        "importance": 0.58,
+        "knowledge_key": "dawnguard.place.forgotten_vale",
+        "location": "",
+        "tags": [
+          "Forgotten Vale",
+          "Chantry of Auri-El",
+          "snow elves",
+          "wayshrines",
+          "Inner Sanctum",
+          "Darkfall Cave"
+        ],
+        "type": "KNOWLEDGE"
+      }
+    ]
+  }
+}

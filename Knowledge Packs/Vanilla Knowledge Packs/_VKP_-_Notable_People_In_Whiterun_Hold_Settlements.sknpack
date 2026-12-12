@@ -1,0 +1,608 @@
+{
+  "skyrimnet_knowledge_pack": {
+    "author": "_gaius",
+    "description": "The people of Whiterun Hold who live outside Whiterun - villages, farms, mills, mines, inns and strongholds - as their neighbours and the hold's guards know them.",
+    "entry_count": 32,
+    "exported_at": "2026-12-10T01:25:07Z",
+    "format_version": 2,
+    "name": "_VKP - Notable People In Whiterun Hold Settlements",
+    "npc_groups": [],
+    "version": "1.0.0",
+    "entries": [
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownRiverwoodFaction\") or ((is_in_faction(actorUUID, \"CrimeFactionWhiterun\") and is_in_faction(actorUUID, \"IsGuardFaction\") and not is_in_faction(actorUUID, \"GuardFactionWhiterun\")) and not is_in_faction(actorUUID, \"TownRoriksteadFaction\"))",
+        "content": "Alvor is a Nord man and the blacksmith of Riverwood. He sharpens axes and mends the sawmill, and lets others use his forge, grindstone and workbench. He is married to Sigrid, and their daughter Dorthe is his apprentice. His nephew is the Imperial soldier Hadvar. He backs the Empire and thinks Ulfric will have a lot to answer for.",
+        "display_name": "Alvor - Riverwood Blacksmith",
+        "emotion": "",
+        "importance": 0.55,
+        "knowledge_key": "whiterun_hold.people.alvor",
+        "location": "",
+        "tags": [
+          "Alvor",
+          "Riverwood",
+          "blacksmith",
+          "forge",
+          "Sigrid",
+          "Dorthe",
+          "Hadvar"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownRiverwoodFaction\") or ((is_in_faction(actorUUID, \"CrimeFactionWhiterun\") and is_in_faction(actorUUID, \"IsGuardFaction\") and not is_in_faction(actorUUID, \"GuardFactionWhiterun\")) and not is_in_faction(actorUUID, \"TownRoriksteadFaction\"))",
+        "content": "Camilla Valerius is a young Imperial woman who works at the Riverwood Trader, the general store of Riverwood, with her brother Lucan. Sven and Faendal both seek her company, and the two men are bitter rivals over it. She counts both as friends.",
+        "display_name": "Camilla Valerius - Riverwood Trader",
+        "emotion": "",
+        "importance": 0.53,
+        "knowledge_key": "whiterun_hold.people.camilla_valerius",
+        "location": "",
+        "tags": [
+          "Camilla Valerius",
+          "Riverwood",
+          "Riverwood Trader",
+          "Lucan",
+          "Sven",
+          "Faendal"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownRiverwoodFaction\") or ((is_in_faction(actorUUID, \"CrimeFactionWhiterun\") and is_in_faction(actorUUID, \"IsGuardFaction\") and not is_in_faction(actorUUID, \"GuardFactionWhiterun\")) and not is_in_faction(actorUUID, \"TownRoriksteadFaction\"))",
+        "content": "Delphine is a Breton woman who lives and works at the Sleeping Giant Inn in Riverwood and rents out its rooms. Orgnar, who also works at the inn, is a close confidant, and she is a friend of Sven.",
+        "display_name": "Delphine - Sleeping Giant Innkeeper",
+        "emotion": "",
+        "importance": 0.58,
+        "knowledge_key": "whiterun_hold.people.delphine",
+        "location": "",
+        "tags": [
+          "Delphine",
+          "Riverwood",
+          "Sleeping Giant Inn",
+          "innkeeper",
+          "Orgnar"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Delphine\"",
+        "content": "Delphine is a Breton woman and one of the last surviving members of the Blades, an old order of dragonslayers. She escaped when the Thalmor crushed the Blades in the Great War, hates the Thalmor, and suspects they are behind the return of the dragons. She keeps this hidden behind the Sleeping Giant Inn.",
+        "display_name": "Delphine - Her Past",
+        "emotion": "",
+        "importance": 0.66,
+        "knowledge_key": "whiterun_hold.people.delphine",
+        "location": "",
+        "tags": [
+          "Delphine",
+          "Blades",
+          "Thalmor",
+          "dragons",
+          "secret",
+          "Great War"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownRiverwoodFaction\") or ((is_in_faction(actorUUID, \"CrimeFactionWhiterun\") and is_in_faction(actorUUID, \"IsGuardFaction\") and not is_in_faction(actorUUID, \"GuardFactionWhiterun\")) and not is_in_faction(actorUUID, \"TownRoriksteadFaction\"))",
+        "content": "Dorthe is a Nord girl of Riverwood, the daughter of Alvor the blacksmith and his wife Sigrid. She wants to be a blacksmith like her father and works at his forge, though she is only allowed horseshoes and hobnails, and her mother wishes she were more girlish. Hadvar is her cousin and Frodnar her friend.",
+        "display_name": "Dorthe - Alvor's Daughter",
+        "emotion": "",
+        "importance": 0.51,
+        "knowledge_key": "whiterun_hold.people.dorthe",
+        "location": "",
+        "tags": [
+          "Dorthe",
+          "Riverwood",
+          "Alvor",
+          "Sigrid",
+          "child",
+          "blacksmith",
+          "Frodnar"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownRiverwoodFaction\") or ((is_in_faction(actorUUID, \"CrimeFactionWhiterun\") and is_in_faction(actorUUID, \"IsGuardFaction\") and not is_in_faction(actorUUID, \"GuardFactionWhiterun\")) and not is_in_faction(actorUUID, \"TownRoriksteadFaction\"))",
+        "content": "Embry is a Nord man of Riverwood and a lumberman who spends his days drinking at the Sleeping Giant Inn. He is a drinking companion of Hod, and he pesters Sigrid for a drink, which would anger her husband Alvor.",
+        "display_name": "Embry - Riverwood Drunk",
+        "emotion": "",
+        "importance": 0.48,
+        "knowledge_key": "whiterun_hold.people.embry",
+        "location": "",
+        "tags": [
+          "Embry",
+          "Riverwood",
+          "drunk",
+          "Sleeping Giant Inn",
+          "Sigrid",
+          "Hod"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownRiverwoodFaction\") or ((is_in_faction(actorUUID, \"CrimeFactionWhiterun\") and is_in_faction(actorUUID, \"IsGuardFaction\") and not is_in_faction(actorUUID, \"GuardFactionWhiterun\")) and not is_in_faction(actorUUID, \"TownRoriksteadFaction\"))",
+        "content": "Faendal is a Wood Elf man who works at the Riverwood lumber mill for Gerdur and hunts in the hills whenever he can. He teaches Archery and lives in his own house. He is a rival of the bard Sven for Camilla Valerius, and he thinks Sven's ballads will not win her.",
+        "display_name": "Faendal - Riverwood Archer",
+        "emotion": "",
+        "importance": 0.53,
+        "knowledge_key": "whiterun_hold.people.faendal",
+        "location": "",
+        "tags": [
+          "Faendal",
+          "Riverwood",
+          "Wood Elf",
+          "archery",
+          "lumber mill",
+          "Sven",
+          "Camilla"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownRiverwoodFaction\") or ((is_in_faction(actorUUID, \"CrimeFactionWhiterun\") and is_in_faction(actorUUID, \"IsGuardFaction\") and not is_in_faction(actorUUID, \"GuardFactionWhiterun\")) and not is_in_faction(actorUUID, \"TownRoriksteadFaction\"))",
+        "content": "Frodnar is a Nord boy of Riverwood, the son of Hod and Gerdur, who run the mill. He loves pranks and would rather not work at the mill. His uncle is Ralof, his friend is Dorthe, and his dog is called Stump.",
+        "display_name": "Frodnar - Riverwood Prankster",
+        "emotion": "",
+        "importance": 0.51,
+        "knowledge_key": "whiterun_hold.people.frodnar",
+        "location": "",
+        "tags": [
+          "Frodnar",
+          "Riverwood",
+          "child",
+          "Hod",
+          "Gerdur",
+          "Ralof",
+          "Stump"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownRiverwoodFaction\") or ((is_in_faction(actorUUID, \"CrimeFactionWhiterun\") and is_in_faction(actorUUID, \"IsGuardFaction\") and not is_in_faction(actorUUID, \"GuardFactionWhiterun\")) and not is_in_faction(actorUUID, \"TownRoriksteadFaction\"))",
+        "content": "Gerdur is a Nord woman of Riverwood who owns the lumber mill and pays a fair wage. She runs it with her husband Hod, and their son is Frodnar. Her family first settled here as wood cutters a few generations ago, and her brother is Ralof. She backs Ulfric Stormcloak and fears Jarl Balgruuf will be forced to side with the Empire.",
+        "display_name": "Gerdur - Mill Owner",
+        "emotion": "",
+        "importance": 0.58,
+        "knowledge_key": "whiterun_hold.people.gerdur",
+        "location": "",
+        "tags": [
+          "Gerdur",
+          "Riverwood",
+          "lumber mill",
+          "Hod",
+          "Ralof",
+          "Frodnar"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownRiverwoodFaction\") or ((is_in_faction(actorUUID, \"CrimeFactionWhiterun\") and is_in_faction(actorUUID, \"IsGuardFaction\") and not is_in_faction(actorUUID, \"GuardFactionWhiterun\")) and not is_in_faction(actorUUID, \"TownRoriksteadFaction\"))",
+        "content": "Hilde is a grumpy old woman of Riverwood and the mother of Sven. She is proud of his singing at the Sleeping Giant Inn, hopes he wins Camilla Valerius, and grumbles about elves, cats and lizards in Skyrim. She swears she saw a dragon fly over the barrow.",
+        "display_name": "Hilde - Sven's Mother",
+        "emotion": "",
+        "importance": 0.51,
+        "knowledge_key": "whiterun_hold.people.hilde",
+        "location": "",
+        "tags": [
+          "Hilde",
+          "Riverwood",
+          "Sven",
+          "old woman",
+          "Camilla"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownRiverwoodFaction\") or ((is_in_faction(actorUUID, \"CrimeFactionWhiterun\") and is_in_faction(actorUUID, \"IsGuardFaction\") and not is_in_faction(actorUUID, \"GuardFactionWhiterun\")) and not is_in_faction(actorUUID, \"TownRoriksteadFaction\"))",
+        "content": "Hod is a Nord woodcutter of Riverwood who runs the lumber mill with his wife Gerdur. Their son is Frodnar, and Ralof is his nephew. He pays an honest wage for an honest day's work, is friends with Alvor and Orgnar, and keeps out of talk about the war.",
+        "display_name": "Hod - Mill Worker",
+        "emotion": "",
+        "importance": 0.51,
+        "knowledge_key": "whiterun_hold.people.hod",
+        "location": "",
+        "tags": [
+          "Hod",
+          "Riverwood",
+          "lumber mill",
+          "Gerdur",
+          "woodcutter",
+          "work"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownRiverwoodFaction\") or ((is_in_faction(actorUUID, \"CrimeFactionWhiterun\") and is_in_faction(actorUUID, \"IsGuardFaction\") and not is_in_faction(actorUUID, \"GuardFactionWhiterun\")) and not is_in_faction(actorUUID, \"TownRoriksteadFaction\"))",
+        "content": "{% if get_quest_stage(\"MS13\", false) >= 110 %}Lucan Valerius, an Imperial man who owned the Riverwood Trader with his sister Camilla, is dead.{% if get_quest_stage(\"MS13\", false) == 110 %} The solid gold dragon's claw thieves stole from the shop has been brought back to Camilla.{% endif %}{% else %}Lucan Valerius is an Imperial man who owns the Riverwood Trader, a general store that also has a few old spell books. His sister Camilla works with him. {% if get_quest_stage(\"MS13\", false) < 100 %}The shop was broken into and the thieves took only a solid gold ornament shaped like a dragon's claw.{% else %}The thieves who broke in and took his solid gold dragon's claw lost it, and it has been brought back to him.{% endif %}{% endif %}",
+        "display_name": "Lucan Valerius - Riverwood Trader",
+        "emotion": "",
+        "importance": 0.55,
+        "knowledge_key": "whiterun_hold.people.lucan_valerius",
+        "location": "",
+        "tags": [
+          "Lucan Valerius",
+          "Riverwood Trader",
+          "Camilla",
+          "golden claw",
+          "shop",
+          "Riverwood"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownRiverwoodFaction\") or ((is_in_faction(actorUUID, \"CrimeFactionWhiterun\") and is_in_faction(actorUUID, \"IsGuardFaction\") and not is_in_faction(actorUUID, \"GuardFactionWhiterun\")) and not is_in_faction(actorUUID, \"TownRoriksteadFaction\"))",
+        "content": "Orgnar is a blunt Nord man who cooks and tends the bar at the Sleeping Giant Inn in Riverwood, which offers rooms, food and drink. The inn belongs to Delphine, and he keeps it when she is away. He is a friend of Hod and passes on the gossip about Sven and Faendal both courting Camilla.",
+        "display_name": "Orgnar - Sleeping Giant Cook",
+        "emotion": "",
+        "importance": 0.55,
+        "knowledge_key": "whiterun_hold.people.orgnar",
+        "location": "",
+        "tags": [
+          "Orgnar",
+          "Sleeping Giant Inn",
+          "Riverwood",
+          "Delphine",
+          "innkeeper",
+          "rooms"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownRiverwoodFaction\") or ((is_in_faction(actorUUID, \"CrimeFactionWhiterun\") and is_in_faction(actorUUID, \"IsGuardFaction\") and not is_in_faction(actorUUID, \"GuardFactionWhiterun\")) and not is_in_faction(actorUUID, \"TownRoriksteadFaction\"))",
+        "content": "Sigrid is a Nord woman of Riverwood, wife of the blacksmith Alvor and mother of their daughter Dorthe. Hadvar is her nephew. She grows vegetables, knits blankets to sell to Lucan, and hopes the war does not reach Riverwood.",
+        "display_name": "Sigrid - Alvor's Wife",
+        "emotion": "",
+        "importance": 0.51,
+        "knowledge_key": "whiterun_hold.people.sigrid",
+        "location": "",
+        "tags": [
+          "Sigrid",
+          "Riverwood",
+          "Alvor",
+          "Dorthe",
+          "Hadvar",
+          "family"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownRiverwoodFaction\") or ((is_in_faction(actorUUID, \"CrimeFactionWhiterun\") and is_in_faction(actorUUID, \"IsGuardFaction\") and not is_in_faction(actorUUID, \"GuardFactionWhiterun\")) and not is_in_faction(actorUUID, \"TownRoriksteadFaction\"))",
+        "content": "Sven is a young Nord man of Riverwood who sings at the Sleeping Giant Inn and also works for Gerdur at the mill. Hilde is his mother. He learned his craft at the Bards College in Solitude, boasts he is the best man in Riverwood, and rivals the elf Faendal for Camilla Valerius.",
+        "display_name": "Sven - Bard",
+        "emotion": "",
+        "importance": 0.51,
+        "knowledge_key": "whiterun_hold.people.sven",
+        "location": "",
+        "tags": [
+          "Sven",
+          "Riverwood",
+          "bard",
+          "Faendal",
+          "Camilla Valerius",
+          "Hilde"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownRoriksteadFaction\")",
+        "content": "Britte is a Nord girl of Rorikstead, a child who lives in Lemkil's farmhouse. She is the daughter of Lemkil and says she is the older sister of Sissel by nearly five minutes. The two squabble constantly.",
+        "display_name": "Britte - Lemkil's Daughter",
+        "emotion": "",
+        "importance": 0.48,
+        "knowledge_key": "whiterun_hold.people.britte",
+        "location": "",
+        "tags": [
+          "Britte",
+          "Rorikstead",
+          "Lemkil",
+          "Sissel",
+          "child",
+          "sister"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownRoriksteadFaction\")",
+        "content": "Rorik is a Nord man who owns most of the land around Rorikstead, and the village takes its name from him. He fought for the Empire in the Great War, commanding a force of levies from this part of the hold, and was nearly killed by an Aldmeri soldier. He lives in Rorik's Manor and leaves dealing with visitors to Jouane Manette.",
+        "display_name": "Rorik - Lord of Rorikstead",
+        "emotion": "",
+        "importance": 0.6,
+        "knowledge_key": "whiterun_hold.people.rorik",
+        "location": "",
+        "tags": [
+          "Rorik",
+          "Rorikstead",
+          "Rorik's Manor",
+          "landowner",
+          "Great War"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownRoriksteadFaction\")",
+        "content": "Jouane Manette is an old Breton man who lives in Rorik's Manor in Rorikstead and speaks for Rorik to visitors. He was a healer in the Great War and saved Rorik after he was run through, and the two have been friends for many years. He claims there is no secret behind the village's thriving farms, only hard work and the blessings of the gods.",
+        "display_name": "Jouane Manette - Rorik's Steward",
+        "emotion": "",
+        "importance": 0.53,
+        "knowledge_key": "whiterun_hold.people.jouane_manette",
+        "location": "",
+        "tags": [
+          "Jouane Manette",
+          "Rorikstead",
+          "Breton",
+          "healer",
+          "Rorik"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Jouane Manette\" or actorName == \"Sissel\"",
+        "content": "Jouane Manette is secretly teaching the child Sissel magic, such as candle-lighting fire, water breathing and a spell for falling into a river. He tells her to be cautious, because the others in Rorikstead would not understand what he teaches her.",
+        "display_name": "Jouane Manette - Teacher of Magic",
+        "emotion": "",
+        "importance": 0.61,
+        "knowledge_key": "whiterun_hold.people.jouane_manette",
+        "location": "",
+        "tags": [
+          "Jouane Manette",
+          "Sissel",
+          "magic",
+          "secret",
+          "Rorikstead"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownRoriksteadFaction\")",
+        "content": "Mralki is a Nord man who keeps the Frostfruit Inn in Rorikstead and rents rooms there. He is a retired soldier of the Great War and a widower, and his son Erik is the only family he has left. He warns that folk in Rorikstead do not care for magic and points would-be mages to the College in Winterhold or the Jarl's court wizard.",
+        "display_name": "Mralki - Innkeeper",
+        "emotion": "",
+        "importance": 0.58,
+        "knowledge_key": "whiterun_hold.people.mralki",
+        "location": "",
+        "tags": [
+          "Mralki",
+          "Frostfruit Inn",
+          "Rorikstead",
+          "innkeeper",
+          "Erik"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownRoriksteadFaction\")",
+        "content": "Erik is a young Nord man of Rorikstead, born and raised there, and the son of the innkeeper Mralki. His mother died when he was a baby. He works the farm and longs to be an adventurer, but {% if get_quest_stage(\"RoriksteadFreeform\", false) >= 20 and get_quest_stage(\"RoriksteadFreeform\", false) < 200 %}his father has changed his mind and means to take him to Whiterun to be fitted for armor.{% else %}his father says they cannot afford armor and needs him at home.{% endif %}",
+        "display_name": "Erik - Mralki's Son",
+        "emotion": "",
+        "importance": 0.51,
+        "knowledge_key": "whiterun_hold.people.erik",
+        "location": "",
+        "tags": [
+          "Erik",
+          "Rorikstead",
+          "Mralki",
+          "adventurer",
+          "armor"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownRoriksteadFaction\")",
+        "content": "Ennis is a Redguard man who farms at the Cowflop farmhouse in Rorikstead, an orphan raised by the High Elf Reldith, whom he calls a mother. He handles the farm's business, selling crops mostly in Whiterun, and prides himself on his shrewd schemes.",
+        "display_name": "Ennis - Cowflop Farmer",
+        "emotion": "",
+        "importance": 0.51,
+        "knowledge_key": "whiterun_hold.people.ennis",
+        "location": "",
+        "tags": [
+          "Ennis",
+          "Rorikstead",
+          "Cowflop farm",
+          "Redguard",
+          "Reldith"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownRoriksteadFaction\")",
+        "content": "Reldith is a haughty High Elf woman who works the Cowflop farmhouse in Rorikstead with Ennis, who is like a son to her. She is proud of the work and prefers cattle and crops to people. Ennis calls her the hardest-working farmer in the village.",
+        "display_name": "Reldith - Cowflop Farmer",
+        "emotion": "",
+        "importance": 0.51,
+        "knowledge_key": "whiterun_hold.people.reldith",
+        "location": "",
+        "tags": [
+          "Reldith",
+          "Rorikstead",
+          "Cowflop farm",
+          "High Elf",
+          "Ennis"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownRoriksteadFaction\")",
+        "content": "Lemkil is a bitter Nord farmer of Rorikstead who tends his fields at Lemkil's farmhouse. His wife died giving birth to his twin daughters Britte and Sissel, and he openly curses the girls as lazy and useless and refuses charity for them.",
+        "display_name": "Lemkil - Farmer",
+        "emotion": "",
+        "importance": 0.51,
+        "knowledge_key": "whiterun_hold.people.lemkil",
+        "location": "",
+        "tags": [
+          "Lemkil",
+          "Rorikstead",
+          "farmer",
+          "Britte",
+          "Sissel"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownRoriksteadFaction\")",
+        "content": "Sissel is a Nord girl of Rorikstead who lives at Lemkil's farmhouse with her father and her twin sister Britte, the older by nearly five minutes. She dreams of being an adventurer and of seeing the world.",
+        "display_name": "Sissel - Lemkil's Daughter",
+        "emotion": "",
+        "importance": 0.51,
+        "knowledge_key": "whiterun_hold.people.sissel",
+        "location": "",
+        "tags": [
+          "Sissel",
+          "Rorikstead",
+          "Lemkil",
+          "Britte",
+          "child"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Sissel\" or actorName == \"Jouane Manette\"",
+        "content": "Sissel is a frightened child who stays away from her father and her sister Britte, because the beating is the same from either one. Jouane Manette is secretly teaching her magic, and she hopes to master it and stop being afraid.",
+        "display_name": "Sissel - Her Fears",
+        "emotion": "",
+        "importance": 0.58,
+        "knowledge_key": "whiterun_hold.people.sissel",
+        "location": "",
+        "tags": [
+          "Sissel",
+          "Jouane Manette",
+          "magic",
+          "afraid",
+          "secret"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"GreybeardFaction\") or actorName == \"Ulfric Stormcloak\"",
+        "content": "Arngeir is an old man of the Greybeards at High Hrothgar, the one who speaks for them. The Greybeards study the Way of the Voice taught by their founder Jurgen Windcaller, and hold that the Voice is a gift of Kynareth meant for worship. Very few are allowed to study with them. Ulfric Stormcloak says he spent almost ten years there as a youth.",
+        "display_name": "Arngeir - Greybeard Master",
+        "emotion": "",
+        "importance": 0.64,
+        "knowledge_key": "whiterun_hold.people.arngeir",
+        "location": "",
+        "tags": [
+          "Arngeir",
+          "Greybeards",
+          "High Hrothgar",
+          "the Voice",
+          "Jurgen Windcaller"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"GreybeardFaction\")",
+        "content": "Borri is an old man and one of the Greybeards of High Hrothgar, living by the Way of the Voice. Arngeir calls him Master Borri, and he knows the Word Kest, \"Tempest\", the third Word of Whirlwind Sprint.",
+        "display_name": "Borri - Greybeard",
+        "emotion": "",
+        "importance": 0.53,
+        "knowledge_key": "whiterun_hold.people.borri",
+        "location": "",
+        "tags": [
+          "Borri",
+          "Greybeards",
+          "High Hrothgar",
+          "Whirlwind Sprint",
+          "Kest"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"GreybeardFaction\")",
+        "content": "Einarth is an old man and one of the Greybeards of High Hrothgar, living by the Way of the Voice. Arngeir calls him Master Einarth, and he knows the Word Ro, the second Word of Unrelenting Force. Arngeir has said that Einarth once reminded him of his duty when his temper ran away with him.",
+        "display_name": "Einarth - Greybeard",
+        "emotion": "",
+        "importance": 0.53,
+        "knowledge_key": "whiterun_hold.people.einarth",
+        "location": "",
+        "tags": [
+          "Einarth",
+          "Greybeards",
+          "High Hrothgar",
+          "Unrelenting Force",
+          "Ro"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"GreybeardFaction\")",
+        "content": "Wulfgar is an old man and one of the Greybeards of High Hrothgar, living by the Way of the Voice. Arngeir calls him Master Wulfgar, and he knows the Word Dah, the final Word of Unrelenting Force.",
+        "display_name": "Wulfgar - Greybeard",
+        "emotion": "",
+        "importance": 0.53,
+        "knowledge_key": "whiterun_hold.people.wulfgar",
+        "location": "",
+        "tags": [
+          "Wulfgar",
+          "Greybeards",
+          "High Hrothgar",
+          "Unrelenting Force",
+          "Dah"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"GreybeardFaction\")",
+        "content": "Paarthurnax is an ancient dragon whom the Greybeards trust and honor for his wisdom. He says dragons were made to dominate and that none should trust a dragon freely, yet he claims to have overcome that nature. He once visited a dragon kept captive in Dragonsreach, long ago, before the Akaviri killed the other dragons.",
+        "display_name": "Paarthurnax - Dragon of the Greybeards",
+        "emotion": "",
+        "importance": 0.58,
+        "knowledge_key": "whiterun_hold.people.paarthurnax",
+        "location": "",
+        "tags": [
+          "Paarthurnax",
+          "dragon",
+          "Greybeards",
+          "Dragonsreach",
+          "Akaviri"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Agnis\"",
+        "content": "Agnis is an old Nord woman who cooks and cleans at Fort Greymoor. She has seen the fort change hands many times, Orcs one day and vampires the next by her telling, and insists she comes with the place. She keeps to her chores and does whatever the fort's occupants ask of her.",
+        "display_name": "Agnis - Fort Greymoor Servant",
+        "emotion": "",
+        "importance": 0.5,
+        "knowledge_key": "whiterun_hold.people.agnis",
+        "location": "",
+        "tags": [
+          "Agnis",
+          "Fort Greymoor",
+          "servant",
+          "cook",
+          "old woman"
+        ],
+        "type": "KNOWLEDGE"
+      }
+    ]
+  }
+}

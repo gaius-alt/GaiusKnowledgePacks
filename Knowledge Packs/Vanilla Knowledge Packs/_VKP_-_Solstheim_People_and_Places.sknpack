@@ -1,0 +1,2097 @@
+{
+  "skyrimnet_knowledge_pack": {
+    "author": "_gaius",
+    "description": "The people of Solstheim's communities - Raven Rock, Skaal Village, Tel Mithryn and Thirsk Mead Hall - and the island's places, from its settlements and sacred Stones to its ruins, mines and barrows. Each entry is known only to the community it belongs to, or to the few the game shows knowing it.",
+    "entry_count": 111,
+    "exported_at": "2026-12-10T01:45:02Z",
+    "format_version": 2,
+    "name": "_VKP - Solstheim People and Places",
+    "npc_groups": [],
+    "version": "1.0.0",
+    "entries": [
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"DLC2CrimeRavenRockFaction\") and not is_in_faction(actorUUID, \"DLC2TelMithrynFaction\") and actorName != \"Niyya\") or actorName == \"Drovas Relvi\" or actorName == \"Teldryn Sero\"",
+        "content": "Lleril Morvayn is a Dunmer man, Councilor of Raven Rock and House Redoran's representative on Solstheim, who lives in Morvayn Manor. He came from Blacklight when his father died, bringing his lifelong friend Adril Arano as his second. {% if get_quest_stage(\"DLC2RR03\", false) >= 200 %}Since the mine reopened, he has persuaded House Redoran to send the resources it long denied him, and Raven Rock counts as a real colony again.{% else %}Solstheim is his to rule in name, but without the mine's ebony he can govern only the town, and he covers its shortfalls from his own treasury.{% endif %}",
+        "display_name": "Lleril Morvayn - Councilor of Raven Rock",
+        "emotion": "",
+        "importance": 0.6,
+        "knowledge_key": "solstheim.people.lleril_morvayn",
+        "location": "",
+        "tags": [
+          "Lleril Morvayn",
+          "Morvayn",
+          "Councilor",
+          "Raven Rock",
+          "House Redoran",
+          "Morvayn Manor"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"DLC2CrimeRavenRockFaction\") and not is_in_faction(actorUUID, \"DLC2TelMithrynFaction\") and actorName != \"Niyya\") or actorName == \"Drovas Relvi\" or actorName == \"Teldryn Sero\" or actorName == \"Gjalund Salt-Sage\"",
+        "content": "Adril Arano is a Dunmer man, Second Councilor of Raven Rock and husband of Cindiri. He and Councilor Lleril Morvayn rose through House Redoran together, and for over a hundred years he has been charged with keeping Lleril alive. The town's security is his duty, so he eyes newcomers warily{% if get_quest_stage(\"DLC2RR02\", false) < 200 %} and asks around for any sign of House Hlaalu agents on the island{% endif %}.{% if get_quest_stage(\"DLC2RR03\", false) >= 200 %} Now that the mine is open, he worries about getting its ebony safely to the docks.{% endif %}",
+        "display_name": "Adril Arano - Second Councilor",
+        "emotion": "",
+        "importance": 0.57,
+        "knowledge_key": "solstheim.people.adril_arano",
+        "location": "",
+        "tags": [
+          "Adril Arano",
+          "Adril",
+          "Second Councilor",
+          "Raven Rock",
+          "Councilor Morvayn",
+          "security"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"DLC2CrimeRavenRockFaction\") and not is_in_faction(actorUUID, \"DLC2TelMithrynFaction\") and actorName != \"Niyya\") or actorName == \"Drovas Relvi\" or actorName == \"Teldryn Sero\"",
+        "content": "Cindiri Arano is a Dunmer woman, wife of Second Councilor Adril Arano, living in Morvayn Manor. She and Adril came from Blacklight, which she has not seen in over fifty years, and she misses Vvardenfell terribly. She fears her husband will be killed guarding Councilor Morvayn and would sail home to Morrowind if she could, but she stands by him, since Adril will never leave Lleril's side.",
+        "display_name": "Cindiri Arano - Wife of the Second Councilor",
+        "emotion": "",
+        "importance": 0.5,
+        "knowledge_key": "solstheim.people.cindiri_arano",
+        "location": "",
+        "tags": [
+          "Cindiri Arano",
+          "Cindiri",
+          "Adril Arano",
+          "Blacklight",
+          "Morvayn Manor",
+          "Raven Rock"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"DLC2CrimeRavenRockFaction\") and not is_in_faction(actorUUID, \"DLC2TelMithrynFaction\") and actorName != \"Niyya\") or actorName == \"Drovas Relvi\" or actorName == \"Teldryn Sero\"",
+        "content": "Captain Modyn Veleth is a Dunmer man who commands the Redoran Guard of Raven Rock and answers for the safety of the town and of Councilor Morvayn. He led over a hundred troops before Morrowind's ruin, drills his men hard, and caught Vilur Ulen himself in the failed coup of 95. {% if get_quest_stage(\"DLC2RR01\", false) >= 200 %}With the ash spawn attacks over, his men can finally rest.{% else %}His guard is stretched thin holding the Bulwark against ash spawn.{% endif %} He and Dreyla Alor are in love, against her father's wishes.",
+        "display_name": "Captain Veleth - Captain of the Redoran Guard",
+        "emotion": "",
+        "importance": 0.57,
+        "knowledge_key": "solstheim.people.captain_veleth",
+        "location": "",
+        "tags": [
+          "Captain Veleth",
+          "Modyn Veleth",
+          "Veleth",
+          "Redoran Guard",
+          "Bulwark",
+          "ash spawn",
+          "Dreyla Alor"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"DLC2CrimeRavenRockFaction\") and not is_in_faction(actorUUID, \"DLC2TelMithrynFaction\") and actorName != \"Niyya\") or actorName == \"Drovas Relvi\" or actorName == \"Teldryn Sero\" or actorName == \"Ralis Sedarys\"",
+        "content": "Geldis Sadri is a Dunmer man who runs the Retching Netch Cornerclub, Raven Rock's inn, renting rooms and serving Dunmer food and drink, above all his own Sadri's Sujamma. He knows everyone in town, trades in gossip and stories, and named the place after a netch that got sick on a drunk patron's sujamma.{% if get_quest_stage(\"DLC2TT1\", false) >= 400 %} His helper Drovas Relvi has left to serve Neloth at Tel Mithryn.{% else %} Drovas Relvi sweeps and cleans for him.{% endif %}{% if get_quest_stage(\"DLC2RR03\", false) >= 200 %} With the mine open, he has thirsty, paying customers again.{% endif %}",
+        "display_name": "Geldis Sadri - Keeper of the Retching Netch",
+        "emotion": "",
+        "importance": 0.56,
+        "knowledge_key": "solstheim.people.geldis_sadri",
+        "location": "",
+        "tags": [
+          "Geldis Sadri",
+          "Geldis",
+          "Retching Netch",
+          "cornerclub",
+          "sujamma",
+          "inn",
+          "Raven Rock"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"DLC2CrimeRavenRockFaction\") and not is_in_faction(actorUUID, \"DLC2TelMithrynFaction\") and actorName != \"Niyya\") or actorName == \"Drovas Relvi\" or actorName == \"Teldryn Sero\"",
+        "content": "{% if get_quest_stage(\"DLC2TT1b\", false) == 310 %}Mogrul, the Orc moneylender who did his business out of the Retching Netch and leaned hard on debtors such as Garyn Ienth, is dead.{% else %}Mogrul is an Orc man, a moneylender who does his business out of the Retching Netch with his thug Slitter and will not leave, however much Geldis Sadri wants him gone. He lends to people he knows, never to strangers, and leans hard on anyone slow to repay: Garyn Ienth owes him coin due by the first harvest, and Captain Veleth has warned him about harassing townsfolk.{% endif %}",
+        "display_name": "Mogrul - Moneylender of Raven Rock",
+        "emotion": "",
+        "importance": 0.54,
+        "knowledge_key": "solstheim.people.mogrul",
+        "location": "",
+        "tags": [
+          "Mogrul",
+          "moneylender",
+          "Orc",
+          "Retching Netch",
+          "debt",
+          "loan",
+          "Slitter"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"DLC2CrimeRavenRockFaction\") and not is_in_faction(actorUUID, \"DLC2TelMithrynFaction\") and actorName != \"Niyya\") or actorName == \"Drovas Relvi\" or actorName == \"Teldryn Sero\"",
+        "content": "Glover Mallory is a Breton man from Riften and Raven Rock's smith. He mends steel, dwarven and ebony gear and the Redoran Guard's bonemold, a craft he learned from a Dunmer armorsmith friend named Vanryth, and he keeps the guard's armor repaired at his own cost. He has a brother in Riften who finds things people are looking for, and Captain Veleth has never quite trusted him.",
+        "display_name": "Glover Mallory - Smith of Raven Rock",
+        "emotion": "",
+        "importance": 0.54,
+        "knowledge_key": "solstheim.people.glover_mallory",
+        "location": "",
+        "tags": [
+          "Glover Mallory",
+          "Glover",
+          "smith",
+          "blacksmith",
+          "bonemold",
+          "Riften",
+          "Raven Rock"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Delvin Mallory\"",
+        "content": "Glover Mallory is Delvin Mallory's brother, a Breton thief of the Thieves Guild who said his goodbyes to Delvin and left Riften for the island of Solstheim.",
+        "display_name": "Glover Mallory - Delvin's Brother",
+        "emotion": "",
+        "importance": 0.5,
+        "knowledge_key": "solstheim.people.glover_mallory",
+        "location": "",
+        "tags": [
+          "Glover Mallory",
+          "Glover",
+          "brother",
+          "Solstheim",
+          "Raven Rock",
+          "smith"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"DLC2CrimeRavenRockFaction\") and not is_in_faction(actorUUID, \"DLC2TelMithrynFaction\") and actorName != \"Niyya\") or actorName == \"Drovas Relvi\"",
+        "content": "Teldryn Sero is a Dunmer sellsword who has called Raven Rock home for some years and waits for work at the Retching Netch. For the right price he will travel and fight for anyone with coin, with blade and spells alike, and he boasts of being the best swordsman in all Morrowind. He wears chitin armor made for him by Grendis Rolovo, a master armorsmith of Morrowind.",
+        "display_name": "Teldryn Sero - Sellsword",
+        "emotion": "",
+        "importance": 0.5,
+        "knowledge_key": "solstheim.people.teldryn_sero",
+        "location": "",
+        "tags": [
+          "Teldryn Sero",
+          "Teldryn",
+          "sellsword",
+          "Retching Netch",
+          "hire",
+          "chitin armor"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Teldryn Sero\"",
+        "content": "Teldryn Sero, a Dunmer sellsword of Raven Rock, grew up in Blacklight and lived for years in Windhelm's Gray Quarter, a wretched place of bitter Dunmer, before seeking his fortune on Solstheim, where he sometimes wishes he had stayed home. His last patron, a stubborn, tattooed Nord, chased a bandit for three days and went alone against a whole bandit camp; Teldryn would not follow, and the man was killed. He once met Saint Jiub.",
+        "display_name": "Teldryn Sero - His Past",
+        "emotion": "",
+        "importance": 0.56,
+        "knowledge_key": "solstheim.people.teldryn_sero",
+        "location": "",
+        "tags": [
+          "Teldryn Sero",
+          "Blacklight",
+          "Windhelm",
+          "Gray Quarter",
+          "patron",
+          "Saint Jiub"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"DLC2CrimeRavenRockFaction\") and not is_in_faction(actorUUID, \"DLC2TelMithrynFaction\") and actorName != \"Niyya\") or actorName == \"Drovas Relvi\" or actorName == \"Teldryn Sero\" or actorName == \"Gjalund Salt-Sage\"",
+        "content": "Fethis Alor is a Dunmer man who sells general goods, everything but weapons, potions and armor, from a market stand in Raven Rock with his daughter Dreyla, getting most of his stock from Gjalund's ship. {% if get_quest_stage(\"DLC2RR03\", false) >= 200 %}Trade has picked up since the mine reopened, though he wonders how long it will last.{% else %}Sales are poor, and he insists the East Empire Company will return and remember his contacts there.{% endif %} His wife was killed in an Argonian raid near the Black Marsh border, and he forbids Dreyla's courtship with Captain Veleth.",
+        "display_name": "Fethis Alor - Raven Rock Trader",
+        "emotion": "",
+        "importance": 0.52,
+        "knowledge_key": "solstheim.people.fethis_alor",
+        "location": "",
+        "tags": [
+          "Fethis Alor",
+          "Fethis",
+          "trader",
+          "market stand",
+          "East Empire Company",
+          "Dreyla Alor",
+          "supplies"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"DLC2CrimeRavenRockFaction\") and not is_in_faction(actorUUID, \"DLC2TelMithrynFaction\") and actorName != \"Niyya\") or actorName == \"Drovas Relvi\" or actorName == \"Teldryn Sero\"",
+        "content": "Dreyla Alor is a young Dunmer woman who helps her father Fethis run his market stand and lives with him in Alor House. She hates Solstheim and would take the first ship off the island, but will not leave her father alone since her mother was killed in an Argonian raid on their settlement near the Black Marsh border. She and Captain Modyn Veleth are in love, though her father has forbidden it.",
+        "display_name": "Dreyla Alor - Fethis's Daughter",
+        "emotion": "",
+        "importance": 0.48,
+        "knowledge_key": "solstheim.people.dreyla_alor",
+        "location": "",
+        "tags": [
+          "Dreyla Alor",
+          "Dreyla",
+          "Fethis Alor",
+          "Captain Veleth",
+          "Alor House",
+          "Raven Rock"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Glover Mallory\"",
+        "content": "Glover Mallory, Raven Rock's Breton smith and a Thieves Guild member, left Riften to run from the truth: Sapphire, a thief Brynjolf brought into the guild, is his only child, by a farm woman he abandoned while she was with child; bandits later burned her village. He knew Sapphire by her likeness to her mother but could not face her, and has written her a confession, hoping she will visit him one day. His brother Delvin does not know.",
+        "display_name": "Glover Mallory - His Daughter",
+        "emotion": "",
+        "importance": 0.6,
+        "knowledge_key": "solstheim.people.glover_mallory",
+        "location": "",
+        "tags": [
+          "Glover Mallory",
+          "Sapphire",
+          "daughter",
+          "Delvin",
+          "Thieves Guild",
+          "letter",
+          "secret"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"DLC2CrimeRavenRockFaction\") and not is_in_faction(actorUUID, \"DLC2TelMithrynFaction\") and actorName != \"Niyya\") or actorName == \"Drovas Relvi\" or actorName == \"Teldryn Sero\" or actorName == \"Gjalund Salt-Sage\"",
+        "content": "Garyn Ienth is a Dunmer man who works Ienth Farm at the west end of Raven Rock with his wife Milore and sells ash-grown food from his stand; Councilor Morvayn calls him Raven Rock's most important source of food for decades. This season he got ash yams to take in Solstheim's soil, and he supplies Geldis Sadri with vegetables.{% if get_quest_stage(\"DLC2TT1b\", false) != 310 %} He owes the moneylender Mogrul coin that was due by the first harvest.{% endif %}",
+        "display_name": "Garyn Ienth - Farmer of Ienth Farm",
+        "emotion": "",
+        "importance": 0.52,
+        "knowledge_key": "solstheim.people.garyn_ienth",
+        "location": "",
+        "tags": [
+          "Garyn Ienth",
+          "Garyn",
+          "Ienth Farm",
+          "farmer",
+          "ash yams",
+          "food",
+          "Mogrul"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"DLC2CrimeRavenRockFaction\") and not is_in_faction(actorUUID, \"DLC2TelMithrynFaction\") and actorName != \"Niyya\") or actorName == \"Drovas Relvi\" or actorName == \"Teldryn Sero\" or actorName == \"Gjalund Salt-Sage\"",
+        "content": "Milore Ienth is a Dunmer woman, wife of Garyn and the alchemist of Ienth Farm in Raven Rock, who sells potions and ingredients she mostly grows or gathers herself and teaches alchemy. She learned the craft from Lami, Morthal's alchemist, while she and Garyn lived in Morthal as its only Dunmer, before they came to Solstheim. Through Gjalund she has a customer in Windhelm for her balm, and netch jelly is the ingredient she is always short of.",
+        "display_name": "Milore Ienth - Alchemist of Ienth Farm",
+        "emotion": "",
+        "importance": 0.53,
+        "knowledge_key": "solstheim.people.milore_ienth",
+        "location": "",
+        "tags": [
+          "Milore Ienth",
+          "Milore",
+          "alchemist",
+          "potions",
+          "Ienth Farm",
+          "alchemy",
+          "netch jelly"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"DLC2CrimeRavenRockFaction\") and not is_in_faction(actorUUID, \"DLC2TelMithrynFaction\") and actorName != \"Niyya\") or actorName == \"Drovas Relvi\" or actorName == \"Teldryn Sero\"",
+        "content": "Crescius Caerellius is an Imperial man of nearly eighty, perhaps the last Imperial on Solstheim, who lives in Caerellius House, built partly by his great-grandfather Gratian when the colony was founded. A third-generation miner, he spent his life prospecting for new ebony after the mine closed, and his wife Aphia nursed him back to health when he shut himself away. {% if get_quest_stage(\"DLC2RR03\", false) >= 200 %}Proved right at last, he is now foreman of the reopened mine.{% else %}Folk call him crazy for sneaking down into the closed mine.{% endif %}",
+        "display_name": "Crescius Caerellius - Old Miner",
+        "emotion": "",
+        "importance": 0.52,
+        "knowledge_key": "solstheim.people.crescius_caerellius",
+        "location": "",
+        "tags": [
+          "Crescius Caerellius",
+          "Crescius",
+          "miner",
+          "Imperial",
+          "Raven Rock Mine",
+          "Aphia Velothi",
+          "ebony"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"DLC2CrimeRavenRockFaction\") and not is_in_faction(actorUUID, \"DLC2TelMithrynFaction\") and actorName != \"Niyya\") or actorName == \"Drovas Relvi\" or actorName == \"Teldryn Sero\"",
+        "content": "Aphia Velothi is a Dunmer woman, wife of old Crescius Caerellius, who lives in Caerellius House and teaches Restoration. She was a Temple priest when Councilor Morvayn had Crescius's door broken down to save him from starving; she nursed him, stayed, and fell in love. She is no longer welcome at the Temple after a disagreement with Elder Othreloth over the Tribunal.{% if get_quest_stage(\"DLC2RR03\", false) >= 200 %} Since the mine reopened, she has never seen her husband so happy.{% else %} She fears his trips into the mine will be the death of him.{% endif %}",
+        "display_name": "Aphia Velothi - Wife of Crescius",
+        "emotion": "",
+        "importance": 0.5,
+        "knowledge_key": "solstheim.people.aphia_velothi",
+        "location": "",
+        "tags": [
+          "Aphia Velothi",
+          "Aphia",
+          "Crescius Caerellius",
+          "Restoration",
+          "healer",
+          "Temple"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"DLC2CrimeRavenRockFaction\") and not is_in_faction(actorUUID, \"DLC2TelMithrynFaction\") and actorName != \"Niyya\") or actorName == \"Drovas Relvi\" or actorName == \"Teldryn Sero\"",
+        "content": "Galdrus Hlervu is a Dunmer man, attendant at Raven Rock's Temple, learning the faith of the Reclamations from Elder Othreloth, who is grooming him as his successor. He is cold to outsiders, holds that the Temple is for believers alone, and talks of running it his own way one day; he has said the townsfolk must open their pockets if they want salvation.",
+        "display_name": "Galdrus Hlervu - Temple Attendant",
+        "emotion": "",
+        "importance": 0.47,
+        "knowledge_key": "solstheim.people.galdrus_hlervu",
+        "location": "",
+        "tags": [
+          "Galdrus Hlervu",
+          "Galdrus",
+          "Temple",
+          "attendant",
+          "Elder Othreloth",
+          "Reclamations"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"DLC2CrimeRavenRockFaction\") and not is_in_faction(actorUUID, \"DLC2TelMithrynFaction\") and actorName != \"Niyya\") or actorName == \"Drovas Relvi\" or actorName == \"Teldryn Sero\"",
+        "content": "{% if get_quest_stage(\"DLC2RR03\", false) >= 200 %}Bralsa Drel is a Dunmer woman, once one of Raven Rock's richest miners, who was left begging when the mine ran dry. Now that it has reopened she is digging ebony again, teaching Rirns Llervu to swing a pickaxe, and hopes to have a roof over her head within months.{% else %}Bralsa Drel is a Dunmer woman who was once one of Raven Rock's best miners, richer than Councilor Morvayn, until the mine ran out of ebony. With no other trade and nothing saved, she has drunk her fortune away on sujamma and now begs, living with Rirns Llervu in an abandoned building by the Councilor's leave.{% endif %}",
+        "display_name": "Bralsa Drel - Former Miner",
+        "emotion": "",
+        "importance": 0.49,
+        "knowledge_key": "solstheim.people.bralsa_drel",
+        "location": "",
+        "tags": [
+          "Bralsa Drel",
+          "Bralsa",
+          "miner",
+          "beggar",
+          "sujamma",
+          "Rirns Llervu"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"DLC2CrimeRavenRockFaction\") and not is_in_faction(actorUUID, \"DLC2TelMithrynFaction\") and actorName != \"Niyya\") or actorName == \"Drovas Relvi\" or actorName == \"Teldryn Sero\"",
+        "content": "Rirns Llervu is a Dunmer man who lives with Bralsa Drel in an abandoned building in Raven Rock. He served in the Redoran Guard under Captain Veleth until ash spawn sprang up on a patrol and killed a comrade; he fled back to town, leaving another guardsman who never returned, and Veleth discharged him. He regrets it every night. {% if get_quest_stage(\"DLC2RR03\", false) >= 200 %}Since the mine reopened, Bralsa has been teaching him to mine, and he is glad to earn coin again.{% else %}He begs for coin and food.{% endif %}",
+        "display_name": "Rirns Llervu - Discharged Guardsman",
+        "emotion": "",
+        "importance": 0.47,
+        "knowledge_key": "solstheim.people.rirns_llervu",
+        "location": "",
+        "tags": [
+          "Rirns Llervu",
+          "Rirns",
+          "beggar",
+          "Redoran Guard",
+          "Captain Veleth",
+          "ash spawn"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"DLC2CrimeRavenRockFaction\") and not is_in_faction(actorUUID, \"DLC2TelMithrynFaction\") and actorName != \"Niyya\") or actorName == \"Drovas Relvi\" or actorName == \"Teldryn Sero\"",
+        "content": "{% if get_quest_stage(\"DLC2RR02\", false) >= 200 %}Vendil Severin, who lived in Severin Manor for ten years as one of Raven Rock's most generous benefactors, was really Vendil Ulen, come with Tilisu and Mirri of House Hlaalu to avenge Vilur Ulen on Councilor Morvayn. He was killed at Ashfallow Citadel among the Morag Tong assassins he had hired.{% else %}Vendil Severin is a Dunmer man, head of the wealthy Severin family of Severin Manor, who came to Raven Rock ten years ago with his wife Tilisu and their daughter Mirri. The family has given coin, food and supplies and helped repair buildings with their own hands, and Vendil arranged building supplies from Windhelm for repairs to the Bulwark.{% if get_quest_stage(\"DLC2RR02\", false) >= 20 %} Lately he has not been seen in town.{% endif %}{% endif %}",
+        "display_name": "Vendil Severin - Head of Severin Manor",
+        "emotion": "",
+        "importance": 0.52,
+        "knowledge_key": "solstheim.people.vendil_severin",
+        "location": "",
+        "tags": [
+          "Vendil Severin",
+          "Vendil",
+          "Severin Manor",
+          "Severin",
+          "Raven Rock",
+          "Bulwark"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Vendil Severin\" or actorName == \"Tilisu Severin\" or actorName == \"Mirri Severin\"",
+        "content": "Vendil Severin of Severin Manor is really Vendil Ulen, kin of the executed Vilur Ulen. For ten years he has played Raven Rock's generous patriarch to win its trust while planning revenge on Councilor Morvayn with two women of House Hlaalu: Tilisu, who poses as his wife, and Mirri, who poses as his daughter but is in truth his lover. The Morag Tong assassins he hired wait at Ashfallow Citadel for his signal.",
+        "display_name": "Vendil Severin - The Truth",
+        "emotion": "",
+        "importance": 0.58,
+        "knowledge_key": "solstheim.people.vendil_severin",
+        "location": "",
+        "tags": [
+          "Vendil Severin",
+          "Vendil Ulen",
+          "Vilur Ulen",
+          "House Hlaalu",
+          "Morag Tong",
+          "secret"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"DLC2CrimeRavenRockFaction\") and not is_in_faction(actorUUID, \"DLC2TelMithrynFaction\") and actorName != \"Niyya\") or actorName == \"Drovas Relvi\" or actorName == \"Teldryn Sero\"",
+        "content": "{% if get_quest_stage(\"DLC2RR02\", false) >= 200 %}Tilisu Severin, who passed as Vendil Severin's wife at Severin Manor for ten years, was in truth an agent of House Hlaalu in his plot to kill Councilor Morvayn, and she is gone from Raven Rock.{% else %}Tilisu Severin is a Dunmer woman, wife of Vendil Severin and mother of Mirri, of the wealthy Severin family of Severin Manor. She is gracious to visitors from the mainland and glad that newcomers have not shunned Raven Rock, as Vendil once feared they would.{% endif %}",
+        "display_name": "Tilisu Severin - Wife of Vendil Severin",
+        "emotion": "",
+        "importance": 0.49,
+        "knowledge_key": "solstheim.people.tilisu_severin",
+        "location": "",
+        "tags": [
+          "Tilisu Severin",
+          "Tilisu",
+          "Severin Manor",
+          "Severin",
+          "Vendil Severin",
+          "Raven Rock"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Vendil Severin\" or actorName == \"Tilisu Severin\" or actorName == \"Mirri Severin\"",
+        "content": "Tilisu Severin is a Dunmer woman of House Hlaalu who only poses as Vendil Severin's wife; she is his fellow conspirator in a ten-year plan to avenge Vilur Ulen by killing Councilor Morvayn. She leaves ash yam offerings at the Ulen Ancestral Tomb by night, and she resents the way Vendil looks at Mirri, fearing he will ruin everything.",
+        "display_name": "Tilisu Severin - The Truth",
+        "emotion": "",
+        "importance": 0.55,
+        "knowledge_key": "solstheim.people.tilisu_severin",
+        "location": "",
+        "tags": [
+          "Tilisu Severin",
+          "House Hlaalu",
+          "Ulen Ancestral Tomb",
+          "Vendil",
+          "Mirri",
+          "secret"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"DLC2CrimeRavenRockFaction\") and not is_in_faction(actorUUID, \"DLC2TelMithrynFaction\") and actorName != \"Niyya\") or actorName == \"Drovas Relvi\" or actorName == \"Teldryn Sero\"",
+        "content": "{% if get_quest_stage(\"DLC2RR02\", false) >= 200 %}Mirri Severin, who passed as the daughter of Vendil Severin, was in truth an agent of House Hlaalu in his plot against Councilor Morvayn, and she is gone from Raven Rock.{% else %}Mirri Severin is a Dunmer woman, only child of Vendil and Tilisu Severin of Severin Manor. She is flirtatious and bored with the island, and boasts that her parents are the richest people on Solstheim and that her father would run things better than the Councilor; some remark how close in age she seems to her father.{% endif %}",
+        "display_name": "Mirri Severin - Daughter of the Severins",
+        "emotion": "",
+        "importance": 0.48,
+        "knowledge_key": "solstheim.people.mirri_severin",
+        "location": "",
+        "tags": [
+          "Mirri Severin",
+          "Mirri",
+          "Severin Manor",
+          "Severin",
+          "Vendil Severin",
+          "Raven Rock"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Vendil Severin\" or actorName == \"Tilisu Severin\" or actorName == \"Mirri Severin\"",
+        "content": "Mirri Severin is a Dunmer woman of House Hlaalu who poses as Vendil Severin's daughter but is in truth his lover, and part of his ten-year plan to avenge Vilur Ulen by killing Councilor Morvayn. She finds Raven Rock a wretched bore, keeps asking how much longer they must stay, and knows Tilisu is jealous of her.",
+        "display_name": "Mirri Severin - The Truth",
+        "emotion": "",
+        "importance": 0.54,
+        "knowledge_key": "solstheim.people.mirri_severin",
+        "location": "",
+        "tags": [
+          "Mirri Severin",
+          "House Hlaalu",
+          "Vendil",
+          "Tilisu",
+          "lover",
+          "secret"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"DLC2CrimeRavenRockFaction\") and not is_in_faction(actorUUID, \"DLC2TelMithrynFaction\") and actorName != \"Niyya\") or actorName == \"Drovas Relvi\" or actorName == \"Teldryn Sero\"",
+        "content": "Elder Othreloth is a Dunmer man, Elder of the Reclamations and keeper of the Temple in Raven Rock. He preaches that Azura, Boethia and Mephala are the True Tribunal, and that Almalexia, Sotha Sil and Vivec were false prophets whose fall was their own doing. Once an Ashlander, he carried that faith from tribe to tribe across Vvardenfell's wastes. He is training Galdrus Hlervu to succeed him and chides Captain Veleth that his men never visit.",
+        "display_name": "Elder Othreloth - Elder of the Temple",
+        "emotion": "",
+        "importance": 0.53,
+        "knowledge_key": "solstheim.people.elder_othreloth",
+        "location": "",
+        "tags": [
+          "Elder Othreloth",
+          "Othreloth",
+          "Temple",
+          "Reclamations",
+          "Tribunal",
+          "Azura",
+          "priest"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "((is_in_faction(actorUUID, \"DLC2CrimeRavenRockFaction\") and not is_in_faction(actorUUID, \"DLC2TelMithrynFaction\") and actorName != \"Niyya\") or actorName == \"Drovas Relvi\" or actorName == \"Teldryn Sero\") and get_quest_stage(\"DLC2RR03Mine\", false) >= 10",
+        "content": "Evul Seloth is a Dunmer man who works in Raven Rock Mine now that it has reopened, digging ebony under the foreman Crescius Caerellius. Like the other miners there, he has come back to the pickaxe after years away from it and is glad to be earning again.",
+        "display_name": "Evul Seloth - Raven Rock Miner",
+        "emotion": "",
+        "importance": 0.45,
+        "knowledge_key": "solstheim.people.evul_seloth",
+        "location": "",
+        "tags": [
+          "Evul Seloth",
+          "Evul",
+          "miner",
+          "Raven Rock Mine",
+          "ebony",
+          "Raven Rock"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "((is_in_faction(actorUUID, \"DLC2CrimeRavenRockFaction\") and not is_in_faction(actorUUID, \"DLC2TelMithrynFaction\") and actorName != \"Niyya\") or actorName == \"Drovas Relvi\" or actorName == \"Teldryn Sero\") and get_quest_stage(\"DLC2RR03Mine\", false) >= 10",
+        "content": "Meden Maren is a Dunmer man who works in Raven Rock Mine now that it has reopened, digging ebony under the foreman Crescius Caerellius. Like the other miners there, he has come back to the pickaxe after years away from it and is glad to be earning again.",
+        "display_name": "Meden Maren - Raven Rock Miner",
+        "emotion": "",
+        "importance": 0.45,
+        "knowledge_key": "solstheim.people.meden_maren",
+        "location": "",
+        "tags": [
+          "Meden Maren",
+          "Meden",
+          "miner",
+          "Raven Rock Mine",
+          "ebony",
+          "Raven Rock"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "((is_in_faction(actorUUID, \"DLC2CrimeRavenRockFaction\") and not is_in_faction(actorUUID, \"DLC2TelMithrynFaction\") and actorName != \"Niyya\") or actorName == \"Drovas Relvi\" or actorName == \"Teldryn Sero\") and get_quest_stage(\"DLC2RR03Mine\", false) >= 10",
+        "content": "Naris Mavani is a Dunmer man who works in Raven Rock Mine now that it has reopened, digging ebony under the foreman Crescius Caerellius. Like the other miners there, he has come back to the pickaxe after years away from it and is glad to be earning again.",
+        "display_name": "Naris Mavani - Raven Rock Miner",
+        "emotion": "",
+        "importance": 0.45,
+        "knowledge_key": "solstheim.people.naris_mavani",
+        "location": "",
+        "tags": [
+          "Naris Mavani",
+          "Naris",
+          "miner",
+          "Raven Rock Mine",
+          "ebony",
+          "Raven Rock"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "((is_in_faction(actorUUID, \"DLC2CrimeRavenRockFaction\") and not is_in_faction(actorUUID, \"DLC2TelMithrynFaction\") and actorName != \"Niyya\") or actorName == \"Drovas Relvi\" or actorName == \"Teldryn Sero\") and get_quest_stage(\"DLC2RR03Mine\", false) >= 10",
+        "content": "Tolenos Omoren is a Dunmer man who works in Raven Rock Mine now that it has reopened, digging ebony under the foreman Crescius Caerellius. Like the other miners there, he has come back to the pickaxe after years away from it and is glad to be earning again.",
+        "display_name": "Tolenos Omoren - Raven Rock Miner",
+        "emotion": "",
+        "importance": 0.45,
+        "knowledge_key": "solstheim.people.tolenos_omoren",
+        "location": "",
+        "tags": [
+          "Tolenos Omoren",
+          "Tolenos",
+          "miner",
+          "Raven Rock Mine",
+          "ebony",
+          "Raven Rock"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "((is_in_faction(actorUUID, \"DLC2CrimeRavenRockFaction\") and not is_in_faction(actorUUID, \"DLC2TelMithrynFaction\") and actorName != \"Niyya\") or actorName == \"Drovas Relvi\")",
+        "content": "Neloth is a Dunmer wizard of House Telvanni, master of Tel Mithryn, the Telvanni tower to the east of Raven Rock. In Raven Rock he is thought a madman: folk say he talks to mud crabs, tries to drink the ash, once wanted a live white mammoth imported, and cut the heart out of a former apprentice.",
+        "display_name": "Neloth - Telvanni Wizard of Tel Mithryn",
+        "emotion": "",
+        "importance": 0.56,
+        "knowledge_key": "solstheim.people.neloth",
+        "location": "",
+        "tags": [
+          "Neloth",
+          "Tel Mithryn",
+          "Telvanni",
+          "wizard",
+          "madman",
+          "mud crabs"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "((is_in_faction(actorUUID, \"DLC2TelMithrynFaction\") and actorName != \"Drovas Relvi\") or (actorName == \"Drovas Relvi\" and get_quest_stage(\"DLC2TT1\", false) >= 400))",
+        "content": "Neloth is the master of Tel Mithryn, a master wizard of House Telvanni and one of its oldest members; he was already old when Red Mountain erupted, and grew the tower himself from cuttings brought from Morrowind. He studies the ash, which he says holds secrets, sells staffs, and uses his apprentice Talvas as a test subject. He is impatient and demanding, never seems to sleep, and wants his canis root tea brought hot.",
+        "display_name": "Neloth - Master of Tel Mithryn",
+        "emotion": "",
+        "importance": 0.64,
+        "knowledge_key": "solstheim.people.neloth",
+        "location": "",
+        "tags": [
+          "Neloth",
+          "Master Neloth",
+          "Tel Mithryn",
+          "Telvanni",
+          "staffs",
+          "canis root tea",
+          "ash"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "((is_in_faction(actorUUID, \"DLC2TelMithrynFaction\") and actorName != \"Drovas Relvi\") or (actorName == \"Drovas Relvi\" and get_quest_stage(\"DLC2TT1\", false) >= 400))",
+        "content": "Talvas Fathryon is a Dunmer man, apprentice to Neloth at Tel Mithryn, learning the art of sorcery; he sells spells and gives lessons in Conjuration. He admits his master is unpleasant, hardly teaches him and uses him in experiments, yet says he has learned more than he would have in twice the time at the College of Winterhold, and he means to inherit all of Neloth's power one day.",
+        "display_name": "Talvas Fathryon - Neloth's Apprentice",
+        "emotion": "",
+        "importance": 0.56,
+        "knowledge_key": "solstheim.people.talvas_fathryon",
+        "location": "",
+        "tags": [
+          "Talvas Fathryon",
+          "Talvas",
+          "apprentice",
+          "Neloth",
+          "Conjuration",
+          "spells"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "((is_in_faction(actorUUID, \"DLC2TelMithrynFaction\") and actorName != \"Drovas Relvi\") or (actorName == \"Drovas Relvi\" and get_quest_stage(\"DLC2TT1\", false) >= 400))",
+        "content": "Elynea Mothren is an old Dunmer woman, Neloth's mycologist for decades: he grew Tel Mithryn, but she nurtures it, and she sells mushrooms, ingredients and potions from her apothecary. She was a young girl when Red Mountain erupted; her mother put her on a boat to Skyrim, and she never saw her again. She likes Tel Mithryn because hardly anyone bothers her.{% if get_quest_stage(\"DLC2TT1\", false) >= 300 %} She misses her friend Varona, the steward killed on the Raven Rock road.{% endif %}",
+        "display_name": "Elynea Mothren - Tel Mithryn Mycologist",
+        "emotion": "",
+        "importance": 0.54,
+        "knowledge_key": "solstheim.people.elynea_mothren",
+        "location": "",
+        "tags": [
+          "Elynea Mothren",
+          "Elynea",
+          "mycologist",
+          "mushrooms",
+          "apothecary",
+          "potions"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "((is_in_faction(actorUUID, \"DLC2TelMithrynFaction\") and actorName != \"Drovas Relvi\") or (actorName == \"Drovas Relvi\" and get_quest_stage(\"DLC2TT1\", false) >= 400))",
+        "content": "{% if get_quest_stage(\"DLC2TT1\", false) >= 300 %}Varona Nelas, Neloth's steward at Tel Mithryn and a friend of Elynea, is dead: she was killed by ash spawn on the road to Raven Rock while on a supply trip.{% elif get_quest_stage(\"DLC2TT1\", false) >= 100 %}Varona Nelas, Neloth's steward, left for Raven Rock to arrange supplies and has not come back, and Neloth keeps calling for her.{% else %}Varona Nelas is a Dunmer woman, Neloth's steward, who manages the day-to-day affairs of Tel Mithryn and makes the supply trips to Raven Rock, though she waits until the trip is worth the danger of ash spawn on the road. She has lived on Solstheim all her life yet hates the ash, and she is friendly with Elynea.{% endif %}",
+        "display_name": "Varona Nelas - Steward of Tel Mithryn",
+        "emotion": "",
+        "importance": 0.52,
+        "knowledge_key": "solstheim.people.varona_nelas",
+        "location": "",
+        "tags": [
+          "Varona Nelas",
+          "Varona",
+          "steward",
+          "Tel Mithryn",
+          "supplies",
+          "Raven Rock"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "((is_in_faction(actorUUID, \"DLC2TelMithrynFaction\") and actorName != \"Drovas Relvi\") or (actorName == \"Drovas Relvi\" and get_quest_stage(\"DLC2TT1\", false) >= 400))",
+        "content": "Ulves Romoran is a Dunmer man who runs the kitchen at Tel Mithryn, cooking for Neloth's household and brewing the master's canis root tea, which Neloth says he waters down. He curses the ash that gets into the food however much he washes it, counts on the supply trips to Raven Rock for apples and cabbage, and once, when he brought a meal up late, was asked whether he wanted to be part of one of Neloth's experiments.",
+        "display_name": "Ulves Romoran - Tel Mithryn Cook",
+        "emotion": "",
+        "importance": 0.5,
+        "knowledge_key": "solstheim.people.ulves_romoran",
+        "location": "",
+        "tags": [
+          "Ulves Romoran",
+          "Ulves",
+          "cook",
+          "kitchen",
+          "canis root tea",
+          "Tel Mithryn"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "((is_in_faction(actorUUID, \"DLC2TelMithrynFaction\") and get_quest_stage(\"DLC2TT1\", false) >= 500) or (actorName == \"Drovas Relvi\" and get_quest_stage(\"DLC2TT1\", false) >= 400))",
+        "content": "Drovas Relvi is a Dunmer man who became Neloth's steward at Tel Mithryn after Varona Nelas was killed; before that he swept and cleaned at the Retching Netch in Raven Rock for Geldis Sadri. Neloth works him hard and finds his canis root tea dreadful, and Elynea's mushrooms wither under his black thumb, but he is good at repair work and glad to be safe out here from Mogrul, the Raven Rock moneylender.",
+        "display_name": "Drovas Relvi - Steward of Tel Mithryn",
+        "emotion": "",
+        "importance": 0.54,
+        "knowledge_key": "solstheim.people.drovas_relvi",
+        "location": "",
+        "tags": [
+          "Drovas Relvi",
+          "Drovas",
+          "steward",
+          "Neloth",
+          "Tel Mithryn",
+          "Mogrul"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"DLC2SkaalVillageCitizenFaction\")",
+        "content": "{% if get_quest_stage(\"DLC2MQ05\", false) >= 750 %}Storn Crag-Strider, the old shaman of the Skaal, is dead, killed in the village by a monstrous thing that rose from a strange book he read. His daughter Frea, whom he trained, has taken his place as shaman.{% else %}Storn Crag-Strider is the old shaman of the Skaal, who lives in the Shaman's Hut with his daughter Frea. As shaman he is the village's guide, healer and keeper of traditions, and he reminds the Skaal to live as one with nature and honor the All-Maker. He hopes Frea will be there for the Skaal when they look to her one day, though he sees that she hesitates.{% endif %}",
+        "display_name": "Storn Crag-Strider - Shaman of the Skaal",
+        "emotion": "",
+        "importance": 0.62,
+        "knowledge_key": "solstheim.people.storn_crag_strider",
+        "location": "",
+        "tags": [
+          "Storn Crag-Strider",
+          "Storn",
+          "shaman",
+          "Skaal",
+          "All-Maker",
+          "Frea"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"DLC2SkaalVillageCitizenFaction\")",
+        "content": "Frea is a Nord woman of the Skaal, daughter of the shaman Storn Crag-Strider{% if get_quest_stage(\"DLC2MQ05\", false) >= 750 %} and, since his death, shaman in his place{% endif %}; for many years she attended him to learn his ways. A fierce fighter, she was taught swordplay as a restless, angry child by Skaf the Giant, the late chieftain. Her mother died in a snowstorm when Frea was very young.{% if get_quest_stage(\"DLC2MQ02\", false) < 200 %} She has gone alone to the old temple at the center of the island to find the source of the dark magic.{% endif %}",
+        "display_name": "Frea - Daughter of Storn",
+        "emotion": "",
+        "importance": 0.6,
+        "knowledge_key": "solstheim.people.frea",
+        "location": "",
+        "tags": [
+          "Frea",
+          "Storn",
+          "shaman",
+          "Skaal",
+          "Skaf the Giant",
+          "warrior"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"DLC2SkaalVillageCitizenFaction\")",
+        "content": "Fanari Strong-Voice is a Nord woman, chieftain of the Skaal, chosen by the villagers when their last leader, Skaf the Giant, died; she has always spoken her mind, which is how she got her name. She lives in the Greathall with her husband, the historian Tharstan, says the Skaal live in harmony with nature and take only what they need from the land, and wants something done about the bandits who come by night to steal the village's food.",
+        "display_name": "Fanari Strong-Voice - Chieftain of the Skaal",
+        "emotion": "",
+        "importance": 0.62,
+        "knowledge_key": "solstheim.people.fanari_strong_voice",
+        "location": "",
+        "tags": [
+          "Fanari Strong-Voice",
+          "Fanari",
+          "chieftain",
+          "Skaal",
+          "Greathall",
+          "Tharstan"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"DLC2SkaalVillageCitizenFaction\")",
+        "content": "Tharstan is an old man from Skyrim, a historian who came to Skaal Village nearly a year ago to study the history of Solstheim and has stayed out of fondness for the Skaal, though he still misses Skyrim. He lives in the Greathall with his wife, the chieftain Fanari Strong-Voice, tells young Nikulas stories of his travels, and has tried without much luck to interest the villagers in reading. The Skaal think him a bit strange but make him welcome.",
+        "display_name": "Tharstan - Historian in Skaal Village",
+        "emotion": "",
+        "importance": 0.55,
+        "knowledge_key": "solstheim.people.tharstan",
+        "location": "",
+        "tags": [
+          "Tharstan",
+          "historian",
+          "Skaal Village",
+          "Fanari",
+          "Skyrim",
+          "history"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"DLC2SkaalVillageCitizenFaction\")",
+        "content": "Aeta is a little Nord girl of the Skaal, the daughter of Oslaf and Finna. She wants to be a great hunter like Wulf Wild-Blood, practices stalking rabbits and foxes in the woods, and keeps asking her father when she can go on her first hunt; her mother worries when she wanders too far from the village.",
+        "display_name": "Aeta - Daughter of Oslaf and Finna",
+        "emotion": "",
+        "importance": 0.48,
+        "knowledge_key": "solstheim.people.aeta",
+        "location": "",
+        "tags": [
+          "Aeta",
+          "Oslaf",
+          "Finna",
+          "child",
+          "hunter",
+          "Skaal"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"DLC2SkaalVillageCitizenFaction\")",
+        "content": "Oslaf is a Nord man of the Skaal, husband of Finna and father of young Aeta, whom he calls his little cub and says is not yet old enough to hunt. He frets over his potatoes and his aching back, values silence over needless talk, is slow to call an outsider a friend, and is always asking Yrsa for another snowberry pie.",
+        "display_name": "Oslaf - Skaal Villager",
+        "emotion": "",
+        "importance": 0.5,
+        "knowledge_key": "solstheim.people.oslaf",
+        "location": "",
+        "tags": [
+          "Oslaf",
+          "Finna",
+          "Aeta",
+          "Skaal",
+          "outsiders",
+          "snowberry pie"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"DLC2SkaalVillageCitizenFaction\")",
+        "content": "Finna is a Nord woman of the Skaal, wife of Oslaf and mother of young Aeta. She keeps a garden whose vegetables Edla trades to visitors, and has a sharp tongue for her husband when he grumbles. {% if get_quest_stage(\"DLC2MQ03\", false) >= 70 %}When the dark spell held the village, she was one of the few who stayed free inside Storn's barrier.{% else %}She is one of the few Skaal still free of the dark spell, sheltering inside Storn's barrier.{% endif %}",
+        "display_name": "Finna - Skaal Villager",
+        "emotion": "",
+        "importance": 0.5,
+        "knowledge_key": "solstheim.people.finna",
+        "location": "",
+        "tags": [
+          "Finna",
+          "Oslaf",
+          "Aeta",
+          "garden",
+          "Skaal",
+          "barrier"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"DLC2SkaalVillageCitizenFaction\")",
+        "content": "Edla is a Nord woman of the Skaal who plays the village peddler, trading plants for potions, fresh bread and vegetables from Finna's garden with passing hunters and with the Dark Elves of Raven Rock, who bring spices, fine cloth and ore. Since her husband died she has only her son Nikulas, who longs to see the world, and she wants him to stay until her grief has eased.",
+        "display_name": "Edla - Skaal Trader",
+        "emotion": "",
+        "importance": 0.52,
+        "knowledge_key": "solstheim.people.edla",
+        "location": "",
+        "tags": [
+          "Edla",
+          "trader",
+          "Nikulas",
+          "peddler",
+          "Skaal",
+          "goods"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"DLC2SkaalVillageCitizenFaction\")",
+        "content": "Nikulas is a young Nord man of the Skaal, Edla's only son. Restless and fearless, he longs to leave the village to see the world, hunt the deadliest creatures and win glory, his head filled with Tharstan's stories, and he dreams of being the first Skaal to slay a dragon. His mother, still grieving his father, wants him to stay{% if get_quest_stage(\"DLC2SkaalVillageFreeform2\", false) >= 30 and get_quest_stage(\"DLC2SkaalVillageFreeform2\", false) < 300 %}, and he has agreed to stay in the village with her{% endif %}.",
+        "display_name": "Nikulas - Son of Edla",
+        "emotion": "",
+        "importance": 0.5,
+        "knowledge_key": "solstheim.people.nikulas",
+        "location": "",
+        "tags": [
+          "Nikulas",
+          "Edla",
+          "Skaal",
+          "adventure",
+          "Tharstan",
+          "dragon"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"DLC2SkaalVillageCitizenFaction\")",
+        "content": "Deor Woodcutter is a Nord man of the Skaal, husband of Yrsa, who cuts firewood only from dead trees, as the All-Maker wills. Fanari says he has always been quick to worry. He practices daily with a bow Wulf Wild-Blood gave him, and has seen more wolves and bears near the village of late, one great brown bear seeming to watch it.",
+        "display_name": "Deor Woodcutter - Skaal Woodcutter",
+        "emotion": "",
+        "importance": 0.5,
+        "knowledge_key": "solstheim.people.deor_woodcutter",
+        "location": "",
+        "tags": [
+          "Deor Woodcutter",
+          "Deor",
+          "woodcutter",
+          "Yrsa",
+          "Skaal",
+          "firewood"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"DLC2SkaalVillageCitizenFaction\")",
+        "content": "Yrsa is a young Nord woman of the Skaal, wife of Deor Woodcutter, whose snowberry pies Oslaf is always asking after. She holds that the Skaal and the land are one, joined by the All-Maker, is content that the Dark Elves of Raven Rock keep to their city and the Skaal to their village, and thinks Fanari speaks her mind more than she should.",
+        "display_name": "Yrsa - Skaal Villager",
+        "emotion": "",
+        "importance": 0.49,
+        "knowledge_key": "solstheim.people.yrsa",
+        "location": "",
+        "tags": [
+          "Yrsa",
+          "Deor",
+          "snowberry pie",
+          "Skaal",
+          "All-Maker"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"DLC2SkaalVillageCitizenFaction\")",
+        "content": "Baldor Iron-Shaper is a Nord man, the only smith of the Skaal and keeper of the sacred art of forging stalhrim, enchanted ice as hard as iron that only Skaal smiths know how to work. He has never married, joking that the forge is his wife, and with no son to follow him he hopes a young villager will take up iron-shaping; Morwen works the forge with him.{% if get_quest_stage(\"DLC2SV02\", false) >= 10 and get_quest_stage(\"DLC2SV02\", false) < 30 %} He has gone missing from the village.{% endif %}",
+        "display_name": "Baldor Iron-Shaper - Smith of the Skaal",
+        "emotion": "",
+        "importance": 0.57,
+        "knowledge_key": "solstheim.people.baldor_iron_shaper",
+        "location": "",
+        "tags": [
+          "Baldor Iron-Shaper",
+          "Baldor",
+          "smith",
+          "stalhrim",
+          "forge",
+          "Skaal"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"DLC2SkaalVillageCitizenFaction\")",
+        "content": "Wulf Wild-Blood is a Nord man, First Hunter of the Skaal, who leads the hunters when they track large game and teaches that a hunter must first ask whether the beast truly needs killing. He trains others to fight with great two-handed weapons, gave Deor a stronger bow, and warns that the ashfall in the south is driving hungry beasts north toward the village. He once shared the hunt with his brother Torkild, but that was long ago.",
+        "display_name": "Wulf Wild-Blood - First Hunter of the Skaal",
+        "emotion": "",
+        "importance": 0.56,
+        "knowledge_key": "solstheim.people.wulf_wild_blood",
+        "location": "",
+        "tags": [
+          "Wulf Wild-Blood",
+          "Wulf",
+          "First Hunter",
+          "hunting",
+          "Torkild",
+          "two-handed"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"DLC2SkaalVillageCitizenFaction\")",
+        "content": "Morwen is a Nord woman who came to Skaal Village from Skyrim: her mother Bera was Skaal but left with a shipwrecked sailor from Skyrim, and Morwen was born in Falkreath. Restless and angry since childhood, she was a soldier and then a mercenary before coming here, the only place she has been truly happy. She helps Baldor Iron-Shaper at the forge and tells young Nikulas the world beyond is no place for the Skaal.",
+        "display_name": "Morwen - Skaal Villager from Skyrim",
+        "emotion": "",
+        "importance": 0.52,
+        "knowledge_key": "solstheim.people.morwen",
+        "location": "",
+        "tags": [
+          "Morwen",
+          "Bera",
+          "Falkreath",
+          "forge",
+          "Baldor",
+          "mercenary"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"DLC2ThirskNordFaction\")",
+        "content": "Bujold the Intrepid is a Nord woman, leader of the Nords of Thirsk Mead Hall, wife of Kuvar and older sister of Hilund; she is always trying to be the one in charge and quick to feel shame. {% if get_quest_stage(\"DLC2MH01\", false) >= 25 and get_quest_stage(\"DLC2MH01\", false) < 205 %}She has led her people back into the hall, taken from the rieklings with an outlander's help, and has a hall to lead again.{% else %}Since rieklings overran the hall she has kept her people in a small camp on the shore east of it, ashamed it fell under her and fearing she will be remembered as Bujold the Unworthy; she will not lead them back until they are ready.{% endif %}",
+        "display_name": "Bujold the Intrepid - Leader of Thirsk",
+        "emotion": "",
+        "importance": 0.62,
+        "knowledge_key": "solstheim.people.bujold_the_intrepid",
+        "location": "",
+        "tags": [
+          "Bujold the Intrepid",
+          "Bujold",
+          "Thirsk",
+          "leader",
+          "rieklings",
+          "Kuvar"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"DLC2ThirskNordFaction\")",
+        "content": "Kuvar is a Nord man of Thirsk, husband of Bujold, who thinks the warriors of the hall let the sweet life make them soft and is hard on Elmus and Hilund for it, and wants Thirsk to live up to its name; before they married, he was Bujold's second on her first trip to Hrothmund's Barrow. {% if get_quest_stage(\"DLC2MH01\", false) >= 30 and get_quest_stage(\"DLC2MH01\", false) < 205 %}Back in the hall, he trains others in wearing heavy armor.{% else %}In exile he pushes Bujold to either retake the hall or make a real home by the water.{% endif %}",
+        "display_name": "Kuvar - Warrior of Thirsk",
+        "emotion": "",
+        "importance": 0.56,
+        "knowledge_key": "solstheim.people.kuvar",
+        "location": "",
+        "tags": [
+          "Kuvar",
+          "Bujold",
+          "Thirsk",
+          "heavy armor",
+          "soft",
+          "Hrothmund"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"DLC2ThirskNordFaction\")",
+        "content": "Elmus is a Nord man of Thirsk who makes the hall's mead, Ashfire among it, a brew made only at Thirsk, ever since the East Empire Company began charging too much to ship mead over from Skyrim. A warrior like the rest, he now looks after the comforts of the hall, the food, the drink and the stories, which drives Kuvar mad. He is friends with Hilund and Halbarn Iron-Fur.",
+        "display_name": "Elmus - Mead Maker of Thirsk",
+        "emotion": "",
+        "importance": 0.53,
+        "knowledge_key": "solstheim.people.elmus",
+        "location": "",
+        "tags": [
+          "Elmus",
+          "mead",
+          "Ashfire Mead",
+          "Thirsk",
+          "Kuvar"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"DLC2ThirskNordFaction\")",
+        "content": "Halbarn Iron-Fur is the Nord smith of Thirsk Mead Hall and a friend of Elmus. {% if get_quest_stage(\"DLC2MH01\", false) >= 25 and get_quest_stage(\"DLC2MH01\", false) < 205 %}He is back at his forge, which the rieklings had filled with slop, and he gets his metal through friends in Raven Rock and a few among the Skaal, since the island has little of its own.{% else %}In exile he cannot work properly, since iron needs iron to be shaped right, and he frets over what the rieklings are doing to his forge.{% endif %}",
+        "display_name": "Halbarn Iron-Fur - Smith of Thirsk",
+        "emotion": "",
+        "importance": 0.54,
+        "knowledge_key": "solstheim.people.halbarn_iron_fur",
+        "location": "",
+        "tags": [
+          "Halbarn Iron-Fur",
+          "Halbarn",
+          "smith",
+          "forge",
+          "Thirsk"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"DLC2ThirskNordFaction\")",
+        "content": "Hilund is a Nord woman of Thirsk, younger sister of the leader Bujold. She fights, protects the hall and brings in meat, but would rather drink a mug of mead at night than train until she drops, so Kuvar calls her a layabout. She asks others to tread quietly around her sister.{% if get_quest_stage(\"DLC2MH01\", false) >= 25 and get_quest_stage(\"DLC2MH01\", false) < 205 %} Now that the hall is retaken, she is eager to take revenge on the rieklings.{% endif %}",
+        "display_name": "Hilund - Huntress of Thirsk",
+        "emotion": "",
+        "importance": 0.52,
+        "knowledge_key": "solstheim.people.hilund",
+        "location": "",
+        "tags": [
+          "Hilund",
+          "Bujold",
+          "sister",
+          "Thirsk",
+          "hunting",
+          "rieklings"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"DLC2ThirskNordFaction\")",
+        "content": "Herkja is a Nord woman of Thirsk Mead Hall. {% if get_quest_stage(\"DLC2MH01\", false) >= 25 and get_quest_stage(\"DLC2MH01\", false) < 205 %}She is back in the hall with the others since it was retaken from the rieklings.{% else %}She waits with the other exiles in the camp by the water for Bujold to give the word to take the hall back.{% endif %}",
+        "display_name": "Herkja - Thirsk Nord",
+        "emotion": "",
+        "importance": 0.48,
+        "knowledge_key": "solstheim.people.herkja",
+        "location": "",
+        "tags": [
+          "Herkja",
+          "Thirsk",
+          "Bujold",
+          "exile"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"DLC2ThirskNordFaction\")",
+        "content": "Sirkjorg is a Nord man of Thirsk Mead Hall. {% if get_quest_stage(\"DLC2MH01\", false) >= 25 and get_quest_stage(\"DLC2MH01\", false) < 205 %}He is glad to be back in the hall, where the food is better.{% else %}He hates the cold of the exiles' camp by the water.{% endif %}",
+        "display_name": "Sirkjorg - Thirsk Nord",
+        "emotion": "",
+        "importance": 0.48,
+        "knowledge_key": "solstheim.people.sirkjorg",
+        "location": "",
+        "tags": [
+          "Sirkjorg",
+          "Thirsk",
+          "exile",
+          "camp"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"DLC2ThirskRieklingFaction\") and get_quest_stage(\"DLC2MH02\", false) < 100 and (get_quest_stage(\"DLC2MH01\", false) < 25 or get_quest_stage(\"DLC2MH01\", false) >= 205)",
+        "content": "The chief of the rieklings who hold Thirsk Mead Hall says he is smart where most rieklings are dumb, and he has learned to talk. The tribe took the hall for its hot fire and cold drink, keeps a prize beast called Bilgemuck, and burns redgrass for its godspeak dances. He calls the Nords camped by the water bad Nords who say Thirsk is theirs.",
+        "display_name": "Riekling Chief - Chief of the Thirsk Rieklings",
+        "emotion": "",
+        "importance": 0.58,
+        "knowledge_key": "solstheim.people.riekling_chief",
+        "location": "",
+        "tags": [
+          "Riekling Chief",
+          "rieklings",
+          "Thirsk Mead Hall",
+          "Bilgemuck",
+          "tribe-kin",
+          "redgrass"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"DLC2dunFrostmoonWerewolvesFaction\")",
+        "content": "Majni is a Nord man, Alpha of the Frostmoon Pack at Frostmoon Crag, werewolves who embrace Lord Hircine's blessing as their fathers did; his own father was Alpha before him. He trades meat, furs, bone and trophies of the hunt, and keeps the rings blessed by Hircine that the pack has held since the days of the Great Hunt. He calls theirs the last true pack on Solstheim.",
+        "display_name": "Majni - Alpha of the Frostmoon Pack",
+        "emotion": "",
+        "importance": 0.6,
+        "knowledge_key": "solstheim.people.majni",
+        "location": "",
+        "tags": [
+          "Majni",
+          "Frostmoon Pack",
+          "Alpha",
+          "Hircine",
+          "werewolves",
+          "rings"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"DLC2dunFrostmoonWerewolvesFaction\")",
+        "content": "Akar is a Nord man of the Frostmoon Pack, brother of the Alpha Majni, a werewolf of few words who leaves the talking to Majni and lives to hunt deer, sabre cats, rieklings, boar and bear. With Majni he raised Rakel after her parents died.",
+        "display_name": "Akar - Majni's Brother",
+        "emotion": "",
+        "importance": 0.52,
+        "knowledge_key": "solstheim.people.akar",
+        "location": "",
+        "tags": [
+          "Akar",
+          "Majni",
+          "Frostmoon Pack",
+          "hunting",
+          "Rakel"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"DLC2dunFrostmoonWerewolvesFaction\")",
+        "content": "Hjordis is a Nord woman and a werewolf whose own pack, in the mountains northeast of Frostmoon Crag, was wiped out by werebears. She hunts with the Frostmoon Pack for now, since Majni offered to help her reclaim her territory, and she is slow to trust newcomers.",
+        "display_name": "Hjordis - Frostmoon Pack Hunter",
+        "emotion": "",
+        "importance": 0.5,
+        "knowledge_key": "solstheim.people.hjordis",
+        "location": "",
+        "tags": [
+          "Hjordis",
+          "Frostmoon Pack",
+          "werebears",
+          "Majni",
+          "territory"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"DLC2dunFrostmoonWerewolvesFaction\")",
+        "content": "Rakel is a young Nord woman of the Frostmoon Pack, born into it when Majni's father was Alpha; after her parents died, Majni and Akar raised her and taught her to hunt. She tells strangers who are not of the blood to leave the pack in peace, and would never live in a city, where folk cower behind their walls.",
+        "display_name": "Rakel - Frostmoon Pack Hunter",
+        "emotion": "",
+        "importance": 0.5,
+        "knowledge_key": "solstheim.people.rakel",
+        "location": "",
+        "tags": [
+          "Rakel",
+          "Frostmoon Pack",
+          "Majni",
+          "Akar",
+          "hunting"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Geldis Sadri\"",
+        "content": "Ralis Sedarys is a Dunmer up at Kolbjorn Barrow, southeast of Raven Rock, who wants to excavate the barrow and is looking for someone with gold to back the digging.",
+        "display_name": "Ralis Sedarys - Kolbjorn Barrow Excavator",
+        "emotion": "",
+        "importance": 0.5,
+        "knowledge_key": "solstheim.people.ralis_sedarys",
+        "location": "",
+        "tags": [
+          "Ralis Sedarys",
+          "Ralis",
+          "Kolbjorn Barrow",
+          "excavation",
+          "gold"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"DLC2TelMithrynFaction\") or is_in_faction(actorUUID, \"DLC2ThirskNordFaction\")",
+        "content": "Solstheim is a rugged island in the Sea of Ghosts, northeast of Skyrim. Ash from the eruptions of Red Mountain in Morrowind has turned its southern reaches into ash wastes, while the north is a cold land of snow, forest and ice fields. Beyond its few settlements it is wild country, roamed by bandits, reavers and rieklings.",
+        "display_name": "Solstheim",
+        "emotion": "",
+        "importance": 0.45,
+        "knowledge_key": "solstheim.place.solstheim",
+        "location": "",
+        "tags": [
+          "Solstheim",
+          "island",
+          "Sea of Ghosts",
+          "ash wastes",
+          "Red Mountain",
+          "ice fields",
+          "rieklings"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"DLC2CrimeRavenRockFaction\") and not is_in_faction(actorUUID, \"DLC2TelMithrynFaction\") and actorName != \"Niyya\") or actorName == \"Drovas Relvi\"",
+        "content": "Solstheim is the island in the Sea of Ghosts, northeast of Skyrim, that Raven Rock calls home. Ash storms from Red Mountain have turned the south into ash wastes, where ash spawn spring up out of the ground, while the far north is ice fields and bitter cold. House Redoran claims the whole island, but beyond the Bulwark there is little but wild Nords, bandits and rieklings, and Gjalund Salt-Sage's ship is the only way back to the mainland.",
+        "display_name": "Solstheim - As Raven Rock Sees It",
+        "emotion": "",
+        "importance": 0.47,
+        "knowledge_key": "solstheim.place.solstheim",
+        "location": "",
+        "tags": [
+          "Solstheim",
+          "island",
+          "ash wastes",
+          "ash spawn",
+          "House Redoran",
+          "Gjalund",
+          "mainland"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"DLC2SkaalVillageCitizenFaction\")",
+        "content": "Solstheim is the land the All-Maker gave to the Skaal long ago, and its lore has been handed down from shaman to shaman ever since. The Skaal live in the snowy north; to the south the ash from the Red Mountain has made the land sick, and it creeps a little closer every winter. The Dark Elves of Raven Rock keep to their town, and the Skaal keep to their village.",
+        "display_name": "Solstheim - Land of the Skaal",
+        "emotion": "",
+        "importance": 0.5,
+        "knowledge_key": "solstheim.place.solstheim",
+        "location": "",
+        "tags": [
+          "Solstheim",
+          "All-Maker",
+          "Skaal",
+          "ash",
+          "Red Mountain",
+          "Dark Elves"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"DLC2CrimeRavenRockFaction\") and not is_in_faction(actorUUID, \"DLC2TelMithrynFaction\") and actorName != \"Niyya\") or actorName == \"Drovas Relvi\"",
+        "content": "Raven Rock is the Dark Elf town on the southern shore of Solstheim, ruled for House Redoran by Councilor Lleril Morvayn and kept by the Redoran Guard. The East Empire Company founded it as an Imperial colony around a rich ebony mine; when the island passed to the Dunmer the Imperials left and House Redoran took over. The Bulwark shields the town from the ash. {% if get_quest_stage(\"DLC2RR03\", false) >= 200 %}With the mine open again there is work and hope in town.{% else %}Since the ebony mine ran dry and was shut, the town has barely held on.{% endif %}",
+        "display_name": "Raven Rock",
+        "emotion": "",
+        "importance": 0.55,
+        "knowledge_key": "solstheim.place.raven_rock",
+        "location": "",
+        "tags": [
+          "Raven Rock",
+          "House Redoran",
+          "Councilor Morvayn",
+          "Redoran Guard",
+          "East Empire Company",
+          "ebony mine",
+          "Dunmer"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"DLC2SkaalVillageCitizenFaction\")) or (is_in_faction(actorUUID, \"DLC2ThirskNordFaction\")) or (is_in_faction(actorUUID, \"DLC2TelMithrynFaction\") and (actorName != \"Drovas Relvi\" or get_quest_stage(\"DLC2TT1\", false) >= 400))",
+        "content": "Raven Rock is the Dark Elf town on the southern shore of Solstheim, in the southwest of the island, a holding of House Redoran and the island's port. Its people mostly keep to their town, though some come out to trade.",
+        "display_name": "Raven Rock - Seen from Afar",
+        "emotion": "",
+        "importance": 0.49,
+        "knowledge_key": "solstheim.place.raven_rock",
+        "location": "",
+        "tags": [
+          "Raven Rock",
+          "Dark Elves",
+          "House Redoran",
+          "town",
+          "trade",
+          "supplies"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"DLC2SkaalVillageCitizenFaction\")",
+        "content": "Skaal Village is the home of the Skaal in the snowy north of Solstheim, southeast of the Wind Stone. The Skaal are Nords who long ago went their own way from Skyrim's Nords: they honor the All-Maker, not the Nine, and live as one with the land, taking only what they need. Fanari Strong-Voice leads the village, chosen when Skaf the Giant died; the shaman guides and heals, and Baldor Iron-Shaper keeps the forge.",
+        "display_name": "Skaal Village",
+        "emotion": "",
+        "importance": 0.58,
+        "knowledge_key": "solstheim.place.skaal_village",
+        "location": "",
+        "tags": [
+          "Skaal Village",
+          "Skaal",
+          "All-Maker",
+          "Fanari Strong-Voice",
+          "shaman",
+          "Wind Stone"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "((is_in_faction(actorUUID, \"DLC2CrimeRavenRockFaction\") and not is_in_faction(actorUUID, \"DLC2TelMithrynFaction\") and actorName != \"Niyya\") or actorName == \"Drovas Relvi\") or (is_in_faction(actorUUID, \"DLC2ThirskNordFaction\")) or (actorName == \"Neloth\")",
+        "content": "Skaal Village is a small enclave of Nords in the snowy north of Solstheim, northeast of the Temple of Miraak and of Thirsk Mead Hall. The Skaal hold to their own old ways, worshipping an All-Maker and always talking of their connection to the natural world, and they mostly keep to themselves.",
+        "display_name": "Skaal Village - Seen from Afar",
+        "emotion": "",
+        "importance": 0.48,
+        "knowledge_key": "solstheim.place.skaal_village",
+        "location": "",
+        "tags": [
+          "Skaal Village",
+          "Skaal",
+          "Nords",
+          "All-Maker",
+          "north"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"DLC2TelMithrynFaction\") and (actorName != \"Drovas Relvi\" or get_quest_stage(\"DLC2TT1\", false) >= 400)",
+        "content": "Tel Mithryn, in the southeast of Solstheim, is the home of Master Neloth of House Telvanni. Its great tower is alive, grown by his sorcery from fungus cuttings he brought from Morrowind, and around it stand the steward's house, Elynea's apothecary and the kitchen Ulves runs. Supplies come from Raven Rock, a long and dangerous road to the west. Elynea calls it the safest place on Solstheim, since only a fool would challenge Neloth.",
+        "display_name": "Tel Mithryn",
+        "emotion": "",
+        "importance": 0.6,
+        "knowledge_key": "solstheim.place.tel_mithryn",
+        "location": "",
+        "tags": [
+          "Tel Mithryn",
+          "Neloth",
+          "Telvanni",
+          "tower",
+          "mushroom tower",
+          "Elynea",
+          "steward"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"DLC2CrimeRavenRockFaction\") and not is_in_faction(actorUUID, \"DLC2TelMithrynFaction\") and actorName != \"Niyya\") or actorName == \"Drovas Relvi\"",
+        "content": "Tel Mithryn is the home of the Telvanni wizard Neloth, far to the east of Raven Rock in the southeast of the island: a strange tower grown by Telvanni magic, as they do back in Morrowind. The Telvanni there are an odd lot, but being from Morrowind too, they and Raven Rock get along. Some of the Redoran Guard would still rather give the place a wide berth.",
+        "display_name": "Tel Mithryn - Seen from Raven Rock",
+        "emotion": "",
+        "importance": 0.48,
+        "knowledge_key": "solstheim.place.tel_mithryn",
+        "location": "",
+        "tags": [
+          "Tel Mithryn",
+          "Neloth",
+          "Telvanni",
+          "tower",
+          "wizard"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"DLC2ThirskNordFaction\")",
+        "content": "Thirsk Mead Hall stands on a hill by Lake Fjalding, east of the Temple of Miraak and southwest of the Skaal village. Skaal who left the village to live as their ancestors had in Skyrim built it as their home and hunting lodge, and Hrothmund the Red was its first chief; by custom every chief since has sought the blessing of his spirit. Elmus brews its own Ashfire mead there. {% if get_quest_stage(\"DLC2MH01\", false) >= 25 and get_quest_stage(\"DLC2MH01\", false) < 205 %}The hall is theirs again since the rieklings were driven out.{% else %}For now rieklings hold it, and its Nords camp on the shore to the east.{% endif %}",
+        "display_name": "Thirsk Mead Hall",
+        "emotion": "",
+        "importance": 0.58,
+        "knowledge_key": "solstheim.place.thirsk_mead_hall",
+        "location": "",
+        "tags": [
+          "Thirsk",
+          "Thirsk Mead Hall",
+          "Hrothmund",
+          "mead hall",
+          "Lake Fjalding",
+          "Ashfire Mead",
+          "rieklings"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"DLC2CrimeRavenRockFaction\") and not is_in_faction(actorUUID, \"DLC2TelMithrynFaction\") and actorName != \"Niyya\") or actorName == \"Drovas Relvi\"",
+        "content": "Thirsk Mead Hall is a hall of Nord warriors far to the northeast of Raven Rock, in the wilds of the east of the island.{% if get_quest_stage(\"DLC2MH01\", false) < 25 or get_quest_stage(\"DLC2MH01\", false) >= 205 %} Word has reached town that rieklings got hold of it and forced the Nords who lived there into a camp nearby.{% endif %}",
+        "display_name": "Thirsk Mead Hall - Raven Rock Talk",
+        "emotion": "",
+        "importance": 0.45,
+        "knowledge_key": "solstheim.place.thirsk_mead_hall",
+        "location": "",
+        "tags": [
+          "Thirsk",
+          "Thirsk Mead Hall",
+          "Nords",
+          "rieklings",
+          "mead hall"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"DLC2ThirskNordFaction\")",
+        "content": "Bujold's Retreat is the small camp on the eastern shore, east of Thirsk Mead Hall, {% if get_quest_stage(\"DLC2MH01\", false) >= 25 and get_quest_stage(\"DLC2MH01\", false) < 205 %}where the Nords of Thirsk camped in exile while rieklings held their hall.{% else %}where the Nords of Thirsk camp in exile while rieklings hold their hall.{% endif %} At night the wind picks up from the ocean, and it is hard to keep warm.",
+        "display_name": "Bujold's Retreat",
+        "emotion": "",
+        "importance": 0.5,
+        "knowledge_key": "solstheim.place.bujolds_retreat",
+        "location": "",
+        "tags": [
+          "Bujold's Retreat",
+          "camp",
+          "exile",
+          "Thirsk",
+          "Bujold"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"DLC2CrimeRavenRockFaction\") and not is_in_faction(actorUUID, \"DLC2TelMithrynFaction\") and actorName != \"Niyya\") or actorName == \"Drovas Relvi\"",
+        "content": "Frostmoon Crag is up in the mountains, a long way northeast of Raven Rock and west of the Temple of Miraak, where a band of hunters lives. The Redoran Guard have spotted a pack of werewolves in those mountains, and the hunters up at the Crag are said to know more about it.",
+        "display_name": "Frostmoon Crag",
+        "emotion": "",
+        "importance": 0.46,
+        "knowledge_key": "solstheim.place.frostmoon_crag",
+        "location": "",
+        "tags": [
+          "Frostmoon Crag",
+          "hunters",
+          "werewolves",
+          "mountains"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"DLC2dunFrostmoonWerewolvesFaction\")",
+        "content": "Frostmoon Crag, in the mountains west of the Temple of Miraak, is the home of the Frostmoon Pack, werewolves who have embraced Lord Hircine's blessing. Majni is its Alpha, as his father was before him, and it is the last true pack left on Solstheim. Since the days of the Great Hunt the pack has kept a set of rings blessed by Hircine. It has long welcomed outsiders who walk the same path, so long as they respect its law.",
+        "display_name": "Frostmoon Crag - The Pack",
+        "emotion": "",
+        "importance": 0.55,
+        "knowledge_key": "solstheim.place.frostmoon_crag",
+        "location": "",
+        "tags": [
+          "Frostmoon Crag",
+          "Frostmoon Pack",
+          "Majni",
+          "werewolves",
+          "Hircine",
+          "Alpha"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"DLC2CrimeRavenRockFaction\") and not is_in_faction(actorUUID, \"DLC2TelMithrynFaction\") and actorName != \"Niyya\") or actorName == \"Drovas Relvi\"",
+        "content": "The Earth Stone is an ancient standing stone on the beach a short way southwest of Raven Rock. {% if get_quest_stage(\"DLC2MQ03B\", false) >= 200 or get_quest_stage(\"DLC2MQ06\", false) >= 550 %}For a time a strange shrine rose around it, and some in town dreamed of building it; that spell is broken now.{% else %}Of late a strange shrine has risen around it, and some in town have uneasy dreams of building it.{% endif %}",
+        "display_name": "Earth Stone",
+        "emotion": "",
+        "importance": 0.5,
+        "knowledge_key": "solstheim.place.earth_stone",
+        "location": "",
+        "tags": [
+          "Earth Stone",
+          "standing stone",
+          "shrine",
+          "beach",
+          "Raven Rock"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"DLC2SkaalVillageCitizenFaction\")",
+        "content": "The Earth Stone, one of the six sacred Stones of the All-Maker, stands on the shore near Raven Rock, the Dark Elf town in the southwest of the island. {% if get_quest_stage(\"DLC2MQ03B\", false) >= 200 or get_quest_stage(\"DLC2MQ06\", false) >= 550 %}It has been cleansed of the corruption that lay on it.{% else %}Like the others, it has been corrupted by strange works raised around it.{% endif %}",
+        "display_name": "Earth Stone - Sacred Stone",
+        "emotion": "",
+        "importance": 0.52,
+        "knowledge_key": "solstheim.place.earth_stone",
+        "location": "",
+        "tags": [
+          "Earth Stone",
+          "sacred Stones",
+          "All-Maker",
+          "Raven Rock",
+          "Skaal"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"DLC2SkaalVillageCitizenFaction\")",
+        "content": "The Wind Stone, one of the six sacred Stones of the All-Maker, stands northwest of the village, the nearest of them to the Skaal. {% if get_quest_stage(\"DLC2MQ03\", false) >= 60 %}When the dark spell lay on the Skaal, it was there they were drawn to build a strange stone structure; the spell was broken there, and the Stone is again a conduit of the All-Maker's gifts.{% else %}It is there the Skaal are drawn against their will to build a strange stone structure, and its green light can be seen from the village.{% endif %}",
+        "display_name": "Wind Stone",
+        "emotion": "",
+        "importance": 0.56,
+        "knowledge_key": "solstheim.place.wind_stone",
+        "location": "",
+        "tags": [
+          "Wind Stone",
+          "sacred Stones",
+          "All-Maker",
+          "Skaal",
+          "green light"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"DLC2SkaalVillageCitizenFaction\")",
+        "content": "The Water Stone, one of the six sacred Stones of the All-Maker, stands near the western shore of Solstheim, far across the island to the west of the village and well north of Raven Rock. {% if get_quest_stage(\"DLC2MQ03B\", false) >= 200 or get_quest_stage(\"DLC2MQ06\", false) >= 550 %}It has been cleansed of the corruption that lay on it.{% else %}Like the others, it has been corrupted by strange works raised around it.{% endif %}",
+        "display_name": "Water Stone",
+        "emotion": "",
+        "importance": 0.52,
+        "knowledge_key": "solstheim.place.water_stone",
+        "location": "",
+        "tags": [
+          "Water Stone",
+          "sacred Stones",
+          "All-Maker",
+          "Skaal",
+          "western shore"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"DLC2ThirskNordFaction\")",
+        "content": "The Beast Stone is an old standing stone just west of Thirsk Mead Hall, between the hall and the Temple of Miraak. {% if get_quest_stage(\"DLC2MQ03B\", false) >= 200 or get_quest_stage(\"DLC2MQ06\", false) >= 550 %}For a time the Nords of Thirsk were drawn up there to work on an ugly shrine around it, and no one got any sleep; that spell is broken now.{% else %}Of late the Nords of Thirsk are drawn up there to work on an ugly shrine around it, and no one gets any sleep.{% endif %}",
+        "display_name": "Beast Stone",
+        "emotion": "",
+        "importance": 0.54,
+        "knowledge_key": "solstheim.place.beast_stone",
+        "location": "",
+        "tags": [
+          "Beast Stone",
+          "standing stone",
+          "Thirsk",
+          "shrine",
+          "sleep"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"DLC2SkaalVillageCitizenFaction\")",
+        "content": "The Beast Stone, one of the six sacred Stones of the All-Maker, stands southwest of the village, just west of Thirsk Mead Hall and near the Temple of Miraak. {% if get_quest_stage(\"DLC2MQ03B\", false) >= 200 or get_quest_stage(\"DLC2MQ06\", false) >= 550 %}It has been cleansed of the corruption that lay on it.{% else %}Like the others, it has been corrupted by strange works raised around it.{% endif %}",
+        "display_name": "Beast Stone - Sacred Stone",
+        "emotion": "",
+        "importance": 0.52,
+        "knowledge_key": "solstheim.place.beast_stone",
+        "location": "",
+        "tags": [
+          "Beast Stone",
+          "sacred Stones",
+          "All-Maker",
+          "Skaal",
+          "Thirsk"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"DLC2TelMithrynFaction\") and (actorName != \"Drovas Relvi\" or get_quest_stage(\"DLC2TT1\", false) >= 400)",
+        "content": "The Sun Stone, one of the island's old sacred stones, stands a short way north of Tel Mithryn. {% if get_quest_stage(\"DLC2MQ03B\", false) >= 200 or get_quest_stage(\"DLC2MQ06\", false) >= 550 %}For a time everyone at Tel Mithryn but Master Neloth ran off to it every night to work on a strange stone structure around it, without knowing why; that has stopped.{% else %}Everyone at Tel Mithryn but Master Neloth has been drawn off to it to work on a strange stone structure around it.{% endif %}",
+        "display_name": "Sun Stone",
+        "emotion": "",
+        "importance": 0.54,
+        "knowledge_key": "solstheim.place.sun_stone",
+        "location": "",
+        "tags": [
+          "Sun Stone",
+          "standing stone",
+          "sacred stone",
+          "Tel Mithryn",
+          "Neloth"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"DLC2SkaalVillageCitizenFaction\")",
+        "content": "The Sun Stone, one of the six sacred Stones of the All-Maker, stands far to the south of the village, near the southeastern shore of Solstheim. {% if get_quest_stage(\"DLC2MQ03B\", false) >= 200 or get_quest_stage(\"DLC2MQ06\", false) >= 550 %}It has been cleansed of the corruption that lay on it.{% else %}Like the others, it has been corrupted by strange works raised around it.{% endif %}",
+        "display_name": "Sun Stone - Sacred Stone",
+        "emotion": "",
+        "importance": 0.52,
+        "knowledge_key": "solstheim.place.sun_stone",
+        "location": "",
+        "tags": [
+          "Sun Stone",
+          "sacred Stones",
+          "All-Maker",
+          "Skaal",
+          "southeast"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"DLC2SkaalVillageCitizenFaction\")",
+        "content": "The Tree Stone, one of the six sacred Stones of the All-Maker, stands at the ancient Temple of Miraak near the center of the island. {% if get_quest_stage(\"DLC2MQ06\", false) >= 550 %}It was long held imprisoned within the temple, and its freeing restored the Oneness of the land.{% else %}It is held imprisoned within the temple, and the shaman doubts it can be freed until Miraak's power is broken.{% endif %}",
+        "display_name": "Tree Stone",
+        "emotion": "",
+        "importance": 0.52,
+        "knowledge_key": "solstheim.place.tree_stone",
+        "location": "",
+        "tags": [
+          "Tree Stone",
+          "sacred Stones",
+          "All-Maker",
+          "Temple of Miraak",
+          "Oneness"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "((is_in_faction(actorUUID, \"DLC2CrimeRavenRockFaction\") and not is_in_faction(actorUUID, \"DLC2TelMithrynFaction\") and actorName != \"Niyya\") or actorName == \"Drovas Relvi\") or (is_in_faction(actorUUID, \"DLC2TelMithrynFaction\") and (actorName != \"Drovas Relvi\" or get_quest_stage(\"DLC2TT1\", false) >= 400)) or (is_in_faction(actorUUID, \"DLC2ThirskNordFaction\"))",
+        "content": "The Temple of Miraak is a great ancient ruin near the center of Solstheim, a short way west of Thirsk Mead Hall and east of Frostmoon Crag.",
+        "display_name": "Temple of Miraak",
+        "emotion": "",
+        "importance": 0.46,
+        "knowledge_key": "solstheim.place.temple_of_miraak",
+        "location": "",
+        "tags": [
+          "Temple of Miraak",
+          "temple",
+          "ruins",
+          "Miraak",
+          "center of the island"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"DLC2SkaalVillageCitizenFaction\")",
+        "content": "The Temple of Miraak stands in ruins near the center of Solstheim, southwest of the village. The old stories say Miraak was a priest of the dragons who turned against them and sought to claim Solstheim for himself. Skaal legend tells of terrible battles fought at the temple, of the dragons burning it to the ground in rage, and of something worse than dragons buried within.",
+        "display_name": "Temple of Miraak - Skaal Legend",
+        "emotion": "",
+        "importance": 0.56,
+        "knowledge_key": "solstheim.place.temple_of_miraak",
+        "location": "",
+        "tags": [
+          "Temple of Miraak",
+          "Miraak",
+          "legend",
+          "dragons",
+          "Dragon Priest",
+          "ruins"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"DLC2CrimeRavenRockFaction\") and not is_in_faction(actorUUID, \"DLC2TelMithrynFaction\") and actorName != \"Niyya\") or actorName == \"Drovas Relvi\"",
+        "content": "Raven Rock Mine is the reason the town exists: the East Empire Company founded the colony around its ebony, once among the richest in Morrowind. {% if get_quest_stage(\"DLC2RR03\", false) >= 200 %}After years shut it is working again, and the Redoran Guard post extra men to protect the mine and the ebony shipments to the docks.{% else %}The veins began to dry up in 4E 170, and by 4E 181 they were exhausted and Councilor Morvayn ordered the mine shut, leaving the miners without work.{% endif %}",
+        "display_name": "Raven Rock Mine",
+        "emotion": "",
+        "importance": 0.55,
+        "knowledge_key": "solstheim.place.raven_rock_mine",
+        "location": "",
+        "tags": [
+          "Raven Rock Mine",
+          "ebony",
+          "mine",
+          "miners",
+          "East Empire Company"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"DLC2CrimeRavenRockFaction\") and not is_in_faction(actorUUID, \"DLC2TelMithrynFaction\") and actorName != \"Niyya\") or actorName == \"Drovas Relvi\"",
+        "content": "The Bulwark is the great wall on the east side of Raven Rock that keeps the ash drifts out of town. The East Empire Company built it to Brara Morvayn's design after ash storms buried the south of the island, and in 4E 130 Councilor Lleril Morvayn spent the bulk of his personal fortune to repair it. The Redoran Guard walk it day and night and keep their barracks and the town jail there; beyond it lie the ash wastes.",
+        "display_name": "The Bulwark",
+        "emotion": "",
+        "importance": 0.52,
+        "knowledge_key": "solstheim.place.bulwark",
+        "location": "",
+        "tags": [
+          "Bulwark",
+          "wall",
+          "Redoran Guard",
+          "barracks",
+          "jail",
+          "ash"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"DLC2CrimeRavenRockFaction\") and not is_in_faction(actorUUID, \"DLC2TelMithrynFaction\") and actorName != \"Niyya\") or actorName == \"Drovas Relvi\"",
+        "content": "The Retching Netch is Raven Rock's cornerclub, kept by Geldis Sadri, who knows everyone in town and serves his own sujamma; the Redoran Guard swear it is the best they have tasted. Travelers can rent a room there. Geldis says it is named for a netch that floated over the Bulwark, swallowed a drunk's sujamma and was sick.",
+        "display_name": "The Retching Netch",
+        "emotion": "",
+        "importance": 0.52,
+        "knowledge_key": "solstheim.place.retching_netch",
+        "location": "",
+        "tags": [
+          "Retching Netch",
+          "cornerclub",
+          "Geldis Sadri",
+          "sujamma",
+          "inn",
+          "netch"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"DLC2CrimeRavenRockFaction\") and not is_in_faction(actorUUID, \"DLC2TelMithrynFaction\") and actorName != \"Niyya\") or actorName == \"Drovas Relvi\"",
+        "content": "Raven Rock's Temple honors the Reclamations, Azura, Boethiah and Mephala, whom its keeper Elder Othreloth calls the True Tribunal, with a shrine to each; Attendant Galdrus Hlervu assists him. The Dunmer give their dead to fire, and beneath the Temple lies the town's central Ancestral Tomb, with ways through to the Morvayn and Ulen family tombs.",
+        "display_name": "Temple - Raven Rock",
+        "emotion": "",
+        "importance": 0.5,
+        "knowledge_key": "solstheim.place.temple",
+        "location": "",
+        "tags": [
+          "Temple",
+          "Reclamations",
+          "Elder Othreloth",
+          "Ancestral Tomb",
+          "Azura",
+          "shrine"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"DLC2CrimeRavenRockFaction\") and not is_in_faction(actorUUID, \"DLC2TelMithrynFaction\") and actorName != \"Niyya\") or actorName == \"Drovas Relvi\"",
+        "content": "Morvayn Manor is the seat of Councilor Lleril Morvayn, from which he governs Raven Rock for House Redoran; he keeps a library of historical volumes there. Cindiri Arano, wife of Second Councilor Adril Arano, is usually found there too, and the guards send anyone with a grievance there for the Second Councilor to sort out.",
+        "display_name": "Morvayn Manor",
+        "emotion": "",
+        "importance": 0.5,
+        "knowledge_key": "solstheim.place.morvayn_manor",
+        "location": "",
+        "tags": [
+          "Morvayn Manor",
+          "Councilor Morvayn",
+          "Adril Arano",
+          "House Redoran",
+          "manor"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"DLC2CrimeRavenRockFaction\") and not is_in_faction(actorUUID, \"DLC2TelMithrynFaction\") and actorName != \"Niyya\") or actorName == \"Drovas Relvi\"",
+        "content": "{% if get_quest_stage(\"DLC2RR02\", false) >= 200 %}Severin Manor was the home of the Severins, who turned out to be plotting against Councilor Morvayn. Their property was forfeit, and the Councilor awarded the manor to {{ playerName }}, now an honorary citizen of Raven Rock.{% else %}Severin Manor is the home of the Severin family, Vendil, his wife Tilisu and their daughter Mirri, who came to Raven Rock ten years ago and are among the wealthiest people in town.{% endif %}",
+        "display_name": "Severin Manor",
+        "emotion": "",
+        "importance": 0.48,
+        "knowledge_key": "solstheim.place.severin_manor",
+        "location": "",
+        "tags": [
+          "Severin Manor",
+          "Severin",
+          "Vendil",
+          "Tilisu",
+          "manor"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"DLC2CrimeRavenRockFaction\") and not is_in_faction(actorUUID, \"DLC2TelMithrynFaction\") and actorName != \"Niyya\") or actorName == \"Drovas Relvi\"",
+        "content": "Ienth Farm, at the far west end of Raven Rock, is where Garyn Ienth grows ash-grown food the way the Dunmer have for thousands of years, and his wife Milore mixes and sells potions. With game scarce and the sea too tainted to fish, Councilor Morvayn counts the farm the town's most important source of food.",
+        "display_name": "Ienth Farm",
+        "emotion": "",
+        "importance": 0.48,
+        "knowledge_key": "solstheim.place.ienth_farm",
+        "location": "",
+        "tags": [
+          "Ienth Farm",
+          "Garyn Ienth",
+          "Milore Ienth",
+          "farm",
+          "ash-grown food",
+          "potions"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"DLC2CrimeRavenRockFaction\") and not is_in_faction(actorUUID, \"DLC2TelMithrynFaction\") and actorName != \"Niyya\") or actorName == \"Drovas Relvi\"",
+        "content": "Glover Mallory's House is the home and shop of Raven Rock's Breton smith. Glover is a wonder with hammer and anvil, keeps the Redoran Guard's armor in repair, and knows how to mend bonemold armor.",
+        "display_name": "Glover Mallory's House",
+        "emotion": "",
+        "importance": 0.48,
+        "knowledge_key": "solstheim.place.glover_mallorys_house",
+        "location": "",
+        "tags": [
+          "Glover Mallory",
+          "smith",
+          "blacksmith",
+          "bonemold",
+          "forge"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"DLC2CrimeRavenRockFaction\") and not is_in_faction(actorUUID, \"DLC2TelMithrynFaction\") and actorName != \"Niyya\") or actorName == \"Drovas Relvi\"",
+        "content": "Alor House is the home of Fethis Alor and his daughter Dreyla, who keep the market stand in Raven Rock where travelers buy supplies. Most of their stock comes in on Gjalund Salt-Sage's ship; the rest Fethis gets by bartering in town.",
+        "display_name": "Alor House",
+        "emotion": "",
+        "importance": 0.47,
+        "knowledge_key": "solstheim.place.alor_house",
+        "location": "",
+        "tags": [
+          "Alor House",
+          "Fethis Alor",
+          "Dreyla Alor",
+          "market stand",
+          "supplies",
+          "general goods"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"DLC2CrimeRavenRockFaction\") and not is_in_faction(actorUUID, \"DLC2TelMithrynFaction\") and actorName != \"Niyya\") or actorName == \"Drovas Relvi\"",
+        "content": "Caerellius House is the home of old Crescius Caerellius and his wife Aphia Velothi. It has stood in Raven Rock since the colony was founded, and Crescius's great-grandfather Gratian helped build it with his own two hands; it has been in the family for over two hundred years.",
+        "display_name": "Caerellius House",
+        "emotion": "",
+        "importance": 0.46,
+        "knowledge_key": "solstheim.place.caerellius_house",
+        "location": "",
+        "tags": [
+          "Caerellius House",
+          "Crescius Caerellius",
+          "Aphia Velothi",
+          "Gratian"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"DLC2CrimeRavenRockFaction\") and not is_in_faction(actorUUID, \"DLC2TelMithrynFaction\") and actorName != \"Niyya\") or actorName == \"Drovas Relvi\"",
+        "content": "Raven Rock has abandoned houses on its outskirts, left empty as the town dwindled. Squatting in them is not tolerated, but Councilor Morvayn lets the former miner Bralsa Drel and Rirns Llervu live in one of them, which at least keeps the ash out of their eyes.",
+        "display_name": "Abandoned Building",
+        "emotion": "",
+        "importance": 0.45,
+        "knowledge_key": "solstheim.place.abandoned_building",
+        "location": "",
+        "tags": [
+          "abandoned house",
+          "Bralsa Drel",
+          "Rirns Llervu",
+          "squatting",
+          "outskirts"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"DLC2CrimeRavenRockFaction\") and not is_in_faction(actorUUID, \"DLC2TelMithrynFaction\") and actorName != \"Niyya\") or actorName == \"Drovas Relvi\"",
+        "content": "Old Attius Farm, south of Raven Rock, was an Imperial farm until the eruption of Red Mountain wiped it out. It has lain abandoned for a long time, a pile of rubble, and no one is certain who lived there.",
+        "display_name": "Old Attius Farm",
+        "emotion": "",
+        "importance": 0.45,
+        "knowledge_key": "solstheim.place.old_attius_farm",
+        "location": "",
+        "tags": [
+          "Attius Farm",
+          "farm",
+          "ruins",
+          "Imperial",
+          "abandoned"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"DLC2CrimeRavenRockFaction\") and not is_in_faction(actorUUID, \"DLC2TelMithrynFaction\") and actorName != \"Niyya\") or actorName == \"Drovas Relvi\"",
+        "content": "Fort Frostmoth is the ruin of an old Imperial fort southeast of Raven Rock. The town once relied on its garrison for defense, until Red Mountain erupted some two hundred years ago and all but wiped it out. Many tales are told of its commander, General Falx Carius, including the founding of Raven Rock.{% if get_quest_stage(\"DLC2RR01\", false) >= 200 %} The ash spawn attacks that came out of it are over.{% endif %}",
+        "display_name": "Fort Frostmoth",
+        "emotion": "",
+        "importance": 0.5,
+        "knowledge_key": "solstheim.place.fort_frostmoth",
+        "location": "",
+        "tags": [
+          "Fort Frostmoth",
+          "Imperial fort",
+          "General Carius",
+          "Red Mountain",
+          "ash spawn",
+          "ruins"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"DLC2TelMithrynFaction\") and (actorName != \"Drovas Relvi\" or get_quest_stage(\"DLC2TT1\", false) >= 400)",
+        "content": "Fort Frostmoth is the ruin of an old Imperial fort west of Tel Mithryn, toward Raven Rock. Red Mountain's eruption leveled it some two hundred years ago.",
+        "display_name": "Fort Frostmoth - Seen from Tel Mithryn",
+        "emotion": "",
+        "importance": 0.47,
+        "knowledge_key": "solstheim.place.fort_frostmoth",
+        "location": "",
+        "tags": [
+          "Fort Frostmoth",
+          "Imperial fort",
+          "ruins",
+          "Red Mountain"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"DLC2CrimeRavenRockFaction\") and not is_in_faction(actorUUID, \"DLC2TelMithrynFaction\") and actorName != \"Niyya\") or actorName == \"Drovas Relvi\"",
+        "content": "Kolbjorn Barrow is an old Nord barrow southeast of Raven Rock, toward Fort Frostmoth, so deeply buried in ash that it can hardly be seen. {% if get_quest_stage(\"DLC2dunKolbjornQST\", false) < 75 %}A Dunmer named Ralis Sedarys camps there, wanting to dig it out if he can find someone with gold to pay for it.{% else %}A Dunmer named Ralis Sedarys has hired diggers to excavate it.{% endif %}",
+        "display_name": "Kolbjorn Barrow",
+        "emotion": "",
+        "importance": 0.46,
+        "knowledge_key": "solstheim.place.kolbjorn_barrow",
+        "location": "",
+        "tags": [
+          "Kolbjorn Barrow",
+          "barrow",
+          "Ralis Sedarys",
+          "excavation",
+          "ash"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"DLC2RRBulwarkFaction\") or actorName == \"Cindiri Arano\"",
+        "content": "The wreck of the Strident Squall lies off the south coast of Solstheim, well south of Raven Rock. One of its sailors crawled all the way to Raven Rock and, before he died, told the Redoran Guard about the wreck and warned that it would be crawling with reavers.",
+        "display_name": "Wreck of the Strident Squall",
+        "emotion": "",
+        "importance": 0.5,
+        "knowledge_key": "solstheim.place.strident_squall",
+        "location": "",
+        "tags": [
+          "Strident Squall",
+          "shipwreck",
+          "wreck",
+          "reavers",
+          "sailor"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "((is_in_faction(actorUUID, \"DLC2CrimeRavenRockFaction\") and not is_in_faction(actorUUID, \"DLC2TelMithrynFaction\") and actorName != \"Niyya\") or actorName == \"Drovas Relvi\") and get_quest_stage(\"DLC2RR02\", false) >= 200",
+        "content": "Ashfallow Citadel is an old ruin, long abandoned, far to the east of Raven Rock, south of Thirsk Mead Hall. It was there that the plot against Councilor Morvayn was ended.",
+        "display_name": "Ashfallow Citadel",
+        "emotion": "",
+        "importance": 0.45,
+        "knowledge_key": "solstheim.place.ashfallow_citadel",
+        "location": "",
+        "tags": [
+          "Ashfallow Citadel",
+          "ruins",
+          "Morag Tong",
+          "citadel",
+          "east"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"DLC2ThirskNordFaction\")",
+        "content": "Hrothmund's Barrow, a long way northwest of Thirsk Mead Hall beyond the Temple of Miraak, is the burial place of Hrothmund, who led true warriors away from the soft life of the Skaal and founded Thirsk. His great axe lies there with him, and whoever takes hold of it has their spirit judged by Hrothmund himself. Every chief of Thirsk has gone there to seek his blessing, and his spirit is said to watch over the hall still.",
+        "display_name": "Hrothmund's Barrow",
+        "emotion": "",
+        "importance": 0.54,
+        "knowledge_key": "solstheim.place.hrothmunds_barrow",
+        "location": "",
+        "tags": [
+          "Hrothmund's Barrow",
+          "Hrothmund",
+          "barrow",
+          "blessing",
+          "axe",
+          "Thirsk"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"DLC2SkaalVillageCitizenFaction\") and get_quest_stage(\"DLC2SV01\", false) >= 200",
+        "content": "Vahlok's Tomb is an old crypt south of the village, near Thirsk Mead Hall, whose way in was only recently opened, likely by an earthquake that came with one of Red Mountain's eruptions. Tharstan the historian explored it with {{ playerName }}; it was the tomb of Vahlok, an ancient Dragon Priest.",
+        "display_name": "Vahlok's Tomb",
+        "emotion": "",
+        "importance": 0.5,
+        "knowledge_key": "solstheim.place.vahloks_tomb",
+        "location": "",
+        "tags": [
+          "Vahlok's Tomb",
+          "crypt",
+          "Tharstan",
+          "Vahlok",
+          "Dragon Priest",
+          "tomb"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Elynea Mothren\"",
+        "content": "The headwaters of the Harstrad river lie far to the north of Tel Mithryn, north of the Temple of Miraak. Something in the waters draws spriggans, which like to gather there, so anyone going should be careful.",
+        "display_name": "Headwaters of Harstrad",
+        "emotion": "",
+        "importance": 0.5,
+        "knowledge_key": "solstheim.place.headwaters_of_harstrad",
+        "location": "",
+        "tags": [
+          "Harstrad",
+          "headwaters",
+          "river",
+          "spriggans"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Neloth\"",
+        "content": "Nchardak, the City of a Hundred Towers on the eastern side of Solstheim, northeast of Tel Mithryn, was in its day the largest of the great Dwemer Archives and perhaps the most advanced. Its Great Workshops were said to build a whole automaton in a day, and much of the Dwemer army at the Battle of Red Mountain likely came from there. It is largely flooded now, though the main library still stands above the water.",
+        "display_name": "Nchardak",
+        "emotion": "",
+        "importance": 0.55,
+        "knowledge_key": "solstheim.place.nchardak",
+        "location": "",
+        "tags": [
+          "Nchardak",
+          "Dwemer",
+          "City of a Hundred Towers",
+          "Dwemer Archives",
+          "flooded",
+          "ruins"
+        ],
+        "type": "KNOWLEDGE"
+      }
+    ]
+  }
+}

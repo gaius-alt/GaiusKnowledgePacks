@@ -1,0 +1,668 @@
+{
+  "skyrimnet_knowledge_pack": {
+    "author": "_gaius",
+    "description": "The Thieves Guild in Skyrim, from Brynjolf's first collections in Riften through Mercer Frey's betrayal, the Nightingales and a new Guild Master, with the Guild's influence jobs in Markarth, Solitude and Windhelm. Guild business is known to the Guild in Riften, its inner secrets only to those shown learning them, and townsfolk know only the fires they saw at Goldenglow Estate.",
+    "entry_count": 36,
+    "exported_at": "2026-12-10T01:25:07Z",
+    "format_version": 2,
+    "name": "_VKP - Thieves Guild Quests",
+    "npc_groups": [],
+    "version": "1.0.0",
+    "entries": [
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Brynjolf\"",
+        "content": "{% if get_quest_stage(\"TG01\", false) < 10 %}Three Riften shopkeepers owe Brynjolf's outfit serious coin and have decided not to pay: Keerava of the Bee and Barb, Bersi Honey-Hand of the Pawned Prawn and Haelga of the Bunkhouse. Brynjolf wants someone to explain to them the error of their ways.{% elif get_quest_stage(\"TG01\", false) < 20 %}Brynjolf told {{ playerName }} to find him at the Ragged Flagon, down in the Ratway beneath Riften, for more work. Three Riften shopkeepers, Keerava, Bersi Honey-Hand and Haelga, owe his outfit serious coin and refuse to pay.{% elif get_quest_stage(\"TG01\", false) < 50 %}Brynjolf has sent {{ playerName }} to collect from three Riften deadbeats: Keerava of the Bee and Barb, Bersi Honey-Hand of the Pawned Prawn and Haelga of the Bunkhouse. Keerava has a soft spot for family, Bersi prizes an ugly dwarven urn, and Haelga dotes on her statue of Dibella. The message matters more than the debt, and he wants none of them killed, since that is bad for business.{% else %}{{ playerName }} collected what Keerava, Bersi Honey-Hand and Haelga owed Brynjolf's outfit, and Brynjolf put his neck on the line to bring {{ playerName }} into the organization.{% endif %}",
+        "display_name": "Taking Care of Business - Brynjolf's Deadbeats",
+        "emotion": "",
+        "importance": 0.64,
+        "knowledge_key": "quest.thieves_guild.taking_care_of_business",
+        "location": "",
+        "tags": [
+          "Brynjolf",
+          "Riften",
+          "debts",
+          "protection money",
+          "Ragged Flagon"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Keerava\" or actorName == \"Talen-Jei\"",
+        "content": "{% if get_quest_stage(\"TG01\", false) < 20 %}Keerava owes Brynjolf's outfit money for the Bee and Barb and refuses to pay a single septim; she once told Brynjolf to go jump off the pier. With rumors that his people are doing poorly she has grown bold, though the war has left her barely keeping the inn together, and Talen-Jei wants no war with them.{% elif get_quest_stage(\"TG01\", false) < 50 %}{{ playerName }} has come to the Bee and Barb from Brynjolf to collect what Keerava owes his outfit. Keerava swore she would never pay a single septim, and Talen-Jei, who cares for her, wants no one harmed.{% else %}Keerava paid Brynjolf's outfit every coin she owed after {{ playerName }} came to collect, and she and Talen-Jei want nothing more to do with them.{% endif %}",
+        "display_name": "Taking Care of Business - Keerava's Debt",
+        "emotion": "",
+        "importance": 0.6,
+        "knowledge_key": "quest.thieves_guild.taking_care_of_business",
+        "location": "",
+        "tags": [
+          "Keerava",
+          "Talen-Jei",
+          "Bee and Barb",
+          "debts",
+          "Brynjolf"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Bersi Honey-Hand\" or actorName == \"Drifa\"",
+        "content": "{% if get_quest_stage(\"TG01\", false) < 20 %}Bersi Honey-Hand owes Brynjolf's outfit protection money for the Pawned Prawn and refuses to pay. He says people who cannot even protect themselves have no business selling protection, and that they will soon be run out of Riften.{% elif get_quest_stage(\"TG01\", false) < 50 %}{{ playerName }} has come to the Pawned Prawn from Brynjolf to collect the protection money Bersi Honey-Hand owes his outfit, which Bersi has refused to pay.{% else %}Bersi Honey-Hand paid Brynjolf's outfit the protection money he owed after {{ playerName }} came to collect, and he hopes Brynjolf chokes on his gold.{% endif %}",
+        "display_name": "Taking Care of Business - Bersi's Debt",
+        "emotion": "",
+        "importance": 0.59,
+        "knowledge_key": "quest.thieves_guild.taking_care_of_business",
+        "location": "",
+        "tags": [
+          "Bersi Honey-Hand",
+          "Drifa",
+          "Pawned Prawn",
+          "debts",
+          "Brynjolf"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Haelga\"",
+        "content": "{% if get_quest_stage(\"TG01\", false) < 20 %}Haelga owes Brynjolf's outfit money for the Bunkhouse and refuses to pay. She says they cannot even fend for themselves, and she would do better tossing the gold into the sewer.{% elif get_quest_stage(\"TG01\", false) < 50 %}{{ playerName }} has come to the Bunkhouse from Brynjolf to collect what Haelga owes his outfit. She says there is no blood to squeeze from a stone, and her statue of Dibella is the only thing of value she has left.{% else %}Haelga paid Brynjolf's outfit what she owed after {{ playerName }} came to collect, and now she only wants to be left in peace.{% endif %}",
+        "display_name": "Taking Care of Business - Haelga's Debt",
+        "emotion": "",
+        "importance": 0.58,
+        "knowledge_key": "quest.thieves_guild.taking_care_of_business",
+        "location": "",
+        "tags": [
+          "Haelga",
+          "Bunkhouse",
+          "Riften",
+          "debts",
+          "Brynjolf"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"ThievesGuildFaction\") and get_quest_stage(\"TG02\", false) >= 10",
+        "content": "{% if get_quest_stage(\"TG02\", false) < 30 %}Brynjolf has brought {{ playerName }} down to the Cistern to meet Mercer Frey and join the Thieves Guild.{% elif get_quest_stage(\"TG02\", false) < 50 %}{{ playerName }}, the Guild's newest member, has the Goldenglow Estate job. Its owner Aringoth stopped sending the Guild its cut and hired mercenaries who nearly killed Vex, so {{ playerName }} is to burn three of the estate's hives and clear out the safe in the main house. No more than that, since Maven Black-Briar needs the honey for her mead.{% else %}{{ playerName }}, the Guild's newest member, hit Goldenglow Estate, burning hives and clearing out Aringoth's safe, after Aringoth stopped sending the Guild its cut and hired mercenaries to keep it out.{% endif %}",
+        "display_name": "Loud and Clear - The Goldenglow Job",
+        "emotion": "",
+        "importance": 0.6,
+        "knowledge_key": "quest.thieves_guild.loud_and_clear",
+        "location": "",
+        "tags": [
+          "Goldenglow Estate",
+          "Thieves Guild",
+          "Aringoth",
+          "Maven Black-Briar",
+          "beehives"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(actorName == \"Brynjolf\" or actorName == \"Mercer Frey\") and get_quest_stage(\"TG02\", false) >= 200",
+        "content": "{{ playerName }} hit Goldenglow Estate for the Guild, burning hives and clearing out Aringoth's safe. Inside was a bill of sale showing that Aringoth had sold the estate to a buyer marked only by an odd symbol instead of a name. Maven Black-Briar, who hates being cut out of a deal, has asked for {{ playerName }} by name.",
+        "display_name": "Loud and Clear - The Bill of Sale",
+        "emotion": "",
+        "importance": 0.67,
+        "knowledge_key": "quest.thieves_guild.loud_and_clear",
+        "location": "",
+        "tags": [
+          "Goldenglow Estate",
+          "bill of sale",
+          "Aringoth",
+          "Maven Black-Briar",
+          "Brynjolf"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "((is_in_faction(actorUUID, \"TownRiftenFaction\") or is_in_faction(actorUUID, \"GuardFactionRiften\") or is_in_faction(actorUUID, \"ThievesGuildFaction\") or actorName == \"Sigaar\") or is_in_faction(actorUUID, \"TownSnowShodFarmFaction\") or is_in_faction(actorUUID, \"TownGoldenglowEstateFaction\")) and get_quest_stage(\"TG02\", false) >= 50",
+        "content": "Fire broke out at Goldenglow Estate, the bee farm on its island in the lake west of Riften, and the smoke of its burning hives could be seen from the city and the farms nearby. Folk feared the whole place would burn to the ground.",
+        "display_name": "Goldenglow Estate - The Fires",
+        "emotion": "",
+        "importance": 0.48,
+        "knowledge_key": "quest.thieves_guild.goldenglow_fires",
+        "location": "",
+        "tags": [
+          "Goldenglow Estate",
+          "fire",
+          "beehives",
+          "Riften",
+          "rumor"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"ThievesGuildFaction\")",
+        "content": "{% if get_quest_stage(\"TGStatus\", false) >= 30 %}For years the Guild seemed cursed, as Delvin Mallory put it, or just plain unlucky, as Vex had it. That run has broken: business is booming, coin is flowing, and new merchants have set up outside the Flagon.{% elif get_quest_stage(\"TG02B\", false) >= 200 %}The Guild has been in a bad way for years. A few decades ago the Flagon was as busy as the Imperial City, and now a body is lucky not to trip over a skeever; Delvin Mallory thinks the Guild is cursed, while Vex calls that crazy and blames plain bad luck. {{ playerName }}, the newest recruit, has drawn Guild armor from Tonilia and takes extra jobs from Vex and Delvin.{% else %}The Guild has been in a bad way for years. A few decades ago the Flagon was as busy as the Imperial City, and now a body is lucky not to trip over a skeever; Delvin Mallory thinks the Guild is cursed, while Vex calls that crazy and blames plain bad luck.{% endif %}",
+        "display_name": "Meet the Family - The Guild's Bad Luck",
+        "emotion": "",
+        "importance": 0.55,
+        "knowledge_key": "quest.thieves_guild.meet_the_family",
+        "location": "",
+        "tags": [
+          "Thieves Guild",
+          "bad luck",
+          "Ragged Flagon",
+          "Delvin Mallory",
+          "Vex"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(actorName == \"Brynjolf\" or actorName == \"Mercer Frey\") and get_quest_stage(\"TG04\", false) >= 10",
+        "content": "{% if get_quest_stage(\"TG04\", false) < 20 %}The odd symbol from the Goldenglow bill of sale turned up again at Honningbrew Meadery: someone well-funded and patient is trying to take the Guild apart by turning Maven Black-Briar against it. Mercer Frey has called {{ playerName }} in over it.{% elif get_quest_stage(\"TG04\", false) < 200 %}Mercer Frey has sent {{ playerName }} to Solitude to shake down Gulum-Ei, the Guild's inside man at the East Empire Company, whose old alias Gajul-Lei appears on the Goldenglow bill of sale. Mercer is betting he brokered the sale and can name the buyer, and wants him kept alive, for now.{% else %}{{ playerName }} came back from Solitude with what Gulum-Ei knew about the Goldenglow buyer, and Mercer Frey set out with {{ playerName }} to settle with the Guild's hidden enemy.{% endif %}",
+        "display_name": "Scoundrel's Folly - Hunting the Buyer",
+        "emotion": "",
+        "importance": 0.66,
+        "knowledge_key": "quest.thieves_guild.scoundrels_folly",
+        "location": "",
+        "tags": [
+          "Gulum-Ei",
+          "Solitude",
+          "Goldenglow Estate",
+          "Mercer Frey",
+          "Thieves Guild"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Mercer Frey\" and get_quest_stage(\"TG04\", false) >= 200",
+        "content": "Through Gulum-Ei, {{ playerName }} learned who bought Goldenglow Estate: Karliah, the Dunmer thief Mercer Frey tells the Guild murdered Gallus twenty-five years ago, back after decades without a trace. She left word she would be \"where the end began\", which Mercer took to mean Snow Veil Sanctum, where Gallus died.",
+        "display_name": "Scoundrel's Folly - Mercer's Quarry",
+        "emotion": "",
+        "importance": 0.69,
+        "knowledge_key": "quest.thieves_guild.scoundrels_folly",
+        "location": "",
+        "tags": [
+          "Mercer Frey",
+          "Karliah",
+          "Snow Veil Sanctum",
+          "Goldenglow Estate",
+          "Gulum-Ei"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Gulum-Ei\"",
+        "content": "{% if get_quest_stage(\"TG04\", false) >= 60 %}{{ playerName }} cornered Gulum-Ei at Brinewater Grotto for the Guild, and he gave up the buyer of Goldenglow Estate: Karliah, a Dunmer who said she would be \"where the end began\". He handed over the deed and asked {{ playerName }} to tell Mercer Frey he is worth more alive. He has since heard that Mercer and Karliah were both Nightingales, a secret cabal of the Guild's three top rogues.{% else %}Under his old alias Gajul-Lei, Gulum-Ei brokered the secret sale of Goldenglow Estate: a Dunmer named Karliah flashed a bag of gold at him, he paid Aringoth for the estate and walked off with her copy of the deed. She was angry at Mercer Frey and wanted the sale kept quiet, and Gulum-Ei has told Mercer he will not deal with the Guild anymore.{% endif %}",
+        "display_name": "Scoundrel's Folly - Gulum-Ei's Secret",
+        "emotion": "",
+        "importance": 0.66,
+        "knowledge_key": "quest.thieves_guild.gulum_eis_secret",
+        "location": "",
+        "tags": [
+          "Gulum-Ei",
+          "Goldenglow Estate",
+          "Karliah",
+          "deed",
+          "Solitude"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Maven Black-Briar\" and get_quest_stage(\"TG04\", false) >= 20",
+        "content": "Having the Guild keep Goldenglow Estate in line kept Maven Black-Briar's honey flowing at little cost, until some anonymous adversary took the estate out of her hands. She has spoken with Mercer Frey at length about it but trusts no one but herself; bringing her the Goldenglow deed, so she is its full owner, would be a step in the right direction, and she promises the Guild compensation for its lost payments.",
+        "display_name": "Scoundrel's Folly - Maven's Terms",
+        "emotion": "",
+        "importance": 0.64,
+        "knowledge_key": "quest.thieves_guild.goldenglow_deed",
+        "location": "",
+        "tags": [
+          "Maven Black-Briar",
+          "Goldenglow Estate",
+          "deed",
+          "honey",
+          "Mercer Frey"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Karliah\"",
+        "content": "Karliah set out to undermine Mercer Frey through his allies, the first lesson Gallus taught the Nightingales. Through Gulum-Ei, as Gajul-Lei, she secretly bought Goldenglow Estate from Aringoth, and she put money behind Honningbrew Meadery, both blows to Maven Black-Briar. Then she left word that she would be \"where the end began\" to draw Mercer to Snow Veil Sanctum, where he killed Gallus.",
+        "display_name": "Karliah - Her Scheme Against Mercer",
+        "emotion": "",
+        "importance": 0.69,
+        "knowledge_key": "quest.thieves_guild.karliahs_scheme",
+        "location": "",
+        "tags": [
+          "Karliah",
+          "Mercer Frey",
+          "Goldenglow Estate",
+          "Honningbrew Meadery",
+          "Snow Veil Sanctum"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Mercer Frey\" and get_quest_stage(\"TG05\", false) >= 10",
+        "content": "{% if get_quest_stage(\"TG05\", false) < 50 %}Mercer Frey has gone to Snow Veil Sanctum with {{ playerName }} to hunt down Karliah and make her pay for Gallus's murder. He found her horse outside and saw to it that she will not ride away on it, and he has told {{ playerName }} to take the lead.{% else %}Karliah ambushed Mercer Frey at Snow Veil Sanctum, and in front of {{ playerName }} he all but admitted killing Gallus. Mercer then tried to kill {{ playerName }} as a witness who had outlived any use, left {{ playerName }} for dead in the tomb and went on his way.{% endif %}",
+        "display_name": "Speaking With Silence - Mercer's Hunt",
+        "emotion": "",
+        "importance": 0.69,
+        "knowledge_key": "quest.thieves_guild.speaking_with_silence",
+        "location": "",
+        "tags": [
+          "Mercer Frey",
+          "Snow Veil Sanctum",
+          "Karliah",
+          "ambush",
+          "Gallus"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Karliah\" and get_quest_stage(\"TG05\", false) >= 60",
+        "content": "Karliah meant to take Mercer Frey alive at Snow Veil Sanctum and bring him before the Guild, but with no clear shot she spent her only paralytic arrow, a poison a year in the making, on {{ playerName }}, which kept {{ playerName }} from bleeding out when Mercer struck. She gave {{ playerName }} the antidote, recovered Gallus's journal from his remains in a script she cannot read, and sent {{ playerName }} with it to Enthir at the College of Winterhold, the one outsider Gallus trusted.",
+        "display_name": "Speaking With Silence - Karliah's Arrow",
+        "emotion": "",
+        "importance": 0.7,
+        "knowledge_key": "quest.thieves_guild.speaking_with_silence",
+        "location": "",
+        "tags": [
+          "Karliah",
+          "Snow Veil Sanctum",
+          "Gallus",
+          "journal",
+          "Enthir",
+          "poison"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Karliah\" and get_quest_stage(\"TG06\", false) >= 10",
+        "content": "{% if get_quest_stage(\"TG06\", false) < 60 %}While Karliah lays Gallus's remains to rest, {{ playerName }} has taken his journal to Enthir at the College of Winterhold to have it deciphered. She has promised to join them there as soon as she can.{% else %}Enthir translated Gallus's journal: Gallus had found that Mercer Frey was secretly draining the Guild's treasury to fund a lavish life, and was sure Mercer had desecrated the Twilight Sepulcher, the temple of Nocturnal the Nightingales are sworn to protect. Karliah means to bring the proof to the Guild at the Ragged Flagon with {{ playerName }}.{% endif %}",
+        "display_name": "Hard Answers - Gallus's Journal",
+        "emotion": "",
+        "importance": 0.72,
+        "knowledge_key": "quest.thieves_guild.hard_answers",
+        "location": "",
+        "tags": [
+          "Karliah",
+          "Gallus",
+          "journal",
+          "Twilight Sepulcher",
+          "Mercer Frey"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Enthir\"",
+        "content": "Enthir counted Gallus, the master thief who once led the Thieves Guild, a dear friend ever since catching him breaking into his laboratory, and Gallus trusted him with his Nightingale identity.{% if get_quest_stage(\"TG06\", false) >= 60 %} With a rubbing of Calcelmo's stone from {{ playerName }}, Enthir translated Gallus's journal: Mercer Frey had been secretly draining the Guild's treasury and, Gallus believed, desecrated something called the Twilight Sepulcher. Enthir wants the truth told to the Guild, since Karliah deserves better.{% elif get_quest_stage(\"TG06\", false) >= 20 %} {{ playerName }} brought him Gallus's journal from Karliah. It is written in Falmer, and he sent {{ playerName }} to Calcelmo in Markarth for the means to read it, as he once pointed Gallus there.{% endif %}",
+        "display_name": "Hard Answers - Enthir's Friend",
+        "emotion": "",
+        "importance": 0.68,
+        "knowledge_key": "quest.thieves_guild.enthir_and_gallus",
+        "location": "",
+        "tags": [
+          "Enthir",
+          "Gallus",
+          "Falmer",
+          "Calcelmo",
+          "College of Winterhold"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"ThievesGuildFaction\") and get_quest_stage(\"TG05\", false) >= 50 and (get_quest_stage(\"TG07\", false) >= 30 or not (actorName == \"Karliah\"))",
+        "content": "{% if get_quest_stage(\"TG09\", false) >= 20 %}Mercer Frey betrayed the Guild. For years he stole from its vault, which needs two keys and cannot be picked, until he emptied it and fled, and Gallus's journal showed that he murdered Gallus and blamed Karliah.{% elif get_quest_stage(\"TG07\", false) >= 30 %}The Guild's vault stands empty. Mercer Frey had been stealing from it for years and took everything, even the plans, though it needs two of the three keys held by Brynjolf, Delvin Mallory and Mercer and its locks cannot be picked. Gallus's journal shows that Mercer murdered Gallus and blamed Karliah, and now Mercer is gone and the Guild wants his blood.{% elif get_quest_stage(\"TG07\", false) >= 25 %}{{ playerName }} has walked into the Cistern with Karliah, the Dunmer the Guild has blamed for Gallus's murder these twenty-five years. She claims to have proof that the Guild was misled, and Brynjolf is hearing her out with blades drawn.{% else %}Neither Mercer Frey nor {{ playerName }} has come back since going after the Guild's hidden enemy, and Brynjolf went out to look for them. Delvin Mallory and Vex are running things for now.{% endif %}",
+        "display_name": "The Pursuit - Mercer's Betrayal",
+        "emotion": "",
+        "importance": 0.68,
+        "knowledge_key": "quest.thieves_guild.the_pursuit",
+        "location": "",
+        "tags": [
+          "Mercer Frey",
+          "Thieves Guild",
+          "vault",
+          "Karliah",
+          "Gallus",
+          "betrayal"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(actorName == \"Brynjolf\" or actorName == \"Karliah\") and get_quest_stage(\"TG07\", false) >= 40",
+        "content": "{% if get_quest_stage(\"TG07\", false) < 60 %}Mercer Frey owns Riftweald Manor in Riften, a gift from the Black-Briars after they threw out the family that lived there. He never stays in it but pays its upkeep and keeps a lout named Vald guarding it. Brynjolf has sent {{ playerName }} to break in and find where Mercer has gone.{% elif get_quest_stage(\"TG07\", false) < 200 %}In Mercer Frey's Riftweald Manor, {{ playerName }} found his plans: he is after the Eyes of the Falmer, two gems of enormous value that were Gallus's pet project, for one last heist before leaving Skyrim for good.{% else %}In Mercer Frey's Riftweald Manor, {{ playerName }} found his plans: he is after the Eyes of the Falmer, two gems of enormous value that were Gallus's pet project, for one last heist before leaving Skyrim for good. Brynjolf has made amends with Karliah for how the Guild treated her.{% endif %}",
+        "display_name": "The Pursuit - Riftweald Manor",
+        "emotion": "",
+        "importance": 0.72,
+        "knowledge_key": "quest.thieves_guild.riftweald_manor",
+        "location": "",
+        "tags": [
+          "Riftweald Manor",
+          "Mercer Frey",
+          "Vald",
+          "Eyes of the Falmer",
+          "Brynjolf"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(actorName == \"Brynjolf\" or actorName == \"Karliah\") and get_quest_stage(\"TG08A\", false) >= 20",
+        "content": "{% if get_quest_stage(\"TG08A\", false) < 40 %}Before going after Mercer Frey, Karliah has called Brynjolf and {{ playerName }} to an old standing stone outside Riften's southwest gate.{% elif get_quest_stage(\"TG08A\", false) < 57 %}Karliah has brought Brynjolf and {{ playerName }} to Nightingale Hall to take the Oath with Nocturnal and restore the Nightingale trinity that Mercer Frey broke when he murdered Gallus. The Oath is a binding bargain: a Nightingale's powers, in return for serving her in life and in death.{% elif get_quest_stage(\"TG08A\", false) < 200 %}Brynjolf and {{ playerName }} have taken the Oath at Nightingale Hall and are Nightingales now, restoring with Karliah the trinity that Mercer Frey broke when he murdered Gallus.{% else %}Brynjolf and {{ playerName }} are Nightingales now, alongside Karliah. Mercer Frey's true crime is the theft of the Skeleton Key of Nocturnal from the Twilight Sepulcher, which let him open the vault alone and has made the Guild's luck run dry. Brynjolf and Karliah want {{ playerName }} to lead the Guild in Mercer's place, and Brynjolf believes the Eyes of the Falmer lie in the dwarven ruin of Irkngthand.{% endif %}",
+        "display_name": "Trinity Restored - The Nightingale Oath",
+        "emotion": "",
+        "importance": 0.73,
+        "knowledge_key": "quest.thieves_guild.trinity_restored",
+        "location": "",
+        "tags": [
+          "Nightingales",
+          "Nightingale Hall",
+          "Skeleton Key",
+          "Nocturnal",
+          "Oath",
+          "Brynjolf"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(actorName == \"Brynjolf\" or actorName == \"Karliah\") and get_quest_stage(\"TG08B\", false) >= 10",
+        "content": "{% if get_quest_stage(\"TG09\", false) >= 60 %}Mercer Frey is dead, cut down by {{ playerName }} deep in the dwarven ruin of Irkngthand with Brynjolf and Karliah at {{ playerName }}'s side.{% elif get_quest_stage(\"TG08B\", false) >= 200 %}Mercer Frey is dead, cut down by {{ playerName }} deep in Irkngthand, and the Skeleton Key is recovered. {{ playerName }} must return it to the Twilight Sepulcher alone by the Pilgrim's Path, carrying the bow Karliah gave, while Brynjolf keeps order in the Guild and Karliah cannot bear to face Nocturnal after failing to guard the Key.{% elif get_quest_stage(\"TG08B\", false) >= 45 %}Mercer Frey is dead. He was waiting deep in Irkngthand, and {{ playerName }} cut him down; the chamber flooded as they escaped with the Skeleton Key and an Eye of the Falmer taken from him.{% else %}Brynjolf and Karliah have gone into Irkngthand, a vast dwarven ruin, with {{ playerName }} to stop Mercer Frey from taking the Eyes of the Falmer and escaping Skyrim with the Skeleton Key.{% endif %}",
+        "display_name": "Blindsighted - Mercer's End",
+        "emotion": "",
+        "importance": 0.74,
+        "knowledge_key": "quest.thieves_guild.blindsighted",
+        "location": "",
+        "tags": [
+          "Mercer Frey",
+          "Irkngthand",
+          "Skeleton Key",
+          "Eyes of the Falmer",
+          "Karliah",
+          "Brynjolf"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"ThievesGuildFaction\") and get_quest_stage(\"TG09\", false) >= 20",
+        "content": "{% if get_quest_stage(\"TG09Post\", false) >= 200 %}Mercer Frey is dead, run down in the dwarven ruin of Irkngthand by {{ playerName }}, Brynjolf and Karliah. By now most of the Guild knows what passed between Mercer and the Nightingales, and no one calls the Nightingales a tale anymore.{% elif get_quest_stage(\"TGLeadership\", false) >= 40 %}Mercer Frey is dead, run down in the dwarven ruin of Irkngthand by {{ playerName }}, Brynjolf and Karliah.{% else %}Mercer Frey is dead, run down in the dwarven ruin of Irkngthand by {{ playerName }}, Brynjolf and Karliah. Brynjolf is back in the Flagon keeping order, and the Guild waits to learn who will lead it next.{% endif %}",
+        "display_name": "Blindsighted - Word of Mercer's Death",
+        "emotion": "",
+        "importance": 0.65,
+        "knowledge_key": "quest.thieves_guild.blindsighted",
+        "location": "",
+        "tags": [
+          "Mercer Frey",
+          "Irkngthand",
+          "Thieves Guild",
+          "Nightingales",
+          "Brynjolf"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Karliah\" and get_quest_stage(\"TG09\", false) >= 60",
+        "content": "{% if get_quest_stage(\"TG09Post\", false) >= 20 %}{{ playerName }} returned the Skeleton Key to the Ebonmere in the Twilight Sepulcher, and Nocturnal, cold on the surface, was quietly pleased. Gallus's spirit appeared there; his Oath is paid and he has gone to the Evergloam, where Karliah hopes to join him once her own debt is paid. She will make her home at Nightingale Hall, which is {{ playerName }}'s home too.{% else %}{{ playerName }} returned the Skeleton Key to the Ebonmere in the Twilight Sepulcher, and Nocturnal, cold on the surface, was quietly pleased. {{ playerName }} may now draw on the Ebonmere as a Nightingale Agent, and the Guild has welcomed Karliah back with open arms.{% endif %}",
+        "display_name": "Darkness Returns - The Key Restored",
+        "emotion": "",
+        "importance": 0.74,
+        "knowledge_key": "quest.thieves_guild.darkness_returns",
+        "location": "",
+        "tags": [
+          "Skeleton Key",
+          "Twilight Sepulcher",
+          "Nocturnal",
+          "Gallus",
+          "Karliah",
+          "Nightingales"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Brynjolf\" and get_quest_stage(\"TG09Post\", false) >= 20",
+        "content": "{{ playerName }} returned the Skeleton Key to the Twilight Sepulcher, and after years of helplessly watching the Guild decline, Brynjolf sees it back on its feet and bound for a prosperous future. He stays in the Flagon to work with Delvin and Vex, keep the coin flowing and make sure no one skims.",
+        "display_name": "Darkness Returns - Brynjolf's Relief",
+        "emotion": "",
+        "importance": 0.73,
+        "knowledge_key": "quest.thieves_guild.darkness_returns",
+        "location": "",
+        "tags": [
+          "Brynjolf",
+          "Skeleton Key",
+          "Thieves Guild",
+          "Twilight Sepulcher",
+          "Ragged Flagon"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Nightingale Sentinel\" and not is_in_faction(actorUUID, \"TG09NightingaleEnemyFaction\") and get_quest_stage(\"TG09\", false) >= 20",
+        "content": "{% if get_quest_stage(\"TG09\", false) >= 60 %}Gallus, the Nightingale and Guild Master whom Mercer Frey lured to his death with false friendship twenty-five years ago, has guarded the Twilight Sepulcher alone as a spirit. Now {{ playerName }} has returned the Skeleton Key to the Ebonmere, Karliah is alive and Mercer is dead, so his death was not in vain.{% else %}Gallus, the Nightingale and Guild Master whom Mercer Frey lured to his death with false friendship twenty-five years ago, has guarded the Twilight Sepulcher alone as a spirit, weakening since Mercer stole the Skeleton Key and the Ebonmere closed, while the other Nightingale Sentinels have become hostile shadows of themselves. {{ playerName }} has brought the Key back, with word that Mercer is dead and Karliah alive.{% endif %}",
+        "display_name": "Darkness Returns - Gallus's Spirit",
+        "emotion": "",
+        "importance": 0.72,
+        "knowledge_key": "quest.thieves_guild.gallus_spirit",
+        "location": "",
+        "tags": [
+          "Gallus",
+          "Twilight Sepulcher",
+          "Nightingales",
+          "Skeleton Key",
+          "Ebonmere"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Nocturnal\" and get_quest_stage(\"TG09\", false) >= 50",
+        "content": "Once again the Skeleton Key was stolen from the Twilight Sepulcher, and once again a champion, the Nightingale {{ playerName }}, returned it and restored the Ebonmere. Nocturnal sees it as no more than the fulfillment of {{ playerName }}'s Oath and a hunger for the prize, yet she let {{ playerName }} drink from the Ebonmere to become her Agent, and bade the Key stay this time.",
+        "display_name": "Darkness Returns - Nocturnal's Due",
+        "emotion": "",
+        "importance": 0.69,
+        "knowledge_key": "quest.thieves_guild.nocturnal",
+        "location": "",
+        "tags": [
+          "Nocturnal",
+          "Skeleton Key",
+          "Ebonmere",
+          "Twilight Sepulcher",
+          "Nightingales"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"ThievesGuildFaction\") or actorName == \"Maven Black-Briar\") and get_quest_stage(\"TGLeadership\", false) >= 20",
+        "content": "{% if get_quest_stage(\"TGLeadership\", false) < 40 %}Brynjolf means to name {{ playerName }} Guild Master of the Thieves Guild, and the Guild is gathering in the Cistern for the ceremony, with Maven Black-Briar looking on.{% else %}{{ playerName }} is Guild Master of the Thieves Guild. Brynjolf proposed it in the Cistern, and Delvin Mallory, Vex and Karliah all agreed. The Guild is richer than anyone down there has seen in years.{% endif %}",
+        "display_name": "Under New Management - The New Guild Master",
+        "emotion": "",
+        "importance": 0.68,
+        "knowledge_key": "quest.thieves_guild.under_new_management",
+        "location": "",
+        "tags": [
+          "Guild Master",
+          "Thieves Guild",
+          "Brynjolf",
+          "Cistern",
+          "Maven Black-Briar"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(actorName == \"Endon\" or actorName == \"Delvin Mallory\") and get_quest_stage(\"TGTQ01\", false) >= 20",
+        "content": "{% if get_quest_stage(\"TGTQ01\", false) < 200 %}Delvin Mallory sent {{ playerName }} to Endon the silversmith in Markarth, who turned to the Guild after the Jarl's court told him its resources were spread too thin. {{ playerName }} has gone after his stolen silver mold at the bandits' hideout, a small cottage called Pinewatch.{% else %}{{ playerName }} brought Endon's silver mold back from Pinewatch, proving to him that the Thieves Guild is back on its feet in Markarth. Endon has pledged his influence with the right people there and offered to fence for the Guild, and Delvin counts him a powerful ally in the west.{% endif %}",
+        "display_name": "Silver Lining - Endon's Mold",
+        "emotion": "",
+        "importance": 0.65,
+        "knowledge_key": "quest.thieves_guild.silver_lining",
+        "location": "",
+        "tags": [
+          "Endon",
+          "Markarth",
+          "silver mold",
+          "Pinewatch",
+          "Delvin Mallory"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Rhorlak\" and get_quest_stage(\"TGTQ01\", false) >= 10",
+        "content": "Rhorlak lives at Pinewatch and tells anyone who asks that he is nothing but a poor woodcutter with nothing of value. He claims to know nothing of the silver mold Endon of Markarth lost to bandits, though he knows of a strange button on the wall opposite his fireplace.",
+        "display_name": "Silver Lining - Rhorlak of Pinewatch",
+        "emotion": "",
+        "importance": 0.58,
+        "knowledge_key": "quest.thieves_guild.pinewatch",
+        "location": "",
+        "tags": [
+          "Rhorlak",
+          "Pinewatch",
+          "woodcutter",
+          "silver mold",
+          "Falkreath"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(actorName == \"Delvin Mallory\" and get_quest_stage(\"TGTQ02\", false) >= 10) or (actorName == \"Erikur\" and get_quest_stage(\"TGTQ02\", false) >= 200)",
+        "content": "{% if get_quest_stage(\"TGTQ02\", false) < 200 %}Delvin Mallory has sent {{ playerName }} to Erikur in Solitude, who wants a shill job run; done right, it would make the Guild an important friend there.{% else %}{{ playerName }} planted Balmora Blue aboard the Dainty Sload for Erikur, and Captain Volf, who broke a trade agreement with him, is bound for prison for most of the rest of his life. Erikur has pledged to open doors for the Guild in Solitude.{% endif %}",
+        "display_name": "The Dainty Sload - Volf Framed",
+        "emotion": "",
+        "importance": 0.64,
+        "knowledge_key": "quest.thieves_guild.dainty_sload",
+        "location": "",
+        "tags": [
+          "Erikur",
+          "Dainty Sload",
+          "Balmora Blue",
+          "Solitude",
+          "Delvin Mallory"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Sabine Nytte\" and get_quest_stage(\"TGTQ02\", false) >= 20",
+        "content": "Sabine Nytte, first mate of the Red Wave, sells Balmora Blue, a moon sugar concoction so rare she claims to be the only one left in Tamriel who can get it, for 1,500 gold. She keeps it locked in a chest under the docks near the Red Wave and hands the buyer the key.",
+        "display_name": "The Dainty Sload - Sabine's Contraband",
+        "emotion": "",
+        "importance": 0.58,
+        "knowledge_key": "quest.thieves_guild.balmora_blue",
+        "location": "",
+        "tags": [
+          "Sabine Nytte",
+          "Red Wave",
+          "Balmora Blue",
+          "contraband",
+          "Solitude"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Niranye\" and get_quest_stage(\"TGTQ04\", false) >= 40",
+        "content": "Pressed by {{ playerName }} over Fjotli's death, Niranye gave up the Summerset Shadows' hideout at Uttering Hills Cave on a promise to spare her. Their leader Linwe forced her to fence for them on pain of death; he robs the dead, even breaking into the Hall of the Dead, and took Fjotli's locket from her body, but neither he nor Niranye killed her. Niranye has promised to fence for the Thieves Guild.",
+        "display_name": "Summerset Shadows - Niranye's Bargain",
+        "emotion": "",
+        "importance": 0.69,
+        "knowledge_key": "quest.thieves_guild.summerset_shadows",
+        "location": "",
+        "tags": [
+          "Niranye",
+          "Linwe",
+          "Summerset Shadows",
+          "Uttering Hills Cave",
+          "Windhelm"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(actorName == \"Delvin Mallory\" and get_quest_stage(\"TGTQ04\", false) >= 10) or (actorName == \"Torsten Cruel-Sea\" and get_quest_stage(\"TGTQ04\", false) >= 200)",
+        "content": "{% if get_quest_stage(\"TGTQ04\", false) < 200 %}Delvin Mallory has sent {{ playerName }} to Torsten Cruel-Sea in Windhelm, who reports a rival guild trying to start up there and giving thieves a bad name by murdering their marks.{% else %}{{ playerName }} killed Linwe, leader of the Altmer thieves called the Summerset Shadows, at Uttering Hills Cave and brought the Cruel-Sea silver locket home to Torsten, who counts his daughter Fjotli avenged. Torsten is laying the groundwork for the Guild to reestablish itself in Windhelm.{% endif %}",
+        "display_name": "Summerset Shadows - The Locket Returned",
+        "emotion": "",
+        "importance": 0.65,
+        "knowledge_key": "quest.thieves_guild.summerset_shadows",
+        "location": "",
+        "tags": [
+          "Torsten Cruel-Sea",
+          "Linwe",
+          "Summerset Shadows",
+          "locket",
+          "Delvin Mallory",
+          "Windhelm"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Vex\" and get_quest_stage(\"TGCrown\", false) >= 20",
+        "content": "{% if get_quest_stage(\"TGCrown\", false) < 30 %}{{ playerName }} showed Vex a Stone of Barenziah, one of twenty-four pried off Barenziah's ceremonial crown by a thief to cover his tracks. Alone they are worth little, and Guild members have hunted for them over the years without success.{% elif get_quest_stage(\"TGCrown\", false) < 40 %}{{ playerName }} has found all twenty-four Stones of Barenziah, likely the first person in two eras to set eyes on the whole set.{% elif get_quest_stage(\"TGCrown\", false) < 200 %}Vex has told {{ playerName }} what she first left out: the Crown of Barenziah is a paragon, an object that enhances the Guild's thieving, and the Guild has had none for hundreds of years. The crown is said to lie in Tolvald's Cave, dropped by a Dunmer caravan leaving Morrowind long ago.{% else %}{{ playerName }} gathered all twenty-four Stones of Barenziah and recovered the crown from Tolvald's Cave, and Vex restored it as the Guild's first paragon in hundreds of years.{% endif %}",
+        "display_name": "No Stone Unturned - Vex's Paragon",
+        "emotion": "",
+        "importance": 0.65,
+        "knowledge_key": "quest.thieves_guild.no_stone_unturned",
+        "location": "",
+        "tags": [
+          "Vex",
+          "Stones of Barenziah",
+          "Crown of Barenziah",
+          "paragon",
+          "Tolvald's Cave"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"ThievesGuildFaction\") and get_quest_stage(\"TGCrown\", false) >= 200",
+        "content": "The Crown of Barenziah, its twenty-four stones restored, is in the Guild's keeping as a paragon, an object said to sharpen the Guild's thieving. {{ playerName }} recovered the stones and the crown, and Vex restored it.",
+        "display_name": "No Stone Unturned - The Crown in the Guild",
+        "emotion": "",
+        "importance": 0.58,
+        "knowledge_key": "quest.thieves_guild.no_stone_unturned",
+        "location": "",
+        "tags": [
+          "Crown of Barenziah",
+          "Thieves Guild",
+          "paragon",
+          "Vex",
+          "Stones of Barenziah"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Delvin Mallory\" and get_quest_stage(\"TGLarceny\", false) >= 25",
+        "content": "Delvin Mallory collects unusual trinkets turned up on the Guild's bigger jobs, and he pays {{ playerName }} well for any brought to him. He has asked {{ playerName }} to bring him more, promising it will be worth the effort.",
+        "display_name": "Litany of Larceny - Delvin's Trinkets",
+        "emotion": "",
+        "importance": 0.56,
+        "knowledge_key": "quest.thieves_guild.litany_of_larceny",
+        "location": "",
+        "tags": [
+          "Delvin Mallory",
+          "trinkets",
+          "Thieves Guild",
+          "fence",
+          "collector"
+        ],
+        "type": "KNOWLEDGE"
+      }
+    ]
+  }
+}

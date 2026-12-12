@@ -1,0 +1,72 @@
+{
+  "skyrimnet_knowledge_pack": {
+    "author": "_gaius",
+    "description": "The people of Winterhold Hold who live outside Winterhold - villages, farms, mills, mines, inns and strongholds - as their neighbours and the hold's guards know them.",
+    "entry_count": 3,
+    "exported_at": "2026-12-10T01:25:07Z",
+    "format_version": 2,
+    "name": "_VKP - Notable People In Winterhold Hold Settlements",
+    "npc_groups": [],
+    "version": "1.0.0",
+    "entries": [
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"CollegeofWinterholdFaction\")",
+        "content": "Septimus Signus is an old man who lives alone at his outpost in Winterhold hold. He is devoted to the Elder Scrolls and speaks of them and of the Dwemer in riddles, and the mages of the College know his name.",
+        "display_name": "Septimus Signus - Hermit of the Outpost",
+        "emotion": "",
+        "importance": 0.55,
+        "knowledge_key": "winterhold_hold.people.septimus_signus",
+        "location": "",
+        "tags": [
+          "Septimus Signus",
+          "Septimus",
+          "outpost",
+          "Elder Scrolls",
+          "hermit",
+          "Winterhold"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Septimus Signus\"",
+        "content": "Septimus Signus is an old man, half-broken by what he has read, who serves Hermaeus Mora, the Daedric prince of the unknown. Mora has him do murders, spread dissent or a plague in return for secrets. He wants to open a Dwemer lockbox that holds the heart of a god, and he says only he knows the hidden key to Blackreach.",
+        "display_name": "Septimus Signus - His Master",
+        "emotion": "",
+        "importance": 0.64,
+        "knowledge_key": "winterhold_hold.people.septimus_signus",
+        "location": "",
+        "tags": [
+          "Septimus Signus",
+          "Hermaeus Mora",
+          "Dwemer lockbox",
+          "Blackreach",
+          "Elder Scroll",
+          "secret"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"WhistlingMineFaction\") or (is_in_faction(actorUUID, \"CrimeFactionWinterhold\") and is_in_faction(actorUUID, \"IsGuardFaction\"))",
+        "content": "Thorgar is a Nord man who owns Whistling Mine in Winterhold hold and works it with a small crew. He swears the mine will make everyone rich and the talk of Skyrim, though others there say the gold he promised has not come, and that others laughed when he kept it open.",
+        "display_name": "Thorgar - Whistling Mine Owner",
+        "emotion": "",
+        "importance": 0.53,
+        "knowledge_key": "winterhold_hold.people.thorgar",
+        "location": "",
+        "tags": [
+          "Thorgar",
+          "Whistling Mine",
+          "mine owner",
+          "gold",
+          "Winterhold",
+          "Badnir",
+          "Angvid"
+        ],
+        "type": "KNOWLEDGE"
+      }
+    ]
+  }
+}

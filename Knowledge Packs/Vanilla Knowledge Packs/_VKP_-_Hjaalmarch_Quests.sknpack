@@ -1,84 +1,202 @@
 {
   "skyrimnet_knowledge_pack": {
     "author": "_gaius",
-    "description": "Quests in Hjaalmarch — Morthal's troubles, Falion's secret, and Jarl Idgrod's visions. Personal-favor scopes tightened so they don't leak to every NPC.",
-    "entry_count": 4,
-    "exported_at": "2026-05-18T04:54:36Z",
+    "description": "Events in Hjaalmarch - the burned house in Morthal, Falion's nights in the marsh, Gorm's letter and the thaneship. Each reads differently as events unfold, and private matters stay with the people involved.",
+    "entry_count": 10,
+    "exported_at": "2026-12-10T01:25:07Z",
     "format_version": 2,
     "name": "_VKP - Hjaalmarch Quests",
     "npc_groups": [],
-    "version": "1.0.0",
+    "version": "1.1.0",
     "entries": [
       {
         "always_inject": false,
-        "condition_expr": "actorName == \"Falion\" or actorName == \"Idgrod the Younger\" or actorName == \"Idgrod Ravencrone\"",
-        "content": "{% if get_quest_stage(\"FreeformMorthalA\", false) == 0 %}The people of Morthal whisper about Falion, the Redguard mage living among them. He sneaks into the marsh at night — some say necromancy, some say worse.{% elif get_quest_stage(\"FreeformMorthalA\", false) < 200 %}{{ playerName }} has set off to follow Falion into the marsh to see what he does there.{% else %}{{ playerName }} learned Falion's secret. He is no necromancer — he refines a means of curing vampirism, summoning conjurers to test his rite on.{% endif %}",
-        "display_name": "Falion's Secret",
+        "condition_expr": "is_in_faction(actorUUID, \"TownMorthalFaction\") or (is_in_faction(actorUUID, \"CrimeFactionHjaalmarch\") and is_in_faction(actorUUID, \"IsGuardFaction\")) or actorName == \"Lurbuk\"",
+        "content": "Strange noises have been heard in the marsh around Morthal at night, and there are tales of monsters. The townsfolk already distrust the wizard Falion and whisper that he sacrifices children or eats the hearts of the dead. Falion denies all of it and says he only wants to be left in peace.",
+        "display_name": "Falion's Secret - Town Rumor",
         "emotion": "",
-        "importance": 0.7,
+        "importance": 0.55,
         "knowledge_key": "quest.hjaalmarch.falions_secret",
         "location": "",
         "tags": [
-          "hjaalmarch",
-          "necromancy",
-          "vampire",
           "Falion",
-          "favor"
+          "Morthal",
+          "marsh",
+          "rumors",
+          "wizard",
+          "night"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
-        "condition_expr": "actorName == \"Idgrod Ravencrone\" or actorName == \"Aslfur\" or actorName == \"Idgrod the Younger\"",
-        "content": "{% if get_quest_stage(\"FreeformMorthalB\", false) < 20 %}Jarl Idgrod Ravencrone sees visions, and they have not been kind. She has been asking outsiders to lend a hand with what walks the marsh.{% else %}{{ playerName }} aided Jarl Idgrod's effort to keep Morthal whole.{% endif %}",
+        "condition_expr": "actorName == \"Falion\"",
+        "content": "{% if get_quest_stage(\"FreeformMorthalA\", false) < 5 %}Falion slips out of Morthal at night to work his magic at a summoning circle in the marsh. He wants no one to know of it and will not explain it to anyone.{% elif get_quest_stage(\"FreeformMorthalA\", false) == 5 %}Falion slips out of Morthal at night to work his magic at a summoning circle in the marsh. {{ playerName }} followed him there and demanded payment for silence, and Falion handed over 200 gold to be left in peace.{% elif get_quest_stage(\"FreeformMorthalA\", false) == 10 %}Falion slips out of Morthal at night to work his magic at a summoning circle in the marsh. {{ playerName }} followed him there and agreed to leave him alone and say nothing, a kindness Falion has not forgotten.{% else %}Falion used to slip out of Morthal at night to work his magic at a summoning circle in the marsh. {{ playerName }} found him there and reported it to the Jarl, who confronted him and ordered it to stop.{% endif %}",
+        "display_name": "Falion's Secret",
+        "emotion": "",
+        "importance": 0.66,
+        "knowledge_key": "quest.hjaalmarch.falions_secret",
+        "location": "",
+        "tags": [
+          "Falion",
+          "Morthal",
+          "marsh",
+          "summoning circle",
+          "secret",
+          "night"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(actorName == \"Idgrod Ravencrone\" or actorName == \"Sorli the Builder\") and get_quest_stage(\"FreeformMorthalA\", false) >= 20",
+        "content": "{{ playerName }} brought word to the Jarl's seat in Morthal that Falion had been casting spells out in the marsh in the middle of the night. The Jarl confronted Falion and ordered it to stop at once.",
+        "display_name": "Falion's Secret - Reported to the Jarl",
+        "emotion": "",
+        "importance": 0.69,
+        "knowledge_key": "quest.hjaalmarch.falions_secret",
+        "location": "",
+        "tags": [
+          "Falion",
+          "Morthal",
+          "Jarl",
+          "marsh",
+          "spells",
+          "report"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Gorm\"",
+        "content": "{% if get_quest_stage(\"FreeformMorthalB\", false) < 10 %}Gorm fears that Jarl Idgrod is losing herself in her visions and can no longer tell what is real, and he doubts she can go on leading Hjaalmarch. He has long held a private letter meant for Captain Aldis in Solitude and wants it delivered quietly, since he will not leave the Jarl's side.{% elif get_quest_stage(\"FreeformMorthalB\", false) < 20 %}Gorm fears that Jarl Idgrod is losing herself in her visions and doubts she can go on leading Hjaalmarch. He has entrusted {{ playerName }} with a private letter for Captain Aldis in Solitude and asked that it not be opened.{% else %}Gorm fears that Jarl Idgrod is losing herself in her visions and doubts she can go on leading Hjaalmarch. {{ playerName }} carried his private letter to Captain Aldis in Solitude.{% endif %}",
         "display_name": "For the Good of Morthal",
         "emotion": "",
-        "importance": 0.7,
+        "importance": 0.64,
         "knowledge_key": "quest.hjaalmarch.for_the_good_of_morthal",
         "location": "",
         "tags": [
-          "hjaalmarch",
-          "jarl_court",
-          "favor",
-          "misc_quest",
-          "side_quest"
+          "Gorm",
+          "Idgrod Ravencrone",
+          "visions",
+          "letter",
+          "Captain Aldis",
+          "Solitude"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionHjaalmarch\") or is_in_faction(actorUUID, \"TownMorthalFaction\")",
-        "content": "{% if get_quest_stage(\"MS14\", false) < 30 %}A house in Morthal burned down with a mother and her child inside. Hroggar moved on so quickly people whisper murder — and the child's ghost has been seen on the ash.{% elif get_quest_stage(\"MS14\", false) < 70 %}{{ playerName }} is investigating Hroggar's burned house at Jarl Idgrod's request, and the trail keeps leading back to Alva, the woman Hroggar took up with after the fire.{% elif get_quest_stage(\"MS14\", false) < 200 %}{{ playerName }} has confirmed Alva is a vampire. Her thrall is Hroggar, and her coven hides at Movarth's Lair north of Morthal.{% else %}Morthal was hiding a vampire coven. {{ playerName }} put them down at Movarth's Lair. The marsh-town can breathe again.{% endif %}",
+        "condition_expr": "actorName == \"Captain Aldis\" and get_quest_stage(\"FreeformMorthalB\", false) >= 20",
+        "content": "{{ playerName }} delivered a private letter to Captain Aldis from Gorm, the Jarl's housecarl in Morthal. It revives a scheme the two last discussed before the war. Aldis thinks what Gorm asks is impossible now and would raise questions and accusations even if it worked, but he has taken it under advisement.",
+        "display_name": "For the Good of Morthal - Aldis",
+        "emotion": "",
+        "importance": 0.66,
+        "knowledge_key": "quest.hjaalmarch.for_the_good_of_morthal",
+        "location": "",
+        "tags": [
+          "Captain Aldis",
+          "Gorm",
+          "letter",
+          "Morthal",
+          "Solitude",
+          "scheme"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionHjaalmarch\")",
+        "content": "{% if get_quest_stage(\"MS14\", false) < 200 %}A house in Morthal burned down not long ago with Hroggar's wife and young daughter inside. Hroggar moved in with a woman named Alva the very next day, and many believe he set the fire himself. Folk say the ruin is cursed and will not go near it.{% else %}Morthal was being preyed on by vampires. Alva enthralled Hroggar and had his family killed in the house fire, and her master Movarth planned to enslave the town. {{ playerName }} uncovered it and destroyed Movarth in his lair, and the Jarl rewarded the deed.{% endif %}",
         "display_name": "Laid to Rest",
         "emotion": "",
-        "importance": 0.9,
+        "importance": 0.7,
         "knowledge_key": "quest.hjaalmarch.laid_to_rest",
         "location": "",
         "tags": [
-          "hjaalmarch",
-          "investigation",
-          "jarl_court",
-          "vampire",
-          "undead",
-          "Alva"
+          "Morthal",
+          "burned house",
+          "Hroggar",
+          "Alva",
+          "vampires",
+          "Movarth",
+          "Laelette"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionHjaalmarch\") or is_in_faction(actorUUID, \"TownMorthalFaction\")",
-        "content": "{% if get_quest_stage(\"Favor255\", false) == 0 %}Jarl Idgrod Ravencrone of Morthal may grant the title of Thane to those who serve Hjaalmarch.{% elif get_quest_stage(\"Favor255\", false) < 200 %}The Jarl asked {{ playerName }} to do more for Hjaalmarch before any thaneship could be granted.{% else %}{{ playerName }} has been named Thane of Hjaalmarch by Jarl Idgrod.{% endif %}",
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionHjaalmarch\")",
+        "content": "{% if get_quest_stage(\"Favor255\", false) < 25 %}The Jarl of Hjaalmarch can name as Thane someone who has earned the hold's trust by helping its people.{% else %}{{ playerName }} has been named Thane of Hjaalmarch by the Jarl in Morthal, with a housecarl and a weapon of office, and the hold's guards have been told of the title.{% endif %}",
         "display_name": "Thane of Hjaalmarch",
         "emotion": "",
-        "importance": 0.85,
+        "importance": 0.68,
         "knowledge_key": "quest.hjaalmarch.thane_of_hjaalmarch",
         "location": "",
         "tags": [
-          "hjaalmarch",
-          "thane",
-          "jarl_court",
-          "favor",
-          "misc_quest"
+          "Thane",
+          "Hjaalmarch",
+          "Jarl",
+          "Morthal",
+          "title",
+          "housecarl"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Falion\" and get_quest_stage(\"VC01\", false) >= 100",
+        "content": "{% if get_quest_stage(\"VC01\", false) == 100 %}{{ playerName }} came to Falion as a vampire, seeking a cure. Falion can perform a ritual to bring life back to the body, but it needs a filled black soul gem, which means a killing. He has one black soul gem of his own from his research of the Oblivion realms, a precious thing.{% elif get_quest_stage(\"VC01\", false) == 125 %}{{ playerName }}, a vampire seeking a cure, bought from Falion the black soul gem he got in his research of the Oblivion realms, at a high price. Once it holds a soul, Falion will perform the ritual to cure the vampirism.{% elif get_quest_stage(\"VC01\", false) == 150 %}{{ playerName }}, a vampire seeking a cure, has brought Falion a filled black soul gem. He will perform the ritual at dawn at the summoning circle in the marsh, to banish the creature {{ playerName }} has become.{% elif get_quest_stage(\"VC01\", false) < 200 %}Falion is performing his ritual at dawn at the summoning circle in the marsh, calling on the Oblivion realms to accept the soul in a black soul gem and return life to {{ playerName }}, a vampire.{% else %}Falion cured {{ playerName }} of vampirism with a ritual at dawn at the summoning circle in the marsh, offering the soul in a black soul gem. {{ playerName }} is human again.{% endif %}",
+        "display_name": "Rising at Dawn",
+        "emotion": "",
+        "importance": 0.61,
+        "knowledge_key": "quest.hjaalmarch.rising_at_dawn",
+        "location": "",
+        "tags": [
+          "Falion",
+          "vampirism",
+          "cure",
+          "black soul gem",
+          "ritual",
+          "dawn"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Pactur\" and get_quest_stage(\"FreeformStonehillsA\", false) >= 10",
+        "content": "The shipments from Rockwallow Mine at Stonehills to its owner, Bryling of Solitude, are running late, and she has come down hard on Pactur and Sorli for missed shipments before. Pactur asked {{ playerName }} to take word to Bryling that a shipment is coming soon, to buy them time, and offered to let a few ingots, maybe more than a few, go missing from the next shipment in return.",
+        "display_name": "Payment Delivery",
+        "emotion": "",
+        "importance": 0.56,
+        "knowledge_key": "quest.hjaalmarch.payment_delivery",
+        "location": "",
+        "tags": [
+          "Pactur",
+          "Bryling",
+          "shipment",
+          "Stonehills",
+          "Rockwallow Mine",
+          "ingots"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Bryling\" and get_quest_stage(\"FreeformStonehillsA\", false) >= 20",
+        "content": "{{ playerName }} brought Bryling word from Pactur at Stonehills that all is well at her mine and the late shipment will be there soon. She had heard nothing from Sorli or Pactur in some time and was starting to fear something had happened.",
+        "display_name": "Payment Delivery - Bryling",
+        "emotion": "",
+        "importance": 0.58,
+        "knowledge_key": "quest.hjaalmarch.payment_delivery",
+        "location": "",
+        "tags": [
+          "Bryling",
+          "Pactur",
+          "Sorli",
+          "shipment",
+          "Stonehills",
+          "mine"
         ],
         "type": "KNOWLEDGE"
       }

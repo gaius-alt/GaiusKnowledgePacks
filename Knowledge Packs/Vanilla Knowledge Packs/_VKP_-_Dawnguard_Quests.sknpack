@@ -1,0 +1,753 @@
+{
+  "skyrimnet_knowledge_pack": {
+    "author": "_gaius",
+    "description": "The Dawnguard storyline: the reforming of the Dawnguard and the fall of the Hall of the Vigilant, Lord Harkon's court and his prophecy, and the errands tied to them. Guards hear the recruitment rumour, while the Dawnguard, the Volkihar court, Serana and the others involved know only the parts they witnessed.",
+    "entry_count": 39,
+    "exported_at": "2026-12-10T01:25:07Z",
+    "format_version": 2,
+    "name": "_VKP - Dawnguard Quests",
+    "npc_groups": [],
+    "version": "1.0.0",
+    "entries": [
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"GuardDialogueFaction\") and get_quest_stage(\"DLC1VQ01MiscObjective\", false) >= 5",
+        "content": "Word among the guards is that someone is reforming the Dawnguard, an old order of vampire hunters, at the old fort near Riften, and is looking for new recruits. Some guards have half a mind to join up themselves.",
+        "display_name": "Dawnguard",
+        "emotion": "",
+        "importance": 0.43,
+        "knowledge_key": "quest.dawnguard.dawnguard",
+        "location": "",
+        "tags": [
+          "Dawnguard",
+          "vampire hunters",
+          "Fort Dawnguard",
+          "Riften",
+          "recruits"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"GuardFactionDawnstar\") and get_quest_stage(\"DLC1VQ01MiscObjective\", false) >= 5",
+        "content": "They say vampires attacked the Hall of the Vigilant, south of Dawnstar, and burned it to the ground, something vampires were never known to do before. Word is also going around that someone is reforming the Dawnguard, an old order of vampire hunters, at the old fort near Riften, and is looking for recruits.",
+        "display_name": "Dawnguard - Dawnstar Talk",
+        "emotion": "",
+        "importance": 0.57,
+        "knowledge_key": "quest.dawnguard.dawnguard",
+        "location": "",
+        "tags": [
+          "Hall of the Vigilant",
+          "vampires",
+          "Dawnstar",
+          "Dawnguard",
+          "Vigilants of Stendarr"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"VigilantOfStendarrFaction\") and get_quest_stage(\"DLC1VQ01MiscObjective\", false) >= 5",
+        "content": "Vampires attacked and destroyed the Hall of the Vigilant in the Pale, the order's place of rest and learning. Keeper Carcette and those at the Hall were killed, and Vigilants are being attacked across Skyrim. The order never took vampires as seriously as the Daedra. Isran, who left the Vigilants over that very quarrel, warned them, and word is he is now reforming the Dawnguard to hunt vampires.",
+        "display_name": "Dawnguard - Vigilants of Stendarr",
+        "emotion": "",
+        "importance": 0.59,
+        "knowledge_key": "quest.dawnguard.dawnguard",
+        "location": "",
+        "tags": [
+          "Hall of the Vigilant",
+          "Keeper Carcette",
+          "vampires",
+          "Isran",
+          "Vigilants of Stendarr",
+          "Dawnguard"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"DLC1HunterFaction\") and get_quest_stage(\"DLC1VQ01MiscObjective\", false) >= 5",
+        "content": "{% if get_quest_stage(\"DLC1VQ01\", false) < 10 %}Isran, a Redguard and former Vigilant of Stendarr, is reforming the Dawnguard, an old order of vampire hunters, at Fort Dawnguard near Stendarr's Beacon, southeast of Riften. He has spent years repairing the old keep and now recruits openly, though he knows word will reach the vampires too. Vampires have just destroyed the Hall of the Vigilant, proof he was right about the threat.{% else %}Isran, a Redguard and former Vigilant of Stendarr, is reforming the Dawnguard, an old order of vampire hunters, at Fort Dawnguard near Stendarr's Beacon, southeast of Riften, an old keep he spent years repairing. He recruits openly since vampires destroyed the Hall of the Vigilant. {{ playerName }} and a nervous farm boy named Agmaer came to join, and Isran took them both in.{% endif %}",
+        "display_name": "Dawnguard - Fort Dawnguard",
+        "emotion": "",
+        "importance": 0.61,
+        "knowledge_key": "quest.dawnguard.dawnguard",
+        "location": "",
+        "tags": [
+          "Dawnguard",
+          "Isran",
+          "Fort Dawnguard",
+          "Stendarr's Beacon",
+          "recruits",
+          "Agmaer",
+          "vampire hunters"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(actorName == \"Isran\" or actorName == \"Vigilant Tolan\") and get_quest_stage(\"DLC1VQ01\", false) >= 10",
+        "content": "{% if get_quest_stage(\"DLC1HunterBaseIntro\", false) < 30 %}Vigilant Tolan, whom the vampires spared when they destroyed the Hall of the Vigilant, told Isran that Brother Adalvald was sure Dimhollow Crypt in the Pale held some long-lost vampire artifact, and the vampires may have been after it. Isran sent {{ playerName }} to find out what they wanted there, and Tolan went ahead to the crypt to avenge his fallen comrades, against Isran's advice.{% else %}Vigilant Tolan went to Dimhollow Crypt in the Pale to avenge his fallen comrades and never came back. {{ playerName }}, sent there by Isran, found what the vampires were after: a woman sealed in an ancient sarcophagus.{% endif %}",
+        "display_name": "Awakening",
+        "emotion": "",
+        "importance": 0.65,
+        "knowledge_key": "quest.dawnguard.awakening",
+        "location": "",
+        "tags": [
+          "Dimhollow Crypt",
+          "Vigilant Tolan",
+          "Brother Adalvald",
+          "Isran",
+          "vampire artifact",
+          "Hall of the Vigilant"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"DLC1VampireCrimeFaction\")",
+        "content": "{% if get_quest_stage(\"DLC1VQ02\", false) < 10 %}Long ago Lord Harkon's daughter Serana and his wife Valerica vanished from Castle Volkihar, and one of his Elder Scrolls with them. Harkon set the whole court to search for them, but after centuries without success he lost hope. He holds that Valerica betrayed him and took his daughter away.{% elif get_quest_stage(\"DLC1HunterBaseIntro\", false) >= 20 %}After centuries away, Lord Harkon's daughter Serana came home to Castle Volkihar with her Elder Scroll, guided by a stranger named {{ playerName }} who had freed her. Harkon offered {{ playerName }} his blood in gratitude, but {{ playerName }} refused, and Harkon banished {{ playerName }} from the castle as prey.{% elif get_quest_stage(\"DLC1VQ02\", false) == 40 or get_quest_stage(\"DLC1VampireBaseIntro\", false) >= 10 %}After centuries away, Lord Harkon's daughter Serana came home to Castle Volkihar with her Elder Scroll, guided by a stranger named {{ playerName }} who had freed her. Harkon offered {{ playerName }} his blood in gratitude, and {{ playerName }} accepted it and joined the court, quickly becoming the court's favorite, at least for the moment.{% else %}After centuries away, Lord Harkon's daughter Serana came home to Castle Volkihar with her Elder Scroll, guided by a stranger named {{ playerName }} who had freed her. In gratitude Harkon has offered {{ playerName }} the gift of his blood.{% endif %}",
+        "display_name": "Bloodline",
+        "emotion": "",
+        "importance": 0.62,
+        "knowledge_key": "quest.dawnguard.bloodline",
+        "location": "",
+        "tags": [
+          "Serana",
+          "Lord Harkon",
+          "Castle Volkihar",
+          "Elder Scroll",
+          "Valerica",
+          "vampire court"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Serana\" and get_quest_stage(\"DLC1VQ01\", false) >= 40",
+        "content": "{% if get_quest_stage(\"DLC1VQ02\", false) < 10 %}Serana is a vampire who lay sealed for centuries in an ancient sarcophagus in Dimhollow Crypt, with an Elder Scroll, until {{ playerName }} freed her. She has asked {{ playerName }} to take her home to her family's castle off the northern coast, west of Solitude.{% elif get_quest_stage(\"DLC1HunterBaseIntro\", false) >= 20 %}Serana, a vampire sealed for centuries in Dimhollow Crypt, was brought home to Castle Volkihar with her Elder Scroll by {{ playerName }}, who freed her. Her father, Lord Harkon, offered {{ playerName }} his blood; {{ playerName }} refused, and Harkon banished {{ playerName }} as prey.{% elif get_quest_stage(\"DLC1VQ02\", false) == 40 or get_quest_stage(\"DLC1VampireBaseIntro\", false) >= 10 %}Serana, a vampire sealed for centuries in Dimhollow Crypt, was brought home to Castle Volkihar with her Elder Scroll by {{ playerName }}, who freed her. Her father, Lord Harkon, offered {{ playerName }} his blood, and {{ playerName }} accepted and joined his court.{% else %}Serana, a vampire sealed for centuries in Dimhollow Crypt, was brought home to Castle Volkihar with her Elder Scroll by {{ playerName }}, who freed her. Her father, Lord Harkon, has offered {{ playerName }} the gift of his blood.{% endif %}",
+        "display_name": "Bloodline - Serana",
+        "emotion": "",
+        "importance": 0.69,
+        "knowledge_key": "quest.dawnguard.bloodline",
+        "location": "",
+        "tags": [
+          "Serana",
+          "Dimhollow Crypt",
+          "Lord Harkon",
+          "Castle Volkihar",
+          "Elder Scroll",
+          "vampire"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"DLC1HunterFaction\") and get_quest_stage(\"DLC1HunterBaseIntro\", false) >= 30",
+        "content": "{% if get_quest_stage(\"DLC1HunterBaseIntro\", false) < 70 %}Vampires attacked Fort Dawnguard itself, so the place is no secret anymore. Isran fears this is bigger than he thought and is calling in people he has worked with over the years: Sorine Jurard, a Breton tinkerer fascinated by Dwemer weapons, last known to be in the Reach, and Gunmar, a big Nord who tames trolls and hates vampires almost as much as Isran does.{% elif get_quest_stage(\"DLC1HunterBaseIntro\", false) < 200 %}Vampires attacked Fort Dawnguard itself, so the place is no secret anymore. Isran called in old allies to meet the threat, and both have agreed to come: Sorine Jurard, a Breton tinkerer fascinated by Dwemer weapons, and Gunmar, a big Nord who tames trolls.{% else %}Vampires attacked Fort Dawnguard itself, and Isran called in old allies to meet the threat. Sorine Jurard, a Breton tinkerer fascinated by Dwemer weapons, and Gunmar, a Nord who tames trolls, have joined the Dawnguard at the fort. Sorine works on her crossbow designs, and Gunmar pens trolls and armors them for battle.{% endif %}",
+        "display_name": "A New Order",
+        "emotion": "",
+        "importance": 0.6,
+        "knowledge_key": "quest.dawnguard.a_new_order",
+        "location": "",
+        "tags": [
+          "Sorine Jurard",
+          "Gunmar",
+          "Isran",
+          "Fort Dawnguard",
+          "vampire attack",
+          "trolls",
+          "crossbow"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(actorName == \"Sorine Jurard\" or actorName == \"Gunmar\") and get_quest_stage(\"DLC1HunterBaseIntro\", false) >= 70",
+        "content": "{% if get_quest_stage(\"DLC1HunterBaseIntro\", false) < 200 %}Isran, who rarely asks anyone for help, has called Sorine Jurard and Gunmar back to Fort Dawnguard, so it must be serious. Vampires threaten Skyrim, they have an Elder Scroll, and they have even attacked the fort.{% else %}Isran called Sorine Jurard and Gunmar back to Fort Dawnguard and told them what they were up against: powerful vampires, unlike anything seen before, holding an Elder Scroll and bold enough to attack the fort itself. Both have settled in, Sorine to tinker on crossbows and Gunmar to pen and armor trolls.{% endif %}",
+        "display_name": "A New Order - The Gathering",
+        "emotion": "",
+        "importance": 0.66,
+        "knowledge_key": "quest.dawnguard.a_new_order",
+        "location": "",
+        "tags": [
+          "Isran",
+          "Sorine Jurard",
+          "Gunmar",
+          "Elder Scroll",
+          "vampires",
+          "Fort Dawnguard"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Isran\" and get_quest_stage(\"DLC1HunterBaseIntro\", false) >= 30",
+        "content": "{% if get_quest_stage(\"DLC1HunterBaseIntro\", false) < 200 %}{{ playerName }} took the woman freed from Dimhollow Crypt home to a vampire castle west of Solitude. She is Serana, daughter of Harkon, a powerful vampire lord, who offered {{ playerName }} his blood; {{ playerName }} refused and was banished. The vampires now have Serana and an Elder Scroll. After vampires attacked the fort itself, Isran called in Sorine Jurard and Gunmar to help.{% else %}{{ playerName }} took the woman freed from Dimhollow Crypt home to a vampire castle west of Solitude. She is Serana, daughter of Harkon, a powerful vampire lord, who offered {{ playerName }} his blood; {{ playerName }} refused and was banished. With the vampires holding Serana and an Elder Scroll, Isran gathered Sorine Jurard and Gunmar at Fort Dawnguard to fight them.{% endif %}",
+        "display_name": "A New Order - Isran's Account",
+        "emotion": "",
+        "importance": 0.68,
+        "knowledge_key": "quest.dawnguard.a_new_order",
+        "location": "",
+        "tags": [
+          "Serana",
+          "Harkon",
+          "Elder Scroll",
+          "Isran",
+          "vampire lord",
+          "Dimhollow Crypt"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(actorName == \"Vingalmo\" or actorName == \"Orthjolf\") and get_quest_stage(\"DLC1VampireBaseIntro\", false) >= 20",
+        "content": "{% if get_quest_stage(\"DLC1VampireBaseIntro\", false) < 200 %}On Lord Harkon's orders, Garan Marethi brought out the Bloodstone Chalice, which Harkon has not cared to use for ages, and the newcomer {{ playerName }} has gone to fill it at Redwater Den in the Rift.{% else %}On Lord Harkon's orders, the newcomer {{ playerName }} filled the Bloodstone Chalice at Redwater Den in the Rift and brought it back to Garan Marethi for Harkon. Stalf and Salonia never came back from Redwater Den.{% endif %}",
+        "display_name": "The Bloodstone Chalice",
+        "emotion": "",
+        "importance": 0.61,
+        "knowledge_key": "quest.dawnguard.bloodstone_chalice",
+        "location": "",
+        "tags": [
+          "Bloodstone Chalice",
+          "Redwater Den",
+          "Garan Marethi",
+          "Lord Harkon",
+          "Stalf",
+          "Salonia"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(actorName == \"Garan Marethi\" or actorName == \"Lord Harkon\") and get_quest_stage(\"DLC1VampireBaseIntro\", false) >= 10",
+        "content": "{% if get_quest_stage(\"DLC1VampireBaseIntro\", false) < 20 %}Lord Harkon has sent {{ playerName }} to Garan Marethi with the words 'It is time': he wants the Bloodstone Chalice, a well-kept secret of the court that strengthens a vampire's powers when used properly, and which he has neglected for ages.{% elif get_quest_stage(\"DLC1VampireBaseIntro\", false) < 200 %}{{ playerName }} has gone to fill the Bloodstone Chalice from the bloodspring in Redwater Den, in the Rift, add the blood of a powerful vampire, and bring it back to Garan. Garan and Harkon expect that Vingalmo and Orthjolf, who both covet Harkon's throne, will send their underlings after it.{% else %}{{ playerName }} brought the Bloodstone Chalice back filled from Redwater Den. As Garan and Harkon expected, Stalf, Orthjolf's man, and Salonia, Vingalmo's, followed to kill {{ playerName }} and take it, and both died. Harkon's power over his rivals has grown, and {{ playerName }} has earned his favor.{% endif %}",
+        "display_name": "The Bloodstone Chalice - Garan's Errand",
+        "emotion": "",
+        "importance": 0.65,
+        "knowledge_key": "quest.dawnguard.bloodstone_chalice",
+        "location": "",
+        "tags": [
+          "Bloodstone Chalice",
+          "Garan Marethi",
+          "Redwater Den",
+          "Vingalmo",
+          "Orthjolf",
+          "Stalf",
+          "Salonia"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"TownSolitudeFaction\") or is_in_faction(actorUUID, \"GuardFactionSolitude\") or actorName == \"Thaer\") and (get_quest_stage(\"DLC1VQ03Hunter\", false) >= 20 or get_quest_stage(\"DLC1VQ03Vampire\", false) >= 20)",
+        "content": "A Moth Priest, one of the Imperial scholars who read the Elder Scrolls, recently came to Solitude and stayed at the Winking Skeever. A visitor like that is rare, and he was the talk of the city for days.",
+        "display_name": "Prophet - Solitude Talk",
+        "emotion": "",
+        "importance": 0.52,
+        "knowledge_key": "quest.dawnguard.prophet",
+        "location": "",
+        "tags": [
+          "Moth Priest",
+          "Solitude",
+          "Winking Skeever",
+          "Elder Scrolls",
+          "Imperial scholar"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"GuardFactionDragonbridge\") or actorName == \"Clinton Lylvieve\") and (get_quest_stage(\"DLC1VQ03Hunter\", false) >= 20 or get_quest_stage(\"DLC1VQ03Vampire\", false) >= 20)",
+        "content": "Not long ago an old man in a robe rode through Dragon Bridge in a wagon, escorted by Imperial soldiers. They did not stop in town, and headed south across the great bridge.",
+        "display_name": "Prophet - Dragon Bridge",
+        "emotion": "",
+        "importance": 0.59,
+        "knowledge_key": "quest.dawnguard.prophet",
+        "location": "",
+        "tags": [
+          "Dragon Bridge",
+          "old man in a robe",
+          "Imperial soldiers",
+          "wagon",
+          "Moth Priest"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Urag gro-Shub\" and (get_quest_stage(\"DLC1VQ03Hunter\", false) >= 20 or get_quest_stage(\"DLC1VQ03Vampire\", false) >= 20)",
+        "content": "A Moth Priest is in Skyrim looking for Elder Scrolls. Moth Priests make their home in the White-Gold Tower in the Imperial City; this one stopped at the Arcanaeum to do some research, then left for Dragon Bridge.",
+        "display_name": "Prophet - The Arcanaeum",
+        "emotion": "",
+        "importance": 0.6,
+        "knowledge_key": "quest.dawnguard.prophet",
+        "location": "",
+        "tags": [
+          "Moth Priest",
+          "Arcanaeum",
+          "White-Gold Tower",
+          "Elder Scrolls",
+          "Dragon Bridge",
+          "Urag gro-Shub"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(actorName == \"Corpulus Vinius\" or actorName == \"Sorex Vinius\") and (get_quest_stage(\"DLC1VQ03Hunter\", false) >= 20 or get_quest_stage(\"DLC1VQ03Vampire\", false) >= 20)",
+        "content": "A Moth Priest, one of the Imperial scholars who read the Elder Scrolls, stayed at the Winking Skeever, and his visit was the talk of Solitude for days. He left saying his work was done, asked that no one be told where he went, and took the road southwest out of town to cross the Dragon Bridge.",
+        "display_name": "Prophet - Winking Skeever",
+        "emotion": "",
+        "importance": 0.61,
+        "knowledge_key": "quest.dawnguard.prophet",
+        "location": "",
+        "tags": [
+          "Moth Priest",
+          "Winking Skeever",
+          "Solitude",
+          "Dragon Bridge",
+          "Corpulus Vinius"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"DLC1HunterFaction\") and get_quest_stage(\"DLC1VQ03Hunter\", false) >= 10",
+        "content": "{% if get_quest_stage(\"DLC1VQ03Hunter\", false) < 90 %}A vampire named Serana, the one {{ playerName }} found in Dimhollow Crypt, came to Fort Dawnguard looking for {{ playerName }}. Isran grudgingly lets her stay, making clear she is a resource and not a guest.{% elif get_quest_stage(\"DLC1VQElder\", false) < 40 %}Serana, the vampire {{ playerName }} found in Dimhollow Crypt, comes and goes at Fort Dawnguard on Isran's grudging sufferance. An old Moth Priest, Dexion Evicus, whom {{ playerName }} rescued from vampires, is staying at the fort.{% else %}Serana, the vampire {{ playerName }} found in Dimhollow Crypt, comes and goes at Fort Dawnguard on Isran's grudging sufferance. Dexion Evicus, the old Moth Priest {{ playerName }} rescued from vampires, has gone blind from reading an Elder Scroll.{% endif %}",
+        "display_name": "Prophet - Fort Dawnguard",
+        "emotion": "",
+        "importance": 0.62,
+        "knowledge_key": "quest.dawnguard.prophet",
+        "location": "",
+        "tags": [
+          "Serana",
+          "Fort Dawnguard",
+          "Isran",
+          "vampire",
+          "Dexion Evicus",
+          "Moth Priest"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"DLC1VampireCrimeFaction\") and get_quest_stage(\"DLC1VQ03Vampire\", false) >= 20",
+        "content": "{% if get_quest_stage(\"DLC1VQ03Vampire\", false) < 90 %}Lord Harkon has proclaimed to his court that the prophesied time is at hand: vampires will claim dominion over the sun itself and forge a realm of eternal darkness. He spread false rumors of an Elder Scroll found in Skyrim to lure a Moth Priest here, and has ordered the court to find one to read Serana's scroll.{% elif get_quest_stage(\"DLC1VQ03Vampire\", false) < 130 %}Lord Harkon has told his court that vampires will claim dominion over the sun, as an Elder Scroll prophecy foretells. {{ playerName }} has brought a captured Moth Priest back to Castle Volkihar as a thrall, to read Serana's Elder Scroll.{% elif get_quest_stage(\"DLC1VQElder\", false) < 40 %}Before Lord Harkon's court, the Moth Priest {{ playerName }} brought as a thrall read Serana's Elder Scroll and saw Auriel's Bow and a dread lord rising among the night's children. The rest of the prophecy lies in two more Elder Scrolls, one on the dragons and one on ancient blood. Harkon means to see it fulfilled so vampires need never fear the sun.{% else %}Before Lord Harkon's court, the Moth Priest {{ playerName }} brought as a thrall read Serana's Elder Scroll and saw Auriel's Bow; the rest of the prophecy lies in two more Elder Scrolls. The priest has since gone blind from the reading. Harkon means to see the prophecy fulfilled so vampires need never fear the sun.{% endif %}",
+        "display_name": "Prophet - Volkihar Court",
+        "emotion": "",
+        "importance": 0.63,
+        "knowledge_key": "quest.dawnguard.prophet",
+        "location": "",
+        "tags": [
+          "Lord Harkon",
+          "prophecy",
+          "Moth Priest",
+          "Elder Scroll",
+          "Auriel's Bow",
+          "sun",
+          "Castle Volkihar"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Isran\" and get_quest_stage(\"DLC1VQ03Hunter\", false) >= 15",
+        "content": "{% if get_quest_stage(\"DLC1VQ03Hunter\", false) < 90 %}Serana, the vampire from Dimhollow Crypt, came to Fort Dawnguard claiming her father Harkon means to end the sun's tyranny over vampires through a prophecy in the Elder Scrolls. She carries one of the scrolls, but only a Moth Priest can read it. Isran doubts the story and distrusts her, but lets her stay as a resource. He saw an Imperial scholar arrive in Skyrim a few days ago, perhaps a Moth Priest.{% elif get_quest_stage(\"DLC1VQ03Hunter\", false) < 200 %}Serana, the vampire from Dimhollow Crypt, claims her father Harkon means to end the sun's tyranny over vampires through a prophecy in the Elder Scrolls. Isran distrusts her, but {{ playerName }} rescued a Moth Priest, Dexion Evicus, from vampires and brought him to Fort Dawnguard to read the scroll she carries.{% else %}At Fort Dawnguard the Moth Priest Dexion Evicus read the Elder Scroll Serana carries. He saw Auriel's Bow and heard that a dread lord will rise among the night's children; the rest of the prophecy lies in two more Elder Scrolls. Isran calls most of it vague nonsense, but he wants Auriel's Bow kept from the vampires, and he still does not trust Serana.{% endif %}",
+        "display_name": "Prophet - Isran",
+        "emotion": "",
+        "importance": 0.68,
+        "knowledge_key": "quest.dawnguard.prophet",
+        "location": "",
+        "tags": [
+          "Isran",
+          "Serana",
+          "prophecy",
+          "Moth Priest",
+          "Auriel's Bow",
+          "Elder Scroll",
+          "Dexion Evicus"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Lord Harkon\"",
+        "content": "{% if get_quest_stage(\"DLC1VQ02\", false) < 10 %}For centuries Lord Harkon has searched for a way to end the sun's tyranny over vampires. He found an old prophecy written by a Moth Priest who died before finishing its transcription, but who named the Elder Scrolls that hold it. One of those scrolls vanished with his daughter Serana and his wife Valerica, whom he calls a traitor.{% elif get_quest_stage(\"DLC1VQ03Vampire\", false) < 130 %}For centuries Lord Harkon has sought to end the sun's tyranny over vampires through an old prophecy hidden in the Elder Scrolls. Serana has brought one of those scrolls home, and Harkon has spread false rumors of an Elder Scroll found in Skyrim to lure a Moth Priest who can read it.{% else %}Lord Harkon seeks to end the sun's tyranny over vampires through a prophecy in the Elder Scrolls. A Moth Priest read Serana's scroll before his court and saw Auriel's Bow, but two more scrolls are needed. His traitor wife Valerica stole one when she fled, and the last he heard, the other was lost in a Dwemer ruin.{% endif %}",
+        "display_name": "Prophet - Lord Harkon",
+        "emotion": "",
+        "importance": 0.69,
+        "knowledge_key": "quest.dawnguard.prophet",
+        "location": "",
+        "tags": [
+          "Lord Harkon",
+          "prophecy",
+          "sun",
+          "Elder Scrolls",
+          "Moth Priest",
+          "Valerica",
+          "Serana"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Dexion Evicus\" and (get_quest_stage(\"DLC1VQ03Hunter\", false) >= 70 or get_quest_stage(\"DLC1VQ03Vampire\", false) >= 70)",
+        "content": "{% if get_quest_stage(\"DLC1VQ03Hunter\", false) >= 70 %}{% if get_quest_stage(\"DLC1VQ03Hunter\", false) < 200 %}Dexion Evicus, a Moth Priest of the White-Gold Tower, came to Skyrim and was seized on the road south of Dragon Bridge by vampires who enthralled him at Forebears' Holdout. {{ playerName }} broke their hold and rescued him, and he has agreed to read an Elder Scroll for the Dawnguard at Fort Dawnguard.{% else %}Dexion Evicus, a Moth Priest of the White-Gold Tower, was rescued by {{ playerName }} from vampires who had enthralled him. At Fort Dawnguard he read the Elder Scroll Serana carries and saw a vision of Auriel's Bow; the rest of the prophecy is written in two more Elder Scrolls, one holding the secrets of the dragons and one the potency of ancient blood.{% endif %}{% else %}{% if get_quest_stage(\"DLC1VQ03Vampire\", false) < 130 %}Dexion Evicus, a Moth Priest of the White-Gold Tower, was seized on the road south of Dragon Bridge by a band of vampires who enthralled him at Forebears' Holdout. {{ playerName }} took him from them and made him a thrall, and he now serves at Castle Volkihar.{% else %}Dexion Evicus, a Moth Priest of the White-Gold Tower, is a thrall at Castle Volkihar, taken there by {{ playerName }}. Before Lord Harkon's court he read Serana's Elder Scroll and saw a vision of Auriel's Bow; the rest of the prophecy lies in two more Elder Scrolls, one of the dragons and one of ancient blood.{% endif %}{% endif %}",
+        "display_name": "Prophet - Dexion Evicus",
+        "emotion": "",
+        "importance": 0.7,
+        "knowledge_key": "quest.dawnguard.prophet",
+        "location": "",
+        "tags": [
+          "Dexion Evicus",
+          "Moth Priest",
+          "Forebears' Holdout",
+          "Elder Scroll",
+          "Auriel's Bow",
+          "White-Gold Tower"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Serana\" and (get_quest_stage(\"DLC1VQ03Hunter\", false) >= 7 or get_quest_stage(\"DLC1VQ03Vampire\", false) >= 10)",
+        "content": "{% if get_quest_stage(\"DLC1VQ03Hunter\", false) >= 7 %}{% if get_quest_stage(\"DLC1VQ03Hunter\", false) < 200 %}Serana left Castle Volkihar and came to Fort Dawnguard to find {{ playerName }}, because her father Harkon means to use a prophecy in the Elder Scrolls to end the sun's tyranny over vampires. She carries one of the scrolls, but only a Moth Priest can read it. Isran barely tolerates her.{% else %}Serana came to Fort Dawnguard to warn that her father Harkon means to end the sun's tyranny over vampires through an Elder Scroll prophecy. The Moth Priest Dexion Evicus read her scroll there and saw Auriel's Bow; the rest lies in two more Elder Scrolls, one about dragons and one about ancient blood.{% endif %}{% else %}{% if get_quest_stage(\"DLC1VQ03Vampire\", false) < 130 %}Serana's father, Lord Harkon, has told his court the prophesied time has come for vampires to gain dominion over the sun, and ordered them to find a Moth Priest to read the Elder Scroll Serana brought home.{% else %}Serana's father, Lord Harkon, means to give vampires dominion over the sun through an Elder Scroll prophecy. The Moth Priest {{ playerName }} brought as a thrall read her scroll before the court and saw Auriel's Bow; the rest lies in two more Elder Scrolls, one about dragons and one about ancient blood.{% endif %}{% endif %}",
+        "display_name": "Prophet - Serana",
+        "emotion": "",
+        "importance": 0.71,
+        "knowledge_key": "quest.dawnguard.prophet",
+        "location": "",
+        "tags": [
+          "Serana",
+          "prophecy",
+          "Elder Scroll",
+          "Moth Priest",
+          "Harkon",
+          "Auriel's Bow"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"DLC1HunterFaction\") and get_quest_stage(\"DLC1HunterBaseStage2\", false) == 200",
+        "content": "Florentius Baenius, an Imperial and a former priest of Arkay who claims Arkay speaks to him, has joined the Dawnguard at Fort Dawnguard. {{ playerName }} freed him from captivity at Ruunvald, where he had been aiding the Vigilants of Stendarr.",
+        "display_name": "Bolstering the Ranks",
+        "emotion": "",
+        "importance": 0.56,
+        "knowledge_key": "quest.dawnguard.bolstering_the_ranks",
+        "location": "",
+        "tags": [
+          "Florentius Baenius",
+          "Arkay",
+          "Ruunvald",
+          "Fort Dawnguard",
+          "priest"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "((actorName == \"Isran\" or actorName == \"Sorine Jurard\" or actorName == \"Gunmar\") and get_quest_stage(\"DLC1HunterBaseStage2\", false) >= 10) or (actorName == \"Florentius Baenius\" and get_quest_stage(\"DLC1HunterBaseStage2\", false) == 200)",
+        "content": "{% if get_quest_stage(\"DLC1HunterBaseStage2\", false) < 20 %}Sorine Jurard and Gunmar think the Dawnguard needs Florentius Baenius, a former priest of Arkay: a little eccentric, but trustworthy and skilled. No one has seen him in years. Isran never trusted him, thinking he only wants attention, and does not want him at the fort.{% elif get_quest_stage(\"DLC1HunterBaseStage2\", false) < 200 %}Sorine Jurard and Gunmar want Florentius Baenius, a former priest of Arkay, for the Dawnguard. Isran distrusts him but has set his feelings aside: Florentius was last heard to be aiding the Vigilants of Stendarr at Ruunvald, and {{ playerName }} has gone to find him.{% else %}{{ playerName }} found Florentius Baenius, a former priest of Arkay, held captive at Ruunvald and freed him. Florentius believes Arkay sent {{ playerName }} in answer to his prayers, and has come to Fort Dawnguard. Isran never trusted him, but lets him stay as long as he keeps up some appearance of normalcy.{% endif %}",
+        "display_name": "Bolstering the Ranks - Florentius",
+        "emotion": "",
+        "importance": 0.62,
+        "knowledge_key": "quest.dawnguard.bolstering_the_ranks",
+        "location": "",
+        "tags": [
+          "Florentius Baenius",
+          "Sorine Jurard",
+          "Gunmar",
+          "Isran",
+          "Ruunvald",
+          "Arkay"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Serana\" and get_quest_stage(\"DLC1VQ04\", false) >= 20",
+        "content": "{% if get_quest_stage(\"DLC1VQ04\", false) < 35 %}Serana wants to find her estranged mother, Valerica, who fled Castle Volkihar with one of the Elder Scrolls. She thinks Valerica left a clue in the castle courtyard, and she and {{ playerName }} mean to slip in by a hidden entrance on the back of the island to avoid notice.{% elif get_quest_stage(\"DLC1VQ04\", false) < 60 %}Serana and {{ playerName }} are searching Castle Volkihar for a clue to her mother Valerica, who fled with one of the Elder Scrolls. Beneath Valerica's old moondial in the courtyard they found a hidden way into a ruined tower and her old alchemy laboratory.{% elif get_quest_stage(\"DLC1VQ04\", false) < 200 %}Valerica's notes, found in her hidden laboratory at Castle Volkihar, show she fled into the Soul Cairn, a plane of Oblivion. Serana and {{ playerName }} are recreating her experiment to open a portal and follow her.{% else %}Serana and {{ playerName }} opened a portal in Valerica's hidden laboratory at Castle Volkihar and stepped into the Soul Cairn, a plane of Oblivion, to find Serana's mother and the Elder Scroll she took.{% endif %}",
+        "display_name": "Chasing Echoes",
+        "emotion": "",
+        "importance": 0.67,
+        "knowledge_key": "quest.dawnguard.chasing_echoes",
+        "location": "",
+        "tags": [
+          "Valerica",
+          "Serana",
+          "Castle Volkihar",
+          "moondial",
+          "Soul Cairn",
+          "laboratory",
+          "Elder Scroll"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(actorName == \"Serana\" and get_quest_stage(\"DLC1VQ05\", false) >= 10) or (actorName == \"Valerica\" and get_quest_stage(\"DLC1VQ05\", false) >= 30)",
+        "content": "{% if get_quest_stage(\"DLC1VQ05\", false) < 30 %}Serana and {{ playerName }} have entered the Soul Cairn in search of her mother Valerica and the Elder Scroll she took when she fled Castle Volkihar.{% elif get_quest_stage(\"DLC1VQ05\", false) < 50 %}In the Soul Cairn, Serana and {{ playerName }} found Valerica imprisoned in a ruin behind a barrier kept by three Keepers. Valerica revealed that she and Serana are Daughters of Coldharbour, pure-blooded vampires once offered to Molag Bal, and that Serana's blood is the key to the Tyranny of the Sun. She sealed Serana away to protect her from Harkon, and has the Elder Scroll hidden.{% elif get_quest_stage(\"DLC1VQ05\", false) < 80 %}Serana and {{ playerName }} slew the three Keepers holding Valerica in the Soul Cairn, and she is leading them to the Elder Scroll she hid. Valerica and Serana are Daughters of Coldharbour, and Serana's blood is the key to the Tyranny of the Sun; Valerica sealed her away to protect her from Harkon.{% elif get_quest_stage(\"DLC1VQ05\", false) < 200 %}Serana and {{ playerName }} freed Valerica from her prison in the Soul Cairn, and on the way to her hidden Elder Scroll an ancient dragon, Durnehviir, attacked them. Valerica and Serana are Daughters of Coldharbour, and Serana's blood is the key to the Tyranny of the Sun.{% else %}Serana and {{ playerName }} freed Valerica from her prison in the Soul Cairn and left with the Elder Scroll she hid. Valerica and Serana are Daughters of Coldharbour, and Serana's blood is the key to the Tyranny of the Sun. Valerica will not return to Tamriel until Harkon is no longer a threat.{% endif %}",
+        "display_name": "Beyond Death",
+        "emotion": "",
+        "importance": 0.68,
+        "knowledge_key": "quest.dawnguard.beyond_death",
+        "location": "",
+        "tags": [
+          "Valerica",
+          "Soul Cairn",
+          "Daughter of Coldharbour",
+          "Serana",
+          "Keepers",
+          "Durnehviir",
+          "Elder Scroll"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Jiub\"",
+        "content": "{% if get_quest_stage(\"DLC1VQSaint\", false) < 20 %}Jiub is a Dark Elf whose soul now dwells in the Soul Cairn. He is writing the second volume of his life's story, but lost the pages of notes from his first volume when he arrived, and they are scattered all across the Soul Cairn.{% elif get_quest_stage(\"DLC1VQSaint\", false) < 30 %}Jiub is a Dark Elf whose soul dwells in the Soul Cairn. He is writing the second volume of his life's story but lost the pages of his notes across the Soul Cairn, and {{ playerName }} is searching for them.{% elif get_quest_stage(\"DLC1VQSaint\", false) < 200 %}Jiub is a Dark Elf whose soul dwells in the Soul Cairn, writing the second volume of his life's story. {{ playerName }} has found all the lost pages of his notes and is to bring them back to him.{% else %}Jiub is a Dark Elf whose soul dwells in the Soul Cairn, writing the second volume of his life's story. {{ playerName }} found all the lost pages of his notes, and in thanks Jiub gave {{ playerName }} an amulet and a pristine copy of his first volume.{% endif %}",
+        "display_name": "Impatience of a Saint",
+        "emotion": "",
+        "importance": 0.53,
+        "knowledge_key": "quest.dawnguard.impatience_of_a_saint",
+        "location": "",
+        "tags": [
+          "Jiub",
+          "Soul Cairn",
+          "lost pages",
+          "Dark Elf",
+          "first volume",
+          "memoir"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Durnehviir\"",
+        "content": "{% if get_quest_stage(\"DLC1VQDragon\", false) < 10 %}Durnehviir is an ancient dragon cursed to an undead existence in the Soul Cairn, between life and death. The Ideal Masters promised him unmatched power if he served them as a Keeper until the death of Valerica, but they deceived him and never meant to release him.{% elif get_quest_stage(\"DLC1VQDragon\", false) < 30 %}Durnehviir, an ancient undead dragon bound to the Soul Cairn by the deceitful Ideal Masters, was bested in battle by {{ playerName }}, the first ever to fell him. He honor-names {{ playerName }} Qahnaarin, the Vanquisher, and wishes to ask a favor.{% elif get_quest_stage(\"DLC1VQDragon\", false) < 60 %}Durnehviir, an ancient undead dragon bound to the Soul Cairn, has made a pact with {{ playerName }}, whom he calls Qahnaarin, the Vanquisher. {{ playerName }} may call his name from Tamriel and let him fly free there for a time; in return he fights at {{ playerName }}'s side and teaches his shout, Soul Tearing.{% else %}Durnehviir, an ancient undead dragon bound to the Soul Cairn, fights at the side of {{ playerName }}, whom he calls Qahnaarin, whenever called to Tamriel. He has taught {{ playerName }} all three words of his shout, Soul Tearing.{% endif %}",
+        "display_name": "Durnehviir",
+        "emotion": "",
+        "importance": 0.56,
+        "knowledge_key": "quest.dawnguard.durnehviir",
+        "location": "",
+        "tags": [
+          "Durnehviir",
+          "Soul Cairn",
+          "Ideal Masters",
+          "Qahnaarin",
+          "Soul Tearing",
+          "dragon"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(actorName == \"Dexion Evicus\" or actorName == \"Serana\") and get_quest_stage(\"DLC1VQElder\", false) >= 10",
+        "content": "{% if get_quest_stage(\"DLC1VQElder\", false) < 40 %}Dexion Evicus, the Moth Priest, says two more Elder Scrolls are needed to find Auriel's Bow: one that foretells the dragons' part in the history of Nirn, and one that foreshadows the defiance of the gods with the blood of mortals. The Elder Scrolls vanished from the Imperial City around 175 of this era and have been scattered since.{% elif get_quest_stage(\"DLC1VQElder\", false) < 200 %}Both missing Elder Scrolls have been found, but Dexion Evicus has gone blind: in his haste to read the first scroll he neglected the careful preparation it requires, and he may never recover. He can no longer read the scrolls.{% else %}Dexion Evicus went blind from reading the first Elder Scroll. He told {{ playerName }} of the Ritual of the Ancestor Moth: in the Ancestor Glade in the Pine Forest, bark drawn from the Canticle Trees with a Draw Knife attracts Ancestor Moths, which grant the second sight needed to read the scrolls.{% endif %}",
+        "display_name": "Seeking Disclosure",
+        "emotion": "",
+        "importance": 0.66,
+        "knowledge_key": "quest.dawnguard.seeking_disclosure",
+        "location": "",
+        "tags": [
+          "Dexion Evicus",
+          "Elder Scrolls",
+          "blind",
+          "Ancestor Glade",
+          "Ancestor Moth",
+          "Draw Knife"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Urag gro-Shub\" and get_quest_stage(\"DLC1VQElderHandler\", false) == 30",
+        "content": "Urag gro-Shub keeps at the College of Winterhold the Elder Scroll that foretells the dragons' part in the history of Nirn, which {{ playerName }} once sold him. If {{ playerName }} wants it back, his price is 4,000 coins, or 2,000 for the Arch-Mage.",
+        "display_name": "Scroll Scouting",
+        "emotion": "",
+        "importance": 0.56,
+        "knowledge_key": "quest.dawnguard.scroll_scouting",
+        "location": "",
+        "tags": [
+          "Urag gro-Shub",
+          "Elder Scroll",
+          "dragons",
+          "Arcanaeum",
+          "College of Winterhold"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Serana\" and get_quest_stage(\"DLC1VQ06\", false) >= 10",
+        "content": "{% if get_quest_stage(\"DLC1VQ06\", false) < 200 %}With Dexion blind, Serana and {{ playerName }} have gone to the Ancestor Glade in the Pine Forest so {{ playerName }} can perform the Ritual of the Ancestor Moth, an old rite of the Moth Priests, and read the Elder Scrolls without a priest.{% elif get_quest_stage(\"DLC1VQ03Vampire\", false) == 200 %}In the Ancestor Glade, {{ playerName }} performed the Ritual of the Ancestor Moth and read the Elder Scrolls, then fought off Dawnguard who came after them. The vision showed a cave entrance far away on the western edge of Skyrim, where Auriel's Bow should lie.{% else %}In the Ancestor Glade, {{ playerName }} performed the Ritual of the Ancestor Moth and read the Elder Scrolls, then fought off vampires who came after them. The vision showed a cave entrance far away on the western edge of Skyrim, where Auriel's Bow should lie.{% endif %}",
+        "display_name": "Unseen Visions",
+        "emotion": "",
+        "importance": 0.67,
+        "knowledge_key": "quest.dawnguard.unseen_visions",
+        "location": "",
+        "tags": [
+          "Ancestor Glade",
+          "Ritual of the Ancestor Moth",
+          "Elder Scrolls",
+          "vision",
+          "Auriel's Bow",
+          "Serana"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Knight-Paladin Gelebor\"",
+        "content": "{% if get_quest_stage(\"DLC1VQ07\", false) < 50 %}Knight-Paladin Gelebor is a snow elf who has guarded the Chantry of Auri-El, reached through Darkfall Cave, for thousands of years. The Betrayed, the twisted creatures others call Falmer, slaughtered the Chantry's people and, he believes, corrupted his brother, Arch-Curate Vyrthur, who keeps Auriel's Bow in the Inner Sanctum. Every visitor comes for the bow, and he asks each to kill Vyrthur.{% elif get_quest_stage(\"DLC1VQ07\", false) < 140 %}Knight-Paladin Gelebor, a snow elf sentinel of the Chantry of Auri-El, has asked {{ playerName }} to kill his brother, Arch-Curate Vyrthur, whom he believes the Betrayed corrupted. He gave {{ playerName }} the Initiate's Ewer to fill at the Chantry's five wayshrines, each tended by a spectral Prelate, to open the Inner Sanctum where Vyrthur keeps Auriel's Bow.{% else %}Arch-Curate Vyrthur, Gelebor's brother, is dead, slain by {{ playerName }}, and the Betrayed no longer hold him. Gelebor gave Auriel's Bow to {{ playerName }}, fears he may now be the last of the snow elves, and stays on the overlook keeping the Sanctum free of the Betrayed. He can bless elven arrows into Sunhallowed Arrows.{% endif %}",
+        "display_name": "Touching the Sky",
+        "emotion": "",
+        "importance": 0.66,
+        "knowledge_key": "quest.dawnguard.touching_the_sky",
+        "location": "",
+        "tags": [
+          "Knight-Paladin Gelebor",
+          "Vyrthur",
+          "Chantry of Auri-El",
+          "Auriel's Bow",
+          "Betrayed",
+          "snow elves",
+          "Sunhallowed Arrows"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Serana\" and get_quest_stage(\"DLC1VQ07\", false) >= 10",
+        "content": "{% if get_quest_stage(\"DLC1VQ07\", false) < 50 %}The vision from the Elder Scrolls points to Darkfall Cave on the western edge of Skyrim, where Serana and {{ playerName }} hope to find Auriel's Bow.{% elif get_quest_stage(\"DLC1VQ07\", false) < 140 %}Beyond Darkfall Cave, Serana and {{ playerName }} met Knight-Paladin Gelebor, a snow elf of the Chantry of Auri-El. He wants his brother, Arch-Curate Vyrthur, killed, and gave them the Initiate's Ewer to fill at five wayshrines to reach the Inner Sanctum, where Vyrthur keeps Auriel's Bow.{% else %}Arch-Curate Vyrthur, a vampire, wrote the Tyranny of the Sun prophecy as revenge on Auri-El for rebuking him when he was turned. He had Auriel's Bow but needed a pure vampire's blood, which put Serana in mortal danger, so {{ playerName }} killed him and took the bow. The blood of a Daughter of Coldharbour can corrupt the bow.{% endif %}",
+        "display_name": "Touching the Sky - Serana",
+        "emotion": "",
+        "importance": 0.68,
+        "knowledge_key": "quest.dawnguard.touching_the_sky",
+        "location": "",
+        "tags": [
+          "Auriel's Bow",
+          "Vyrthur",
+          "Darkfall Cave",
+          "Gelebor",
+          "Tyranny of the Sun",
+          "Serana"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Dexion Evicus\" and get_quest_stage(\"DLC1VQ08\", false) == 200",
+        "content": "Lord Harkon is dead. In his lust for power he never weighed the consequences of his plans: a world without a sun would have doomed vampires and men alike. Dexion Evicus hopes one day to return the Elder Scrolls to their rightful place in the Imperial City.",
+        "display_name": "Kindred Judgment - Dexion",
+        "emotion": "",
+        "importance": 0.64,
+        "knowledge_key": "quest.dawnguard.kindred_judgment",
+        "location": "",
+        "tags": [
+          "Lord Harkon",
+          "Dexion Evicus",
+          "Elder Scrolls",
+          "Imperial City",
+          "sun"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"DLC1HunterFaction\") and get_quest_stage(\"DLC1VQ03Hunter\", false) == 200 and get_quest_stage(\"DLC1VQ08\", false) >= 40",
+        "content": "{% if get_quest_stage(\"DLC1VQ08\", false) < 200 %}{{ playerName }} brought Auriel's Bow back to Fort Dawnguard, and Isran has rallied the whole Dawnguard to storm Castle Volkihar, kill Harkon and leave no vampire standing.{% else %}The Dawnguard stormed Castle Volkihar, and Harkon is dead, slain by {{ playerName }}; the prophecy died with him. Auriel's Bow is in safe hands, and the Dawnguard means to safeguard it so the prophecy never comes to pass. Vampires are not gone from Skyrim, and there is still work to do.{% endif %}",
+        "display_name": "Kindred Judgment",
+        "emotion": "",
+        "importance": 0.65,
+        "knowledge_key": "quest.dawnguard.kindred_judgment",
+        "location": "",
+        "tags": [
+          "Harkon",
+          "Castle Volkihar",
+          "Auriel's Bow",
+          "Isran",
+          "Dawnguard",
+          "prophecy"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"DLC1VampireCrimeFaction\") and get_quest_stage(\"DLC1VQ03Vampire\", false) == 200 and get_quest_stage(\"DLC1VQ08\", false) >= 10",
+        "content": "{% if get_quest_stage(\"DLC1VQ08\", false) < 200 %}{{ playerName }} has returned to Castle Volkihar with Auriel's Bow, and the court expects Lord Harkon to use it to put the very sun at their mercy.{% else %}{{ playerName }} turned on Lord Harkon and destroyed him in his own castle. Harkon is dead, and the court has bowed to {{ playerName }} as the new master of Castle Volkihar, whose power now includes Auriel's Bow.{% endif %}",
+        "display_name": "Kindred Judgment - Volkihar Court",
+        "emotion": "",
+        "importance": 0.66,
+        "knowledge_key": "quest.dawnguard.kindred_judgment",
+        "location": "",
+        "tags": [
+          "Lord Harkon",
+          "Auriel's Bow",
+          "Castle Volkihar",
+          "new master",
+          "vampire court"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Serana\" and get_quest_stage(\"DLC1VQ08\", false) >= 10",
+        "content": "{% if get_quest_stage(\"DLC1VQ08\", false) < 200 %}With Auriel's Bow in hand, the time has come to confront Serana's father, Lord Harkon, who would spill her blood to complete the Tyranny of the Sun.{% else %}Lord Harkon is dead, slain by {{ playerName }} at Castle Volkihar. He was still Serana's father, but she feels her father really died a long time ago, and this was only the end of something else.{% endif %}",
+        "display_name": "Kindred Judgment - Serana",
+        "emotion": "",
+        "importance": 0.72,
+        "knowledge_key": "quest.dawnguard.kindred_judgment",
+        "location": "",
+        "tags": [
+          "Lord Harkon",
+          "Serana",
+          "Castle Volkihar",
+          "Auriel's Bow",
+          "father"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Urag gro-Shub\" and get_quest_stage(\"DLC1VQFVBooks\", false) >= 30",
+        "content": "Urag gro-Shub buys ancient tomes written in the original Falmer language, rare finds he had not seen in a long time, from {{ playerName }} for a thousand gold each, and throws in a translated edition for free. No one else in Skyrim would buy a book they cannot read.",
+        "display_name": "Ancient Falmer Tomes",
+        "emotion": "",
+        "importance": 0.54,
+        "knowledge_key": "quest.dawnguard.falmer_tomes",
+        "location": "",
+        "tags": [
+          "Urag gro-Shub",
+          "Falmer tomes",
+          "Arcanaeum",
+          "translation",
+          "rare books"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Katria\" and get_quest_stage(\"DLC1LD\", false) >= 100",
+        "content": "{% if get_quest_stage(\"DLC1LD\", false) < 130 %}Katria is the ghost of a Nord adventurer who raided ruins for nearly twenty years and died in Arkngthamz, a Dwemer city wrecked by an earthquake, on the trail of the Aetherium Forge, the lost forge the dwarves built to work the rare mineral Aetherium. She has joined {{ playerName }} to reach the summit.{% elif get_quest_stage(\"DLC1LD\", false) < 150 %}Katria, the ghost of a Nord adventurer who died in Arkngthamz seeking the lost Aetherium Forge, found with {{ playerName }} one of the four Aetherium Shards that form the key to the Forge, one for each of the dwarven cities that worked on it. She has gone to search for the others and the Forge itself.{% elif get_quest_stage(\"DLC1LD\", false) < 190 %}Katria, the ghost of a Nord adventurer who died in Arkngthamz seeking the lost Aetherium Forge, has helped {{ playerName }} gather all four Aetherium Shards, the key to the Forge, and waits at its long-sealed entrance.{% elif get_quest_stage(\"DLC1LD\", false) < 225 %}Katria, the ghost of a Nord adventurer who died in Arkngthamz seeking the lost Aetherium Forge, and {{ playerName }} used the four Aetherium Shards to open the long-sealed Forge and faced its ancient guardians.{% else %}Katria, the ghost of a Nord adventurer who died in Arkngthamz seeking the lost Aetherium Forge, found it at last with {{ playerName }}. They defeated its ancient guardians, and {{ playerName }} forged an artifact there, proof that it is the real Forge.{% endif %}",
+        "display_name": "Lost to the Ages",
+        "emotion": "",
+        "importance": 0.58,
+        "knowledge_key": "quest.dawnguard.lost_to_the_ages",
+        "location": "",
+        "tags": [
+          "Katria",
+          "Aetherium Forge",
+          "Arkngthamz",
+          "Aetherium Shards",
+          "Dwemer",
+          "ghost"
+        ],
+        "type": "KNOWLEDGE"
+      }
+    ]
+  }
+}

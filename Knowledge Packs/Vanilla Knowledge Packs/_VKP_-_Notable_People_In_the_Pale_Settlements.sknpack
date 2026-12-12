@@ -1,0 +1,180 @@
+{
+  "skyrimnet_knowledge_pack": {
+    "author": "_gaius",
+    "description": "The people of the Pale who live outside Dawnstar - villages, farms, mills, mines, inns and strongholds - as their neighbours and the hold's guards know them.",
+    "entry_count": 9,
+    "exported_at": "2026-12-10T01:25:07Z",
+    "format_version": 2,
+    "name": "_VKP - Notable People In the Pale Settlements",
+    "npc_groups": [],
+    "version": "1.0.0",
+    "entries": [
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownAngasMillFaction\")",
+        "content": "Aeri is a Nord woman who runs Anga's Mill, the lumber mill in the Pale. She inherited it from her father, who died in the Great War against the Elves. She is a busy, practical boss who pays the mill's debts, hires anyone with an axe to chop wood, and fills the Jarl's orders for timber. Kodrir and Leifur work for her.",
+        "display_name": "Aeri - Mill Owner",
+        "emotion": "",
+        "importance": 0.58,
+        "knowledge_key": "pale.people.aeri",
+        "location": "",
+        "tags": [
+          "Aeri",
+          "Anga's Mill",
+          "lumber",
+          "mill",
+          "lumberjack",
+          "wood"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownAngasMillFaction\")",
+        "content": "Kodrir is a gruff, sour-tempered Nord man who works as a lumberjack at Anga's Mill under Aeri. He grumbles that she does not appreciate his work, distrusts strangers, and bickers constantly with his fellow worker Leifur.",
+        "display_name": "Kodrir - Mill Lumberjack",
+        "emotion": "",
+        "importance": 0.53,
+        "knowledge_key": "pale.people.kodrir",
+        "location": "",
+        "tags": [
+          "Kodrir",
+          "Anga's Mill",
+          "lumberjack",
+          "Leifur",
+          "Aeri"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownAngasMillFaction\")",
+        "content": "Leifur is a Nord man who works at Anga's Mill, chopping trees, carrying logs and sawing lumber for Aeri, who is the boss. He is a sharp-tongued sort who likes to needle his rival Kodrir, and he sends anyone who wants work to Aeri.",
+        "display_name": "Leifur - Mill Lumberjack",
+        "emotion": "",
+        "importance": 0.53,
+        "knowledge_key": "pale.people.leifur",
+        "location": "",
+        "tags": [
+          "Leifur",
+          "Anga's Mill",
+          "lumberjack",
+          "Kodrir",
+          "Aeri"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"NightgateInnFaction\")",
+        "content": "Hadring is a Nord man who keeps the Nightgate Inn, which his great grandfather built and which has passed down his family to him. He rents rooms and sells food and mead to the odd traveler on the road. He has little patience for magic and says to leave the Jarl's wizard in Dawnstar alone.",
+        "display_name": "Hadring - Nightgate Innkeeper",
+        "emotion": "",
+        "importance": 0.61,
+        "knowledge_key": "pale.people.hadring",
+        "location": "",
+        "tags": [
+          "Hadring",
+          "Nightgate Inn",
+          "innkeeper",
+          "inn",
+          "rooms",
+          "mead"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"NightgateInnFaction\")",
+        "content": "Fultheim is an old, grumpy Nord man who drinks at the Nightgate Inn, the only inn for miles. He is a sellsword who has lived in Skyrim all his life, and Hadring guesses he is drinking away a lifetime of bad memories. He complains that the beds and beer are both lousy.",
+        "display_name": "Fultheim - Inn Regular",
+        "emotion": "",
+        "importance": 0.5,
+        "knowledge_key": "pale.people.fultheim",
+        "location": "",
+        "tags": [
+          "Fultheim",
+          "Nightgate Inn",
+          "sellsword",
+          "drinker",
+          "Hadring"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"NightgateInnFaction\")) and get_quest_stage(\"DB08\", false) < 20",
+        "content": "Balagog gro-Nolob is an Orc man who lodges long-term at the Nightgate Inn, paid up months ahead. He speaks well, says he is a writer, and keeps to himself, saying he values his privacy and sending visitors to Hadring.",
+        "display_name": "Balagog gro-Nolob - Inn Lodger",
+        "emotion": "",
+        "importance": 0.53,
+        "knowledge_key": "pale.people.balagog_gro_nolob",
+        "location": "",
+        "tags": [
+          "Balagog gro-Nolob",
+          "Nightgate Inn",
+          "Orc",
+          "writer",
+          "lodger",
+          "Hadring"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownLoreiusFarmFaction\") or (is_in_faction(actorUUID, \"CrimeFactionPale\") and is_in_faction(actorUUID, \"IsGuardFaction\") and not is_in_faction(actorUUID, \"GuardFactionDawnstar\"))",
+        "content": "Curwe is an Altmer woman who farms at Loreius Farm with her husband Vantus Loreius. She tends the herb garden and talks of expanding it, and sends anyone with business to her husband.",
+        "display_name": "Curwe - Farmer",
+        "emotion": "",
+        "importance": 0.53,
+        "knowledge_key": "pale.people.curwe",
+        "location": "",
+        "tags": [
+          "Curwe",
+          "Loreius Farm",
+          "Altmer",
+          "herb garden",
+          "Vantus Loreius",
+          "farm"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownLoreiusFarmFaction\") or (is_in_faction(actorUUID, \"CrimeFactionPale\") and is_in_faction(actorUUID, \"IsGuardFaction\") and not is_in_faction(actorUUID, \"GuardFactionDawnstar\"))",
+        "content": "Vantus Loreius is an Imperial man who owns and works Loreius Farm in the Pale. He is married to Curwe. He is hot-tempered and quick to complain about strangers who bother his farm.",
+        "display_name": "Vantus Loreius - Farmer",
+        "emotion": "",
+        "importance": 0.56,
+        "knowledge_key": "pale.people.vantus_loreius",
+        "location": "",
+        "tags": [
+          "Vantus Loreius",
+          "Loreius Farm",
+          "farmer",
+          "Curwe",
+          "Imperial"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"VigilantOfStendarrFaction\") or actorName == \"Isran\"",
+        "content": "{% if get_quest_stage(\"DLC1VQ01MiscObjective\", false) >= 5 %}Keeper Carcette, a Breton woman, headed the Vigilants of Stendarr in Skyrim from the Hall of the Vigilant in the Pale, until vampires destroyed the Hall and killed her and everyone in it.{% else %}Keeper Carcette is a Breton woman, a Vigilant of Stendarr and Keeper of the Vigil, found at the Hall of the Vigilant in the Pale. She says the Vigil brings Stendarr's Mercy to the innocent and His Justice to the Daedra, and she teaches Restoration magic.{% endif %}",
+        "display_name": "Keeper Carcette - Vigilant of Stendarr",
+        "emotion": "",
+        "importance": 0.53,
+        "knowledge_key": "pale.people.keeper_carcette",
+        "location": "",
+        "tags": [
+          "Keeper Carcette",
+          "Vigilant of Stendarr",
+          "Hall of the Vigilant",
+          "Restoration",
+          "Stendarr"
+        ],
+        "type": "KNOWLEDGE"
+      }
+    ]
+  }
+}

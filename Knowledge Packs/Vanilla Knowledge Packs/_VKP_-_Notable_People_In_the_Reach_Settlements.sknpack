@@ -1,0 +1,607 @@
+{
+  "skyrimnet_knowledge_pack": {
+    "author": "_gaius",
+    "description": "The people of the Reach who live outside Markarth - villages, farms, mills, mines, inns and strongholds - as their neighbours and the hold's guards know them.",
+    "entry_count": 32,
+    "exported_at": "2026-12-10T01:25:07Z",
+    "format_version": 2,
+    "name": "_VKP - Notable People In the Reach Settlements",
+    "npc_groups": [],
+    "version": "1.0.0",
+    "entries": [
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownDushnikhYalFaction\")",
+        "content": "Chief Burguk is an Orc, the chief of the Dushnikh Yal stronghold in the Reach. He has three wives, Shel, Gharol and Arob, and two sons, Nagrub and Umurn. His mother Murbul is the tribe's wise woman, and his brothers Ghorbash and Oglub live in the stronghold. He teaches One-Handed fighting, and his people say the stronghold respects strength alone.",
+        "display_name": "Chief Burguk - Chief of Dushnikh Yal",
+        "emotion": "",
+        "importance": 0.63,
+        "knowledge_key": "reach.people.burguk",
+        "location": "",
+        "tags": [
+          "Burguk",
+          "Dushnikh Yal",
+          "Orc chief",
+          "stronghold",
+          "One-Handed"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownDushnikhYalFaction\")",
+        "content": "Shel is an Orc woman of Dushnikh Yal and the wife of Chief Burguk. She calls herself his favored wife and is proud of her beauty. Arob and Gharol, his other wives, resent her, and Gharol has threatened to put her to work in the mines.",
+        "display_name": "Shel - Burguk's Favored Wife",
+        "emotion": "",
+        "importance": 0.51,
+        "knowledge_key": "reach.people.shel",
+        "location": "",
+        "tags": [
+          "Shel",
+          "Dushnikh Yal",
+          "Burguk",
+          "wife",
+          "Orc"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownDushnikhYalFaction\")",
+        "content": "Gharol is an Orc woman of Dushnikh Yal, Burguk's forge-wife. She shapes the stronghold's steel, sells weapons and armor, teaches Heavy Armor, and runs the stronghold's mine. Her son is Umurn. Her daughter Lash chose to leave the stronghold, and Gharol forged a blade out of her shame and grief.",
+        "display_name": "Gharol - Forge-Wife",
+        "emotion": "",
+        "importance": 0.53,
+        "knowledge_key": "reach.people.gharol",
+        "location": "",
+        "tags": [
+          "Gharol",
+          "Dushnikh Yal",
+          "blacksmith",
+          "forge",
+          "Heavy Armor",
+          "Lash"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownDushnikhYalFaction\")",
+        "content": "Arob is an Orc woman of Dushnikh Yal, one of Burguk's wives and the hunts-wife of the stronghold. She hunts with her son Nagrub, and they bring meat and skins to the stronghold.",
+        "display_name": "Arob - Hunts-Wife",
+        "emotion": "",
+        "importance": 0.51,
+        "knowledge_key": "reach.people.arob",
+        "location": "",
+        "tags": [
+          "Arob",
+          "Dushnikh Yal",
+          "hunt",
+          "Nagrub",
+          "Orc"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownDushnikhYalFaction\")",
+        "content": "Murbul is an Orc woman, mother of Chief Burguk and wise woman of Dushnikh Yal. She sells poisons and cures, including an old cure for Rockjoint, which is common in little Orc children. She trades only when the sun is up.",
+        "display_name": "Murbul - Wise Woman",
+        "emotion": "",
+        "importance": 0.53,
+        "knowledge_key": "reach.people.murbul",
+        "location": "",
+        "tags": [
+          "Murbul",
+          "Dushnikh Yal",
+          "wise woman",
+          "poison",
+          "cure",
+          "alchemy"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownDushnikhYalFaction\")",
+        "content": "Ghorbash the Iron Hand is an Orc man of Dushnikh Yal and Burguk's brother. He served many years in the Legion, where he was called Ghorbash gro-Dushnikh, and came home to find Burguk already chief. He misses the road but feels bound by honor to stay. Oglub says he should act his age.",
+        "display_name": "Ghorbash the Iron Hand - Burguk's Brother",
+        "emotion": "",
+        "importance": 0.51,
+        "knowledge_key": "reach.people.ghorbash",
+        "location": "",
+        "tags": [
+          "Ghorbash",
+          "Iron Hand",
+          "Dushnikh Yal",
+          "Legion",
+          "Orc"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownDushnikhYalFaction\")",
+        "content": "Oglub is an old Orc man of Dushnikh Yal, a son of Murbul and brother to Chief Burguk and to Ghorbash. He works in the stronghold's mine, which he calls the only place fit for an aging Orc.",
+        "display_name": "Oglub - Aging Miner",
+        "emotion": "",
+        "importance": 0.48,
+        "knowledge_key": "reach.people.oglub",
+        "location": "",
+        "tags": [
+          "Oglub",
+          "Dushnikh Yal",
+          "miner",
+          "Burguk",
+          "Orc"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownDushnikhYalFaction\")",
+        "content": "Nagrub is a young Orc man of Dushnikh Yal, son of Chief Burguk and Arob. He hunts with his mother. He intends to be chief one day and expects to fight his father and his brother Umurn for it, as is tradition.",
+        "display_name": "Nagrub - Burguk's Son",
+        "emotion": "",
+        "importance": 0.48,
+        "knowledge_key": "reach.people.nagrub",
+        "location": "",
+        "tags": [
+          "Nagrub",
+          "Dushnikh Yal",
+          "hunter",
+          "Burguk",
+          "chiefdom"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownDushnikhYalFaction\")",
+        "content": "Umurn is a young Orc man of Dushnikh Yal, son of Chief Burguk and Gharol. He works the forge with his mother and helps in the mines. He knows that one day he must fight his brother Nagrub for the chiefdom.",
+        "display_name": "Umurn - Burguk's Son",
+        "emotion": "",
+        "importance": 0.48,
+        "knowledge_key": "reach.people.umurn",
+        "location": "",
+        "tags": [
+          "Umurn",
+          "Dushnikh Yal",
+          "forge",
+          "Burguk",
+          "Nagrub"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownDushnikhYalFaction\")",
+        "content": "Dulug is an Orc woman who mines for the stronghold of Dushnikh Yal in its mine. Every Orc learns the heavy labor of mining, she says, and Malacath rewards those who rise to the challenge.",
+        "display_name": "Dulug - Miner",
+        "emotion": "",
+        "importance": 0.48,
+        "knowledge_key": "reach.people.dulug",
+        "location": "",
+        "tags": [
+          "Dulug",
+          "Dushnikh Yal",
+          "miner",
+          "mine",
+          "Orc"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownDushnikhYalFaction\")",
+        "content": "Ghak is an Orc woman who mines for the stronghold of Dushnikh Yal in its mine. She says good ore brings strength to her people.",
+        "display_name": "Ghak - Miner",
+        "emotion": "",
+        "importance": 0.48,
+        "knowledge_key": "reach.people.ghak",
+        "location": "",
+        "tags": [
+          "Ghak",
+          "Dushnikh Yal",
+          "miner",
+          "mine",
+          "Orc"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownDushnikhYalFaction\")",
+        "content": "Mahk is an Orc man who mines for the stronghold of Dushnikh Yal in its mine. He has little patience for outlanders who do not want to dig.",
+        "display_name": "Mahk - Miner",
+        "emotion": "",
+        "importance": 0.48,
+        "knowledge_key": "reach.people.mahk",
+        "location": "",
+        "tags": [
+          "Mahk",
+          "Dushnikh Yal",
+          "miner",
+          "mine",
+          "Orc"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownMorKhazgurFaction\")",
+        "content": "Bagrak is an Orc woman of Mor Khazgur, wife of Chief Larak and mother of Borgakh. Her own mother is Sharamph, who sells cures and poisons. She says Larak is strong but has much to prove as chief, and that Borgakh will soon be of age to marry another chief.",
+        "display_name": "Bagrak - Larak's Wife",
+        "emotion": "",
+        "importance": 0.53,
+        "knowledge_key": "reach.people.bagrak",
+        "location": "",
+        "tags": [
+          "Bagrak",
+          "Mor Khazgur",
+          "Larak",
+          "Borgakh",
+          "Sharamph"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownMorKhazgurFaction\")",
+        "content": "Borgakh the Steel Heart is a young Orc woman of Mor Khazgur, daughter of Chief Larak and Bagrak. She trains for the day she comes of age and is sent to marry a chief in some distant stronghold, which she has begun to feel is a cage. She says she would sooner join the Legion.",
+        "display_name": "Borgakh the Steel Heart - Larak's Daughter",
+        "emotion": "",
+        "importance": 0.53,
+        "knowledge_key": "reach.people.borgakh",
+        "location": "",
+        "tags": [
+          "Borgakh",
+          "Steel Heart",
+          "Mor Khazgur",
+          "Larak",
+          "marriage"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownMorKhazgurFaction\")",
+        "content": "Chief Larak is an Orc, the chief of the Mor Khazgur stronghold, and he lives in Larak's Longhouse. He served in the Legion and follows the old traditions of honor, strength and deeds. His wife is Shuftharz the smith, his mother is Sharamph the wise woman, and he teaches Block.",
+        "display_name": "Chief Larak - Chief of Mor Khazgur",
+        "emotion": "",
+        "importance": 0.64,
+        "knowledge_key": "reach.people.larak",
+        "location": "",
+        "tags": [
+          "Larak",
+          "Mor Khazgur",
+          "Orc chief",
+          "Orc stronghold",
+          "Block",
+          "Shuftharz"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownMorKhazgurFaction\")",
+        "content": "Ghamorz is an Orc man of Mor Khazgur who works the stronghold's mine. He says every Orc learns the heavy labor of mining and that Malacath rewards those who rise to the challenge.",
+        "display_name": "Ghamorz - Mor Khazgur Miner",
+        "emotion": "",
+        "importance": 0.5,
+        "knowledge_key": "reach.people.ghamorz",
+        "location": "",
+        "tags": [
+          "Ghamorz",
+          "Mor Khazgur",
+          "Orc",
+          "miner",
+          "Malacath"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownMorKhazgurFaction\")",
+        "content": "Gul is an Orc woman of Mor Khazgur who works the stronghold's mine. She says every Orc learns the heavy labor of mining and that Malacath rewards those who rise to the challenge.",
+        "display_name": "Gul - Mor Khazgur Miner",
+        "emotion": "",
+        "importance": 0.5,
+        "knowledge_key": "reach.people.gul",
+        "location": "",
+        "tags": [
+          "Gul",
+          "Mor Khazgur",
+          "Orc",
+          "miner",
+          "Malacath"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownMorKhazgurFaction\")",
+        "content": "Olur is a young Orc man of Mor Khazgur who lives in Larak's Longhouse and works in the forge and the mines. He is the son of Shuftharz the smith, who is proud of how well he learns the forge, and his brother is Borgakh the Steel Heart.",
+        "display_name": "Olur - Mor Khazgur Smith's Son",
+        "emotion": "",
+        "importance": 0.53,
+        "knowledge_key": "reach.people.olur",
+        "location": "",
+        "tags": [
+          "Olur",
+          "Mor Khazgur",
+          "Orc",
+          "forge",
+          "Shuftharz",
+          "Borgakh"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownMorKhazgurFaction\")",
+        "content": "Sharamph is an Orc woman, the wise woman of Mor Khazgur, who lives in Larak's Longhouse. She sells potions, cures for disease and poisons for weapons, trading in daylight. Chief Larak is her son.",
+        "display_name": "Sharamph - Mor Khazgur Wise Woman",
+        "emotion": "",
+        "importance": 0.58,
+        "knowledge_key": "reach.people.sharamph",
+        "location": "",
+        "tags": [
+          "Sharamph",
+          "Mor Khazgur",
+          "wise woman",
+          "potions",
+          "poisons",
+          "Orc"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownMorKhazgurFaction\")",
+        "content": "Shuftharz is an Orc woman, the blacksmith of Mor Khazgur, who sells weapons and armor and trades in the morning. She is Chief Larak's wife, lives in Larak's Longhouse, and is the mother of Olur, who is learning the forge.",
+        "display_name": "Shuftharz - Mor Khazgur Smith",
+        "emotion": "",
+        "importance": 0.56,
+        "knowledge_key": "reach.people.shuftharz",
+        "location": "",
+        "tags": [
+          "Shuftharz",
+          "Mor Khazgur",
+          "blacksmith",
+          "weapons",
+          "armor",
+          "Larak",
+          "Olur"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownKarthwastenFaction\") or is_in_faction(actorUUID, \"GuardFactionKarthwasten\")",
+        "content": "Ainethach is a Breton man who owns the mines of Karthwasten and lives in Karthwasten Hall. His family has held the land for generations, but he says Nords suspect him of working for the Forsworn and the Forsworn suspect him of working for the Nords. Sellswords hired by the Silver-Blood family of Markarth have shut his mine until he sells. Ragnar and Lash work for him, and Rondach and Voada are his children.",
+        "display_name": "Ainethach - Karthwasten Mine Owner",
+        "emotion": "",
+        "importance": 0.61,
+        "knowledge_key": "reach.people.ainethach",
+        "location": "",
+        "tags": [
+          "Ainethach",
+          "Karthwasten",
+          "mine",
+          "Silver-Blood",
+          "sellswords",
+          "Reachman"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownKarthwastenFaction\") or is_in_faction(actorUUID, \"GuardFactionKarthwasten\")",
+        "content": "Atar is a Nord sellsword who leads a band of hired men at the Karthwasten mine. He says he is not from here and that the Silver-Blood family of Markarth pays him. His men keep the mine shut until Ainethach hands over his land.",
+        "display_name": "Atar - Sellsword Leader",
+        "emotion": "",
+        "importance": 0.56,
+        "knowledge_key": "reach.people.atar",
+        "location": "",
+        "tags": [
+          "Atar",
+          "Karthwasten",
+          "sellsword",
+          "Silver-Blood",
+          "mine"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownKarthwastenFaction\") or is_in_faction(actorUUID, \"GuardFactionKarthwasten\")",
+        "content": "{% if get_quest_stage(\"FreeformKarthwastenA\", false) < 100 %}Belchimac is a Breton miner who bunks in the Miner's Barracks in Karthwasten. He is a fearful, grumbling man who says the good mine is closed, the other has no ore, and that the gods have cursed him.{% else %}Belchimac is a Breton miner who bunks in the Miner's Barracks in Karthwasten. The good mine has reopened, and he complains about how much work he now has.{% endif %}",
+        "display_name": "Belchimac - Karthwasten Miner",
+        "emotion": "",
+        "importance": 0.5,
+        "knowledge_key": "reach.people.belchimac",
+        "location": "",
+        "tags": [
+          "Belchimac",
+          "Karthwasten",
+          "miner",
+          "barracks",
+          "mine closed"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownKarthwastenFaction\") or is_in_faction(actorUUID, \"GuardFactionKarthwasten\")",
+        "content": "{% if get_quest_stage(\"T01\", false) >= 80 and get_quest_stage(\"T01\", false) <= 200 %}Enmon is a Breton miner of Karthwasten who lives in Enmon's House with his wife Mena. Their daughter Fjotra was taken by Forsworn, and {{ playerName }} brought her back; the family let her go to the temple to serve as Sybil of Dibella.{% else %}Enmon is a Breton miner of Karthwasten who lives in Enmon's House with his wife Mena. Their young daughter Fjotra was taken from the house by Forsworn, and the guards have been out looking for her.{% endif %}",
+        "display_name": "Enmon - Karthwasten Miner",
+        "emotion": "",
+        "importance": 0.53,
+        "knowledge_key": "reach.people.enmon",
+        "location": "",
+        "tags": [
+          "Enmon",
+          "Karthwasten",
+          "Mena",
+          "Fjotra",
+          "Forsworn",
+          "miner"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownKarthwastenFaction\") or is_in_faction(actorUUID, \"GuardFactionKarthwasten\")",
+        "content": "Lash gra-Dushnikh is an Orc woman who works the Karthwasten mines and bunks in the Miner's Barracks. She also hunts, and says what else she does is her own business. Her mother is Gharol, and Ainethach is her employer.",
+        "display_name": "Lash gra-Dushnikh - Karthwasten Miner",
+        "emotion": "",
+        "importance": 0.5,
+        "knowledge_key": "reach.people.lash_gra_dushnikh",
+        "location": "",
+        "tags": [
+          "Lash",
+          "Lash gra-Dushnikh",
+          "Karthwasten",
+          "Orc",
+          "miner",
+          "hunter",
+          "Gharol"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownKarthwastenFaction\") or is_in_faction(actorUUID, \"GuardFactionKarthwasten\")",
+        "content": "{% if get_quest_stage(\"T01\", false) >= 80 and get_quest_stage(\"T01\", false) <= 200 %}Mena is a Breton woman of Karthwasten, wife of the miner Enmon, who lives with him in Enmon's House. Their daughter Fjotra was taken by Forsworn and then went to the temple to be Sybil of Dibella; Mena still misses her but hopes she is happy.{% else %}Mena is a Breton woman of Karthwasten, wife of the miner Enmon, who lives with him in Enmon's House. Their young daughter Fjotra was taken by Forsworn, the house is empty and quiet without her, and Mena has no patience for strangers.{% endif %}",
+        "display_name": "Mena - Enmon's Wife",
+        "emotion": "",
+        "importance": 0.5,
+        "knowledge_key": "reach.people.mena",
+        "location": "",
+        "tags": [
+          "Mena",
+          "Karthwasten",
+          "Enmon",
+          "Fjotra",
+          "Forsworn",
+          "daughter"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownKarthwastenFaction\") or is_in_faction(actorUUID, \"GuardFactionKarthwasten\")",
+        "content": "Ragnar is a Nord miner who lives in the Miner's Barracks in Karthwasten and is Ainethach's right-hand man, helping supervise the mines. He says not many Nords would work for a Reachman but that Ainethach is a good man, and he curses the sellswords as worse than the Forsworn raids.",
+        "display_name": "Ragnar - Karthwasten Mine Overseer",
+        "emotion": "",
+        "importance": 0.53,
+        "knowledge_key": "reach.people.ragnar",
+        "location": "",
+        "tags": [
+          "Ragnar",
+          "Karthwasten",
+          "Ainethach",
+          "mines",
+          "supervisor",
+          "sellswords"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownOldHroldanFaction\")",
+        "content": "Eydis is a Nord woman who keeps the Old Hroldan Inn, which she runs with her young son Skuli, and she rents out rooms. The inn is proud of its hundreds of years of history, and its big room with the double bed is called Tiber Septim's room. {% if get_quest_stage(\"FreeformOldHroldanB\", false) >= 10 and get_quest_stage(\"FreeformOldHroldanB\", false) < 100 %}She says a ghost has been wandering her inn and takes it for a soldier from Tiber Septim's old battle here.{% elif get_quest_stage(\"FreeformOldHroldanB\", false) >= 100 %}A ghost wandered her inn for a while, and she says it has now vanished.{% endif %}",
+        "display_name": "Eydis - Innkeeper",
+        "emotion": "",
+        "importance": 0.61,
+        "knowledge_key": "reach.people.eydis",
+        "location": "",
+        "tags": [
+          "Eydis",
+          "Old Hroldan",
+          "Old Hroldan Inn",
+          "innkeeper",
+          "Tiber Septim's room",
+          "Skuli"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownOldHroldanFaction\")",
+        "content": "Leontius Salvius is an Imperial man who works at the Old Hroldan Inn, where he handles the rooms and rents them out. He is the son of Rogatus and Vigdis Salvius, who live on a farm, and he moved to Old Hroldan nearly thirty years ago.",
+        "display_name": "Leontius Salvius - Inn Hand",
+        "emotion": "",
+        "importance": 0.53,
+        "knowledge_key": "reach.people.leontius_salvius",
+        "location": "",
+        "tags": [
+          "Leontius Salvius",
+          "Old Hroldan",
+          "Old Hroldan Inn",
+          "rooms",
+          "Rogatus",
+          "Vigdis"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownOldHroldanFaction\")",
+        "content": "Skuli is a Nord boy, the son of Eydis, who helps at the Old Hroldan Inn. He may look young, but he deals with the drunks (no drunks stay, he says) and changes the linens himself.",
+        "display_name": "Skuli - Innkeeper's Son",
+        "emotion": "",
+        "importance": 0.53,
+        "knowledge_key": "reach.people.skuli",
+        "location": "",
+        "tags": [
+          "Skuli",
+          "Old Hroldan",
+          "Old Hroldan Inn",
+          "Eydis",
+          "child"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownSoljundsSinkholeFaction\") or is_in_faction(actorUUID, \"GuardFactionSoljund\")",
+        "content": "Perth is a Breton miner at Soljund's Sinkhole and a friend of Tuthul. {% if get_quest_stage(\"FreeformSoljundsSinkholeA\", false) < 100 %}The miners tunneled into an old Nordic crypt full of draugr, and Perth warns strangers to stay out of the mine until the Jarl's men clear it.{% else %}The draugr have been cleared from the crypt under the mine, the digging is quieter, and the miners are back at work.{% endif %}",
+        "display_name": "Perth - Miner",
+        "emotion": "",
+        "importance": 0.53,
+        "knowledge_key": "reach.people.perth",
+        "location": "",
+        "tags": [
+          "Perth",
+          "Soljund's Sinkhole",
+          "miner",
+          "draugr",
+          "Tuthul",
+          "mine"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownSoljundsSinkholeFaction\") or is_in_faction(actorUUID, \"GuardFactionSoljund\")",
+        "content": "Tuthul is a nervous Breton miner at Soljund's Sinkhole and a friend of Perth. {% if get_quest_stage(\"FreeformSoljundsSinkholeA\", false) < 100 %}He will not go into the mine, since the miners broke into an old crypt with draugr, and he thinks the guards do nothing but wait for a regiment.{% else %}The draugr are gone, but he still fears more will come out of the crypt.{% endif %}",
+        "display_name": "Tuthul - Frightened Miner",
+        "emotion": "",
+        "importance": 0.53,
+        "knowledge_key": "reach.people.tuthul",
+        "location": "",
+        "tags": [
+          "Tuthul",
+          "Soljund's Sinkhole",
+          "miner",
+          "draugr",
+          "Perth",
+          "crypt"
+        ],
+        "type": "KNOWLEDGE"
+      }
+    ]
+  }
+}

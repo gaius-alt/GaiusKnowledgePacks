@@ -1,0 +1,377 @@
+{
+  "skyrimnet_knowledge_pack": {
+    "author": "_gaius",
+    "description": "The Companions of Jorrvaskr, from joining the hall to Kodlak Whitemane's death and the choice of a new Harbinger. Whiterun folk, guards and ordinary members know only the public events; the beastblood, the Underforge rite and Kodlak's cleansing are known only to the Circle and the few the game shows sharing the secret.",
+    "entry_count": 19,
+    "exported_at": "2026-12-10T01:25:07Z",
+    "format_version": 2,
+    "name": "_VKP - Companions Quests",
+    "npc_groups": [],
+    "version": "1.0.0",
+    "entries": [
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"TownWhiterunFaction\") or is_in_faction(actorUUID, \"GuardFactionWhiterun\") or actorName == \"Jenassa\" or actorName == \"Bjorlam\") or is_in_faction(actorUUID, \"CompanionsFaction\")",
+        "content": "{% if get_quest_stage(\"C00\", false) >= 100 %}{{ playerName }} has been taken into the Companions, the old warrior band of Jorrvaskr in Whiterun, as its newest member.{% else %}The Companions of Jorrvaskr are said to be taking on new members. Those who want to join are sent to Kodlak Whitemane, the Harbinger, who decides who may become a Companion.{% endif %}",
+        "display_name": "Take Up Arms",
+        "emotion": "",
+        "importance": 0.54,
+        "knowledge_key": "quest.companions.take_up_arms",
+        "location": "",
+        "tags": [
+          "Companions",
+          "Jorrvaskr",
+          "Kodlak Whitemane",
+          "join",
+          "recruits",
+          "Harbinger"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"CompanionsFaction\") and get_quest_stage(\"C00\", false) >= 20",
+        "content": "{% if get_quest_stage(\"C00\", false) >= 100 %}{{ playerName }} is the newest whelp of the Companions. Kodlak Whitemane saw a strength of spirit in the newcomer and let {{ playerName }} prove it, though Vilkas protested that he had never heard of this outsider. Vilkas tested {{ playerName }} in the yard, and Farkas showed the new whelp to the living quarters.{% else %}Kodlak Whitemane saw a strength of spirit in {{ playerName }} and agreed to let the newcomer try out, though Vilkas protested that he had never heard of this outsider. {{ playerName }} is being tested in the yard and sent on a whelp's errands, like taking Vilkas's sword to Eorlund at the Skyforge and bringing Aela her shield.{% endif %}",
+        "display_name": "Take Up Arms - New Blood in Jorrvaskr",
+        "emotion": "",
+        "importance": 0.6,
+        "knowledge_key": "quest.companions.take_up_arms",
+        "location": "",
+        "tags": [
+          "whelp",
+          "Kodlak",
+          "Vilkas",
+          "Farkas",
+          "Eorlund",
+          "Aela",
+          "new member"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"CompanionsFaction\") and get_quest_stage(\"C01\", false) >= 20",
+        "content": "{% if get_quest_stage(\"C01\", false) >= 200 %}{{ playerName }} passed the trial of a new Companion by bringing back a fragment of Wuuthrad, the Blade of Ysgramor, from Dustman's Cairn. The fragments of the great axe are kept in Jorrvaskr in honor, and the Companions always seek more.{% else %}A scholar told Skjor where another fragment of Wuuthrad, the Blade of Ysgramor, might lie. Skjor has sent {{ playerName }} to fetch it from Dustman's Cairn as a final trial, with a member of the Circle along to judge the newcomer's valor.{% endif %}",
+        "display_name": "Proving Honor",
+        "emotion": "",
+        "importance": 0.58,
+        "knowledge_key": "quest.companions.proving_honor",
+        "location": "",
+        "tags": [
+          "Wuuthrad",
+          "Ysgramor",
+          "Dustman's Cairn",
+          "trial",
+          "fragment",
+          "Skjor"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"CompanionsCirclePlusKodlak\") and get_quest_stage(\"C01\", false) >= 200",
+        "content": "In Dustman's Cairn the Silver Hand lay in ambush, and the Circle member sent to judge {{ playerName }} took the shape of a wolf to fight them. So {{ playerName }} now knows the secret kept from everyone else: not every Companion is a werewolf, but every member of the Circle is. {{ playerName }} still brought back the fragment of Wuuthrad and earned a place in the hall.",
+        "display_name": "Proving Honor - The Circle's Secret",
+        "emotion": "",
+        "importance": 0.65,
+        "knowledge_key": "quest.companions.proving_honor",
+        "location": "",
+        "tags": [
+          "Silver Hand",
+          "werewolf",
+          "Circle",
+          "secret",
+          "Dustman's Cairn",
+          "Wuuthrad"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"CompanionsFaction\") and get_quest_stage(\"C02\", false) >= 10",
+        "content": "{% if get_quest_stage(\"C02\", false) >= 200 %}Kodlak Whitemane and the Circle held the induction ceremony that welcomed {{ playerName }} into their mortal fold, and {{ playerName }} is now a full member of the Companions.{% else %}The Circle has been waiting for {{ playerName }} to return so that Kodlak Whitemane can hold the ceremony that makes a whelp a full member of the Companions.{% endif %}",
+        "display_name": "Brotherhood",
+        "emotion": "",
+        "importance": 0.58,
+        "knowledge_key": "quest.companions.brotherhood",
+        "location": "",
+        "tags": [
+          "induction",
+          "ceremony",
+          "Circle",
+          "Kodlak",
+          "full member",
+          "Companions"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"GuardFactionWhiterun\")) and get_quest_stage(\"C03\", false) >= 30",
+        "content": "Of late there has been a lot of howling coming from Jorrvaskr at night, and the city guard is getting fed up with it.",
+        "display_name": "The Silver Hand - Howling at Jorrvaskr",
+        "emotion": "",
+        "importance": 0.49,
+        "knowledge_key": "quest.companions.the_silver_hand",
+        "location": "",
+        "tags": [
+          "howling",
+          "Jorrvaskr",
+          "night",
+          "Companions",
+          "noise"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"CompanionsFaction\") and get_quest_stage(\"C03\", false) >= 200",
+        "content": "Skjor of the Circle has fallen to the Silver Hand, and {{ playerName }} brought the news back to Jorrvaskr. The hall mourns him as one of its great fires gone out, some wonder who will take his place in the Circle, and everyone means to stay out of Aela's way while her anger burns.",
+        "display_name": "The Silver Hand",
+        "emotion": "",
+        "importance": 0.58,
+        "knowledge_key": "quest.companions.the_silver_hand",
+        "location": "",
+        "tags": [
+          "Skjor",
+          "Silver Hand",
+          "death",
+          "mourning",
+          "Aela",
+          "Circle"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"CompanionsCirclePlusKodlak\") and get_quest_stage(\"C03\", false) >= 200",
+        "content": "{{ playerName }} has taken the beastblood and been raised into the Circle. Skjor went alone into Gallows Rock, an old fort the Silver Hand hold in Eastmarch, and was killed there. Aela and {{ playerName }} cut down the werewolf hunters inside, and Aela has sworn to have revenge on the rest of them.",
+        "display_name": "The Silver Hand - The Circle",
+        "emotion": "",
+        "importance": 0.65,
+        "knowledge_key": "quest.companions.the_silver_hand",
+        "location": "",
+        "tags": [
+          "Skjor",
+          "Gallows Rock",
+          "Silver Hand",
+          "beastblood",
+          "Circle",
+          "revenge"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(actorName == \"Aela the Huntress\" or actorName == \"Skjor\") and get_quest_stage(\"C03\", false) >= 10",
+        "content": "{% if get_quest_stage(\"C03\", false) >= 200 %}After the rite, Skjor went ahead alone into Gallows Rock, the old fort where the Silver Hand follow the one they call the Skinner, and was killed. Aela and {{ playerName }} slaughtered the hunters inside, and Aela means to make the Silver Hand pay for Skjor.{% elif get_quest_stage(\"C03\", false) >= 25 %}In the Underforge beneath the Skyforge, {{ playerName }} took the beastblood with Aela as forebear and joined the Circle. To celebrate, Skjor and Aela are taking {{ playerName }} to slaughter the Silver Hand at Gallows Rock, an old fort in Eastmarch.{% else %}Skjor and Aela have offered {{ playerName }} the beastblood, the price of a place in the Circle. The rite is done in secret in the Underforge, through a hidden door beneath the Skyforge, because Kodlak calls the blood a curse and is trying to throw the gift away.{% endif %}",
+        "display_name": "The Silver Hand - The Blood Rite",
+        "emotion": "",
+        "importance": 0.68,
+        "knowledge_key": "quest.companions.the_silver_hand",
+        "location": "",
+        "tags": [
+          "Underforge",
+          "beastblood",
+          "rite",
+          "Skjor",
+          "Aela",
+          "Gallows Rock",
+          "the Skinner"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "((is_in_faction(actorUUID, \"TownWhiterunFaction\") or is_in_faction(actorUUID, \"GuardFactionWhiterun\") or actorName == \"Jenassa\" or actorName == \"Bjorlam\") or is_in_faction(actorUUID, \"CompanionsFaction\")) and get_quest_stage(\"C04\", false) >= 30",
+        "content": "The Silver Hand dared to attack Jorrvaskr, the hall of the Companions in Whiterun, and killed Kodlak Whitemane, the Harbinger, in his own hall. The Companions drove them off, but folk can hardly believe anyone would strike at Jorrvaskr, and many say there will be blood for it.",
+        "display_name": "Blood's Honor",
+        "emotion": "",
+        "importance": 0.61,
+        "knowledge_key": "quest.companions.bloods_honor",
+        "location": "",
+        "tags": [
+          "Kodlak Whitemane",
+          "Jorrvaskr",
+          "Silver Hand",
+          "attack",
+          "Harbinger",
+          "killed"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"CompanionsFaction\") and get_quest_stage(\"C04\", false) >= 30",
+        "content": "The Silver Hand attacked Jorrvaskr and killed Kodlak Whitemane before the Companions could drive them off, and they carried away every fragment of Wuuthrad kept in the hall. Vilkas has sworn to take the fight to their chief camp, so that only songs of Jorrvaskr will be left to sing.",
+        "display_name": "Blood's Honor - Jorrvaskr's Loss",
+        "emotion": "",
+        "importance": 0.67,
+        "knowledge_key": "quest.companions.bloods_honor",
+        "location": "",
+        "tags": [
+          "Kodlak",
+          "Wuuthrad",
+          "fragments",
+          "Silver Hand",
+          "Vilkas",
+          "vengeance"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Kodlak Whitemane\" and get_quest_stage(\"C04\", false) >= 10 and get_quest_stage(\"C04\", false) < 30",
+        "content": "Kodlak has caught wind of Aela's secret missions with {{ playerName }} and has told {{ playerName }} the truth of the beastblood: a Harbinger of old struck a bargain with the witches of Glenmoril Coven to hunt for Hircine, and werewolves are claimed for his Hunting Grounds when they die. Kodlak wants Sovngarde, so he has sent {{ playerName }} to Glenmoril Coven in Falkreath hold to kill the witches and bring back their heads.",
+        "display_name": "Blood's Honor - The Glenmoril Witches",
+        "emotion": "",
+        "importance": 0.73,
+        "knowledge_key": "quest.companions.bloods_honor",
+        "location": "",
+        "tags": [
+          "Glenmoril Coven",
+          "witches",
+          "Hircine",
+          "cure",
+          "Sovngarde",
+          "beastblood"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"CompanionsFaction\") and get_quest_stage(\"C05\", false) >= 10",
+        "content": "{% if get_quest_stage(\"C05\", false) >= 20 %}Vilkas and {{ playerName }} avenged Kodlak by bringing ruin to the Silver Hand at Driftshade Refuge, their stronghold in Winterhold hold, and brought back the stolen fragments of Wuuthrad.{% else %}Vilkas and {{ playerName }} have gone to Driftshade Refuge in Winterhold hold, the stronghold of the Silver Hand, to avenge Kodlak and take back the fragments of Wuuthrad.{% endif %}",
+        "display_name": "Purity of Revenge",
+        "emotion": "",
+        "importance": 0.6,
+        "knowledge_key": "quest.companions.purity_of_revenge",
+        "location": "",
+        "tags": [
+          "Driftshade Refuge",
+          "Silver Hand",
+          "Vilkas",
+          "revenge",
+          "Wuuthrad",
+          "Kodlak"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "((is_in_faction(actorUUID, \"TownWhiterunFaction\") or is_in_faction(actorUUID, \"GuardFactionWhiterun\") or actorName == \"Jenassa\" or actorName == \"Bjorlam\") or is_in_faction(actorUUID, \"CompanionsFaction\")) and get_quest_stage(\"C06\", false) >= 10",
+        "content": "{% if get_quest_stage(\"C06\", false) >= 200 %}Kodlak Whitemane has been laid to rest at the Skyforge, given to the flames of a funeral pyre before the Companions, and {{ playerName }} now leads the Companions as Harbinger in his place.{% else %}Kodlak Whitemane, the late Harbinger of the Companions, has been laid to rest at the Skyforge, given to the flames of a funeral pyre while the Companions grieved for him.{% endif %}",
+        "display_name": "Glory of the Dead",
+        "emotion": "",
+        "importance": 0.61,
+        "knowledge_key": "quest.companions.glory_of_the_dead",
+        "location": "",
+        "tags": [
+          "funeral",
+          "Kodlak Whitemane",
+          "Skyforge",
+          "pyre",
+          "Harbinger",
+          "Sovngarde"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"CompanionsFaction\") and get_quest_stage(\"C06\", false) >= 10",
+        "content": "{% if get_quest_stage(\"C06\", false) >= 200 %}{{ playerName }} has taken Kodlak Whitemane's place as Harbinger of the Companions. Kodlak trusted {{ playerName }}, and the hall, Circle and whelps alike, now follows the new Harbinger's lead.{% elif get_quest_stage(\"C06\", false) >= 15 %}Kodlak Whitemane was given to the pyre at the Skyforge. Eorlund Gray-Mane is gathering the recovered fragments of Wuuthrad, Kodlak's own piece among them, to mount them again in Jorrvaskr.{% else %}Kodlak Whitemane is being laid to rest at the Skyforge, where the Companions gather to grieve before his pyre.{% endif %}",
+        "display_name": "Glory of the Dead - The New Harbinger",
+        "emotion": "",
+        "importance": 0.68,
+        "knowledge_key": "quest.companions.glory_of_the_dead",
+        "location": "",
+        "tags": [
+          "Harbinger",
+          "Kodlak",
+          "Eorlund",
+          "Wuuthrad",
+          "funeral",
+          "Jorrvaskr"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"CompanionsCircle\") or actorName == \"Eorlund Gray-Mane\") and get_quest_stage(\"C06\", false) >= 20",
+        "content": "{% if get_quest_stage(\"C06\", false) >= 200 %}In the Tomb of Ysgramor a Glenmoril witch's head was burned in the fire, the wolf spirit that came out of Kodlak was slain, and Kodlak, cleansed of the beastblood, went on to Sovngarde. His spirit bade {{ playerName }} lead the Companions to further glory, and {{ playerName }} is now Harbinger.{% elif get_quest_stage(\"C06\", false) >= 30 %}Eorlund has reforged Wuuthrad whole for the first time, in the flames of Kodlak's pyre. The Circle believe they can cleanse Kodlak's soul of the beastblood so it may reach Sovngarde instead of Hircine's Hunting Grounds, and have gone with {{ playerName }} to the Tomb of Ysgramor, northwest of Winterhold, to perform the ceremony.{% else %}The Circle has met in the Underforge to decide what comes after Kodlak's death. Kodlak wanted to be clean of the beastblood and know the glories of Sovngarde, and that was taken from him.{% endif %}",
+        "display_name": "Glory of the Dead - The Cleansing",
+        "emotion": "",
+        "importance": 0.74,
+        "knowledge_key": "quest.companions.glory_of_the_dead",
+        "location": "",
+        "tags": [
+          "Tomb of Ysgramor",
+          "Wuuthrad",
+          "cleansing",
+          "Sovngarde",
+          "wolf spirit",
+          "Underforge",
+          "Harbinger"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Aela the Huntress\" and get_quest_stage(\"C06\", false) >= 200",
+        "content": "Aela once overheard Skjor and Kodlak talking about the Totems of Hircine, simple-looking objects that channel the powers of the werewolf in new directions. Going through Skjor's things after his death, she found a book all about them. She has been asking her sources around the holds where the three totems lie, meaning to bring them to the Underforge.",
+        "display_name": "Totems of Hircine",
+        "emotion": "",
+        "importance": 0.58,
+        "knowledge_key": "quest.companions.totems_of_hircine",
+        "location": "",
+        "tags": [
+          "Totems of Hircine",
+          "Aela",
+          "Skjor's book",
+          "Underforge",
+          "werewolf",
+          "Hircine"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(actorName == \"Vilkas\" or actorName == \"Farkas\") and get_quest_stage(\"C06\", false) >= 200",
+        "content": "Since Kodlak's death, Vilkas and Farkas have both come to think he was right that the beastblood keeps a Nord from Sovngarde, and each wants to be clean of it. Aela says the cleansing that freed Kodlak needs the head of one of the Glenmoril witches, taken to the Tomb of Ysgramor for the same ceremony, where the wolf spirit that comes out must be slain.",
+        "display_name": "Purity",
+        "emotion": "",
+        "importance": 0.58,
+        "knowledge_key": "quest.companions.purity",
+        "location": "",
+        "tags": [
+          "cure",
+          "beastblood",
+          "Glenmoril witch",
+          "Tomb of Ysgramor",
+          "Vilkas",
+          "Farkas"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"GuardDialogueFaction\") and not (is_in_faction(actorUUID, \"TownWhiterunFaction\") or is_in_faction(actorUUID, \"GuardFactionWhiterun\") or actorName == \"Jenassa\" or actorName == \"Bjorlam\") and get_quest_stage(\"C00\", false) >= 100",
+        "content": "{% if get_quest_stage(\"C06\", false) >= 200 %}The Silver Hand attacked Jorrvaskr in Whiterun and killed Kodlak Whitemane, the Harbinger of the Companions, in his own hall. He has been laid to rest at the Skyforge, and {{ playerName }} now leads the Companions in his place.{% elif get_quest_stage(\"C06\", false) >= 30 %}The Silver Hand attacked Jorrvaskr in Whiterun and killed Kodlak Whitemane, the Harbinger of the Companions, in his own hall. He has been laid to rest at the Skyforge on a funeral pyre.{% elif get_quest_stage(\"C05\", false) >= 1 %}The Silver Hand dared to attack Jorrvaskr, the hall of the Companions in Whiterun, and killed Kodlak Whitemane, the Harbinger, in his own hall. Folk can hardly believe it, and many say there will be blood for it.{% else %}{{ playerName }} has been taken into the Companions, the old warrior band of Jorrvaskr in Whiterun.{% endif %}",
+        "display_name": "News from Jorrvaskr - Among the Guards",
+        "emotion": "",
+        "importance": 0.43,
+        "knowledge_key": "news.companions",
+        "location": "",
+        "tags": [
+          "Companions",
+          "Jorrvaskr",
+          "Kodlak Whitemane",
+          "Silver Hand",
+          "Harbinger",
+          "Whiterun"
+        ],
+        "type": "KNOWLEDGE"
+      }
+    ]
+  }
+}

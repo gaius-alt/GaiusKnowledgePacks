@@ -1,82 +1,320 @@
 quest,name,pack_branches,entries,vanilla_stages,vanilla_journal,vanilla_complete,vanilla_accepted,vanilla_done,ussep_complete,ussep_done
-C01,Proving Honor,<200,dungeon.whiterun.dustmans_cairn_pre,0 1 10 20 30 40 200,10 20 200,200,,,,
-DA01,The Black Star,<10 <50 <100,quest.winterhold.the_black_star,0 10 20 25 30 50 57 58 60 61 62 65 70 75 80 85 90 95 100 110 250,10 30 50 70 75 100 110,100 110,10,100,100 110,100
-DA02,Boethiah's Calling,<40,quest.eastmarch.boethiahs_calling,0 1 4 5 6 7 9 10 11 12 15 17 20 21 30 31 40 41 50 60 70 80 81 100 200,1 5 10 15 20 40,50 100,1,50,50 100,50
-DA03,A Daedra's Best Friend,<25 <50 <100 <200,quest.falkreath.daedras_best_friend,0 5 7 10 15 20 25 27 50 60 70 75 77 90 100 105 107 110 150 151 152 155 200 205,25 50 70 150 155 200,200 205,25,200,200 205,200
-DA05,Ill Met By Moonlight,<20 <50 <100,quest.falkreath.ill_met_by_moonlight,0 10 20 50 55 60 61 65 70 80 100 105 200 205 210,10 20 50 70 100 105,100 105,10,100,100 105,100
-DA06,The Cursed Tribe,<200,quest.eastmarch.cursed_tribe,0 10 20 30 40 50 60 70 80 90 100 110 120 200 255,10 50 70 80 100 110 200,200,10,200,200,200
-DA07,Pieces of the Past,<13 <50 <100,quest.pale.pieces_of_the_past,5 10 11 13 15 20 25 30 35 40 45 50 52 53 55 60 65 70 75 80 90 95 100 150 200,10 13 50 70 80 90 100 150 200,100 150,10,100,100 150,100
-DA08,The Whispering Door,<10 <60,quest.whiterun.whispering_door,0 1 10 20 25 30 40 50 51 60 80,10 25 60 80,60,10,60,60,60
-DA09,The Break of Dawn,<500,quest.haafingar.break_of_dawn,0 1 50 100 150 200 300 350 400 410 450 500,50 100 300 500,500,50,500,500,500
-DA10,The House of Horrors,<10 <200,quest.reach.house_of_horrors,0 3 10 15 17 20 25 30 32 35 36 37 38 40 45 65 70 72 74 76 80 85 90 92 95 100 110 120 130 140 200 500 550,10 80 200 500 550,200,10,200,200,200
-DA11,The Taste of Death,<100,quest.reach.taste_of_death,0 5 10 15 20 30 40 45 50 60 70 100 200 225 250 500 600,10 30 60 100 250 500,100,10,100,100,100
-DA15,The Mind of Madness,<200,quest.haafingar.mind_of_madness,0 10 20 30 40 45 50 55 90 95 100 150 190 200,10 50 100 200,200,10,200,200,200
-DA16,Waking Nightmare,<25 <50 <200,quest.pale.waking_nightmare,0 5 10 20 22 25 28 30 40 50 60 70 80 90 100 110 120 140 145 148 150 155 160 170 180 190 191 192 195 196 197 198 199 200,20 25 50 90 140 150 180 197 200,200,20,200,200,200
-DB01,Innocence Lost,<200,quest.eastmarch.innocence_lost,0 5 20 30 200 255,5 20 200,200,5,200,200,200
-Favor250,Thane of the Reach,==0 <200,quest.reach.thane_of_the_reach,0 10 15 20 25 200,,,20,200,,200
-Favor252,Thane of Haafingar,==0 <200,quest.haafingar.thane_of_haafingar,0 10 15 20 25 200,,,20,200,,200
-Favor253,Thane of Whiterun,==0 <200,quest.whiterun.thane_of_whiterun,0 10 15 20 25 200,,,20,200,,200
-Favor254,Thane of Eastmarch,==0 <200,quest.eastmarch.thane_of_eastmarch,0 10 15 20 25 200,,,20,200,,200
-Favor255,Thane of Hjaalmarch,==0 <200,quest.hjaalmarch.thane_of_hjaalmarch,0 10 20 25 200,,,20,200,,200
-Favor256,Thane of the Pale,==0 <200,quest.pale.thane_of_the_pale,0 10 20 25 200,,,20,200,,200
-Favor257,Thane of Winterhold,==0 <200,quest.winterhold.thane_of_winterhold,0 10 20 25 200,,,20,200,,200
-Favor258,Thane of Falkreath,==0 <200,quest.falkreath.thane_of_falkreath,0 10 20 25 200,,,20,200,,200
-FreeformFalkreathQuest02,Runil's Dark Past,==0 <20,quest.falkreath.runils_dark_past,0 10 20,,,20,20,,20
-FreeformFalkreathQuest03,Dark Ancestor,==0 <200,quest.falkreath.dark_ancestor,0 10 20 200,,200,20,200,200,200
-FreeformMarkarthD,Delivery to Calcelmo,<200,quest.reach.calcelmo_delivery,10 20 200,,,20,200,,200
-FreeformMarkarthE,Lisbet's Missing Shipment,<20,quest.reach.lisbets_shipment,10 12 15 20,,,20,20,,30
-FreeformMarkarthJ,Bothela's Discreet Delivery,<20,quest.reach.bothelas_delivery,10 20,,,20,20,,20
-FreeformMarkarthL,Skilled Apprenticeship,<200,quest.reach.skilled_apprenticeship,10 20 200,,,20,200,,200
-FreeformMarkarthM,Search and Seizure,<200,quest.reach.search_and_seizure,10 15 20 25 200,,,20,200,,200
-FreeformMarkarthN,Coated in Blood,<200,quest.reach.coated_in_blood,10 20 200,,,20,200,,200
-FreeformMarkarthO,"Nimhe, the Poisoned One",<20,quest.reach.nimhe,10 15 20,,,20,20,,20
-FreeformMorthalA,Falion's Secret,==0 <200,quest.hjaalmarch.falions_secret,0 5 10 20 30 200,,200,20,200,10 200,10
-FreeformMorthalB,For the Good of Morthal,<20,quest.hjaalmarch.for_the_good_of_morthal,0 10 20 255,,20,20,20,20,20
+BardsCollegeDrum,Rjorn's Drum,<20 <200,quest.haafingar.rjorns_drum,0 15 20 40 200,20,200,,,,
+BardsCollegeFlute,Pantea's Flute,<20 <200,quest.haafingar.panteas_flute,0 15 20 40 200,,200,,,,
+BardsCollegeLute,Finn's Lute,<20 <200,quest.haafingar.finns_lute haafingar.people.inge,0 15 20 40 200,20,200,,,,
+BardsCollegePoeticEdda,Collecting the Edda,==10 >=10 <200,quest.haafingar.collecting_the_edda,0 10 200,,,,,,
+C00,Take Up Arms,>=20 >=100,quest.companions.take_up_arms news.companions,0 1 10 20 30 40 50 100 150,10 20 100,100,,,,
+C01,Proving Honor,>=20 >=200,quest.companions.proving_honor,0 1 10 20 30 40 200,10 20 200,200,,,,
+C02,Brotherhood,>=10 >=200,quest.companions.brotherhood,0 1 10 20 200,10 200,,,,,
+C03,The Silver Hand,>=10 >=25 >=30 <200 >=200,quest.companions.the_silver_hand whiterun.people.skjor,0 1 5 10 15 20 25 30 200,5 10 25 200,200,,,,
+C04,Blood's Honor,>=10 <30 >=30,quest.companions.bloods_honor whiterun.people.kodlak,0 1 10 20 30 200,10 20 200,200,,,,
+C05,Purity of Revenge,>=1 >=10 >=20,quest.companions.purity_of_revenge news.companions,0 1 10 20 200,10 20,200,,,,
+C06,Glory of the Dead,>=10 >=15 >=20 >=30 >=200,quest.companions.glory_of_the_dead quest.companions.totems_of_hircine quest.companions.purity news.companions,0 1 10 15 17 18 20 30 35 40 50 60 65 70 200,10 15 20 30 200,200,,,,
+CW,,==255,quest.main.season_unending news.main.dragons,0 1 2 3 4 11 12 30 50 100 255 256,,,,,,
+CW00A,Imperial Introductions,>=10,quest.civil_war.joining_the_legion,0 1 2 5 7 10 20 21,,,,,,
+CW00B,Stormcloak Introductions,>=10,quest.civil_war.joining_the_stormcloaks,0 2 5 7 10 15 20,,,,,,
+CW01A,Joining the Legion,>=1 >=100 ==200 <999,quest.civil_war.joining_the_legion,0 1 100 150 160 200 999,1,200,,,,
+CW01B,Joining the Stormcloaks,>=1 >=100 ==200 <999,quest.civil_war.joining_the_stormcloaks,0 1 100 150 160 200 999,1,200,,,,
+CW02A,The Jagged Crown,>=10 >=43 >=50 >=180,quest.civil_war.jagged_crown,0 1 7 10 20 30 40 42 43 45 50 54 60 61 62 63 65 70 78 80 81 100 102 103 105 110 120 130 135 140 150 160 162 170 171 172 174 175 176 178 180 190 200 220,10 30,200,,,,
+CW02B,The Jagged Crown,>=10 >=43 >=50 >=180,quest.civil_war.jagged_crown,0 1 7 10 20 30 40 42 43 45 50 54 60 61 62 63 65 70 78 80 81 100 102 103 105 110 120 130 135 140 150 160 162 170 171 172 174 175 176 178 180 190 200 220,10 30,200,,,,
+CW03,Message to Whiterun,>=15 ==16 >=20 >=50 >=100 >=150 <210 <=210 ==210 >=225 <240 <=240 ==240 >=240,quest.civil_war.message_to_whiterun quest.civil_war.battle_for_whiterun,1 2 10 15 16 20 30 40 50 100 150 199 200 210 225 230 240 255,10 50 100,210 240 255,,,,
+CWPostWhiterunObj,,>=1,quest.civil_war.battle_for_whiterun,1 100,,100,,,,
+DA01,The Black Star,<10 <30 ==57 ==58 ==60 ==61 ==62 ==65 ==70 ==75 ==85 ==90 ==95 ==100 >=100 ==110 ==250,winterhold.people.aranea quest.winterhold.the_black_star,0 10 20 25 30 50 57 58 60 61 62 65 70 75 80 85 90 95 100 110 250,10 30 50 70 75 100 110,100 110,10,100,100 110,100
+DA02,Boethiah's Calling,<10 <15 ==15 <20 <40,quest.eastmarch.boethiahs_calling,0 1 4 5 6 7 9 10 11 12 15 17 20 21 30 31 40 41 50 60 70 80 81 100 200,1 5 10 15 20 40,50 100,1,50,50 100,50
+DA03,A Daedra's Best Friend,<15 <50 <70 <100 <110 <150 ==155 ==205,quest.falkreath.daedras_best_friend,0 5 7 10 15 20 25 27 50 60 70 75 77 90 100 105 107 110 150 151 152 155 200 205,25 50 70 150 155 200,200 205,25,200,200 205,200
+DA03Start,,<10 <20,quest.falkreath.daedras_best_friend,0 5 10 15 20 200,5,20,,,,
+DA04,Discerning the Transmundane,>=10 >=20 <35 <40 <55,quest.winterhold.discerning_the_transmundane,1 5 10 20 30 35 40 50 55 60 100 105 200,5 10 20 35 40 100 105,100,,,,
+DA05,Ill Met By Moonlight,<20 <50 <100 ==105,quest.falkreath.ill_met_by_moonlight,0 10 20 50 55 60 61 65 70 80 100 105 200 205 210,10 20 50 70 100 105,100 105,10,100,100 105,100
+DA06,The Cursed Tribe,<50 <70 >=70 <90 <100 <120 <200 ==200,rift.people.atub rift.people.chief_yamarz rift.people.gularzob rift.people.ugor orc.stronghold.largashbur,0 10 20 30 40 50 60 70 80 90 100 110 120 200 255,10 50 70 80 100 110 200,200,10,200,200,200
+DA07,Pieces of the Past,>=10 <13 <50 <70 >=80 <100 ==100 <150 ==150 ==200,pale.people.silus quest.pale.pieces_of_the_past,5 10 11 13 15 20 25 30 35 40 45 50 52 53 55 60 65 70 75 80 90 95 100 150 200,10 13 50 70 80 90 100 150 200,100 150,10,100,100 150,100
+DA07intro,,>=5,quest.pale.pieces_of_the_past,0 5 7 10 15 200 250,,200,,,,
+DA08,The Whispering Door,>=10 >=20 >=25,quest.whiterun.whispering_door,0 1 10 20 25 30 40 50 51 60 80,10 25 60 80,60,10,60,60,60
+DA09,The Break of Dawn,<50 <300 <500,quest.haafingar.break_of_dawn,0 1 50 100 150 200 300 350 400 410 450 500,50 100 300 500,500,50,500,500,500
+DA10,The House of Horrors,<10 <70 >=70 <80 >=100 <200 ==200 ==500,quest.reach.house_of_horrors,0 3 10 15 17 20 25 30 32 35 36 37 38 40 45 65 70 72 74 76 80 85 90 92 95 100 110 120 130 140 200 500 550,10 80 200 500 550,200,10,200,200,200
+DA11,The Taste of Death,<10 <30 <60 <100 ==100,quest.reach.taste_of_death,0 5 10 15 20 30 40 45 50 60 70 100 200 225 250 500 600,10 30 60 100 250 500,100,10,100,100,100
+DA11Intro,Investigate the Hall of the Dead,<10 <20,quest.reach.taste_of_death,0 5 10 12 15 20 200,,20 200,,,,
+DA13,The Only Cure,<10 <20 <40 <75,quest.rift.only_cure,0 1 5 10 11 15 20 21 30 31 40 45 50 75 80 81 100,10 21 40 75,100,,,,
+DA14,A Night To Remember,<5 >=5 <40 <85 <100 <110 <130 <135 <175 ==175,quest.reach.a_night_to_remember,0 5 10 20 30 40 50 75 84 85 100 110 115 125 130 135 150 165 175 185 200,5 10 30 40 50 75 85 100 115 135 200,200,,,,
+DA15,The Mind of Madness,<10 <100 <190 <200,quest.haafingar.mind_of_madness haafingar.people.dervenin,0 10 20 30 40 45 50 55 90 95 100 150 190 200,10 50 100 200,200,10,200,200,200
+DA16,Waking Nightmare,<25 <50 <200,dungeon.pale.nightcaller_temple quest.pale.waking_nightmare,0 5 10 20 22 25 28 30 40 50 60 70 80 90 100 110 120 140 145 148 150 155 160 170 180 190 191 192 195 196 197 198 199 200,20 25 50 90 140 150 180 197 200,200,20,200,200,200
+DB01,Innocence Lost,<20 >=30 <200 ==200 >=200,quest.eastmarch.innocence_lost riften.people.grelod riften.people.hroar riften.people.runa eastmarch.people.aventus,0 5 20 30 200 255,5 20 200,200,5,200,200,200
+DB01Misc,Delayed Burial,<200,quest.dark_brotherhood.delayed_burial,0 5 10 20 30 40 50 200 210 215 255,5 10 20 30 40 50 200 210 215,200,,,,
+DB02,With Friends Like These...,>=10 <40 <50 >=50 <200 <220,quest.dark_brotherhood.with_friends_like_these,0 10 30 40 50 200 220 255,10 40 200 220,200,,,,
+DB03,Mourning Never Comes,<10 >=10 <40,quest.dark_brotherhood.mourning_never_comes quest.dark_brotherhood.whispers_in_the_dark,0 5 10 20 25 30 31 35 40 50 200 255,10 20 40 50 200,200,,,,
+DB04,Whispers in the Dark,>=10 <50 >=50,quest.dark_brotherhood.whispers_in_the_dark,0 1 10 20 30 40 50 200 255,10 50 200,200,,,,
+DB04a,The Silence Has Been Broken,>=10 >=15 <20 >=40 <200,quest.dark_brotherhood.silence_has_been_broken,0 5 10 15 20 30 40 200,5 10 20 30 40 200,200,,,,
+DB05,Bound Until Death,<10 >=10 <20 >=20 >=200,quest.dark_brotherhood.bound_until_death news.dark_brotherhood haafingar.people.vittoria,0 10 20 200 255,10 200,200,,,,
+DB06,Breaching Security,>=5 >=10 <20 <200 >=200,quest.dark_brotherhood.breaching_security falkreath.people.astrid falkreath.people.gabriella,0 5 10 20 30 200 255,5 10 200,200,,,,
+DB07,The Cure for Madness,>=10 >=15 <200,quest.dark_brotherhood.cure_for_madness falkreath.people.veezara,0 10 15 17 19 20 25 30 40 50 60 200 255,10 15 200,200,,,,
+DB08,Recipe for Disaster,>=4 <10 <20 >=20 <200,quest.dark_brotherhood.recipe_for_disaster pale.people.balagog_gro_nolob,0 2 4 6 10 20 30 200 255,2 4 10 200,200,,,,
+DB09,To Kill an Empire,>=5 >=10 <70 >=70 >=200,quest.dark_brotherhood.to_kill_an_empire news.dark_brotherhood,0 5 10 20 25 30 40 50 60 70 75 200 255,5 10 70 200,200,,,,
+DB10,Death Incarnate,>=10 <60 >=60 <80,quest.dark_brotherhood.to_kill_an_empire quest.dark_brotherhood.death_incarnate quest.dark_brotherhood.dark_brotherhood_forever news.dark_brotherhood falkreath.people.astrid falkreath.people.gabriella falkreath.people.veezara falkreath.people.arnbjorn falkreath.people.festuskrex,0 1 2 3 4 7 10 15 20 30 35 40 50 55 60 70 80 200 255,10 200,200,,,,
+DB11,Hail Sithis!,>=5 >=10 >=15 <40 >=40 >=60 <200 >=200,quest.dark_brotherhood.silence_has_been_broken quest.dark_brotherhood.cure_for_madness quest.dark_brotherhood.to_kill_an_empire quest.dark_brotherhood.hail_sithis quest.dark_brotherhood.dark_brotherhood_forever quest.dark_brotherhood.where_you_hang_your_enemys_head news.dark_brotherhood,0 1 2 3 5 10 15 20 40 50 60 70 80 200 255,5 200,200,,,,
+DBDestroy,Destroy the Dark Brotherhood!,>=30 <40 <200 >=200,quest.dark_brotherhood.destroy_the_dark_brotherhood,0 10 20 30 35 40 200 255,10 20 30 40 200,200,,,,
+DBSideContract01,Contract: Kill Narfi,>=10 <20 >=20 <200,quest.dark_brotherhood.contract_narfi rift.people.narfi,0 10 20 200 255,10 200,200,,,,
+DBSideContract02,Contract: Kill Ennodius Papius,>=10 <20 >=20 <200,quest.dark_brotherhood.contract_ennodius_papius,0 10 20 200 255,10 200,200,,,,
+DBSideContract03,Contract: Kill Beitild,>=10 <20 >=20 <200,quest.dark_brotherhood.contract_beitild pale.people.beitild,0 10 20 200 255,10 200,200,,,,
+DBSideContract04,Contract: Kill Hern,>=10 <20 >=20 <200,quest.dark_brotherhood.contract_hern falkreath_hold.people.hern,0 10 20 200 255,10 200,200,,,,
+DBSideContract05,Contract: Kill Lurbuk,>=10 <20 >=20 <200,quest.dark_brotherhood.contract_lurbuk hjaalmarch.people.lurbuk,0 10 20 200 255,10 200,200,,,,
+DBSideContract06,Contract: Kill Deekus,>=10 <20 <200,quest.dark_brotherhood.contract_deekus,0 10 20 200 255,10 200,200,,,,
+DBSideContract07,Contract: Kill Ma'randru-jo,>=10 <20 <200,quest.dark_brotherhood.contract_marandrujo,0 10 20 200 255,10 200,200,,,,
+DBSideContract08,Contract: Kill Anoriath,>=10 <20 >=20 <200,quest.dark_brotherhood.contract_anoriath whiterun.people.anoriath,0 10 20 200 255,10 200,200,,,,
+DBSideContract09,Contract: Kill Agnis,>=10 <20 <200,quest.dark_brotherhood.contract_agnis,0 10 20 200 255,10 200,200,,,,
+DBSideContract10,Contract: Kill Maluril,>=10 <20 <200,quest.dark_brotherhood.contract_maluril,0 10 20 200 255,10 200,200,,,,
+DBSideContract11,Contract: Kill Helvard,>=10 <20 >=20 <200,quest.dark_brotherhood.contract_helvard falkreath.people.helvard,0 10 20 200 255,10 200,200,,,,
+DBSideContract12,Contract: Kill Safia,>=10 <20 >=20 <200,quest.dark_brotherhood.contract_safia haafingar.people.safia,0 10 20 200 255,10 200,200,,,,
+DBrecurring,The Dark Brotherhood Forever,>=10 <20 >=20 <30,quest.dark_brotherhood.dark_brotherhood_forever,0 10 20 30 200,10,200,,,,
+DLC1HunterBaseIntro,A New Order,>=20 <30 >=30 <70 >=70 <200 >=200,dawnguard.people.sorine_jurard dawnguard.people.gunmar dawnguard.people.vigilant_tolan quest.dawnguard.awakening quest.dawnguard.bloodline quest.dawnguard.a_new_order,0 10 20 30 40 45 50 60 70 200 255,20 30 70 200,200,,,,
+DLC1HunterBaseStage2,Bolstering the Ranks,>=10 <20 <200 ==200 >=200,dawnguard.people.florentius_baenius quest.dawnguard.bolstering_the_ranks,10 20 200,10 20 200,200,,,,
+DLC1LD,Lost to the Ages,>=100 <130 <150 <190 <225,quest.dawnguard.lost_to_the_ages,0 1 2 3 4 5 6 7 10 20 30 40 50 70 71 72 73 74 75 100 110 111 112 120 125 126 130 131 135 140 141 142 143 144 145 146 147 148 150 160 170 175 176 179 180 181 182 185 186 187 190 195 196 200 205 206 210 220 221 225 255,100 111 112 120 125 126 130 150 160 190 200 210 225,,,,,
+DLC1RV10,Destroying the Dawnguard,>=10 >=100,dawnguard.people.isran dawnguard.people.agmaer dawnguard.people.celann dawnguard.people.durak dawnguard.people.beleval dawnguard.people.sorine_jurard dawnguard.people.gunmar dawnguard.people.florentius_baenius dawnguard.place.fort_dawnguard,10 100 255,10 255,255,,,,
+DLC1VQ01,Awakening,<10 >=10 >=12 >=40,dawnguard.people.agmaer dawnguard.people.vigilant_tolan quest.dawnguard.dawnguard quest.dawnguard.awakening quest.dawnguard.bloodline,0 5 10 12 15 17 18 19 20 30 40 200 999,10 40 200,200,,,,
+DLC1VQ01MiscObjective,Dawnguard,>=5,dawnguard.people.isran dawnguard.people.vigilant_tolan dawnguard.place.fort_dawnguard quest.dawnguard.dawnguard pale.people.keeper_carcette,5 10 20 50 80 100 110 115 120 130 140 150 180 190 200 250,10,180,,,,
+DLC1VQ02,Bloodline,<10 >=10 ==40 >=200,dawnguard.people.modhna dawnguard.people.namasur dawnguard.people.serana quest.dawnguard.bloodline quest.dawnguard.prophet,0 5 6 7 8 9 10 15 20 25 30 40 180 190 200,5 20 25 30 40 180 190,180 190 200,,,,
+DLC1VQ03Hunter,Prophet,>=7 >=10 >=15 >=20 >=60 >=70 <90 >=90 <200 ==200,dawnguard.people.beleval dawnguard.people.ingjard dawnguard.people.dexion_evicus quest.dawnguard.prophet quest.dawnguard.kindred_judgment,0 5 7 10 15 17 20 30 40 45 50 52 55 57 60 61 65 66 67 70 80 90 100 200,5 7 10 15 17 20 30 40 45 50 52 55 57 60 65 66 70 80 90 100 200,200,,,,
+DLC1VQ03Vampire,Prophet,>=10 >=20 >=70 <90 >=100 <130 ==200,dawnguard.people.dexion_evicus quest.dawnguard.prophet quest.dawnguard.unseen_visions quest.dawnguard.kindred_judgment,0 5 10 20 30 40 45 47 50 55 57 60 61 65 66 67 68 70 80 90 100 110 120 130 200,5 10 20 30 40 45 47 50 55 57 60 65 66 67 70 100 130 200,200,,,,
+DLC1VQ04,Chasing Echoes,>=20 <35 <60 <200,quest.dawnguard.chasing_echoes,0 1 10 20 25 30 35 40 45 50 55 60 70 75 80 90 95 100 110 111 112 115 200,10 20 35 50 60 90 100 200,200,,,,
+DLC1VQ05,Beyond Death,>=10 >=20 <30 >=30 <50 <80 <200 >=200,dawnguard.people.valerica dawnguard.people.alvide dawnguard.people.barknar dawnguard.people.jayri dawnguard.people.sern dawnguard.place.fort_dawnguard quest.dawnguard.beyond_death,0 10 20 25 28 29 30 40 50 70 80 110 120 130 140 200,10 30 50 80 200,200,,,,
+DLC1VQ06,Unseen Visions,>=10 <200,quest.dawnguard.unseen_visions,0 10 20 30 40 50 60 61 62 63 64 65 70 200,10 50 60 200,200,,,,
+DLC1VQ07,Touching the Sky,>=10 <50 >=50 <140 >=140,dawnguard.people.knight_paladin_gelebor dawnguard.people.arch_curate_vyrthur dawnguard.place.forgotten_vale quest.dawnguard.touching_the_sky,0 10 30 35 36 50 55 60 65 70 80 81 82 85 86 87 90 91 92 95 96 97 100 105 110 120 130 131 132 135 140 150 200,10 50 100 110 200,200,,,,
+DLC1VQ08,Kindred Judgment,>=10 >=40 <200 ==200 >=200,dawnguard.people.lord_harkon quest.dawnguard.kindred_judgment,0 10 20 25 30 40 50 55 60 200,20,200,,,,
+DLC1VQDragon,Durnehviir,<10 <30 <60,quest.dawnguard.durnehviir,0 10 20 30 35 40 50 60,30 60,,,,,
+DLC1VQElder,Seeking Disclosure,>=10 <40 >=40 <200,dawnguard.people.dexion_evicus quest.dawnguard.prophet quest.dawnguard.seeking_disclosure,1 10 20 25 30 40 200,10 40 200,200,,,,
+DLC1VQElderHandler,Scroll Scouting,==30,quest.dawnguard.scroll_scouting,10 20 30 200,20 30 200,200,,,,
+DLC1VQFVBooks,Forgotten Vale Books Quest,>=30,quest.dawnguard.falmer_tomes,0 10 20 30 200,,,,,,
+DLC1VQSaint,Impatience of a Saint,<20 <30 <200,quest.dawnguard.impatience_of_a_saint,0 10 20 30 200,20 30 200,200,,,,
+DLC1VampireBaseIntro,The Bloodstone Chalice,>=10 <20 >=20 <200 >=200,dawnguard.people.salonia_caelia dawnguard.people.stalf quest.dawnguard.bloodline quest.dawnguard.bloodstone_chalice,0 10 15 20 30 40 50 60 200,10 20 40 60 200,200,,,,
+DLC2EbonyWarriorQuest,The Ebony Warrior,>=100,quest.solstheim.ebony_warrior,5 10 100 200,10 100 200,200,,,,
+DLC2MH01,Retaking Thirsk,<25 >=25 >=30 <205 >=205 >=210,solstheim.people.bujold_the_intrepid solstheim.people.kuvar solstheim.people.halbarn_iron_fur solstheim.people.hilund solstheim.people.herkja solstheim.people.sirkjorg solstheim.people.riekling_chief solstheim.place.thirsk_mead_hall solstheim.place.bujolds_retreat quest.solstheim.retaking_thirsk quest.solstheim.elmus_mead quest.solstheim.halbarn_forge quest.solstheim.hilund_spears,0 10 20 25 27 30 40 100 200 205 210,10 20 25 27 40 200 210,100 200,,,,
+DLC2MH02,The Chief of Thirsk Hall,>=10 >=30 <100 >=200 !=205 <205 >=210,solstheim.people.riekling_chief quest.solstheim.chief_of_thirsk_hall,0 10 15 17 20 30 35 37 40 100 200 205 210,10 30 200 210,200,,,,
+DLC2MQ01,Dragonborn,>=5 >=20,quest.solstheim.dragonborn,0 5 7 10 15 20 25 30 200,5 7 10 20 30 200,200,,,,
+DLC2MQ02,The Temple of Miraak,>=25 >=30 >=60 <200,solstheim.people.frea quest.solstheim.temple_of_miraak,0 5 10 20 22 25 30 40 50 60 200,5 10 25 30 40 60 200,200,,,,
+DLC2MQ03,The Fate of the Skaal,>=30 >=60 >=70,solstheim.people.finna solstheim.place.wind_stone quest.solstheim.fate_of_the_skaal,0 10 20 30 40 50 60 70 200,10 30 50 60 70,200,,,,
+DLC2MQ03B,Cleansing the Stones,>=5 >=200,solstheim.place.earth_stone solstheim.place.water_stone solstheim.place.beast_stone solstheim.place.sun_stone quest.solstheim.dragonborn quest.solstheim.cleansing_the_stones,0 5 10 15 20 25 30 35 40 45 200,5 200,200,,,,
+DLC2MQ04,The Path of Knowledge,>=50,quest.solstheim.path_of_knowledge,0 1 10 20 50 55 60 70 100 110 120 150 200 210 230 250 255 260 265 270 280 300 320 325 330 340 350 355 360 370 375 380 390 400 410 420 430 435 440 445 450 460 500 510 520 530 550 600,10 50 550,550,,,,
+DLC2MQ05,The Gardener of Men,>=100 >=400 >=750,solstheim.people.storn_crag_strider solstheim.people.frea quest.solstheim.path_of_knowledge quest.solstheim.gardener_of_men,0 1 10 100 150 200 250 290 300 310 320 325 330 340 350 355 360 370 390 400 450 500 600 610 620 630 700 750 800 1000 1100,10 340 1000,1000,,,,
+DLC2MQ06,At the Summit of Apocrypha,>=10 >=550,solstheim.place.earth_stone solstheim.place.water_stone solstheim.place.beast_stone solstheim.place.sun_stone solstheim.place.tree_stone quest.solstheim.dragonborn quest.solstheim.cleansing_the_stones quest.solstheim.summit_of_apocrypha,0 10 100 200 220 240 250 300 330 335 340 350 400 420 440 460 500 520 550 580 590 600 1000,10 200 400 550,550,,,,
+DLC2RR01,March of the Dead,>=200,solstheim.people.captain_veleth solstheim.place.fort_frostmoth quest.solstheim.march_of_the_dead,0 10 20 30 40 45 50 60 80 90 100 110 120 130 200,30 40 50 60 80 90 100 120 200,200,,,,
+DLC2RR02,Served Cold,>=15 >=20 >=50 >=70 >=90 >=100 <200 >=200,solstheim.people.adril_arano solstheim.people.vendil_severin solstheim.people.tilisu_severin solstheim.people.mirri_severin solstheim.place.severin_manor solstheim.place.ashfallow_citadel quest.solstheim.served_cold,0 5 10 15 20 30 40 50 60 70 80 85 90 100 110 200,10 15 20 30 50 60 70 80 85 90 200,200,,,,
+DLC2RR03,The Final Descent,>=200,solstheim.people.lleril_morvayn solstheim.people.adril_arano solstheim.people.geldis_sadri solstheim.people.fethis_alor solstheim.people.crescius_caerellius solstheim.people.aphia_velothi solstheim.people.bralsa_drel solstheim.people.rirns_llervu solstheim.place.raven_rock solstheim.place.raven_rock_mine quest.solstheim.final_descent,0 10 15 20 25 30 40 50 200,15 20 30 50 200,200,,,,
+DLC2RR03Intro,An Axe to Find,>=10 >=200,quest.solstheim.axe_to_find,10 15 20 25 200,,200,,,,
+DLC2RR03Mine,The Final Decent Mine Tracker,>=10,solstheim.people.evul_seloth solstheim.people.meden_maren solstheim.people.naris_mavani solstheim.people.tolenos_omoren,10,,,,,,
+DLC2RRFavor01,Recipe for Distraction,>=200,quest.solstheim.recipe_for_distraction,10 20 30 200,,200,,,,
+DLC2RRFavor02,Fetch the Netch,==200,quest.solstheim.fetch_the_netch,10 20 200 250,,200,,,,
+DLC2RRFavor03,Clean Sweep,==200,quest.solstheim.clean_sweep,10 20 30 200 250,,,,,,
+DLC2RRFavor04,It's All In The Taste,>=30,quest.solstheim.all_in_the_taste,10 20 25 30 200,,200,,,,
+DLC2RRFavor05,Pain in the Necklace,>=20,quest.solstheim.pain_in_the_necklace,10 20 30 250,,,,,,
+DLC2RRFavor06,Feeding the Addiction,>=30 <250,quest.solstheim.feeding_the_addiction,10 20 30 200 250,,200,,,,
+DLC2RRFavor07,First Edition,==200,quest.solstheim.first_edition,10 20 30 200 250,,200,,,,
+DLC2SV01,Lost Legacy,>=10 >=200,solstheim.place.vahloks_tomb quest.solstheim.lost_legacy,0 5 10 20 30 40 45 50 100 200 300 305 310 312 313 315 320 322 323 325 330 332 333 335 340 345 401 402 500 505 510 515 520 550 600 610 620 630 701 702 703 704,10 20 30 40 50 200,200,,,,
+DLC2SV02,A New Source of Stalhrim,>=10 >=20 <30 >=30 >=200,solstheim.people.baldor_iron_shaper quest.solstheim.new_source_of_stalhrim,0 10 20 30 40 50 100 110 200,10 20 30 200,200,,,,
+DLC2SkaalVillageFreeform1,Skaal Village Dialogue,>=20 <300,quest.solstheim.bera_necklace,0 10 20 200 300 350,,,,,,
+DLC2SkaalVillageFreeform2,,>=30 <300,solstheim.people.nikulas,0 10 20 30 200 300 350,,,,,,
+DLC2TGQuest,Paid in Full,>=10 >=200,quest.solstheim.paid_in_full,5 10 20 200,,200,,,,
+DLC2TT1,Reluctant Steward,>=100 >=150 >=300 >=400 >=500,solstheim.people.geldis_sadri solstheim.people.neloth solstheim.people.talvas_fathryon solstheim.people.elynea_mothren solstheim.people.varona_nelas solstheim.people.ulves_romoran solstheim.people.drovas_relvi solstheim.place.raven_rock solstheim.place.tel_mithryn solstheim.place.sun_stone solstheim.place.temple_of_miraak solstheim.place.fort_frostmoth quest.solstheim.reluctant_steward,0 90 100 150 170 200 210 300 310 400 500,150 170 200 210 300 310 400,500,,,,
+DLC2TT1b,A New Debt,>=100 ==300 !=310 ==310 ==320,solstheim.people.mogrul solstheim.people.garyn_ienth quest.solstheim.new_debt,10 50 100 200 300 310 320,100 200 300 310 320,300 310 320,,,,
+DLC2TT2,Old Friends,>=10 >=100 >=200 >=300 >=500 >=600,quest.solstheim.old_friends,0 5 10 100 200 250 300 310 400 500 600,100 200 300 500,600,,,,
+DLC2TTF1,From the Ashes,>=30 >=100 >=300 <400,quest.solstheim.from_the_ashes,5 7 10 30 50 100 200 300 310 320 400,100 300,300,,,,
+DLC2TTF2,Healing a House,>=100 >=300 >=500 <510,quest.solstheim.healing_a_house,100 200 300 400 500 510,100 300 500,500,,,,
+DLC2TTR4a,Experimental Subject,>=200 <400,quest.solstheim.neloth_research,100 200 300 400,100 200 400,300,,,,
+DLC2TTR4b,Experimental Subject,>=110,quest.solstheim.neloth_research,100 105 110 200 300,,200,,,,
+DLC2ThirskFFElmus,Elmus Favor Quest,==200,quest.solstheim.elmus_mead,0 10 100 200 205 210,,200,,,,
+DLC2ThirskFFElmusBack,Elmus Favor Quest,==200,quest.solstheim.elmus_mead,0 10 100 200 205 210,,200,,,,
+DLC2ThirskFFHalbarn,Halbarn Favor Quest,==200,quest.solstheim.halbarn_forge,0 10 100 200 205,,200,,,,
+DLC2ThirskFFHilund,Hilund Favor Quest,==200,quest.solstheim.hilund_spears,0 10 100 200 205,,200,,,,
+DLC2WB01,Filial Bonds,>=100 <205,quest.solstheim.filial_bonds,0 10 15 20 100 200 205,10 15 100 205,100,,,,
+DLC2dunHaknirTreasureQST,Deathbrand,>=20,quest.solstheim.deathbrand,0 1 10 20 29 30 31 40 41 42 43 45 50 51 52 53 70 80 90 100 200,29 30 31 70 80 90 100,,,,,
+DLC2dunKolbjornQST,Unearthed,<75 >=75 >=490,solstheim.place.kolbjorn_barrow quest.solstheim.unearthed,0 1 2 3 4 5 9 10 11 12 13 14 15 40 75 98 99 100 101 110 120 130 140 150 160 175 198 199 200 210 220 230 240 241 242 250 260 275 298 299 300 310 320 330 350 358 359 360 375 398 399 400 410 440 449 450 475 476 477 478 479 480 485 490 500 550 600,40 75 100 110 130 140 150 160 175 200 210 230 240 250 260 275 300 310 350 360 375 400 410 449 475 480 485 490,,,,,
+DarkBrotherhoodSanctuaryRepair,Where You Hang Your Enemy's Head...,<200 >=200,quest.dark_brotherhood.where_you_hang_your_enemys_head,0 10 200 255,10 200,200,,,,
+DarkwaterCrossingDerkeethusRescueQuest,,<200,eastmarch.people.derkeethus,0 10 20 200 205,10 200,200,,,,
+Favor204,Dungeon Delving (Bandits),<20,whiterun.people.amren,0 10 15 20 200,,20,,,,
+Favor250,Thane of the Reach,<25 >=25,reach.people.argis quest.reach.thane_of_the_reach,0 10 15 20 25 200,,,20,200,,200
+Favor252,Thane of Haafingar,>=10 <15 <20 <25 >=25,quest.haafingar.thane_of_haafingar haafingar.people.jordis,0 10 15 20 25 200,,,20,200,,200
+Favor253,Thane of Whiterun,>=25,quest.whiterun.thane_of_whiterun,0 10 15 20 25 200,,,20,200,,200
+Favor254,Thane of Eastmarch,<25 >=25,quest.eastmarch.thane_of_eastmarch eastmarch.people.calder,0 10 15 20 25 200,,,20,200,,200
+Favor255,Thane of Hjaalmarch,<25 >=25,quest.hjaalmarch.thane_of_hjaalmarch hjaalmarch.people.valdimar,0 10 20 25 200,,,20,200,,200
+Favor256,Thane of the Pale,<25 >=25,pale.people.gregor quest.pale.thane_of_the_pale,0 10 20 25 200,,,20,200,,200
+Favor257,Thane of Winterhold,<25,quest.winterhold.thane_of_winterhold,0 10 20 25 200,,,20,200,,200
+Favor258,Thane of Falkreath,<25 >=25,quest.falkreath.thane_of_falkreath falkreath.people.rayya,0 10 20 25 200,,,20,200,,200
+FavorOrcsIntro,The Forgemaster's Fingers,>=100 <200,orc.forgemasters_fingers,10 15 20 100 200,,,,,,
+FreeformCidhnaMineA,Shiv,>=20 <=35 >=40 <=50,quest.reach.shiv,10 20 30 35 40 50 200,,,,,,
+FreeformDushnikhYalA,Gharol's Message,>=10 ==20 <200,quest.reach.gharols_message,10 20 200,,,,,,
+FreeformFalkreathQuest01,Lod's Lot,>=10 ==200 ==255,quest.falkreath.lods_lot,0 10 200 255,,,,,,
+FreeformFalkreathQuest02,Runil's Dark Past,<10,quest.falkreath.runils_dark_past,0 10 20,,,20,20,,20
+FreeformFalkreathQuest03,Dark Ancestor,<10 <200,quest.falkreath.dark_ancestor,0 10 20 200,,200,20,200,200,200
+FreeformHeartwoodMill,Flight or Fight,>=20 <200 <250,rift.people.gralnach rift.people.grosta quest.rift.flight_or_fight,10 15 20 30 200 250,,200,,,,
+FreeformIvarstead01,Lifting the Shroud,<20 <30 <250,quest.rift.lifting_the_shroud,10 20 30 200 250,,200,,,,
+FreeformIvarstead02,The Straw that Broke,>=30 ==200 <250,quest.rift.straw_that_broke,10 20 30 40 200 250,,200,,,,
+FreeformIvarstead03,Grin and Bear It,>=20 <200 >=200 <250,rift.people.gwilin rift.people.temba_wide_arm quest.rift.grin_and_bear_it,10 20 200 250,,200,,,,
+FreeformIvarstead04,Climb the Steps,>=20 <200 <250,quest.rift.climb_the_steps,10 20 200 250,,200,,,,
+FreeformKarthwastenA,Sanuarach Mine,==7 ==20 ==25 ==30 ==35 <100 ==100 ==200 ==300,mine.reach.sanuarach reach.people.belchimac quest.reach.sanuarach_mine,5 7 8 10 20 25 30 35 100 200 300,,,,,,
+FreeformKolskeggrA,Kolskeggr Mine,<10 <100,dungeon.reach.kolskeggr_mine mine.reach.kolskeggr reach.people.pavo quest.reach.kolskeggr_mine,10 15 20 100,,,,,,
+FreeformKynesgroveA,Dravynea's Frost Salts,>=10 <20,quest.eastmarch.dravyneas_frost_salts,10 20 200,,,,,,
+FreeformMarkarthD,Delivery to Calcelmo,<10 <20 ==20,quest.reach.calcelmo_delivery,10 20 200,,,20,200,,200
+FreeformMarkarthE,Lisbet's Missing Shipment,<10 <20,quest.reach.lisbets_shipment,10 12 15 20,,,20,20,,30
+FreeformMarkarthJ,Bothela's Discreet Delivery,<10 <20,quest.reach.bothelas_delivery,10 20,,,20,20,,20
+FreeformMarkarthL,Skilled Apprenticeship,<10 <20 ==20,quest.reach.skilled_apprenticeship,10 20 200,,,20,200,,200
+FreeformMarkarthM,Search and Seizure,<10 <20 ==20,quest.reach.search_and_seizure,10 15 20 25 200,,,20,200,,200
+FreeformMarkarthN,Coated in Blood,<10 <20 ==20,quest.reach.coated_in_blood,10 20 200,,,20,200,,200
+FreeformMarkarthO,"Nimhe, the Poisoned One",<10 <20,quest.reach.nimhe,10 15 20,,,20,20,,20
+FreeformMerryfairFarm,Bow to the Master,<20 <200 <250,quest.rift.bow_to_the_master,10 20 30 200 250,,200,,,,
+FreeformMorthalA,Falion's Secret,<5 ==5 ==10 >=20,quest.hjaalmarch.falions_secret,0 5 10 20 30 200,,200,20,200,10 200,10
+FreeformMorthalB,For the Good of Morthal,<10 <20 >=20,quest.hjaalmarch.for_the_good_of_morthal,0 10 20 255,,20,20,20,20,20
+FreeformOldHroldanB,The Ghost of Old Hroldan,>=10 ==15 ==20 <100 >=100,reach.people.eydis quest.reach.ghost_of_old_hroldan,5 10 15 20 100,,,,,,
 FreeformRiften01,Supply and Demand,<20 <200,quest.rift.supply_and_demand,10 20 30 40 200,,200,20,200,200,200
-FreeformRiften02,The Lover's Requital,<200,quest.rift.lovers_requital,10 20 30 200 250,,200,20,200,200,200
-FreeformRiften03,Under the Table,<200,quest.rift.under_the_table,10 20 200 250,,200,20,200,200,200
-FreeformRiften04,Few and Far Between,<200,quest.rift.few_and_far_between,10 20 30 40 50 60 200 250,,,20,200,,200
-FreeformRiften05,Spread the Love,<200,quest.rift.spread_the_love,10 20 25 30 200 250,,,20,200,,200
-FreeformRiften06,Sealing the Deal,<200,quest.rift.sealing_the_deal,10 20 200 250,,200,20,200,200,200
-FreeformRiften07,Ice Cold,<200,quest.rift.ice_cold,10 20 200 250,,,20,200,,200
-FreeformRiften08,Distant Memories,<200,quest.rift.distant_memories,0 10 20 30 200 250,,,20,200,,200
-FreeformRiften09,Grimsever's Return,<200,quest.rift.grimsevers_return,10 20 30 200 250,,200,20,200,200,200
-FreeformRiften10,Stoking the Flames,<200,quest.rift.stoking_the_flames,10 20 200 250,,200,20,200,200,200
-FreeformRiften11,Caught Red Handed,<200,quest.rift.caught_red_handed,10 20 30 40 50 60 70 200 250,,,20,200,,200
-FreeformRiften12,Helping Hand,<200,quest.rift.helping_hand,10 20 25 200 250,,,20,200,,200
-FreeformRiften13,Pilgrimage,<200,quest.rift.pilgrimage,10 20 30 200 250,,,20,200,,200
-FreeformRiften14,Hunt and Gather,<200,quest.rift.hunt_and_gather,10 20 30 40 50 60 200 250,,,20,200,,200
-FreeformRiftenThane,I Done Got Thaned!,==0 <20 <200,quest.rift.thane_of_riften,10 15 20 200,,,20,200,,200
-FreeformShipsDawnstar,Salty Sea-Dogs,<20,quest.pale.salty_sea_dogs,10 15 20 200,,20,20,20,20,20
-FreeformShipsWindhelm,Harsh Master,<20,quest.eastmarch.harsh_master,10 15 20 200,,20,20,20,20,20
-FreeformWhiterunQuest01,,<200,quest.whiterun.braith_and_lars,0 10 200 255 300,,200,10,200,200,200
-FreeformWhiterunQuest02,,<200,quest.whiterun.argonian_ale,0 10 20 200 255 500,,200,20,200,200,200
-FreeformWhiterunQuest03,,<200,quest.whiterun.greatsword_for_balgruuf,0 10 200 255 300,,200,10,200,200,200
-FreeformWhiterunQuest04,,<200,quest.whiterun.amulet_of_arkay,0 10 20 200 300,,200,20,200,200,200
-FreeformWhiterunQuest05,,<200,quest.whiterun.frost_salts_for_arcadia,0 10 200 255 300,,200,10,200,200,200
-FreeformWindhelmA,Delivery,<200,quest.eastmarch.delivery,10 20 200,,,20,200,,200
-FreeformWinterholdA,A Bad Trade,<30,quest.winterhold.a_bad_trade,0 10 20 30,,,20,30,,30
-FreeformWinterholdC,Drowned Sorrows,<40,quest.winterhold.drowned_sorrows,0 10 20 30 40,,,20,40,40,40
-FreeformWinterholdCollegeA,Research Thief,<200,quest.winterhold.research_thief,0 10 20 200,,200,20,200,200,200
+FreeformRiften02,The Lover's Requital,<20 ==30 <200 ==200,quest.rift.lovers_requital,10 20 30 200 250,,200,20,200,200,200
+FreeformRiften03,Under the Table,<20 <200 ==200,quest.rift.under_the_table,10 20 200 250,,200,20,200,200,200
+FreeformRiften04,Few and Far Between,<20 <200 ==200,quest.rift.few_and_far_between,10 20 30 40 50 60 200 250,,,20,200,,200
+FreeformRiften05,Spread the Love,<20 <30 <200 ==200,quest.rift.spread_the_love,10 20 25 30 200 250,,,20,200,,200
+FreeformRiften06,Sealing the Deal,<20 <200 ==200,riften.people.talenjei quest.rift.sealing_the_deal,10 20 200 250,,200,20,200,200,200
+FreeformRiften07,Ice Cold,<20 <200 ==200,quest.rift.ice_cold,10 20 200 250,,,20,200,,200
+FreeformRiften08,Distant Memories,<20 <200 ==200,quest.rift.distant_memories,0 10 20 30 200 250,,,20,200,,200
+FreeformRiften09,Grimsever's Return,<20 <200 ==200,riften.people.mjoll quest.rift.grimsevers_return,10 20 30 200 250,,200,20,200,200,200
+FreeformRiften10,Stoking the Flames,<20 <200 ==200,quest.rift.stoking_the_flames,10 20 200 250,,200,20,200,200,200
+FreeformRiften11,Caught Red Handed,<20 <70 <=200,quest.rift.caught_red_handed,10 20 30 40 50 60 70 200 250,,,20,200,,200
+FreeformRiften12,Helping Hand,<20 <25 <=200,quest.rift.helping_hand,10 20 25 200 250,,,20,200,,200
+FreeformRiften13,Pilgrimage,<20 <30 ==30 <200 ==200,quest.rift.pilgrimage,10 20 30 200 250,,,20,200,,200
+FreeformRiften14,Hunt and Gather,<20 <200 ==200,quest.rift.hunt_and_gather,10 20 30 40 50 60 200 250,,,20,200,,200
+FreeformRiften15,Special Delivery,<20 <200 <250,quest.rift.special_delivery_bolli,10 20 200 250,,,,,,
+FreeformRiften16,Bring It!,<20 <30 <200 <250,quest.rift.bring_it,10 20 30 200 250,,,,,,
+FreeformRiften17,Truth Ore Consequences,<20 <30 <200 <250,quest.rift.truth_ore_consequences,10 20 30 200 250,,,,,,
+FreeformRiften18,Ringmaker,<20 <200 <250,quest.rift.ringmaker,10 20 30 40 50 60 200 250,,,,,,
+FreeformRiften19,Bloody Nose,>=30 <200 <250,quest.rift.bloody_nose,10 20 30 40 200 250,,,,,,
+FreeformRiften20,The Raid,<20 >=30 <200 <250,quest.rift.the_raid,10 20 30 40 50 200 250,,,,,,
+FreeformRiften21,Toying With The Dead,<20 <200 <250,quest.rift.toying_with_the_dead,10 20 30 40 200 250,,200,,,,
+FreeformRiften22,Stabilized,>=20 <30 >=30 <200 <250,quest.rift.stabilized,10 20 30 200 250,,,,,,
+FreeformRiftenThane,I Done Got Thaned!,<200 >=200,riften.people.iona quest.rift.thane_of_riften,10 15 20 200,,,20,200,,200
+FreeformRiverwood01,A Lovely Letter,==10 ==20 ==110 ==120 ==210 >=210 ==220 ==230 ==240 ==310 >=310 ==320,quest.whiterun.a_lovely_letter,0 5 7 10 20 105 107 110 120 200 210 220 230 240 310 320,,,,,,
+FreeformSalviusFarmA,Rogatus's Letter,>=10 ==20 <200,quest.reach.rogatus_letter,10 20 200,,,,,,
+FreeformSarethiFarm,Smooth Jazbay,>=20 <200 <250,quest.rift.smooth_jazbay,10 20 30 200 250,,200,,,,
+FreeformShipsDawnstar,Salty Sea-Dogs,<10 <20,quest.pale.salty_sea_dogs,10 15 20 200,,20,20,20,20,20
+FreeformShipsWindhelm,Harsh Master,<10 <20,quest.eastmarch.harsh_master,10 15 20 200,,20,20,20,20,20
+FreeformShorsStone01,Mine or Yours,>=20 <200 >=200 <250,rift.people.filnjar quest.rift.mine_or_yours,10 20 30 200 250,,200,,,,
+FreeformShorsStone02,Special Delivery,>=20 >=30 <200 <250,quest.rift.special_delivery_sylgja,10 20 30 200 250,,,,,,
+FreeformSkyHavenTempleD,Dragon Research,>=10 <100,quest.main.dragon_research,10 100,,,,,,
+FreeformSkyhavenTempleA,Rebuilding the Blades,<10 >=10 <20 <50,quest.main.rebuilding_the_blades,10 20 30 40 50,,,,,,
+FreeformSoljundsSinkholeA,Soljund's Sinkhole,<100,dungeon.reach.soljunds_sinkhole mine.reach.soljunds_sinkhole reach.people.perth reach.people.tuthul quest.reach.soljunds_sinkhole,10 20 100,,,,,,
+FreeformStonehillsA,Payment Delivery,>=10 >=20,quest.hjaalmarch.payment_delivery,10 20,,20,,,,
+FreeformValdDebt,Vald's Debt,<20 <40,quest.rift.valds_debt,0 10 20 30 40 200,,,,,,
+FreeformWhiterunQuest01,,<10 <200,whiterun.people.braith quest.whiterun.braith_and_lars,0 10 200 255 300,,200,10,200,200,200
+FreeformWhiterunQuest02,,<10 <200 <=200,quest.whiterun.argonian_ale,0 10 20 200 255 500,,200,20,200,200,200
+FreeformWhiterunQuest03,,<10 <200 <=200 ==200,quest.whiterun.greatsword_for_balgruuf,0 10 200 255 300,,200,10,200,200,200
+FreeformWhiterunQuest04,,<10 <200 <300,quest.whiterun.amulet_of_arkay,0 10 20 200 300,,200,20,200,200,200
+FreeformWhiterunQuest05,,<10 <200 <=200,quest.whiterun.frost_salts_for_arcadia,0 10 200 255 300,,200,10,200,200,200
+FreeformWindhelmA,Delivery,<10 <20 ==20 >=20,quest.eastmarch.delivery,10 20 200,,,20,200,,200
+FreeformWinterholdA,A Bad Trade,<10 <20,quest.winterhold.a_bad_trade,0 10 20 30,,,20,30,,30
+FreeformWinterholdC,Drowned Sorrows,<10 >=20 <40,quest.winterhold.drowned_sorrows,0 10 20 30 40,,,20,40,40,40
+FreeformWinterholdCollegeA,Research Thief,<10 <200,quest.winterhold.research_thief,0 10 20 200,,200,20,200,200,200
 FreeformWinterholdCollegeB,The Missing Apprentices,<200,quest.winterhold.missing_apprentices,10 20 200,,200,20,200,200,200
-MQ103,Bleak Falls Barrow,<80 >=80,dungeon.whiterun.bleakfallsbarrow_cleared dungeon.whiterun.bleakfallsbarrow_uncleared,0 1 5 8 10 15 20 50 55 60 80 90 100 180 182 185 190 200,10 50 190,190,,,,
-MQ202,A Cornered Rat,<180,quest.eastmarch.cornered_rat,0 1 5 10 20 50 55 56 60 65 70 100 130 140 145 150 160 170 175 180 200 300,10 50 150 180,180,10,180,180,180
-MS01,The Forsworn Conspiracy,<20 <95,quest.reach.forsworn_conspiracy,0 10 12 13 15 20 30 32 35 36 37 38 39 40 41 42 43 45 46 47 48 49 50 52 54 55 57 60 61 66 70 72 74 76 80 82 90 95 100,15 20 95 100,95 100,15,95,95 100,95
-MS02,No One Escapes Cidhna Mine,<5 <100,quest.reach.no_one_escapes_cidhna_mine,0 5 10 20 25 30 40 50 55 60 70 75 77 80 100 200 210 220 230 250,5 100 250,100 250,5,100,100 250,100
-MS05,Tending the Flames,<300,quest.haafingar.tending_the_flames,0 10 75 90 100 125 135 145 150 175 200 225 250 253 254 255 260 265 290 300,75 125 150 175 200 225 250 254 255 300,300,75,300,300,300
-MS06,The Wolf Queen Awakened,<50 <250,quest.haafingar.wolf_queen_awakened,0 5 10 50 60 100 125 150 160 170 190 250,50 100 150 250,250,50,250,250,250
-MS06Start,The Man Who Cried Wolf,<250,quest.haafingar.man_who_cried_wolf,0 5 10 15 50 60 65 70 75 80 83 85 90 100 105 110 115 250,15 50 100,250,15,250,250,250
-MS07,Lights Out!,<250,quest.haafingar.lights_out,0 3 5 8 10 50 100 125 150 175 200 225 250,10 50 100 125 150 175 225 250,250,10,250,250,250
-MS08,In My Time Of Need,<25 <200,quest.whiterun.in_my_time_of_need,0 10 20 25 50 75 100 101 125 130 150 160 175 199 200 201 255 300,10 25 175 200 201,200 201,10,200,200 201,200
-MS11,Blood on the Ice,<10 <60 ==100 <250,quest.eastmarch.blood_on_the_ice,0 1 10 20 30 40 50 60 70 76 80 90 100 105 110 120 130 150 200 205 250,10 40 100 250,100 250,10,100,100 250,100
-MS12b,Repairing the Phial,<100,quest.eastmarch.repairing_the_phial,0 10 30 60 100,10 30 100,100,10,100,100,100
-MS14,Laid to Rest,<30 <70 <200,quest.hjaalmarch.laid_to_rest,1 5 6 7 9 10 20 25 30 35 40 50 60 70 80 90 95 97 100 110 120 130 200,20 30 70 95 100 200,200,20,200,200,200
-SolitudeFreeform01,No News is Good News,<200,quest.haafingar.no_news_is_good_news,0 5 10 20 30 200,,200,20,200,200,200
-SolitudeFreeform02,Fit for a Jarl,<200,quest.haafingar.fit_for_a_jarl,0 10 20 30 200,,,20,200,,200
-SolitudeFreeform03,Return to Grace,<200,quest.haafingar.return_to_grace,0 10 20 30 40 200,,,20,200,200,200
-SolitudeFreeform04,Delivery,<200,quest.haafingar.delivery,10 20 200,,,20,200,,200
-SolitudeFreeform06,The Spiced Wine,<200,quest.haafingar.spiced_wine,10 20 30 200,,,20,200,,200
-SolitudeFreeform07,Elisif's Tribute,<200,quest.haafingar.elisifs_tribute,0 10 20 30 200,,,20,200,,200
-TG00,A Chance Arrangement,<200,quest.rift.thieves_guild_recruit,0 5 8 10 20 30 35 40 200,8 200,200,8,200,200,200
-TG03,Dampened Spirits,<200,quest.whiterun.dampened_spirits,0 10 20 30 40 45 55 60 70 80 90 100 110 200,10 20 30 40 80 90 200,200,10,200,200,200
-dunFrostmereCryptQST,The Pale Lady,==0 <100,quest.pale.pale_lady,0 1 2 3 4 7 8 9 10 15 16 19 20 21 30 31 40 41 50 55 60 70 75 76 85 90 91 100,1 7 8 9 90 91,,1,100,,100
+MG01,First Lessons,>=30 <50 <200,quest.college.first_lessons,0 3 10 20 21 22 23 24 30 40 50 200,10 20 21 22 23 24 30 40 50 200,200,,,,
+MG02,Under Saarthal,>=10 <25 <40 >=50 <60 <70 <200 >=200,quest.college.under_saarthal quest.college.the_eye_of_magnus news.college,0 10 11 20 25 30 40 50 60 70 200,0 10 25 30 40 50 60 70 200,200,,,,
+MG03,Hitting the Books,>=20 >=50 <55 <60 >=60 <200,quest.college.hitting_the_books,0 10 20 30 50 55 60 200,10 20 30 50 55 60 200,200,,,,
+MG04,Good Intentions,>=10 <20 <30 <40 >=40 <200 >=200,quest.college.good_intentions quest.college.the_eye_of_magnus news.college,0 10 15 20 30 40 45 50 60 200,10 15 20 30 40 45 50 200,200,,,,
+MG05,Containment,<30 >=30 <50 <200 >=200,quest.college.revealing_the_unseen quest.college.containment quest.college.the_eye_of_magnus news.college winterhold.people.savos,0 1 10 20 25 30 40 50 200,20 30 50 200,200,,,,
+MG07,The Staff of Magnus,>=10 <50 >=50,quest.college.the_staff_of_magnus quest.college.the_eye_of_magnus winterhold.people.mirabelle,0 10 20 30 40 50 60 70 80 200,10 50 200,200,,,,
+MG08,The Eye of Magnus,<10 >=10 <40 >=40 <200 >=200,quest.college.containment quest.college.the_eye_of_magnus news.college winterhold.people.ancano,0 1 10 20 30 40 50 200,10 40 200,200,,,,
+MGR01,Tolfdir the Absent-Minded,>=10 <200,quest.college.tolfdir_the_absent_minded,10 20 200,10,200,,,,
+MGR02,Out of Balance,<10 <20 <200 ==255,quest.college.out_of_balance,0 10 20 200 255,10 20 200,200,,,,
+MGR11,Restocking Soul Gems,>=10 <200 ==255,quest.college.restocking_soul_gems,10 200 255,10 200,200,,,,
+MGR12,Filling Soul Gems,>=10 <200 ==255,quest.college.filling_soul_gems,10 20 200 255,,200,,,,
+MGR21,Shalidor's Insights,<10 <20 <200,quest.college.shalidors_insights,10 20 200,10 20 200,200,,,,
+MGR30,Aftershock,>=10 <20 <200,quest.college.aftershock,10 20 200 201,10 20 200,200 201,,,,
+MGRAppBrelyna01,Brelyna's Practice,>=10 <200 ==255,quest.college.brelynas_practice,10 20 30 200 255,20 200,200,,,,
+MGRAppJzargo01,J'zargo's Experiment,>=20 <200 ==255,quest.college.jzargos_experiment,10 20 30 200 255,20 200 255,200,,,,
+MGRAppOnmund01,Onmund's Request,>=10 <40 <200 ==255,quest.college.onmunds_request,10 20 30 40 200 255,10 20 30 40 200,200,,,,
+MGRArniel01,Arniel's Endeavor,>=10 >=200,quest.college.arniels_endeavor,10 200,10 200,200,,,,
+MGRArniel02,Arniel's Endeavor,>=10 >=20 >=40 >=200,quest.college.arniels_endeavor,0 10 20 30 40 200,10 20 40 200,200,,,,
+MGRArniel03,Arniel's Endeavor,>=10 >=200,quest.college.arniels_endeavor,10 20 30 40 200 255,10 40 200,200,,,,
+MGRArniel04,Arniel's Endeavor,>=10 >=40 >=200,quest.college.arniels_endeavor,0 10 20 30 40 200,10 20 30 40 200,200,,,,
+MGRejoinQuest,Rejoining the College,>=5 >=10 >=20 >=30 <200 >=200,quest.college.rejoining_the_college,0 5 10 20 30 200,5 10 20 30 200,200,,,,
+MGRitual01,Destruction Ritual Spell,>=10 <200,quest.college.destruction_ritual,10 200,10 200,200,,,,
+MGRitual02,Illusion Ritual Spell,>=10 <200,quest.college.illusion_ritual,10 20 200,10 200,200,,,,
+MGRitual03,Conjuration Ritual Spell,>=10 <70 <200,quest.college.conjuration_ritual,10 20 30 40 50 60 70 200,10 70 200,200,,,,
+MGRitual04,Restoration Ritual Spell,>=10 <200,quest.college.restoration_ritual,10 20 30 40 200,10 200,200,,,,
+MGRitual05,Alteration Ritual Spell,>=10 <20 <200,quest.college.alteration_ritual,10 20 30 40 200,10 20 200,200,,,,
+MQ101,Unbound,>=150 <900 >=900,dungeon.falkreath.helgen quest.main.unbound news.main.dragons,0 2 3 5 6 7 8 9 10 12 14 15 20 22 25 26 27 28 30 32 35 37 39 40 41 42 43 45 46 50 52 54 56 58 60 62 64 65 67 70 75 80 81 82 84 85 90 95 97 98 99 100 120 130 140 145 150 160 180 190 195 200 202 210 220 240 250 252 255 256 257 258 260 265 267 268 270 272 275 280 285 290 292 300 305 310 315 317 318 320 340 350 360 365 368 370 380 390 395 400 450 460 470 480 485 490 500 550 560 600 630 650 700 705 710 720 725 730 750 760 780 800 900 1000,150 180 900,900,,,,
+MQ102,Before the Storm,>=30 >=110 <160,quest.main.before_the_storm,0 1 2 5 10 12 14 15 17 20 22 23 25 26 30 50 60 75 80 82 85 90 100 110 150 160 200,10 20 30 100 110 160,160,,,,
+MQ102A,Season Unending,>=10 >=50,quest.main.unbound quest.main.before_the_storm,0 1 3 5 10 15 20 22 23 25 30 35 40 45 47 50 52 55 60 90 100 200,,100,,,,
+MQ102B,Season Unending,>=10 >=50,quest.main.unbound quest.main.before_the_storm,0 1 3 5 10 15 20 22 23 25 30 35 40 42 45 47 50 52 55 60 90 100 200,,100,,,,
+MQ103,Bleak Falls Barrow,>=50 <190,quest.main.bleak_falls_barrow,0 1 5 8 10 15 20 50 55 60 80 90 100 180 182 185 190 200,10 50 190,190,,,,
+MQ104,Dragon Rising,>=15 >=50 <80 >=90 <110 >=110 <160 >=160,dungeon.whiterun.western_watchtower quest.main.dragon_rising quest.main.way_of_the_voice news.main.dragons whiterun.people.lydia quest.whiterun.thane_of_whiterun,0 1 10 12 13 15 20 30 40 45 46 48 50 52 55 60 65 70 80 85 90 92 95 100 105 108 110 120 130 150 160 170 180 200,10 13 40 80 90 160,160,,,,
+MQ105,The Way of the Voice,<30 <160 <240,quest.main.way_of_the_voice,0 1 5 8 10 12 15 20 25 30 50 55 56 58 59 60 70 75 76 80 82 85 90 100 103 105 110 115 120 125 127 130 140 150 160 180 190 200 220 240 242 245 250 255 260 265 270 280 282 284 288 290 300,10 30 160,160,,,,
+MQ105Ustengrav,The Horn of Jurgen Windcaller,>=10 <30,quest.main.horn_of_jurgen_windcaller,10 15 20 30 40 50 60,10 20 30 60,60,,,,
+MQ106,A Blade in the Dark,>=30 <50 >=50 >=60 <100 <150,quest.main.blade_in_the_dark eastmarch.people.kjeld,0 1 5 10 20 25 30 32 35 40 42 45 47 48 50 55 58 60 65 70 72 75 80 90 100 102 105 110 120 150 155 160 170 200,30 50 150 200,200,,,,
+MQ201,Diplomatic Immunity,>=10 >=30 >=50 >=150 <210 <230 >=250,quest.main.diplomatic_immunity news.main.dragons,0 1 10 15 20 30 35 40 50 70 90 95 98 100 102 105 108 110 120 130 140 150 160 165 170 180 185 190 200 202 205 208 210 215 220 222 223 225 227 230 240 250 255,30 40 100 140 210 250,250 255,,,,
+MQ202,A Cornered Rat,<5 >=10 <150 <180,quest.rift.cornered_rat,0 1 5 10 20 50 55 56 60 65 70 100 130 140 145 150 160 170 175 180 200 300,10 50 150 180,180,10,180,180,180
+MQ203,Alduin's Wall,>=30 <60 <280 >=280,quest.main.alduins_wall quest.main.rebuilding_the_blades,0 1 5 6 10 20 25 30 40 48 50 60 65 70 75 80 100 110 120 140 150 180 185 200 210 230 250 260 280 290 300,10 60 280,280,,,,
+MQ204,The Throat of the World,>=30 <60 <100 >=100 <200,quest.main.throat_of_the_world,0 1 10 20 30 35 40 50 55 60 65 66 67 70 71 72 80 81 82 83 85 86 90 95 100 110 120 125 130 135 140 150 180 190 195 200 205 210 220,10 60 100 200,200,,,,
+MQ205,Elder Knowledge,>=10 <100,quest.main.elder_knowledge,0 1 10 20 30 40 45 50 60 80 100,10 50 60 100,100,,,,
+MQ206,Alduin's Bane,>=10 <220 >=220,quest.main.alduins_bane,0 1 5 10 15 20 30 32 33 35 40 42 48 50 52 60 70 75 80 82 85 87 88 89 90 100 120 140 160 180 200 220 230 240,10 100 220,220,,,,
+MQ301,The Fallen,>=27 <30 <50 >=70 <200 >=200 <220,quest.main.the_fallen quest.main.world_eaters_eyrie,0 1 10 15 18 20 21 22 25 27 30 40 50 70 120 125 150 180 200 220 230 240,10 25 30 50 70 200 220,220,,,,
+MQ302,Season Unending,>=10 <15 >=15 <40 >=40 <300 >=300 <350,quest.main.season_unending news.main.dragons,0 1 5 6 7 8 10 15 20 30 40 50 52 55 60 70 80 81 82 85 90 100 105 110 120 130 140 141 142 143 150 151 152 160 170 180 181 182 190 191 192 195 196 199 200 201 202 205 206 209 210 260 265 280 281 282 285 290 300 310 320 340 350,10 15 300,300 310 350,,,,
+MQ303,The World-Eater's Eyrie,<50 >=50,quest.main.the_fallen quest.main.world_eaters_eyrie news.main.dragons,0 1 5 10 15 20 30 40 45 50 55 60 100 120 160 180 200 220 240 300,10 100 300,300,,,,
+MQ304,Sovngarde,>=10 <200,quest.main.sovngarde,0 1 5 10 20 30 50 60 65 70 75 80 85 90 95 100 105 110 130 135 140 150 160 170 180 200 300,10 50 200,200,,,,
+MQ305,Dragonslayer,<200 >=260,quest.main.sovngarde quest.main.dragonslayer,0 1 5 10 12 15 20 30 60 80 100 120 140 190 200 210 220 250 260 300,10 120 200,200,,,,
+MQ306,,>=5,news.main.dragons,5 10 20 40 50 55 60 70 80 100,,,,,,
+MQPaarthurnax,Paarthurnax,>=15 <20 >=30 <50 >=50,quest.main.paarthurnax,10 15 20 30 50 100 150,20 50,100,,,,
+MS01,The Forsworn Conspiracy,<10 <20 >=54,reach.people.thonar quest.reach.forsworn_conspiracy,0 10 12 13 15 20 30 32 35 36 37 38 39 40 41 42 43 45 46 47 48 49 50 52 54 55 57 60 61 66 70 72 74 76 80 82 90 95 100,15 20 95 100,95 100,15,95,95 100,95
+MS02,No One Escapes Cidhna Mine,<100 ==100,quest.reach.forsworn_conspiracy quest.reach.no_one_escapes_cidhna_mine,0 5 10 20 25 30 40 50 55 60 70 75 77 80 100 200 210 220 230 250,5 100 250,100 250,5,100,100 250,100
+MS03,Promises to Keep,>=10 >=15 <50 >=50 <275,quest.rift.promises_to_keep,5 10 15 20 25 30 50 200 225 250 275 300,5 10 25 200 225,275,,,,
+MS04,Unfathomable Depths,<100,quest.rift.unfathomable_depths,0 10 100 140 150 160 190 200 210 240 250 260 290 300 310 340 350 360 390 400 410 440 450 460 490 500 510 540 550 560 590 600 610 640 650 660 690 700 710 740 750 760 800 850 900 1000,10 100 900,1000,,,,
+MS05,Tending the Flames,<75 <100 >=125 <175 <300,quest.haafingar.tending_the_flames haafingar.people.viarmo,0 10 75 90 100 125 135 145 150 175 200 225 250 253 254 255 260 265 290 300,75 125 150 175 200 225 250 254 255 300,300,75,300,300,300
+MS06,The Wolf Queen Awakened,>=10 <50 >=50 <100 <150 <160 <250,quest.haafingar.wolf_queen_awakened haafingar.people.styrr,0 5 10 50 60 100 125 150 160 170 190 250,50 100 150 250,250,50,250,250,250
+MS06Start,The Man Who Cried Wolf,<10 <50 <250,quest.haafingar.man_who_cried_wolf,0 5 10 15 50 60 65 70 75 80 83 85 90 100 105 110 115 250,15 50 100,250,15,250,250,250
+MS07,Lights Out!,<50 <100 <150 <250,quest.haafingar.lights_out,0 3 5 8 10 50 100 125 150 175 200 225 250,10 50 100 125 150 175 225 250,250,10,250,250,250
+MS08,In My Time Of Need,>=10 <25 <160 ==175 ==199 <200 ==200 ==201 ==255 <300,quest.whiterun.in_my_time_of_need,0 10 20 25 50 75 100 101 125 130 150 160 175 199 200 201 255 300,10 25 175 200 201,200 201,10,200,200 201,200
+MS09,Missing In Action,==10 >=10 >=20 ==25 <=30 ==40 >=50 <=55 <60 ==60 >=60 ==100 <=110 ==200 <=201 ==201,whiterun.people.avulstein quest.whiterun.missing_in_action,0 10 20 25 30 40 50 55 60 100 110 200 201 202 255,10 20 30 40 50 60 110 200 201,200 201,,,,
+MS10,Rise in the East,<10 <30 >=30 <40 >=40 <60 <75 <100 >=100,quest.eastmarch.rise_in_the_east eastmarch.people.adelaisa eastmarch.people.suvaris,0 10 20 30 40 41 42 60 70 75 80 100,10 100,100,,,,
+MS11,Blood on the Ice,<1 <10 >=90 <100 ==100 >=100 <105 <120 <250 >=250,eastmarch.building.hjerim quest.eastmarch.blood_on_the_ice eastmarch.people.calixto eastmarch.people.susanna eastmarch.people.wuunferth,0 1 10 20 30 40 50 60 70 76 80 90 100 105 110 120 130 150 200 205 250,10 40 100 250,100 250,10,100,100 250,100
+MS12,The White Phial,<100 >=100,quest.eastmarch.repairing_the_phial eastmarch.people.nurelion,0 10 20 21 100,10 100,100,,,,
+MS12b,Repairing the Phial,<10 <30 <100,quest.eastmarch.repairing_the_phial,0 10 30 60 100,10 30 100,100,10,100,100,100
+MS13,The Golden Claw,<10 ==10 <=60 <100 ==100 ==110 >=110,whiterun_hold.people.lucan_valerius quest.whiterun.golden_claw,5 6 7 8 10 12 13 15 20 30 35 37 40 50 60 100 110 200 250,10 12 100 110 200,100 110,,,,
+MS14,Laid to Rest,<60 <100 <200,morthal.building.alvas_house dungeon.hjaalmarch.movarths_lair quest.hjaalmarch.laid_to_rest hjaalmarch.people.hroggar hjaalmarch.people.alva hjaalmarch.people.thonnir,1 5 6 7 9 10 20 25 30 35 40 50 60 70 80 90 95 97 100 110 120 130 200,20 30 70 95 100 200,200,20,200,200,200
+NN01,A Return To Your Roots,<200 >=200,rift.people.avrusa_sarethi quest.rift.return_to_your_roots,10 15 20 200,15 20 200,200,,,,
+RelationshipMarriage,The Bonds of Matrimony,>=30 ==100 ==250,quest.rift.bonds_of_matrimony,0 5 10 15 20 30 100 250,,,,,,
+RelationshipMarriageWedding,Wedding Ceremony Scene,>=200,quest.rift.bonds_of_matrimony,0 10 20 30 100 150 200 500 1000,,,,,,
+RoriksteadFreeform,,>=20 <200,whiterun_hold.people.erik,0 5 10 20 30 200,,30,,,,
+SolitudeFreeform01,No News is Good News,<10 <20 <30 <200,quest.haafingar.no_news_is_good_news,0 5 10 20 30 200,,200,20,200,200,200
+SolitudeFreeform02,Fit for a Jarl,<10 >=20 <200,quest.haafingar.fit_for_a_jarl,0 10 20 30 200,,,20,200,,200
+SolitudeFreeform03,Return to Grace,<10 <20 <200,quest.haafingar.return_to_grace,0 10 20 30 40 200,,,20,200,200,200
+SolitudeFreeform04,Delivery,<10 <20 <200,quest.haafingar.delivery,10 20 200,,,20,200,,200
+SolitudeFreeform06,The Spiced Wine,<10 <20 <30 <200,quest.haafingar.spiced_wine,10 20 30 200,,,20,200,,200
+SolitudeFreeform07,Elisif's Tribute,<10 <30 <200,quest.haafingar.elisifs_tribute,0 10 20 30 200,,,20,200,,200
+T01,The Heart of Dibella,<60 >=60 ==70 >=70 <80 ==80 >=80 <100 ==100 <=200 ==200 ==205,reach.people.fjotra reach.people.enmon reach.people.mena quest.reach.heart_of_dibella,0 60 70 80 100 200 205 210,60 70 200 205,200 205,,,,
+T01DegaineFavor,,<10 <100 ==100,quest.reach.heart_of_dibella,0 10 20 100 200,10,,,,,
+T03,The Blessings of Nature,<20 <=30 <40 ==40 ==50 ==55 ==70 <=75 ==75 <200,quest.whiterun.blessings_of_nature,5 20 30 40 50 55 70 75 100 105 200,20 100 105,100 105,,,,
+TG00,A Chance Arrangement,<8 <30 ==30 <200,quest.rift.thieves_guild_recruit,0 5 8 10 20 30 35 40 200,8 200,200,8,200,200,200
+TG01,Taking Care of Business,<10 <20 <50,quest.thieves_guild.taking_care_of_business,0 10 12 20 30 35 40 42 45 47 50 200,10 20 200,200,,,,
+TG02,Loud and Clear,>=10 <30 >=40 <50 >=50 >=200,rift.people.aringoth quest.thieves_guild.loud_and_clear quest.thieves_guild.goldenglow_fires,0 10 15 20 30 35 40 45 50 200,10 20 30 200,200,,,,
+TG02B,Meet the Family,>=200,quest.thieves_guild.meet_the_family,0 10 20 30 40 200,200,200,,,,
+TG03,Dampened Spirits,<20 >=30 <60 <80 >=80 <90 <110 <200 >=200,dungeon.whiterun.honningbrew_meadery quest.whiterun.dampened_spirits,0 10 20 30 40 45 55 60 70 80 90 100 110 200,10 20 30 40 80 90 200,200,10,200,200,200
+TG04,Scoundrel's Folly,>=10 <20 >=20 >=60 <200 >=200,quest.thieves_guild.scoundrels_folly quest.thieves_guild.gulum_eis_secret quest.thieves_guild.goldenglow_deed,0 1 10 20 30 35 36 37 40 42 45 50 60 200,10 20 40 200,200,,,,
+TG05,Speaking With Silence,>=10 <50 >=50 >=60,quest.thieves_guild.speaking_with_silence quest.thieves_guild.the_pursuit,0 1 10 20 30 35 40 45 50 60 200,10 200,200,,,,
+TG06,Hard Answers,>=10 >=20 <60 >=60,quest.thieves_guild.hard_answers quest.thieves_guild.enthir_and_gallus,0 10 20 25 27 30 40 50 55 60 70 200,10 20 30 40 200,200,,,,
+TG07,The Pursuit,>=25 >=30 >=40 <60 <200,riften.people.mercer quest.thieves_guild.the_pursuit quest.thieves_guild.riftweald_manor,0 10 20 25 30 40 42 45 48 49 50 60 200,10 30 40 60 200,200,,,,
+TG08A,Trinity Restored,>=20 <40 <57 <200,quest.thieves_guild.trinity_restored,0 10 15 20 25 30 35 40 42 45 47 50 52 55 57 60 70 200,10 20 40 57 200,200,,,,
+TG08B,Blindsighted,>=10 >=45 >=200,quest.thieves_guild.blindsighted,0 1 10 20 30 32 33 35 37 40 41 45 47 50 60 200,10 20 30 40 45 50 60 200,200,,,,
+TG09,Darkness Returns,>=20 >=50 >=60,riften.people.mercer quest.thieves_guild.the_pursuit quest.thieves_guild.blindsighted quest.thieves_guild.darkness_returns quest.thieves_guild.gallus_spirit quest.thieves_guild.nocturnal,0 10 20 30 40 45 50 60 70 200,10 30 200,200,,,,
+TG09Post,Darkness Returns Post Quest,>=20 >=200,quest.thieves_guild.blindsighted quest.thieves_guild.darkness_returns,0 10 20 30 200,,,,,,
+TGCrown,No Stone Unturned,>=20 <30 <40 <200 >=200,quest.thieves_guild.no_stone_unturned,0 5 10 20 30 40 50 200,5 10 20 40 200,200,,,,
+TGLarceny,The Litany of Larceny,>=25,quest.thieves_guild.litany_of_larceny,0 10 20 25 30 35 40 45 50 55 60 65 70 75 80 85 200,20 30 40 50 60 70 80,,,,,
+TGLeadership,Under New Management,>=20 <40 >=40,quest.thieves_guild.blindsighted quest.thieves_guild.under_new_management,0 10 20 30 40 50 60 70 200,20 200,50 200,,,,
+TGStatus,Thieves Guild Status Quest,>=30,quest.thieves_guild.meet_the_family,10 20 30 40 200,,,,,,
+TGTQ01,Silver Lining,>=10 >=20 <200,reach.people.endon quest.thieves_guild.silver_lining quest.thieves_guild.pinewatch,0 10 20 30 40 200,10 20 200,200,,,,
+TGTQ02,The Dainty Sload,>=10 >=20 <200 >=200,haafingar.people.erikur quest.thieves_guild.dainty_sload quest.thieves_guild.balmora_blue,0 10 20 25 30 200,10 20 200,200,,,,
+TGTQ03,Imitation Amnesty,>=10 >=200,whiterun.people.olfrid,0 10 20 30 40 45 50 200,10 20 200,200,,,,
+TGTQ04,Summerset Shadows,>=10 >=40 <200 >=200,eastmarch.people.torsten quest.thieves_guild.summerset_shadows,0 10 20 25 30 35 40 50 55 60 65 200,10 20 40 60 200,200,,,,
+VC01,Rising at Dawn,==100 >=100 ==125 ==150 <200,quest.hjaalmarch.rising_at_dawn,0 25 50 100 125 150 175 185 195 200,50 100 150 200,200,,,,
+dunBlindCliffQST,The Affairs of Hagravens,<15 ==15 <100,quest.reach.affairs_of_hagravens,10 11 15 20 30 40 45 50 60 100 200 256,200,100,,,,
+dunDarklightQST,Repentance,<10 <20 <40 <50 <55,quest.rift.repentance,0 1 5 8 9 10 12 14 15 16 18 20 25 30 35 40 50 55 60,10 20 40,40 50,,,,
+dunForelhostQST,Siege on the Dragon Cult,>=10 <70,quest.rift.siege_on_the_dragon_cult,0 1 2 3 5 10 15 20 25 26 30 40 50 60 64 65 70 100 110 200,10 20 40 50 60 70,100 110,,,,
+dunHighGateRuinsQST,A Scroll For Anska,<10 <90 <100 <150,quest.pale.scroll_for_anska,0 10 20 30 80 90 100 110 150,10 20 90 100 150,100,,,,
+dunHillgrundsTombQST,Ancestral Worship,<10 <35 <90,quest.pale.ancestral_worship,0 1 2 5 10 15 20 30 35 36 38 40 45 50 80 81 90 95 100 101 200,10,100,,,,
+dunHunterQST,Kyne's Sacred Trials,>=20 <50 <70 <100 <=100,quest.rift.kynes_sacred_trials,10 15 20 21 30 31 32 50 51 60 61 62 70 71 80 100 200,20 21 50 51 70 71 80 100,100,,,,
+dunMossMotherQST,,<100 <105,falkreath.people.valdr,0 5 9 10 15 20 30 40 45 50 60 100 101 105,,,,,,
+dunNchuandZelQst,The Lost Expedition,<110,quest.reach.lost_expedition,0 10 20 50 100 110 200 255,10 20 50 100 110,110,,,,
+dunNilheimQST,Telrav's Request,<10 <20 <100,quest.rift.telravs_request,0 10 20 30 100 150,10 20 30 100 150,100,,,,
+dunTrevasWatchQST,Infiltration,<10 <60 <100,quest.rift.infiltration,1 10 20 60 100,10 20 60 100,100,,,,
+dunValthumeQST,Evil in Waiting,<3 <50 ==50,quest.reach.evil_in_waiting,0 1 2 3 5 10 15 20 30 40 50 60,3 15 50 60,60,,,,
+mg06,Revealing the Unseen,>=10 <30 <35 <55 <60 <99,quest.college.revealing_the_unseen quest.college.the_eye_of_magnus,0 10 20 25 30 32 35 37 40 50 55 60 70 99 200,10 20 30 32 35 40 50 60 70 200,200,,,,
+t02,The Book of Love,>=10 <30 <40 >=40 <70 >=70 <80 <200,quest.rift.book_of_love,10 20 25 30 40 45 50 55 70 80 90 95 100 200,10,200,,,,

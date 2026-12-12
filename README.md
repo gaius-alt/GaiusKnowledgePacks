@@ -1,8 +1,8 @@
 # Vanilla Knowledge Packs for SkyrimNet
 
-A bundle of 45 SkyrimNet knowledge packs covering vanilla Skyrim and DLCs. ~840 entries: notable people, buildings, quests, dungeons, mines, and Orc strongholds. Every entry is faction-scoped so it doesn't leak to NPCs who'd have no reason to know.
+A bundle of 64 SkyrimNet knowledge packs covering vanilla Skyrim and DLCs. 1,748 entries: notable people of the nine cities and of the villages, farms, mills and camps around them, the people and places of Dawnguard and Solstheim, buildings, quests (each hold's own, plus the main story, the guilds, the civil war, Dawnguard and Solstheim), dungeons, mines, and Orc strongholds. Every entry is faction-scoped so it doesn't leak to NPCs who'd have no reason to know, and secrets are split so that the town gets the rumour and only the people who really know get the truth.
 
-(Depricated) Ships with a one-click **Bulk Importer** so you don't have to click *Import Pack* 45 times.
+(Depricated) Ships with a one-click **Bulk Importer** so you don't have to click *Import Pack* 64 times.
 
 ---
 
@@ -22,16 +22,21 @@ A bundle of 45 SkyrimNet knowledge packs covering vanilla Skyrim and DLCs. ~840 
 
 ## What's in the bundle
 
-45 packs, ~840 entries total. Every pack name is prefixed `_VKP - ` so they sort together in the SkyrimNet pack list.
+64 packs, 1,748 entries total. Every pack name is prefixed `_VKP - ` so they sort together in the SkyrimNet pack list.
 
-| Category | Packs | Examples |
-|---|---|---|
-| Hold quest packs (x9) | Whiterun, Reach, Haafingar, Eastmarch, Rift, Winterhold, Pale, Falkreath, Hjaalmarch | The Whispering Door, Forsworn Conspiracy, Blood on the Ice, Waking Nightmare |
-| City building layouts (x9) | Whiterun, Falkreath, Morthal, Winterhold, Dawnstar, Solitude, Markarth, Windhelm, Riften | Dragonsreach, Jorrvaskr, Blue Palace, Understone Keep, Palace of the Kings, Mistveil Keep |
-| Notable People (x9) | One per city | Jarls, court, the Companions Circle, the Thieves Guild, the Silver-Bloods, the Black-Briars, the Bards College, the College of Winterhold faculty |
-| Hold dungeon packs (x9) | Per hold | Bleak Falls Barrow, Saarthal, Folgunthur, Mzulft, Volskygge, Karthspire, Avanchnzel |
-| Hold mine packs (x8) | Winterhold has none | Cidhna Mine, Kolskeggr, Gloombound, Iron-Breaker, Quicksilver, Steamscorch |
-| Orc Strongholds (x1) | All four | Largashbur, Mor Khazgur, Narzulbur, Dushnikh Yal + Code of Malacath |
+| Category | Packs | Entries | Examples |
+|---|---|---|---|
+| Hold quest packs (x9) | Whiterun, Reach, Haafingar, Eastmarch, Rift, Winterhold, Pale, Falkreath, Hjaalmarch | 239 | The Whispering Door, Forsworn Conspiracy, Blood on the Ice, Waking Nightmare, Kyne's Sacred Trials, the nine Thane titles |
+| Storyline quest packs (x7) | Main Story, Companions, College of Winterhold, Thieves Guild, Dark Brotherhood, Civil War, Dawnguard | 252 | Dragon Rising, Season Unending, Glory of the Dead, The Eye of Magnus, Speaking With Silence, Hail Sithis!, The Jagged Crown, Kindred Judgment |
+| Solstheim Quests (x1) | Raven Rock, Skaal Village, Tel Mithryn, Thirsk Mead Hall | 60 | The Temple of Miraak, Cleansing the Stones, The Fate of the Skaal, Served Cold, Retaking Thirsk |
+| Dawnguard People and Places (x1) | Fort Dawnguard, Castle Volkihar, the Soul Cairn, the Forgotten Vale | 52 | Isran, Sorine Jurard, Gunmar, Lord Harkon, Vingalmo, Orthjolf, Valerica, Dexion Evicus, Gelebor, Fort Dawnguard, Castle Volkihar |
+| Solstheim People and Places (x1) | Raven Rock, Skaal Village, Tel Mithryn, Thirsk Mead Hall, Frostmoon Crag | 111 | Lleril Morvayn, Geldis Sadri, Teldryn Sero, Neloth, Storn Crag-Strider, Frea, the six Stones, the Bulwark, Raven Rock Mine |
+| City building layouts (x9) | Whiterun, Falkreath, Morthal, Winterhold, Dawnstar, Solitude, Markarth, Windhelm, Riften | 124 | Dragonsreach, Jorrvaskr, Blue Palace, Understone Keep, Palace of the Kings, Mistveil Keep |
+| Notable People (x9) | One per city | 588 | Jarls, court, the Companions Circle, the Thieves Guild, the Silver-Bloods, the Black-Briars, the Bards College, the College of Winterhold faculty |
+| Notable People, Settlements (x9) | One per hold: everyone who lives outside the capital | 164 | Riverwood, Rorikstead, Ivarstead, Shor's Stone, Dragon Bridge, Karthwasten, Kynesgrove, Stonehills, Old Hroldan, Anga's Mill, the Greybeards, the Thalmor Embassy |
+| Hold dungeon packs (x9) | Per hold | 129 | Bleak Falls Barrow, Saarthal, Folgunthur, Mzulft, Volskygge, Karthspire, Avanchnzel |
+| Hold mine packs (x8) | Haafingar has none | 19 | Cidhna Mine, Kolskeggr, Gloombound, Iron-Breaker, Quicksilver, Steamscorch, Whistling Mine |
+| Orc Strongholds (x1) | All four | 10 | Largashbur, Mor Khazgur, Narzulbur, Dushnikh Yal + Code of Malacath, The Forgemaster's Fingers |
 
 ---
 
@@ -41,7 +46,7 @@ Three ways, listed best to worst:
 
 1. (Depricated, do not use.) **Bulk Importer (recommended).** See [Bulk Importer tool](#bulk-importer-tool). Drag-and-drop a bookmarklet, pick the folder, done.
 2. **Tampermonkey userscript.** Adds a permanent **Bulk Import** button to the SkyrimNet web UI.
-3. **Manual.** Click **Import Pack** on the SkyrimNet web UI 45 times.
+3. **Manual.** Click **Import Pack** on the SkyrimNet web UI 64 times.
 
 After import, packs appear in the web UI's Knowledge Packs list grouped under the `_VKP - ` prefix.
 
@@ -51,39 +56,124 @@ After import, packs appear in the web UI's Knowledge Packs list grouped under th
 
 The big design principle: an entry should only be injected into an NPC's prompt if that NPC would plausibly know about it. The pack uses SkyrimNet's `condition_expr` to control this:
 
-| Quest archetype | Scope |
+| What the entry is about | Scope |
 |---|---|
-| Personal favors (`Argonian Bloodwine for Brenuin`, `Frost Salts for Arcadia`) | `actorName == "GiverName"`. Only the giver gossips about their own task |
-| Hold-wide events (`Blood on the Ice`, `Forsworn Conspiracy`, Thane quests) | `TownCityFaction OR GuardFactionCity` |
+| Personal favors (`Argonian Ale for Brenuin`, `Frost Salts for Arcadia`) | `actorName == "GiverName"`, plus the other party where the game shows they know. Only the people involved talk about the errand |
+| City knowledge (residents, buildings, city-wide events such as `Blood on the Ice`) | `Town<City>Faction or GuardFaction<City>`, plus the few named residents the game leaves out of the town faction. Morthal and Winterhold have no guard faction of their own in the game records, so their guards are matched with `CrimeFaction<Hold> and IsGuardFaction` |
+| Hold knowledge (dungeons, mines, Thane titles) | `CrimeFaction<Hold>` |
+| Villages, farms, mills, camps | The settlement's own `Town...Faction` plus only the guards posted there. See [Guards know their own post](#guards-know-their-own-post) |
+| A hold's civil-war field commander | The capital, plus that army's faction `and not` the crime factions of the other eight holds |
 | Court intrigue (`The Whispering Door`, `The Mind of Madness`) | Specific court members by `actorName` |
-| Guild operations (`Dampened Spirits`, `Brynjolf's audition`) | `ThievesGuildFaction` |
-| College quests | `CollegeofWinterholdFaction` |
-| Orc strongholds | `CrimeFactionOrcs`. Every tribal Orc knows all four strongholds |
-| Buildings | Building-specific faction + town faction; private homes scoped to building only |
+| Guild and order business | The faction itself: `ThievesGuildFaction`, `DarkBrotherhoodFaction`, `CollegeofWinterholdFaction`. Where the game puts outsiders in the faction, they are excluded by name: `DarkBrotherhoodFaction` also holds the contract targets Agnis and Maluril, and `CollegeofWinterholdFaction` the exile Nelacar and the Alftand expedition's J'zhar and Endrast |
+| Storyline events (main story, guilds, civil war, Dawnguard) | The storyline's own faction and the people the game shows to be involved. News reaches further only where the game's own dialogue shows it travelling. See [News that travels](#news-that-travels) |
+| Solstheim | The community's own faction: Raven Rock's townsfolk and guards, the Skaal, Tel Mithryn, Thirsk Mead Hall, the Frostmoon pack. Another community gets an entry only where the game shows it knowing: the island's port, the Skaal village as outsiders describe it, the rumours Raven Rock tells of Neloth |
+| Dawnguard people and places | The hunters' faction for Fort Dawnguard's people, the Volkihar court's faction for the court, each gated on the stage that brings the person in. The court's vampirism never goes public. Fort Dawnguard, Castle Volkihar and the quest sites have a plain public entry for their own hold only |
+| Orc strongholds | `CrimeFactionOrcs` for what every tribal Orc knows; a stronghold's private matters on its own `Town<Stronghold>Faction` |
+| Places (dungeons, ruins, mines) | The hold they stand in, and only what a local would know: where the place is, what kind of place it is, and its reputation as people tell it. Who or what is inside, traps, puzzles and named rooms are left out |
+| Quest progress | Only the people involved. A town or hold entry tells the standing situation and public outcomes (a death, an arrest, a new title) from the stage they happen, and names the player only where the game's own townsfolk or guards do |
+| Secrets | Split by who knows. See below |
 
 Net effect: a Whiterun guard never receives Riften quest entries in their prompt. A Dawnstar beggar never hears about Companions politics. Dunmer in the Gray Quarter don't gossip about Reach gold mines. This keeps the prompt context lean and the NPC dialogue grounded in their actual position in the world.
+
+### Guards know their own post
+
+Every guard carries their hold's crime faction and `IsGuardFaction`, and for most of them nothing else ties them to a place. Scoping a village to "the hold's guards" would hand a Windhelm gate guard the family tree of Narzulbur. The packs use the narrowest test the game's records allow, taken from where each guard record is placed:
+
+| Where | Which guards know its people |
+|---|---|
+| The capital | `GuardFaction<City>` |
+| Karthwasten, Soljund's Sinkhole, Salvius Farm | Their own `GuardFactionKarthwasten`, `GuardFactionSoljund`, `GuardFactionKolskeggr` |
+| Rorikstead | Its guards are members of `TownRoriksteadFaction`, so the town faction already covers them |
+| Other villages with a guard post: Riverwood, Ivarstead, Shor's Stone, Sarethi Farm, Heartwood Mill, Kynesgrove, Darkwater Crossing, Dragon Bridge, Loreius Farm | `CrimeFaction<Hold> and IsGuardFaction and not GuardFaction<City>` - the hold's guards who are not capital guards |
+| Places at a capital's gates: Left Hand Mine, Salvius Farm, Goldenglow Estate, the Argonian Assemblage | The capital's guards, and any guard posted at the place itself |
+| Places with no guard post: the four Orc strongholds, Nightgate Inn, Old Hroldan, Anga's Mill, Half-Moon Mill, Mixwater Mill, Froki's Shack, Fort Greymoor, High Hrothgar, the Thalmor Embassy | No guards. Residents only |
+
+Limits of what the records allow:
+
+- Village guards of one hold share the same factions. A Shor's Stone guard and an Ivarstead guard know the same Rift villagers, and likewise Kynesgrove and Darkwater Crossing.
+- Morthal and Winterhold have no city guard faction, so Stonehills and Whistling Mine entries stay open to every guard of those two holds.
+- One `Haafingar Guard` record posted at Katla's Farm and the Solitude Sawmill lacks `GuardFactionSolitude`, so it counts as a Dragon Bridge guard.
+
+Every hold guard is also in an army faction, `CWSonsFactionNPC` or `CWImperialFactionNPC`, depending on who holds the hold. An entry scoped to the army alone therefore reaches every guard in Skyrim on that side. A hold's field commander (Frorkmar Banner-Torn, Legate Skulnar and the like) is scoped to the army `and not` the other eight holds' crime factions: the hold's own guards and the army's soldiers know their commander, a guard three holds away does not. General Tullius, Legate Rikke and Galmar Stone-Fist lead the whole army and stay army-wide.
+
+The same rule covers a village's own people. Innkeepers and village heads outside the capitals (Delphine, Gerdur, Rorik, Wilhelm, Faida, Kjeld and the like) are scoped to their village and its guards, not to the whole hold. Someone outside the village is added by name only where a record or a line of dialogue shows they know the person: Corpulus Vinius is Faida's cousin, Bryling owns the mine Sorli runs, Ulfric trained under Arngeir, and every Vigilant of Stendarr answers to Keeper Carcette. Sorli the Builder is also known in Morthal, because she is the Jarl the Stormcloaks seat there and no quest stage marks the change.
+
+### Secrets: split by who knows
+
+A secret is written as two or more entries that share one `knowledge_key`. SkyrimNet gives an NPC only the highest-importance entry of a key whose condition passes, so the wider, vaguer entry is what the town gets and the narrower, truer one replaces it for the people who actually know. Example, `quest.rift.lovers_requital`:
+
+| Entry | Who gets it | Importance | What it says |
+|---|---|---|---|
+| The Lover's Requital | Riften townsfolk and guards | 0.50 | Sibbi Black-Briar is in jail for killing Wulfur, and Wulfur's sister Svidi has not been seen since |
+| The Lover's Requital - Sibbi's Grudge | Sibbi Black-Briar | 0.65 | He blames Svidi and wants to know where she is hiding |
+| The Lover's Requital - Lynly's Secret | Lynly Star-Sung | 0.66 | She is Svidi, living under another name in Ivarstead |
+
+282 keys are shared this way across 666 entries. Vampires, werewolves, Thieves Guild and Dark Brotherhood ties, affairs, Daedric dealings and hidden pasts all follow the pattern, and where a quest makes a secret public the public entry opens up through its stage gate. If you edit a shared key's entries, keep their importances distinct or the insider entry stops winning.
+
+### News that travels
+
+Most quest news stays with the people involved and the place it happened. A few events travel further, and only as far as the game's own dialogue shows. Every guard in Skyrim draws on one pool of generic lines (`DialogueGuardsGeneral`, spoken by `GuardDialogueFaction`), and many of those lines wait for a quest stage. Where such a line exists, the news opens from that stage; where none exists, it stays local.
+
+News that reaches everyone is also the news most likely to crowd a prompt (see [Importance](#importance-keeping-prompts-lean)). Each storyline's travelling news is therefore one rolling entry per audience on a `news.*` key, rewritten at each stage to tell the latest state with a short recap of what came before, at low importance. A narrower audience's entry carries everything the wider one does plus its own lines, and sits just above it on the key.
+
+| Storyline | Key | Who hears it | What they hear | From |
+|---|---|---|---|---|
+| Main story | `news.main.dragons` | Everyone in the nine holds | Helgen burned; the dragon killed at Whiterun's watchtower; the Greybeards' Shout; the attack on Kynesgrove | `MQ101` 150, `MQ104` 90 and 110, `MQ201` 10 |
+| | | Every guard, in addition | The peace council at High Hrothgar; the dragon freed from Dragonsreach; Alduin defeated | `MQ302` 40 and 300, `MQ303` 50, `MQ306` 5 |
+| Dark Brotherhood | `news.dark_brotherhood` | Solitude and the Penitus Oculatus at once; the rest of the nine holds when each contract completes, which is when the guards elsewhere start talking | Vittoria Vici murdered at her wedding; the attempt that killed only the Emperor's double; the Sanctuary burned; the Emperor murdered aboard the Katariah. Solitude's guards add their own lines | `DB05`, `DB09`, `DB10` 60, `DB11` |
+| Companions | `news.companions` | Every guard outside Whiterun (the city has its own entries) | The player joining; Kodlak Whitemane killed by the Silver Hand; his funeral at the Skyforge; the new Harbinger | `C00` 100, `C05` 1, `C06` 30 and 200 |
+| College of Winterhold | `news.college` | Every guard outside Winterhold Hold (the town has its own entries) | Snooping at Saarthal; Psijic monks seen; Winterhold blown up; the College calm again | `MG02` 200, `MG04` 200, `MG05` 30, `MG08` 200 |
+| Dawnguard | `quest.dawnguard.dawnguard` | Every guard | The Dawnguard recruiting at Fort Dawnguard | `DLC1VQ01MiscObjective` 5 |
+
+The guards' own talk about the Dark Brotherhood (Gaius Maro's supposed plot, the Sanctuary wiped out, the Brotherhood's return to Dawnstar) stays on its own keys, also at low importance.
+
+### Importance: keeping prompts lean
+
+SkyrimNet does not hand an NPC every entry whose condition passes. It scores each one against the conversation and keeps at most five that clear a minimum score. The weights are set in `Memory.yaml` under `world_knowledge`; the numbers here use the weights SkyrimNet ships and a minimum score of 0.575 (SkyrimNet's own default minimum is 0.60, which makes every threshold below a little stricter):
+
+```
+score = 0.25 x keyword match + 0.45 x embedding similarity + 0.30 x importance      kept if score >= 0.575
+```
+
+Importance is the only part of the score that does not depend on what is being said. A high-importance entry clears the bar on weak relevance and takes one of the five slots in every conversation of every NPC who can see it, so the packs set importance by audience size, measured against the placed NPC records:
+
+| Audience | Importance | Typical entries |
+|---|---|---|
+| Under 10 NPCs | 0.50-0.80 | Insider truths, personal favors, a household's own business |
+| 10-39 | 0.48-0.75 | A village, a guild, a court, a stronghold |
+| 40-129 | 0.45-0.70 | A city's people, buildings and events |
+| 130-299 | 0.43-0.60 | A hold's dungeons, mines and titles; news among all guards |
+| 300 or more | 0.45-0.50 | News for all nine holds |
+
+What it means in play, with a full keyword hit (the conversation names the entry's tags) against none:
+
+| Importance | Similarity needed, full keyword hit | Similarity needed, no keyword hit |
+|---|---|---|
+| 0.45 | 0.42 | out of reach (0.98) |
+| 0.60 | 0.32 | 0.88 |
+| 0.80 | 0.19 | 0.74 |
+
+So wide news comes up when someone names it and stays out of the way otherwise, while a person's own secret can surface on topic alone. Within a shared key the order is kept exactly as before, so every insider entry still wins over its public version. If you edit importances, keep entries of one key distinct and in that order.
 
 ---
 
 ## Stage-gated quest content
 
-Quest packs use Inja templates against `get_quest_stage(...)`. The same entry reads differently before, during, and after each quest. Example from *The Black Star*:
+Quest packs use Inja templates against `get_quest_stage(...)`. The same entry reads differently before, during, and after each quest. Example from *Return to Grace*, scoped to Svari and Addvar:
 
 ```jinja
-{% if get_quest_stage("DA01", false) == 0 %}
-A shrine to Azura stands above Winterhold. The priestess Aranea Ienith offers visions to any who climb to it. Azura herself has need of a mortal to deal with Malyn Varen, the necromancer who corrupted her Star.
-{% elif get_quest_stage("DA01", false) < 30 %}
-{{ playerName }} is hunting Azura's Star at Ilinalta's Deep, where Malyn Varen withdrew with what he stole.
-{% elif get_quest_stage("DA01", false) < 60 %}
-{{ playerName }} entered the Star itself to face Malyn Varen and chose whose hand it would be reforged in.
+{% if get_quest_stage("SolitudeFreeform03", false) < 10 %}
+Greta of Solitude says little since her brother Roggvir was executed, and she no longer goes to the Temple of the Divines. Her daughter Svari, a child, wishes she would go back, so that she would at least have people to talk to. Svari's father Addvar says Greta may just need time.
+{% elif get_quest_stage("SolitudeFreeform03", false) < 200 %}
+Greta of Solitude says little since her brother Roggvir was executed, and she no longer goes to the Temple of the Divines. Her daughter Svari, a child, has asked {{ playerName }} to convince her to go back.
 {% else %}
-The Star is reforged. {{ playerName }} dedicated it to Azura, restoring its purity, or to Nelacar, leaving it the Black Star and able to hold black souls.
+Greta has gone back to the Temple of the Divines in Solitude, which she had stopped attending after her brother Roggvir was executed. Her daughter Svari had asked {{ playerName }} to talk to her about it.
 {% endif %}
 ```
 
-NPCs answer questions about active quests with current state, not stale pre-quest setup. `{{ playerName }}` resolves to the player's character name at injection time.
+NPCs answer questions about active quests with current state, not stale pre-quest setup. `{{ playerName }}` resolves to the player's character name at injection time. Greta's own entry shares the key and carries what only she knows: that she wants her brother's hidden amulet of Talos before she will go back.
 
-Major story dungeons (Bleak Falls Barrow, Dustman's Cairn, etc.) also have stage-gated cleared / uncleared variants in the dungeon packs.
+713 entries are stage-gated against 319 quests. Outside the quest packs that includes people whose situation a quest changes (Wuunferth, Thorald Gray-Mane, Vittoria Vici, the housecarls, who exist only once the player is Thane; Kodlak Whitemane, Savos Aren, Mercer Frey, Keeper Carcette and the Dark Brotherhood Family, who die or flee during their storylines; the Brotherhood's contract targets once the contract is done) and places a quest changes (Helgen, Kolskeggr Mine, Soljund's Sinkhole, Sanuarach Mine, Honningbrew Meadery). Quests with more than one ending test each ending explicitly, so a failed or alternative outcome is not reported as the happy one.
 
 ---
 ## DEPRICATED. DO NOT USE. SKYRIMNET NOW HAS ITS OWN BULK IMPORTING TOOL!
@@ -175,7 +265,8 @@ Full details in [`install.html`](install.html).
 ├── quest-stage-reference.csv               # per-quest stage data behind the quest packs' gating
 ├── skyrimnet-bulk-importer.user.js         # Tampermonkey userscript
 └── Knowledge Packs/
-    └── Vanilla Knowledge Packs/            # the 45 .sknpack files (point the bulk importer here)
+    ├── Vanilla Knowledge Packs.zip         # the same 64 packs as one download
+    └── Vanilla Knowledge Packs/            # the 64 .sknpack files (point the bulk importer here)
         └── _VKP_-_*.sknpack
 ```
 
@@ -187,14 +278,100 @@ Drop `_VKP_-_*.sknpack` files from `Knowledge Packs/Vanilla Knowledge Packs/` in
 
 - **Vanilla Skyrim and all four DLCs** (Dawnguard, Dragonborn, Hearthfire, the base game).
 - **No modlist-specific content.** A separate Beyond Reach pack exists alongside this bundle but is not part of it.
-- **Compatible alongside other knowledge packs.** Every entry uses a unique `<category>.<hold>.<slug>` key and is faction-scoped, so it won't conflict with hand-authored or other community packs.
-- **Faction names verified** against the live SkyrimNet faction registry (via the IntelEngine plugin's `factions.yaml` and the existing knowledge entry corpus). Examples: `CrimeFactionReach`, `CrimeFactionRift`, `CrimeFactionOrcs`, `GuardFactionDawnstar`, `GuardFactionMorthal`, `GuardFactionWindhelm`.
+- **Compatible alongside other knowledge packs.** Every key has the shape `<category>.<hold or storyline>.<slug>` and every entry is faction-scoped, so it won't conflict with hand-authored or other community packs. Keys are unique per subject, not per entry: a subject with a secret has several entries on one key (see [Secrets](#secrets-split-by-who-knows)).
+- **Every reference is checked against the game's own records.** The packs are built by a script that reads the factions, quests, stages and NPC names extracted from the plugin files and refuses to write a pack if an entry names a faction that does not exist or has no members, a quest ID that does not resolve, a stage number that is not a real stage of that quest, or an `actorName` that matches no NPC. Earlier versions of this README listed `GuardFactionMorthal` as verified. It is not in the game: 29 conditions used it and never fired for Morthal's guards. Morthal and Winterhold guards are now matched with `CrimeFaction<Hold> and IsGuardFaction`.
 
 If any specific entry's `condition_expr` doesn't fire on an NPC you expect, the underlying CK faction name is the likely culprit. Edit the entry in the SkyrimNet web UI's pack editor.
 
 ---
 
 ## Changelog
+
+### Lean prompts, Dawnguard and Solstheim people (2026-12-09)
+
+SkyrimNet keeps at most five knowledge entries per reply, and importance decides which ones get in when nothing in the conversation points at them. This pass lowers importance by audience, so widely known entries stop taking those slots, and moves quest progress and dungeon interiors out of public knowledge. 1,595 entries became 1,748 across 64 packs. **Import the two new packs and re-import all 62 others:** every pack's importances changed.
+
+- **Two new packs:**
+  - **Dawnguard People and Places, 52 entries.** Fort Dawnguard's hunters, the refugees at its gate, the Volkihar court, Serana and Valerica, Dexion Evicus, Jiub and Morven Stroud of the Soul Cairn, Gelebor and Vyrthur. Places: Fort Dawnguard, Castle Volkihar, the Soul Cairn, the Forgotten Vale and the eight quest sites. Each hunter appears from the stage that brings them to the fort, and the fort's leaders are written as dead from `DLC1RV10` 100. The court is known only to the court; Valerica's full story only to Serana and Valerica.
+  - **Solstheim People and Places, 111 entries.** 31 people of Raven Rock, 34 of Tel Mithryn, Skaal Village, Thirsk Mead Hall and Frostmoon Crag, and 46 places: the settlements, the six Stones, the Temple of Miraak, Raven Rock's houses, the Bulwark and the mine, Fort Frostmoth, Hrothmund's Barrow and Nchardak. Places no Solstheim voice is shown knowing, such as Castle Karstaag, Kagrumez and Gyldenhul, get no entry.
+- **Importance set by audience.** Every entry's importance was rescaled from the old 0.45-1.00 into a band for how many NPCs can see it: under 10 NPCs 0.50-0.80, a town 0.45-0.70, a hold 0.43-0.60, the nine holds 0.45-0.50. The order within every shared key is unchanged, so insider entries still win. See [Importance](#importance-keeping-prompts-lean).
+- **Wide news merged into one rolling entry per audience.** The main story's travelling news (Helgen, the Whiterun dragon, the Greybeards, Kynesgrove, the peace council, Alduin's fall) and the Dark Brotherhood's (Vittoria Vici, the Emperor's double, the Emperor) are each one entry on a `news.*` key, rewritten at each stage, instead of one entry per event. The Companions and the College get the same for guards outside their own town. Storyline packs 262 -> 252 entries. See [News that travels](#news-that-travels).
+- **Quest progress is personal.** 35 entries no longer narrate the steps of a quest to the public. Town and hold entries keep the standing situation and public outcomes: Blood on the Ice tells the city about the murders and later who was unmasked, not the player's investigation; The Forsworn Conspiracy tells Markarth about Weylin's attack in the market, not Eltrys's leads; the Thane titles and Laid to Rest, Waking Nightmare and Movarth's Lair show only before and after. People who helped the player now say what happened rather than who did it, except where the game's own guards or townsfolk name the player.
+- **Places tell only what locals know.** Mzulft, Ansilvund, Alftand, Raldbthar, Nchuand-Zel, Mzinchaleft, High Gate Ruins, Hag Rock Redoubt, Liar's Retreat, Reachwater Rock, Snapleg Cave, Shimmermist Cave, Gloombound Mine, Northwind Mine and Bleak Falls Barrow no longer describe who or what is inside, and their tags no longer name it.
+- **Fixes:**
+  - A New Source of Stalhrim: Baldor Iron-Shaper reads as missing only until `DLC2SV02` 30, when the quest's script moves him back to the village, not until the quest ends.
+  - The guards' rolling dragon news had an `{% else %}` followed by an `{% elif %}`, which would not render past Alduin's defeat.
+- **`quest-stage-reference.csv` regenerated.** 319 quests. `dunFrostmereCryptQST` is no longer referenced.
+- **How this pass was done.** Claude placed every entry's condition against the game's NPC records to count its audience, rescaled importances by tier, and checked that no shared key changed order. The DLC packs were drafted from evidence dossiers (each NPC's factions, race and placement, every dialogue line, the quest stages that move them) in four parts against one brief, then each draft was reviewed, evaluated against every placed NPC and run through the validator and a template renderer.
+
+### Quest sweep: storylines, Solstheim and missing quests (2026-12-09)
+
+The quest records of Skyrim.esm, Dawnguard.esm and Dragonborn.esm were listed against the packs, and every quest with a story of its own that no entry covered was assigned to a pack and written from its stages, journal text, objectives and dialogue. 111 quests were referenced before; 316 are now. 1,175 entries became 1,595 across 62 packs. **Import the eight new packs, and re-import these, replacing the old ones:** the nine hold quest packs, Orc Strongholds, Dungeons of the Pale, Notable People In Dawnstar, Falkreath, Markarth, Morthal, Riften, Solitude, Whiterun, Windhelm and Winterhold, and the Falkreath Hold, Pale, Rift and Whiterun Hold settlements packs.
+
+- **Eight new packs, one per storyline:** Main Story Quests 49, Companions Quests 18, College of Winterhold Quests 43, Thieves Guild Quests 36, Dark Brotherhood Quests 63, Civil War Quests 14, Dawnguard Quests 39, Solstheim Quests 60. Members learn their storyline's business as it happens, the insiders hold its secrets on shared keys, and the public hears only what the game shows it hearing.
+- **Hold quest packs 142 -> 239.** The Rift 28 -> 70, the Reach 19 -> 43, Whiterun 23 -> 37, Haafingar 25 -> 30, Hjaalmarch 7 -> 10, the Pale 8 -> 11, Eastmarch 10 -> 12, Falkreath 10 -> 12, Winterhold 12 -> 14. New quests include Kyne's Sacred Trials, The Book of Love, Siege on the Dragon Cult, The Blessings of Nature, Collecting the Edda with Pantea's Flute and Rjorn's Drum, Rising at Dawn, A Scroll For Anska, Discerning the Transmundane and Dravynea's Frost Salts. Orc Strongholds gains The Forgemaster's Fingers. All nine Thane titles were already covered and are unchanged.
+- **News that travels.** A handful of events reach every guard, or everyone in the nine holds, from the stage at which the game's generic guard dialogue starts talking about them. Everything else stays local. See [News that travels](#news-that-travels).
+- **People who die or leave during a quest are written in the past tense from that stage on:**
+  - Kodlak Whitemane (`C04` 30).
+  - Savos Aren (`MG05` 30), Mirabelle Ervine (`MG07` 50) and Ancano (`MG08` 40); Winterhold's townsfolk stop getting their entries once the College's troubles begin.
+  - Keeper Carcette and the Hall of the Vigilant (`DLC1VQ01MiscObjective` 5).
+  - Astrid, Gabriella, Veezara, Arnbjorn and Festus Krex (`DB10` 60), and Grelod the Kind (`DB01` 30).
+  - Lucan Valerius (`MS13` 110). He had been thanked for the Golden Claw even after his death.
+  - Mercer Frey, gone at `TG07` 30 and dead at `TG09` 20.
+- **Contract targets stop being described as alive once their contract is done:** Narfi, Beitild, Hern, Anoriath, Helvard, Safia, Lurbuk and Balagog gro-Nolob.
+- **Knowledge no longer arrives early:**
+  - Orthus Endario learns of Suvaris's logbook only at `MS10` 30.
+  - Brynjolf learns the truth about Gallus only at `TG07` 30.
+  - Olfrid Battle-Born, Endon and Torsten Cruel-Sea know of their Thieves Guild dealings only once the influence job starts.
+  - Markarth learns that Fjotra is the new Sybil only once she is back (`T01` 200).
+  - Arniel Gane's Dwemer research is no longer known to the whole College and town. In the game he keeps it secret until he tells the player.
+- **Other corrections:**
+  - Whiterun as a whole no longer knows Thorald Gray-Mane is alive; the town knows only that he never came home.
+  - Louis Letrush's scheme over Frost is known only to Louis and Sibbi.
+  - Cicero waits for the Listener to bring the Binding Words.
+  - "Sabine Nyette" is now "Sabine Nytte".
+  - `DarkBrotherhoodFaction` also contains Agnis and Maluril, two contract targets, who were receiving the Family's secrets. They are now excluded.
+  - Esbern could not see his own entry, because the game lists him in `BladesFaction` at rank -1, which counts as not a member.
+- **`quest-stage-reference.csv` regenerated.** 316 quests. The accepted/done and USSEP columns are carried over for the 80 quests the original file listed and left blank for the other 236.
+- **How this pass was done.** Claude listed the uncovered quests and split 244 of them into nine groups. For each group it built an evidence dossier: stages, journal text, objectives, aliases, every dialogue and scene line, and the existing entries touching those quests. Each group was drafted separately against one brief. Every draft was then reviewed in four ways:
+  - each condition was evaluated against every placed NPC, flagging entries that reached another hold or nobody;
+  - each Skyrim-wide entry was checked against the guard line that justifies it;
+  - every reference went through the validator;
+  - the existing entries the drafts showed to be wrong were fixed.
+
+  This was not a line-by-line human review of the 420 new entries.
+- **Known gaps:**
+  - Radiant quests (repeatable jobs) and handler quests (ones that only manage other quests) have no entries, because they have no fixed story. Where a giver's errands still say something about them, they are folded into that person's standing entry instead: Neloth's research covers his staff collecting (*Azra's Staffs*), his Black Book hunting (*Lost Knowledge*) and *Wind and Sand*.
+  - The civil war after the Battle for Whiterun runs on quests reused for every hold, so no stage says which hold has fallen. Those campaigns have no entries; the truce at the peace council does.
+  - Some outcomes live only in script variables, so no condition can tell them apart. Whether Anton Virane survives *Recipe for Disaster* has no entry, and Orthorn's fate in *Hitting the Books* is told neutrally.
+  - The city guards' lines about the Thieves Guild's influence test global variables the extraction does not read, so that news stays with the Guild.
+  - Delphine and Esbern have no entry about Alduin's defeat.
+  - Reviewed and left without entries of their own:
+    - Yngol's Barrow, Silenced Tongues, Trius' Trinket, Forbidden Legend and Sanctuary (`DB02a`);
+    - the Black Books Untold Legends, The Winds of Change, The Sallow Regent, Filament and Filigree and The Hidden Twilight;
+    - The Kagrumez Gauntlet, Thirsk Rumors and The Final Descent Priest.
+
+### Full sweep against the game records (2026-12-08)
+
+Every pack was rebuilt from records extracted from the plugin files: NPC records (name, race, sex, factions, where they are placed and whether they start enabled), quests with every stage and its journal text, the dialogue each NPC speaks and is mentioned in, location and map-marker data, and interior cell contents. 45 packs and ~840 entries became 54 packs and 1,175 entries. **Re-import every pack, replacing the old ones, then delete `_VKP - Mines of Haafingar` by hand** - it has no entries left and there is no new file to replace it.
+
+- **Nine new packs: `Notable People In <Hold> Settlements`.** The city packs covered the capitals only, so nobody in Riverwood, Ivarstead or Karthwasten had an entry. Each hold now has a pack for the people who live outside its capital, scoped to their own settlement's faction and the guards posted there: Eastmarch 24, Falkreath Hold 4, Haafingar 20, Hjaalmarch 7, the Pale 9, the Reach 32, the Rift 33, Whiterun Hold 32, Winterhold Hold 3. The nine city packs stay city-only.
+- **City rosters filled in and corrected.** Windhelm 66 -> 71, Falkreath 31 -> 35, Solitude 85 -> 92, Morthal 18 -> 22, Dawnstar 29 -> 33, Markarth 86 -> 100, Riften 96 -> 106, Whiterun 80 -> 96, Winterhold 35 -> 33. Race and sex in every people entry were checked against the NPC record, and family ties against the relationship records and dialogue (Svidi is Sibbi Black-Briar's former betrothed, not his daughter).
+- **People who are not in the game were removed.** No NPC record carries these names: Lynea (Markarth), Snippy, Swims-In-Deep-Water and Viriya (Riften), Rulnik Wind-Strider (Whiterun), the Emperor's decoy as a named person (Solitude). Inge Six Fingers was spelled "Six-Fingers" throughout, which matches no NPC name.
+- **People who are not standing residents were removed.** They appear only during or after a quest, start disabled, or are hostile on sight, so an always-on entry described someone who is not there: Captain Aquilius, Vigilant Tyranus, Dryston, Kaie, Weylin and the dog Vigilance (Markarth); Drahff, Gian the Fist, Hewnon Black-Skeever, Knjakr, Syndus, Vanryth Gatharian, Orini Dral and Sarthis Idren (Riften; Sarthis is covered by *Supply and Demand*); J'datharr (Windhelm); Pelagius the Mad, Gianna and Alexia Vici (Solitude); Maurice Jondrelle (Whiterun); Gelebros, Quaranir, Tandil and Velehk Sain (Winterhold); Arcturus (Falkreath). Brelas and Malborn moved to the Haafingar settlements pack (the Thalmor Embassy) and Orthus Endario to Windhelm, where the game places them.
+- **Secrets are split by who knows.** Before, a town-scoped entry often stated the secret outright, so any citizen could tell the player who the vampire was. A secret is now two or more entries on one `knowledge_key`: the rumour for the town, the truth at a higher importance for the people the game shows to know it. 151 keys work this way. See [Secrets: split by who knows](#secrets-split-by-who-knows).
+- **Quest packs rewritten from stage journals and dialogue.** 79 quest entries became 142, mostly from splitting each quest by who knows what. Several entries described the wrong errand for their quest ID: seven of the Riften favors (`FreeformRiften03`, `04`, `06`, `07`, `08`, `12`, `13`), and in Solitude *No News is Good News* (Angeline Morrard asking Captain Aldis about her daughter Fura), *Delivery* (Sorex Vinius's rum for Falk Firebeard) and *The Spiced Wine* (Evette San's spices held by Vittoria Vici for a tariff). *A Cornered Rat* and *The Cursed Tribe* were filed under Eastmarch; both happen in the Rift and moved to the Rift pack.
+- **Endings that fail or branch are tested explicitly.** Fjotra's rescue (`T01` can end with her sold instead), Thorald Gray-Mane (`MS09` can fail), Vittoria Vici's wedding (`DB05`), Wuunferth and Calixto (`MS11`), Saadia and Kematu (`MS08`), Azura's Star (`DA01`). Housecarls and Thane titles gate on stage 25 of the hold's `Favor25x` quest, where the title is actually granted, Lydia on `MQ104 >= 160`, and Iona on `FreeformRiftenThane >= 200`.
+- **Guard scoping fixed.** `GuardFactionMorthal` does not exist in the game, so 29 Morthal conditions never matched a guard. Morthal and Winterhold guards are matched with `CrimeFaction<Hold> and IsGuardFaction`; the other seven cities keep their real `GuardFaction<City>`.
+- **Guards know their own post.** Village and camp entries are open to the guards the game actually places there, not to every guard of the hold, and to residents only where no guard is posted (Orc strongholds, roadside inns, mills, the Thalmor Embassy). Entries for the civil-war field commanders reached every guard in Skyrim through the army factions and now exclude members of other holds. Each condition was then evaluated against every placed NPC record: the only hold-pack entries a faction clause still opens to another hold's guards are General Tullius, Legate Rikke and Galmar Stone-Fist, on purpose. See [Guards know their own post](#guards-know-their-own-post).
+- **Village people are known in their village.** Fifteen innkeepers, village heads and the like were open to their whole hold through `CrimeFaction<Hold>`. They are now scoped like their neighbours: Delphine reaches 18 named NPCs instead of 114. The hold-wide scope had also missed people who belong to the place but not to the hold's crime faction (Barknar in Ivarstead, Balagog gro-Nolob at the Nightgate Inn, and every Vigilant of Stendarr for Keeper Carcette); they now receive the entry.
+- **Dungeons and mines sit in the hold they are physically in.** Hold was taken from the exterior cell the map marker stands in, not from the location's name. Morvunskar and Lost Knife Hideout moved to Eastmarch, Bonechill Passage to Falkreath Hold, Shrouded Grove to the Pale, Yngvild and Whistling Mine to Winterhold Hold, Forelhost to the Rift, Mor Khazgur Mine to the Reach, Dead Men's Respite to Hjaalmarch. That gave Winterhold Hold its first mine pack and left Haafingar's empty, so `_VKP - Mines of Haafingar` is gone. Dungeon packs: Eastmarch 14 -> 23, Winterhold Hold 11 -> 12, the Rift 17 -> 18, Haafingar 12 -> 11, the Reach 16 -> 15, Whiterun Hold 17 -> 15; the rest unchanged in count.
+- **Directions come from map coordinates.** Every "north of X" in the dungeon and mine packs is computed from map-marker positions and given from the hold capital where that is the natural reference, otherwise from the nearest village.
+- **Building layouts verified, flavour kept.** Layout entries were checked against the interior cells (who is placed there, what each cell connects to and what it contains) and invented rooms and residents removed. Buildings: Windhelm 11 -> 18, Falkreath 7 -> 10, Morthal 6 -> 9, Dawnstar 7 -> 13, Markarth 11 -> 18, Riften 19 -> 25; Solitude, Whiterun and Winterhold unchanged in count.
+- **Orc Strongholds 5 -> 9.** Each stronghold's public description is separate from what only its own tribe knows (Largashbur's curse, the fate of Chief Mauhulakh's wives at Narzulbur).
+- **`quest-stage-reference.csv` regenerated.** 111 quests, with the thresholds each entry now uses. The stage, journal and Complete Quest columns are read from the records and match the previous file for every quest that was already listed. The accepted/done and USSEP columns are carried over for those quests and left blank for the 32 new ones, because USSEP records were not part of this extraction.
+- **How this pass was done, and what that means.** Claude extracted the records, cut them into about a hundred evidence slices, had each slice rewritten separately against the same brief, built every pack through the validator described under [Compatibility and scope](#compatibility-and-scope), and reviewed the result with targeted scans (secrets in publicly scoped text, every stage gate against its journal entry, every dropped entry traced to where it went) and by reading the quest packs in full. It was not a line-by-line human review of all 1,175 entries, and it has not had the per-entry UESP check that `_gaius` gave earlier versions.
+- **Known gaps.** A few NPCs whose presence hangs on an enable marker rather than on a quest stage are described without a gate: Captain Aldis, Ravyn Imyan and Arnskar Ember-Master. Syndus and Vanryth Gatharian, who like Arnskar set up shop in the Ragged Flagon only as the Thieves Guild recovers, have no entry at all, because there is no single stage to gate them on. The Falkreath Hold settlements pack holds only Half-Moon Mill. The villagers of Helgen have no entries: they exist only for the opening.
 
 ### Quest text follow-up: hooks read as acceptance (2026-08-31)
 

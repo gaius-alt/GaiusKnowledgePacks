@@ -1,228 +1,813 @@
 {
   "skyrimnet_knowledge_pack": {
     "author": "_gaius",
-    "description": "Quests in the Reach — Markarth, the Silver-Blood family, the Forsworn, and Molag Bal's house. Personal favors scoped to involved NPCs; Forsworn arc stays hold-wide.",
-    "entry_count": 12,
-    "exported_at": "2026-05-18T04:54:36Z",
+    "description": "Quests in the Reach - Markarth, the Silver-Blood family, the Forsworn, and Molag Bal's house. Personal favors scoped to involved NPCs; Forsworn arc stays hold-wide.",
+    "entry_count": 43,
+    "exported_at": "2026-12-10T01:25:07Z",
     "format_version": 2,
     "name": "_VKP - Reach Quests",
     "npc_groups": [],
-    "version": "1.0.0",
+    "version": "1.1.0",
     "entries": [
       {
         "always_inject": false,
-        "condition_expr": "actorName == \"Calcelmo\" or actorName == \"Aicantar\"",
-        "content": "{% if get_quest_stage(\"FreeformMarkarthO\", false) < 20 %}Calcelmo at the Understone Keep has a problem in his Dwemer Museum — a giant frostbite spider named Nimhe has built a nest in the dig.{% else %}{{ playerName }} killed Nimhe and freed Calcelmo's dig.{% endif %}",
+        "condition_expr": "actorName == \"Calcelmo\"",
+        "content": "{% if get_quest_stage(\"FreeformMarkarthO\", false) < 10 %}A giant spider that Calcelmo's workers call Nimhe, the poisoned one, lairs in Nchuand-Zel and has interfered with his excavations there for months. Calcelmo offers entry to his excavation site and his Dwemer Museum to whoever deals with her.{% elif get_quest_stage(\"FreeformMarkarthO\", false) < 20 %}Calcelmo has given {{ playerName }} the key to his excavation site to kill Nimhe, the giant spider in Nchuand-Zel that has interfered with his excavations for months. He has promised entry to his Dwemer Museum once she is dead.{% else %}{{ playerName }} killed Nimhe, the giant spider that had interfered with Calcelmo's excavations in Nchuand-Zel for months. As promised, Calcelmo handed over the key to his Dwemer Museum.{% endif %}",
         "display_name": "Nimhe, the Poisoned One",
         "emotion": "",
-        "importance": 0.65,
+        "importance": 0.61,
         "knowledge_key": "quest.reach.nimhe",
         "location": "",
         "tags": [
-          "reach",
-          "assassination",
-          "collecting",
-          "dwemer",
-          "favor"
+          "Nimhe",
+          "Calcelmo",
+          "Nchuand-Zel",
+          "giant spider",
+          "Dwemer Museum",
+          "excavation"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
-        "condition_expr": "actorName == \"Ogmund\"",
-        "content": "{% if get_quest_stage(\"FreeformMarkarthN\", false) < 200 %}Ogmund the skald in Markarth has been targeted by Forsworn — they left him a warning. He's asking for someone to deliver a message back, on his behalf.{% else %}{{ playerName }} dealt with the Forsworn message-leavers for Ogmund.{% endif %}",
+        "condition_expr": "actorName == \"Moth gro-Bagol\"",
+        "content": "{% if get_quest_stage(\"FreeformMarkarthN\", false) < 10 %}Moth gro-Bagol, a smith in Markarth, needs a Daedra's Heart because the Jarl wants his new sword cooled in blood. Moth would rather cool his metal in water, but he offers heavy armor to whoever brings him a heart.{% elif get_quest_stage(\"FreeformMarkarthN\", false) < 20 %}Moth gro-Bagol has struck a deal with {{ playerName }}: a Daedra's Heart in exchange for armor. The Jarl wants his new sword cooled in blood, and Moth needs the heart to do it.{% elif get_quest_stage(\"FreeformMarkarthN\", false) == 20 %}{{ playerName }} brought Moth gro-Bagol the Daedra's Heart he needed to cool the Jarl's new sword in blood, and Moth paid with some of his best armor.{% else %}Moth gro-Bagol, a smith in Markarth, wanted a Daedra's Heart so that he could cool the Jarl's new sword in blood, as the Jarl asked.{% endif %}",
         "display_name": "Coated in Blood",
         "emotion": "",
-        "importance": 0.65,
+        "importance": 0.61,
         "knowledge_key": "quest.reach.coated_in_blood",
         "location": "",
         "tags": [
-          "reach",
-          "delivery",
-          "forsworn",
-          "favor",
-          "misc_quest"
+          "Moth gro-Bagol",
+          "Daedra's Heart",
+          "Jarl's sword",
+          "armor",
+          "smith"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
-        "condition_expr": "actorName == \"Hogni Red-Arm\"",
-        "content": "{% if get_quest_stage(\"FreeformMarkarthM\", false) < 200 %}Hogni Red-Arm in Markarth lost his coinpurse to a passing thief and is asking for someone with a sharper eye to retrieve it.{% else %}{{ playerName }} recovered Hogni's stolen coinpurse.{% endif %}",
+        "condition_expr": "actorName == \"Ondolemar\"",
+        "content": "{% if get_quest_stage(\"FreeformMarkarthM\", false) < 10 %}Ondolemar, sent to lead the Thalmor's interests in Markarth and root out Talos worship, is certain that Ogmund, the old and respected skald, worships Talos in his home. The Jarl has been hesitant to call for Ogmund's arrest, so Ondolemar wants proof taken from the skald's house.{% elif get_quest_stage(\"FreeformMarkarthM\", false) < 20 %}Ondolemar has asked {{ playerName }} to break into the home of Ogmund the skald and bring back evidence that the old man worships Talos, since the Jarl has been hesitant to call for his arrest.{% elif get_quest_stage(\"FreeformMarkarthM\", false) == 20 %}{{ playerName }} brought Ondolemar an Amulet of Talos found in the house of Ogmund the skald. Ondolemar says it is all he needs to have Ogmund taken care of, and he paid for the work on behalf of the Thalmor.{% else %}Ondolemar wanted proof that Ogmund the skald worships Talos in his home, but no such evidence ever reached him.{% endif %}",
         "display_name": "Search and Seizure",
         "emotion": "",
-        "importance": 0.6,
+        "importance": 0.58,
         "knowledge_key": "quest.reach.search_and_seizure",
         "location": "",
         "tags": [
-          "reach",
-          "fetch",
-          "favor",
-          "misc_quest",
-          "side_quest"
+          "Ondolemar",
+          "Ogmund",
+          "Talos",
+          "Thalmor",
+          "Amulet of Talos",
+          "evidence"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
         "condition_expr": "actorName == \"Ghorza gra-Bagol\" or actorName == \"Tacitus Sallustius\"",
-        "content": "{% if get_quest_stage(\"FreeformMarkarthL\", false) < 200 %}Ghorza gra-Bagol, the smith at the Smelter in Markarth, wants a teaching book for her Imperial apprentice Tacitus.{% else %}{{ playerName }} brought Ghorza the book her apprentice needed.{% endif %}",
+        "content": "{% if get_quest_stage(\"FreeformMarkarthL\", false) < 10 %}Ghorza gra-Bagol, a blacksmith in Markarth, keeps showing her Imperial apprentice Tacitus how to treat the iron, and he never gets it. She recalls that Imperial smiths in the Legion read books when they could not set their hammers straight, and wants a copy of The Last Scabbard of Akrash for him.{% elif get_quest_stage(\"FreeformMarkarthL\", false) < 20 %}Ghorza gra-Bagol has asked {{ playerName }} to bring her a book called The Last Scabbard of Akrash if one turns up. Her apprentice Tacitus is not learning smithing by example, and she hopes he can learn it from a book.{% elif get_quest_stage(\"FreeformMarkarthL\", false) == 20 %}{{ playerName }} brought Ghorza gra-Bagol a copy of The Last Scabbard of Akrash, the book she wanted for her apprentice Tacitus.{% else %}Ghorza gra-Bagol wanted a copy of The Last Scabbard of Akrash for her apprentice Tacitus, who was not learning smithing by example.{% endif %}",
         "display_name": "Skilled Apprenticeship",
         "emotion": "",
-        "importance": 0.6,
+        "importance": 0.58,
         "knowledge_key": "quest.reach.skilled_apprenticeship",
         "location": "",
         "tags": [
-          "reach",
-          "fetch",
-          "smithing",
-          "favor",
-          "misc_quest"
+          "Ghorza gra-Bagol",
+          "Tacitus",
+          "apprentice",
+          "The Last Scabbard of Akrash",
+          "book",
+          "smithing"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
-        "condition_expr": "actorName == \"Bothela\" or actorName == \"Muiri\"",
-        "content": "{% if get_quest_stage(\"FreeformMarkarthJ\", false) < 20 %}Bothela at the Hag's Cure in Markarth has a discreet delivery she'd rather not handle in person.{% else %}{{ playerName }} handled Bothela's discreet delivery in Markarth.{% endif %}",
+        "condition_expr": "actorName == \"Bothela\"",
+        "content": "{% if get_quest_stage(\"FreeformMarkarthJ\", false) < 10 %}Bothela, the old woman who keeps the Hag's Cure in Markarth, has made a little potion for the Jarl's steward to solve a private problem of his. Nobody likes to admit buying from her, so she wants it handed to him quietly.{% elif get_quest_stage(\"FreeformMarkarthJ\", false) < 20 %}Bothela has given {{ playerName }} a potion to hand to the Jarl's steward, with word that it should solve that problem he has.{% else %}{{ playerName }} carried Bothela's potion to the Jarl's steward for her. It was meant to solve a private problem of his, and he paid for the discretion.{% endif %}",
         "display_name": "Bothela's Discreet Delivery",
         "emotion": "",
-        "importance": 0.55,
+        "importance": 0.56,
         "knowledge_key": "quest.reach.bothelas_delivery",
         "location": "",
         "tags": [
-          "reach",
-          "delivery",
-          "favor",
-          "misc_quest",
-          "side_quest"
+          "Bothela",
+          "Hag's Cure",
+          "potion",
+          "steward",
+          "delivery"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
         "condition_expr": "actorName == \"Lisbet\"",
-        "content": "{% if get_quest_stage(\"FreeformMarkarthE\", false) < 20 %}Lisbet at Arnleif and Sons in Markarth is missing a shipment of Dibella statues. She'd appreciate someone tracking it down.{% else %}{{ playerName }} recovered Lisbet's missing shipment of Dibella statues.{% endif %}",
+        "content": "{% if get_quest_stage(\"FreeformMarkarthE\", false) < 10 %}Lisbet's store in Markarth has seen better days. She says it would be on its feet by now if her last shipment, a specially made statuette of Dibella, had not been lost to Forsworn attacks, and she will pay a sellsword to recover it from them.{% elif get_quest_stage(\"FreeformMarkarthE\", false) < 20 %}Lisbet has hired {{ playerName }} to recover her lost shipment, a specially made statuette of Dibella, from the Forsworn who took it. She has a sum of gold waiting for its return.{% else %}{{ playerName }} found Lisbet's statuette of Dibella in a Forsworn camp and brought it back to her. Lisbet paid for the work and says the little gold statue will keep her store afloat for a while.{% endif %}",
         "display_name": "Lisbet's Missing Shipment",
         "emotion": "",
-        "importance": 0.55,
+        "importance": 0.56,
         "knowledge_key": "quest.reach.lisbets_shipment",
         "location": "",
         "tags": [
-          "reach",
-          "fetch",
-          "favor",
-          "misc_quest",
-          "side_quest"
+          "Lisbet",
+          "shipment",
+          "Dibella statue",
+          "Forsworn",
+          "store"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
-        "condition_expr": "actorName == \"Lisbet\" or actorName == \"Calcelmo\"",
-        "content": "{% if get_quest_stage(\"FreeformMarkarthD\", false) < 200 %}Lisbet at Arnleif and Sons has an artifact to deliver to Calcelmo at the Understone Keep — Calcelmo is the kind of customer who pays well for the right thing.{% else %}{{ playerName }} delivered the artifact to Calcelmo for Lisbet.{% endif %}",
+        "condition_expr": "actorName == \"Kerah\" or actorName == \"Calcelmo\"",
+        "content": "{% if get_quest_stage(\"FreeformMarkarthD\", false) < 10 %}Kerah, who runs the jewelry stall in Markarth's market, has a ring waiting for Calcelmo that he keeps forgetting to pick up. She would gladly have someone carry it to him.{% elif get_quest_stage(\"FreeformMarkarthD\", false) < 20 %}Kerah has given {{ playerName }} a ring to deliver to Calcelmo, who keeps forgetting to pick it up from her jewelry stall. She warns that he can be a bit difficult.{% elif get_quest_stage(\"FreeformMarkarthD\", false) == 20 %}{{ playerName }} delivered Kerah's ring to Calcelmo, who had kept forgetting to pick it up and paid some gold for the trouble.{% else %}Kerah had a ring for Calcelmo, who kept forgetting to pick it up from her jewelry stall in Markarth's market.{% endif %}",
         "display_name": "Delivery to Calcelmo",
         "emotion": "",
-        "importance": 0.55,
+        "importance": 0.56,
         "knowledge_key": "quest.reach.calcelmo_delivery",
         "location": "",
         "tags": [
-          "reach",
+          "Kerah",
+          "Calcelmo",
+          "ring",
           "delivery",
-          "artifact",
-          "favor",
-          "misc_quest"
+          "jewelry stall"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionReach\") or is_in_faction(actorUUID, \"TownMarkarthFaction\")",
-        "content": "{% if get_quest_stage(\"MS01\", false) < 20 %}A man named Eltrys is asking questions in the Shrine of Talos in Markarth about a string of murders by a man with a strange knife. The Silver-Bloods would prefer no one notice.{% elif get_quest_stage(\"MS01\", false) < 95 %}{{ playerName }} is tracing the Forsworn conspiracy through Margret, Weylin, and the Silver-Bloods who run Markarth from the shadows.{% else %}Eltrys is dead. {{ playerName }} was framed for his murder and dragged to Cidhna Mine — exactly as the Silver-Bloods wanted. The Forsworn Conspiracy has closed.{% endif %}",
+        "condition_expr": "is_in_faction(actorUUID, \"TownMarkarthFaction\") or is_in_faction(actorUUID, \"GuardFactionMarkarth\") or actorName == \"Urzoga gra-Shugurz\" or actorName == \"Kibell\"",
+        "content": "{% if get_quest_stage(\"MS01\", false) < 10 %}The Forsworn are a danger in the hills and along the roads of the Reach, but Markarth itself is held to be safe from them.{% else %}In broad daylight in Markarth's marketplace a smelter worker named Weylin attacked Margret, a woman visiting from Cyrodiil, shouting that he was one of the Forsworn. Weylin is dead, and people are shaken to think the Forsworn are inside the city.{% endif %}",
         "display_name": "The Forsworn Conspiracy",
         "emotion": "",
-        "importance": 0.9,
+        "importance": 0.66,
         "knowledge_key": "quest.reach.forsworn_conspiracy",
         "location": "",
         "tags": [
-          "reach",
-          "prison",
-          "forsworn",
-          "silver_blood",
-          "favor"
+          "Forsworn",
+          "Weylin",
+          "Margret",
+          "marketplace attack",
+          "Eltrys",
+          "murder"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionReach\") or is_in_faction(actorUUID, \"TownMarkarthFaction\")",
-        "content": "{% if get_quest_stage(\"MS02\", false) < 5 %}The Silver-Bloods use Cidhna Mine to make problems disappear. Ask the wrong questions in Markarth — about the Forsworn, about the murders, about the family — and a man is sentenced to the deep of it and forgotten.{% elif get_quest_stage(\"MS02\", false) < 100 %}{{ playerName }} has been thrown into Cidhna Mine, sentenced to the deep of the Silver-Bloods' prison and stripped of everything. No one walks back out of that mine without Madanach's leave.{% else %}Cidhna Mine has burned. {{ playerName }} broke out with Madanach's Forsworn — slaughtering the Silver-Bloods — or turned on them and killed Madanach in his cell. The Reach won't forget either choice.{% endif %}",
+        "condition_expr": "actorName == \"Eltrys\"",
+        "content": "{% if get_quest_stage(\"MS01\", false) < 20 %}Eltrys, who used to cast silver ingots at Markarth's smelter, has spent years trying to learn who is behind the Forsworn killings in the city. All he has found is murder and blood.{% else %}Eltrys has met {{ playerName }} in secret at the Shrine of Talos in Markarth and asked for help: to find out why Margret was attacked and who is behind Weylin and the Forsworn. He pays for whatever is learned.{% endif %}",
+        "display_name": "The Forsworn Conspiracy - Eltrys",
+        "emotion": "",
+        "importance": 0.77,
+        "knowledge_key": "quest.reach.forsworn_conspiracy",
+        "location": "",
+        "tags": [
+          "Eltrys",
+          "Shrine of Talos",
+          "Forsworn",
+          "Weylin",
+          "Margret",
+          "murders"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Thonar Silver-Blood\" or actorName == \"Madanach\"",
+        "content": "{% if get_quest_stage(\"MS02\", false) < 100 %}When the Forsworn uprising was crushed, Thonar Silver-Blood had the execution of their king Madanach stayed and kept him in Cidhna Mine, Thonar's own prison. By their secret bargain Madanach was to turn the rage of the Forsworn on Thonar's enemies and spare his allies, and he has directed the Forsworn killings inside Markarth from the mine.{% else %}After the Forsworn uprising was crushed, Thonar Silver-Blood spared their king Madanach from execution and kept him in Cidhna Mine on a secret bargain: Madanach would turn the Forsworn on Thonar's enemies and spare his allies. The Forsworn killings inside Markarth were directed from the mine. That arrangement has ended.{% endif %}",
+        "display_name": "The Forsworn Conspiracy - Thonar and Madanach",
+        "emotion": "",
+        "importance": 0.78,
+        "knowledge_key": "quest.reach.forsworn_conspiracy",
+        "location": "",
+        "tags": [
+          "Thonar Silver-Blood",
+          "Madanach",
+          "King in Rags",
+          "Cidhna Mine",
+          "Forsworn",
+          "bargain"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Nepos the Nose\"",
+        "content": "Nepos the Nose, long settled in Markarth and well respected among the natives of the Reach, secretly serves Madanach, the King in Rags, who lives on inside Cidhna Mine. For almost twenty years Nepos has received Madanach's messages and handed out his orders to Forsworn in the city, sending the young, Weylin among them, to kill and to die.",
+        "display_name": "The Forsworn Conspiracy - Nepos",
+        "emotion": "",
+        "importance": 0.8,
+        "knowledge_key": "quest.reach.forsworn_conspiracy",
+        "location": "",
+        "tags": [
+          "Nepos the Nose",
+          "Madanach",
+          "King in Rags",
+          "Forsworn",
+          "Weylin",
+          "orders"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownMarkarthFaction\") or is_in_faction(actorUUID, \"GuardFactionMarkarth\") or actorName == \"Urzoga gra-Shugurz\" or actorName == \"Kibell\"",
+        "content": "{% if get_quest_stage(\"MS02\", false) == 100 %}Madanach, the Forsworn King in Rags, has broken out of Cidhna Mine with his Forsworn, and many died in the breakout. The guards now say Madanach was behind the murders in Markarth.{% else %}Cidhna Mine is Markarth's prison, a silver mine belonging to the Silver-Blood family. Those who break the law in Markarth are sent down into it, and the guards say no one escapes.{% endif %}",
         "display_name": "No One Escapes Cidhna Mine",
         "emotion": "",
-        "importance": 0.9,
+        "importance": 0.66,
         "knowledge_key": "quest.reach.no_one_escapes_cidhna_mine",
         "location": "",
         "tags": [
-          "reach",
-          "assassination",
+          "Cidhna Mine",
           "prison",
-          "forsworn",
-          "silver_blood",
-          "Madanach"
+          "Madanach",
+          "Silver-Blood",
+          "Eltrys",
+          "escape"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
-        "condition_expr": "actorName == \"Logrolf\" or actorName == \"Tyranus\" or actorName == \"Molag Bal\"",
-        "content": "{% if get_quest_stage(\"DA10\", false) < 10 %}A Vigilant of Stendarr named Tyranus is asking around Markarth about an abandoned house. Something inside it has the priests of the Vigil worried.{% elif get_quest_stage(\"DA10\", false) < 200 %}Tyranus is dead — Molag Bal trapped {{ playerName }} in the abandoned house and demands the priest of Boethiah, Logrolf, be brought back to receive a beating.{% else %}{{ playerName }} chose Molag Bal's offer or turned on him. The Mace of Molag Bal is loose in Skyrim either way.{% endif %}",
+        "condition_expr": "is_in_faction(actorUUID, \"TownCidhnaMinePrisonerFaction\") or actorName == \"Madanach\"",
+        "content": "{% if get_quest_stage(\"MS02\", false) < 100 %}Madanach, the King in Rags who once held all the Reach, is alive inside Cidhna Mine and still commands the Forsworn from there. Borkul the Beast guards the way to him, and no prisoner reaches Madanach without getting past Borkul.{% elif get_quest_stage(\"MS02\", false) == 100 %}Madanach, the King in Rags, led his Forsworn out of Cidhna Mine, and {{ playerName }}, who helped him, escaped with them. Madanach had the Forsworn take the blame for the crimes laid on {{ playerName }} in the Reach.{% else %}{{ playerName }} turned on Madanach, the King in Rags, inside Cidhna Mine and became the enemy of his Forsworn there.{% endif %}",
+        "display_name": "No One Escapes Cidhna Mine - The King in Rags",
+        "emotion": "",
+        "importance": 0.77,
+        "knowledge_key": "quest.reach.no_one_escapes_cidhna_mine",
+        "location": "",
+        "tags": [
+          "Madanach",
+          "King in Rags",
+          "Cidhna Mine",
+          "Borkul the Beast",
+          "Forsworn",
+          "prisoners"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownMarkarthFaction\") or is_in_faction(actorUUID, \"GuardFactionMarkarth\") or actorName == \"Urzoga gra-Shugurz\" or actorName == \"Kibell\"",
+        "content": "{% if get_quest_stage(\"DA10\", false) < 10 %}Talk in Markarth is that a witchhunter from the Priesthood of Stendarr is in town and keeps asking about the old abandoned house.{% else %}The witchhunter Tyranus, a Vigilant of Stendarr who had been asking about Markarth's old abandoned house, went inside to search it{% if get_quest_stage(\"DA10\", false) >= 70 %} and has not been seen in the city since{% endif %}.{% endif %}",
         "display_name": "The House of Horrors",
         "emotion": "",
-        "importance": 0.85,
+        "importance": 0.59,
         "knowledge_key": "quest.reach.house_of_horrors",
         "location": "",
         "tags": [
-          "reach",
-          "fetch",
-          "daedric",
-          "Boethiah",
-          "Molag Bal"
+          "abandoned house",
+          "Tyranus",
+          "Vigilant of Stendarr",
+          "witchhunter",
+          "Markarth"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
-        "condition_expr": "actorName == \"Verulus\" or actorName == \"Eola\"",
-        "content": "{% if get_quest_stage(\"DA11\", false) < 100 %}Brother Verulus, priest of Arkay in Markarth's Hall of the Dead, has barred the doors. Bodies have been disappearing — and something in the catacombs has a taste for them.{% else %}{{ playerName }} dealt with the Namira cultists in Markarth's Hall of the Dead — by joining the Feast and taking the Ring of Namira, or by slaying them.{% endif %}",
+        "condition_expr": "actorName == \"Molag Bal\" or actorName == \"Vigilant Tyranus\" or (actorName == \"Logrolf the Willful\" and get_quest_stage(\"DA10\", false) >= 100)",
+        "content": "{% if get_quest_stage(\"DA10\", false) < 10 %}The Vigilant Tyranus of the Vigil of Stendarr believes the old abandoned house in Markarth was used for Daedra worship and evil rites, and he is about to go inside and search it.{% elif get_quest_stage(\"DA10\", false) < 70 %}The Vigilant Tyranus and {{ playerName }} are searching the old abandoned house in Markarth, which the Vigil of Stendarr believes was used for Daedra worship.{% elif get_quest_stage(\"DA10\", false) < 80 %}The old abandoned house in Markarth holds an altar of Molag Bal, the Daedric Lord of Domination. His voice set the Vigilant Tyranus and {{ playerName }} against each other inside, and Tyranus is dead.{% elif get_quest_stage(\"DA10\", false) < 200 %}Molag Bal, the Daedric Lord of Domination, has an altar in the abandoned house in Markarth that Boethiah's priest Logrolf the Willful desecrated. Molag Bal sent {{ playerName }} to free the captive Logrolf so that he would return to the altar, where Molag Bal means to make him submit and give up his soul.{% elif get_quest_stage(\"DA10\", false) == 200 %}Logrolf the Willful, the priest of Boethiah who desecrated Molag Bal's altar in the abandoned house in Markarth, was trapped there, beaten into submission and killed by {{ playerName }}. Molag Bal rewarded {{ playerName }} with his mace.{% elif get_quest_stage(\"DA10\", false) == 500 %}The Vigilant Tyranus is dead, and his search of the abandoned house in Markarth for signs of Daedra worship ended with him.{% else %}Logrolf the Willful, the priest of Boethiah who desecrated Molag Bal's altar in the abandoned house in Markarth, is dead, and whatever Molag Bal planned for him is over.{% endif %}",
+        "display_name": "The House of Horrors - Molag Bal's Altar",
+        "emotion": "",
+        "importance": 0.72,
+        "knowledge_key": "quest.reach.house_of_horrors",
+        "location": "",
+        "tags": [
+          "Molag Bal",
+          "abandoned house",
+          "Logrolf",
+          "Tyranus",
+          "Boethiah",
+          "altar",
+          "mace"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownMarkarthFaction\") or is_in_faction(actorUUID, \"GuardFactionMarkarth\") or actorName == \"Urzoga gra-Shugurz\" or actorName == \"Kibell\"",
+        "content": "{% if get_quest_stage(\"DA11\", false) == 100 %}Brother Verulus, the priest of Arkay who kept Markarth's Hall of the Dead, has left the city and has not come back.{% elif get_quest_stage(\"DA11Intro\", false) < 20 %}Markarth's Hall of the Dead is closed by order of the Jarl. Brother Verulus, the priest of Arkay who keeps it, lets no one in and will not say why, which has not made him popular. Talk at the inn is that something happened down there.{% else %}Markarth's Hall of the Dead was closed for a time by order of the Jarl, and Brother Verulus has opened it again.{% endif %}",
         "display_name": "The Taste of Death",
         "emotion": "",
-        "importance": 0.8,
+        "importance": 0.56,
         "knowledge_key": "quest.reach.taste_of_death",
         "location": "",
         "tags": [
-          "reach",
-          "assassination",
-          "daedric",
-          "Namira",
-          "favor"
+          "Hall of the Dead",
+          "Brother Verulus",
+          "Arkay",
+          "closed",
+          "Markarth"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionReach\") or is_in_faction(actorUUID, \"TownMarkarthFaction\")",
-        "content": "{% if get_quest_stage(\"Favor250\", false) == 0 %}Jarl Igmund — or Thongvor Silver-Blood after the Civil War — may grant the title of Thane to those who serve the Reach. The bar is high in a hold this fractious.{% elif get_quest_stage(\"Favor250\", false) < 200 %}The Jarl asked {{ playerName }} to do more for the Reach before any thaneship could be granted.{% else %}{{ playerName }} has been named Thane of the Reach. The Forsworn and the Silver-Bloods will both have opinions about it.{% endif %}",
+        "condition_expr": "actorName == \"Brother Verulus\"",
+        "content": "{% if get_quest_stage(\"DA11Intro\", false) < 10 %}Brother Verulus, the priest of Arkay, has closed Markarth's Hall of the Dead by order of the Jarl because something has been disturbing the dead laid there. He does not know what it is and turns away anyone who asks to go in.{% elif get_quest_stage(\"DA11Intro\", false) < 20 %}Brother Verulus has given {{ playerName }} the key to Markarth's Hall of the Dead to find out what is happening to the dead there.{% else %}{{ playerName }} told Brother Verulus that the Hall of the Dead is safe. He opened it again and gave his amulet in thanks.{% endif %}",
+        "display_name": "The Taste of Death - Brother Verulus",
+        "emotion": "",
+        "importance": 0.66,
+        "knowledge_key": "quest.reach.taste_of_death",
+        "location": "",
+        "tags": [
+          "Brother Verulus",
+          "Hall of the Dead",
+          "Arkay",
+          "the dead",
+          "key"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"DA11CannibalFaction\") or actorName == \"Eola\"",
+        "content": "{% if get_quest_stage(\"DA11\", false) < 10 %}Eola leads a coven that worships Namira, the Lady of Decay, by feasting on the flesh of the dead. The dead stirred in Reachcliff Cave, where the coven gathers, and drove her out, so she has been feeding in Markarth's Hall of the Dead.{% elif get_quest_stage(\"DA11\", false) < 30 %}Eola has drawn {{ playerName }} toward the worship of Namira, the Lady of Decay, and wants their help clearing the draugr out of Reachcliff Cave so that her coven can feast there again. She has left Markarth's dead alone since.{% elif get_quest_stage(\"DA11\", false) < 60 %}Eola has chosen Brother Verulus, the priest of Arkay from Markarth, as the coven's feast. {{ playerName }} is to pay him and lure him to the Shrine of Namira in Reachcliff Cave on the pretext of exploring an old cavern for treasure.{% elif get_quest_stage(\"DA11\", false) < 100 %}Brother Verulus lies dead at the Shrine of Namira in Reachcliff Cave, and the coven waits for {{ playerName }} to feast on his body and complete the initiation.{% elif get_quest_stage(\"DA11\", false) == 100 %}{{ playerName }} lured Brother Verulus to the Shrine of Namira in Reachcliff Cave, where he was killed and eaten. {{ playerName }} feasted with Eola's coven and now keeps Namira's ring as her champion.{% else %}Eola's coven worshipped Namira, the Lady of Decay, by feasting on the flesh of the dead at her shrine in Reachcliff Cave.{% endif %}",
+        "display_name": "The Taste of Death - Namira's Coven",
+        "emotion": "",
+        "importance": 0.69,
+        "knowledge_key": "quest.reach.taste_of_death",
+        "location": "",
+        "tags": [
+          "Eola",
+          "Namira",
+          "cannibals",
+          "Reachcliff Cave",
+          "Brother Verulus",
+          "coven"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionReach\") or (is_in_faction(actorUUID, \"TownMarkarthFaction\") or is_in_faction(actorUUID, \"GuardFactionMarkarth\") or actorName == \"Urzoga gra-Shugurz\" or actorName == \"Kibell\")",
+        "content": "{% if get_quest_stage(\"Favor250\", false) < 25 %}The Jarl of the Reach has room at court for a new Thane. The title is mainly an honor, and it goes only to someone who is known throughout the hold for helping its people and who owns property in Markarth.{% else %}The Jarl has named {{ playerName }} Thane of the Reach, granting a housecarl and a weapon from the armory as a badge of office. The guards have been told of the new title.{% endif %}",
         "display_name": "Thane of the Reach",
         "emotion": "",
-        "importance": 0.85,
+        "importance": 0.63,
         "knowledge_key": "quest.reach.thane_of_the_reach",
         "location": "",
         "tags": [
-          "reach",
-          "thane",
-          "jarl_court",
-          "forsworn",
-          "silver_blood"
+          "Thane",
+          "Thane of the Reach",
+          "Jarl",
+          "housecarl",
+          "Markarth",
+          "title"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Sam Guevenne\" or actorName == \"Sanguine\"",
+        "content": "{% if get_quest_stage(\"DA14\", false) < 5 %}Sam Guevenne, a Breton, offers drinkers a friendly drinking contest with a staff as the prize, pouring a special and very strong brew. In truth he is Sanguine, the Daedric Prince of Debauchery, in disguise.{% elif get_quest_stage(\"DA14\", false) < 135 %}Sam Guevenne, who is in truth Sanguine, the Daedric Prince of Debauchery, shared a drinking contest with {{ playerName }} over a staff, then took {{ playerName }} off to a place where the wine flows like water. The night ran wild across Skyrim, and {{ playerName }} woke in the Temple of Dibella in Markarth remembering none of it, with Sam and the staff gone.{% elif get_quest_stage(\"DA14\", false) < 175 %}Sam Guevenne, who is in truth Sanguine, the Daedric Prince of Debauchery, led {{ playerName }} on a drunken night of revelry across Skyrim and then vanished with the staff he promised. He waits for {{ playerName }} at Morvunskar.{% elif get_quest_stage(\"DA14\", false) == 175 %}Sanguine, the Daedric Prince of Debauchery, has revealed to {{ playerName }} that he was Sam Guevenne all along. He led {{ playerName }} on a night of revelry across Skyrim to spread merriment, and decided {{ playerName }} would make a more interesting bearer of his not-quite-holy staff.{% else %}Sanguine, the Daedric Prince of Debauchery, was Sam Guevenne all along. He led {{ playerName }} on a night of revelry across Skyrim, the best entertainment he has had in a hundred years, and at Morvunskar gave {{ playerName }} his staff, the Sanguine Rose.{% endif %}",
+        "display_name": "A Night To Remember",
+        "emotion": "",
+        "importance": 0.62,
+        "knowledge_key": "quest.reach.a_night_to_remember",
+        "location": "",
+        "tags": [
+          "Sam Guevenne",
+          "Sanguine",
+          "drinking contest",
+          "staff",
+          "Sanguine Rose",
+          "Morvunskar"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(actorName == \"Senna\" or actorName == \"Hamal\" or actorName == \"Orla\" or actorName == \"Anwen\") and get_quest_stage(\"DA14\", false) >= 5",
+        "content": "{% if get_quest_stage(\"DA14\", false) < 40 %}{{ playerName }} came into the Temple of Dibella in Markarth deep in drink, babbling about marriage and a goat, fondled the statuary and threw trash all over the temple in a temper, then woke there with no memory of any of it. The priestesses want the mess picked up and an apology before they will help.{% else %}{{ playerName }} came into the Temple of Dibella in Markarth deep in drink one night, babbling about marriage and a goat, fondled the statuary and threw trash all over the temple, remembering none of it the next morning. In the end Senna told {{ playerName }} that the slurred ranting had mentioned Rorikstead.{% endif %}",
+        "display_name": "A Night To Remember - The Temple of Dibella",
+        "emotion": "",
+        "importance": 0.6,
+        "knowledge_key": "quest.reach.a_night_to_remember",
+        "location": "",
+        "tags": [
+          "Temple of Dibella",
+          "Senna",
+          "drunk",
+          "statuary",
+          "Rorikstead",
+          "Sam"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Ennis\" and get_quest_stage(\"DA14\", false) >= 5",
+        "content": "{% if get_quest_stage(\"DA14\", false) < 85 %}On a drunken night {{ playerName }} came through Rorikstead, stole Gleda, Ennis's prize-winning goat and the star of his farm, and sold her to a giant. Ennis wants her back before {{ playerName }} shows a face in Rorikstead again. {{ playerName }} left him a note, but it is mostly gibberish and spilled mead.{% else %}On a drunken night {{ playerName }} stole Gleda, Ennis's prize-winning goat, and sold her to a giant, leaving a note that was mostly gibberish and spilled mead. The only part Ennis could read, \"repaying Ysolda in Whiterun\", he has passed on to {{ playerName }}.{% endif %}",
+        "display_name": "A Night To Remember - Gleda the Goat",
+        "emotion": "",
+        "importance": 0.58,
+        "knowledge_key": "quest.reach.a_night_to_remember",
+        "location": "",
+        "tags": [
+          "Ennis",
+          "Gleda",
+          "goat",
+          "giant",
+          "Rorikstead",
+          "Ysolda"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Ysolda\" and get_quest_stage(\"DA14\", false) >= 5",
+        "content": "{% if get_quest_stage(\"DA14\", false) < 100 %}On a drunken night {{ playerName }} got one of Ysolda's best pieces, a wedding ring, from her on credit, so obviously in love and full of a sweet story of meeting a betrothed at the full moon under the biggest tree in Witchmist Grove, surrounded by fireflies. Ysolda is still waiting to be paid back.{% elif get_quest_stage(\"DA14\", false) < 130 %}On a drunken night {{ playerName }} got a wedding ring, one of Ysolda's best pieces, from her on credit for a betrothed met in Witchmist Grove. The wedding seems to have fallen through, and Ysolda wants the ring back before she says more about that night.{% else %}On a drunken night {{ playerName }} got a wedding ring from Ysolda on credit for a betrothed met in Witchmist Grove, promising a huge ceremony at Morvunskar, with a magic staff to handle the guests and a friend named Sam as best man. Ysolda has told {{ playerName }} to look for that wedding at Morvunskar.{% endif %}",
+        "display_name": "A Night To Remember - Ysolda's Ring",
+        "emotion": "",
+        "importance": 0.59,
+        "knowledge_key": "quest.reach.a_night_to_remember",
+        "location": "",
+        "tags": [
+          "Ysolda",
+          "wedding ring",
+          "Witchmist Grove",
+          "Morvunskar",
+          "Sam",
+          "betrothed"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Moira\" and get_quest_stage(\"DA14\", false) >= 5",
+        "content": "{% if get_quest_stage(\"DA14\", false) < 110 %}Moira, a hagraven of Witchmist Grove, believes {{ playerName }} made a commitment to marry Moira one drunken night and gave a wedding ring as the pledge. Moira waits for {{ playerName }} to return and consummate their love, will not hear of giving the ring back, and is jealous of a rival called that hussy Esmerelda, with the dark feathers.{% else %}Moira, a hagraven of Witchmist Grove, believed {{ playerName }} had promised to marry Moira and given a wedding ring as the pledge. When {{ playerName }} came back for the ring, Moira cried that it was for that hussy Esmerelda, with the dark feathers, and attacked.{% endif %}",
+        "display_name": "A Night To Remember - Moira",
+        "emotion": "",
+        "importance": 0.61,
+        "knowledge_key": "quest.reach.a_night_to_remember",
+        "location": "",
+        "tags": [
+          "Moira",
+          "hagraven",
+          "Witchmist Grove",
+          "wedding ring",
+          "Esmerelda"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"TownMarkarthFaction\") or is_in_faction(actorUUID, \"GuardFactionMarkarth\") or actorName == \"Urzoga gra-Shugurz\" or actorName == \"Kibell\") and get_quest_stage(\"T01\", false) < 60",
+        "content": "The Temple of Dibella in Markarth is closed. Senna, the priestess at the door, still gives Dibella's blessing to those who ask, but says the other sisters are in seclusion, communing with the goddess, and cannot be disturbed.",
+        "display_name": "The Heart of Dibella",
+        "emotion": "",
+        "importance": 0.52,
+        "knowledge_key": "quest.reach.heart_of_dibella",
+        "location": "",
+        "tags": [
+          "Temple of Dibella",
+          "Senna",
+          "closed",
+          "seclusion",
+          "Markarth"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Degaine\"",
+        "content": "{% if get_quest_stage(\"T01DegaineFavor\", false) < 10 %}Degaine covets a treasure kept in the Temple of Dibella: a gold statue the size of a child. The priestesses will not let him in, not even for a look. A man in Riften has promised him a heap of money for it, and he wants someone to creep in and take it out, for half of what the man promised.{% elif get_quest_stage(\"T01DegaineFavor\", false) < 100 %}Degaine has talked {{ playerName }} into creeping into the Temple of Dibella to take its gold statue, the size of a child, for him. A man in Riften has promised him money for it, and he will pay {{ playerName }} half.{% elif get_quest_stage(\"T01DegaineFavor\", false) == 100 %}{{ playerName }} stole the gold statue from the Temple of Dibella and brought it to Degaine, who paid {{ playerName }} a share of what his man in Riften promised. He wants no one to see them together, since the priestesses are riled up and the guards will not take kindly to it.{% else %}Degaine once talked {{ playerName }} into stealing the gold statue from the Temple of Dibella for him, but {{ playerName }} never brought it.{% endif %}",
+        "display_name": "The Heart of Dibella - Degaine's Statue",
+        "emotion": "",
+        "importance": 0.59,
+        "knowledge_key": "quest.reach.heart_of_dibella",
+        "location": "",
+        "tags": [
+          "Degaine",
+          "statue",
+          "Temple of Dibella",
+          "Riften",
+          "beggar"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(actorName == \"Enmon\" or actorName == \"Mena\") and get_quest_stage(\"T01\", false) >= 70 and get_quest_stage(\"T01\", false) <= 200",
+        "content": "{% if get_quest_stage(\"T01\", false) == 70 %}{{ playerName }} came to Karthwasten asking after a young girl, and Enmon told how the Forsworn of Broken Tower Redoubt carried off his and Mena's daughter Fjotra from the house, touching nothing else. {{ playerName }} has gone to the redoubt to rescue her.{% else %}{{ playerName }} rescued Fjotra, the daughter of Enmon and Mena, from the Forsworn of Broken Tower Redoubt and took her to the Temple of Dibella in Markarth to become the Sybil of Dibella. They count it a great honor to have given her.{% endif %}",
+        "display_name": "The Heart of Dibella - Enmon and Mena",
+        "emotion": "",
+        "importance": 0.6,
+        "knowledge_key": "quest.reach.heart_of_dibella",
+        "location": "",
+        "tags": [
+          "Enmon",
+          "Mena",
+          "Fjotra",
+          "Forsworn",
+          "Broken Tower Redoubt",
+          "Karthwasten"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Fjotra\" and get_quest_stage(\"T01\", false) >= 60 and get_quest_stage(\"T01\", false) <= 200",
+        "content": "{% if get_quest_stage(\"T01\", false) < 80 %}Fjotra, a young girl of Karthwasten, was carried off from her family's house by the Forsworn and is held at Broken Tower Redoubt. She is frightened and begs to be let out.{% elif get_quest_stage(\"T01\", false) == 80 %}{{ playerName }} found Fjotra, a young girl of Karthwasten, among the Forsworn at Broken Tower Redoubt and told her she is to be the Sybil of Dibella. Honored to be called and eager to see the great temple in Markarth, she is going there with {{ playerName }}, hoping to arrive before the Forsworn find her again.{% else %}{{ playerName }} rescued Fjotra, a young girl of Karthwasten, from the Forsworn of Broken Tower Redoubt and brought her to the Temple of Dibella in Markarth. The priestesses are preparing her to be the Sybil of Dibella, who spends her whole life in communion with the goddess.{% endif %}",
+        "display_name": "The Heart of Dibella - Fjotra",
+        "emotion": "",
+        "importance": 0.61,
+        "knowledge_key": "quest.reach.heart_of_dibella",
+        "location": "",
+        "tags": [
+          "Fjotra",
+          "Sybil of Dibella",
+          "Forsworn",
+          "Broken Tower Redoubt",
+          "Temple of Dibella"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Hamal\" or actorName == \"Senna\" or actorName == \"Orla\" or actorName == \"Anwen\"",
+        "content": "{% if get_quest_stage(\"T01\", false) < 60 %}The Sybil of Dibella, who spends her whole life in communion with the goddess, has died. The sisters of the temple keep it quiet until they can introduce the new one, since people like to know the temple is connected to the goddess. Through the Exalted Protocol of the Dibellan Sybil they have seen the next Sybil's home, a small village to the north pressed against the stone, which they believe is Karthwasten.{% elif get_quest_stage(\"T01\", false) < 100 %}{{ playerName }} broke into the inner sanctum of the Temple of Dibella during the Exalted Protocol, held to find a new Sybil after the last one died, a death the sisters keep quiet. Instead of the usual penalty, Hamal set {{ playerName }} a penance: bring the girl from Karthwasten whom the vision showed as the next Sybil. In return {{ playerName }} may earn the Blessing of Dibella.{% elif get_quest_stage(\"T01\", false) == 100 %}{{ playerName }} paid for breaking into the inner sanctum by bringing Fjotra, a girl of Karthwasten rescued from the Forsworn, to the Temple of Dibella as its new Sybil. Hamal has taken her to prepare her for the goddess and is sending word to her family, and {{ playerName }} may now receive the Blessing of Dibella at the altar.{% elif get_quest_stage(\"T01\", false) == 200 %}{{ playerName }} paid for breaking into the inner sanctum by bringing Fjotra, a girl of Karthwasten rescued from the Forsworn, to the Temple of Dibella as its new Sybil. Hamal has taken her to prepare her for the goddess, and {{ playerName }} received the Blessing of Dibella at the altar.{% elif get_quest_stage(\"T01\", false) == 205 %}The Sybil of Dibella has died, and the sisters keep it quiet until a new one can be introduced. On top of that, the temple's gold statue of Dibella, the size of a child, has been stolen.{% else %}The Sybil of Dibella, who spends her whole life in communion with the goddess, has died, and the sisters of the temple keep it quiet until they can introduce a new one.{% endif %}",
+        "display_name": "The Heart of Dibella - The Sisters' Secret",
+        "emotion": "",
+        "importance": 0.62,
+        "knowledge_key": "quest.reach.heart_of_dibella",
+        "location": "",
+        "tags": [
+          "Sybil of Dibella",
+          "Hamal",
+          "Exalted Protocol",
+          "Karthwasten",
+          "inner sanctum",
+          "Blessing of Dibella"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Calcelmo\"",
+        "content": "{% if get_quest_stage(\"dunNchuandZelQst\", false) < 110 %}Staubin, a brave scholar but not a wise one, led a small group of researchers into the Dwemer ruin of Nchuand-Zel. Calcelmo warned him he was leading those people on a fool's errand, and doubts any of them will be found alive.{% else %}{{ playerName }} brought Calcelmo a journal from Staubin's expedition into Nchuand-Zel. The whole party died trying to reactivate the old city's defenses, as Calcelmo feared when he warned Staubin it was a fool's errand. Calcelmo will inform their kin, and paid {{ playerName }} what he usually pays researchers who come back out of the ruins.{% endif %}",
+        "display_name": "The Lost Expedition",
+        "emotion": "",
+        "importance": 0.56,
+        "knowledge_key": "quest.reach.lost_expedition",
+        "location": "",
+        "tags": [
+          "Calcelmo",
+          "Staubin",
+          "Nchuand-Zel",
+          "expedition",
+          "journal",
+          "Dwemer"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Melka\"",
+        "content": "{% if get_quest_stage(\"dunBlindCliffQST\", false) < 15 %}The hagraven Melka is locked in a cage in Blind Cliff Cave by Petra, another hagraven Melka calls sister, who stole Melka's tower. Melka begs anyone passing to open the cage and wants Petra dead.{% elif get_quest_stage(\"dunBlindCliffQST\", false) == 15 %}The hagraven Melka is locked in a cage in Blind Cliff Cave by Petra, another hagraven Melka calls sister, who stole Melka's tower. Melka has promised {{ playerName }} a prize staff for killing Petra and wants only the tower back.{% elif get_quest_stage(\"dunBlindCliffQST\", false) < 100 %}{{ playerName }} let the hagraven Melka out of the cage in Blind Cliff Cave where Petra, the hagraven Melka calls sister, had locked Melka away. They are going up to take back the tower Petra stole, and Melka has promised {{ playerName }} a prize staff.{% else %}Petra, the hagraven who caged Melka in Blind Cliff Cave and stole Melka's tower, is dead, and with {{ playerName }}'s help Melka has the tower back, to mix pretty poisons and collect shiny eyeballs again. Melka promised {{ playerName }} a prize staff for it.{% endif %}",
+        "display_name": "The Affairs of Hagravens",
+        "emotion": "",
+        "importance": 0.56,
+        "knowledge_key": "quest.reach.affairs_of_hagravens",
+        "location": "",
+        "tags": [
+          "Melka",
+          "Petra",
+          "hagraven",
+          "Blind Cliff Cave",
+          "tower",
+          "staff"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Valdar\"",
+        "content": "{% if get_quest_stage(\"dunValthumeQST\", false) < 3 %}Valdar is the spirit who keeps watch in Valthume, the tomb of the dragon priest Hevnoraak, dead for many generations. Hevnoraak enthralled good men into a twisted army that serves him even in death, and planned his return before dying. Valdar's duty in life and in death is to hold him in the tomb, but Valdar is fading while Hevnoraak regains strength.{% elif get_quest_stage(\"dunValthumeQST\", false) < 50 %}Valdar, the spirit who holds the dragon priest Hevnoraak in his tomb at Valthume, is fading. {{ playerName }} has agreed to help and is gathering three vessels holding the blood Hevnoraak drained from his own body to regain his power as a lich. Emptied in a ritual, they let Valdar unbind Hevnoraak in a weakened state, to be destroyed.{% elif get_quest_stage(\"dunValthumeQST\", false) == 50 %}{{ playerName }} helped Valdar, the spirit who held the dragon priest Hevnoraak in his tomb at Valthume, empty the vessels of Hevnoraak's blood and defeat him. Valdar may finally rest.{% else %}{{ playerName }} helped Valdar, the spirit who held the dragon priest Hevnoraak in his tomb at Valthume, empty the vessels of Hevnoraak's blood and defeat him. Valdar may finally rest, and gave {{ playerName }} Hevnoraak's iron mask.{% endif %}",
+        "display_name": "Evil in Waiting",
+        "emotion": "",
+        "importance": 0.56,
+        "knowledge_key": "quest.reach.evil_in_waiting",
+        "location": "",
+        "tags": [
+          "Valdar",
+          "Hevnoraak",
+          "Valthume",
+          "dragon priest",
+          "vessels",
+          "iron mask"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Rogatus Salvius\" and get_quest_stage(\"FreeformSalviusFarmA\", false) >= 10 and get_quest_stage(\"FreeformSalviusFarmA\", false) < 200",
+        "content": "Rogatus Salvius gave {{ playerName }} a letter for his son Leontius at the old inn in Old Hroldan, who never bothers to visit. In it he calls Leontius an idiot, asks whether he means to come home only once his mother is in the ground, and threatens to burn all his old things for firewood unless he comes back to the farm this season.",
+        "display_name": "Rogatus's Letter",
+        "emotion": "",
+        "importance": 0.56,
+        "knowledge_key": "quest.reach.rogatus_letter",
+        "location": "",
+        "tags": [
+          "Rogatus Salvius",
+          "Leontius Salvius",
+          "letter",
+          "Old Hroldan",
+          "Salvius Farm"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Leontius Salvius\" and get_quest_stage(\"FreeformSalviusFarmA\", false) == 20",
+        "content": "{{ playerName }} brought Leontius Salvius a letter from his father Rogatus at Salvius Farm, calling him an idiot for never visiting and threatening to burn his old things unless he comes home this season. Leontius remarked that some things never change, and tipped {{ playerName }} for the trouble.",
+        "display_name": "Rogatus's Letter - Leontius",
+        "emotion": "",
+        "importance": 0.57,
+        "knowledge_key": "quest.reach.rogatus_letter",
+        "location": "",
+        "tags": [
+          "Leontius Salvius",
+          "Rogatus Salvius",
+          "letter",
+          "Salvius Farm",
+          "Old Hroldan"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Gharol\" and get_quest_stage(\"FreeformDushnikhYalA\", false) >= 10 and get_quest_stage(\"FreeformDushnikhYalA\", false) < 200",
+        "content": "Gharol of Dushnikh Yal has trusted {{ playerName }}, Blood-Kin to the Orcs, with the sword she forged to channel her shame and grief when her daughter Lash chose to leave the stronghold. {{ playerName }} is to bring it to Lash, and Gharol says it will be all Lash needs to know.",
+        "display_name": "Gharol's Message",
+        "emotion": "",
+        "importance": 0.56,
+        "knowledge_key": "quest.reach.gharols_message",
+        "location": "",
+        "tags": [
+          "Gharol",
+          "Lash gra-Dushnikh",
+          "sword",
+          "Dushnikh Yal",
+          "daughter"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Lash gra-Dushnikh\" and get_quest_stage(\"FreeformDushnikhYalA\", false) == 20",
+        "content": "{{ playerName }} brought Lash gra-Dushnikh a sword from her mother Gharol of Dushnikh Yal. Lash took it to mean \"Don't come back,\" thanked {{ playerName }} for honoring her mother's task, and wanted to be left alone.",
+        "display_name": "Gharol's Message - Lash",
+        "emotion": "",
+        "importance": 0.57,
+        "knowledge_key": "quest.reach.gharols_message",
+        "location": "",
+        "tags": [
+          "Lash gra-Dushnikh",
+          "Gharol",
+          "sword",
+          "Dushnikh Yal",
+          "mother"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Grisvar the Unlucky\"",
+        "content": "{% if get_quest_stage(\"FreeformCidhnaMineA\", false) >= 40 and get_quest_stage(\"FreeformCidhnaMineA\", false) <= 50 %}{{ playerName }} brought Grisvar the Unlucky a bottle of skooma in Cidhna Mine, and Grisvar handed over his spare shiv for it, begging {{ playerName }} never to use it on him.{% elif get_quest_stage(\"FreeformCidhnaMineA\", false) >= 20 and get_quest_stage(\"FreeformCidhnaMineA\", false) <= 35 %}Grisvar the Unlucky, a prisoner in Cidhna Mine, has promised {{ playerName }} his spare shiv for the bottle of skooma Duach keeps, finest distilled moon sugar, which makes Grisvar shake just thinking about it. {{ playerName }} has agreed to get it.{% else %}Grisvar the Unlucky, a prisoner in Cidhna Mine, keeps a spare shiv and will part with it for the bottle of skooma Duach keeps, finest distilled moon sugar, which makes Grisvar shake just thinking about it.{% endif %}",
+        "display_name": "Shiv",
+        "emotion": "",
+        "importance": 0.56,
+        "knowledge_key": "quest.reach.shiv",
+        "location": "",
+        "tags": [
+          "Grisvar the Unlucky",
+          "shiv",
+          "skooma",
+          "Duach",
+          "Cidhna Mine"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownKarthwastenFaction\") or is_in_faction(actorUUID, \"GuardFactionKarthwasten\")",
+        "content": "{% if get_quest_stage(\"FreeformKarthwastenA\", false) == 100 %}{{ playerName }} got rid of the Silver-Blood family's sellswords, who had shut Sanuarach Mine in Karthwasten to force Ainethach to hand over his land. The miners are back at work, and Ainethach paid {{ playerName }} well, though he says it will not be the last they hear from the Silver-Bloods.{% elif get_quest_stage(\"FreeformKarthwastenA\", false) == 200 %}{{ playerName }} pressed Ainethach into agreeing to sell his land to the Silver-Blood family, whose sellswords had shut Sanuarach Mine in Karthwasten to force him to it. The sellswords have finished their contract and are leaving, and Ainethach and the miners think the worse of {{ playerName }} for it.{% elif get_quest_stage(\"FreeformKarthwastenA\", false) == 300 %}Ainethach of Karthwasten has quarreled with the Silver-Blood family, whose sellswords shut his Sanuarach Mine after a Forsworn attack to press him to hand over his land.{% else %}Sanuarach Mine in Karthwasten is shut. After the Forsworn attacked it and the Jarl had no men to spare, the Silver-Blood family sent Atar and his sellswords to deal with them, and now they will not let anyone work until Ainethach, who owns the land, hands it over in payment. Ainethach calls it robbery and will not sell{% if get_quest_stage(\"FreeformKarthwastenA\", false) == 20 or get_quest_stage(\"FreeformKarthwastenA\", false) == 25 %}, and {{ playerName }} has offered to try to make the sellswords leave{% endif %}.{% endif %}",
+        "display_name": "Sanuarach Mine",
+        "emotion": "",
+        "importance": 0.58,
+        "knowledge_key": "quest.reach.sanuarach_mine",
+        "location": "",
+        "tags": [
+          "Sanuarach Mine",
+          "Ainethach",
+          "Silver-Blood",
+          "sellswords",
+          "Atar",
+          "Karthwasten"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"KarthwastenSilverFishGuards\")",
+        "content": "{% if get_quest_stage(\"FreeformKarthwastenA\", false) == 7 %}Atar and his sellswords, sent by the Silver-Blood family to hold Sanuarach Mine in Karthwasten, have come to blows with {{ playerName }}, who threatened to kill Atar for keeping the mine shut.{% elif get_quest_stage(\"FreeformKarthwastenA\", false) == 25 %}{{ playerName }} has made Atar agree to take his sellswords and leave Sanuarach Mine in Karthwasten, which the Silver-Blood family sent them to hold until Ainethach hands over his land.{% elif get_quest_stage(\"FreeformKarthwastenA\", false) == 30 or get_quest_stage(\"FreeformKarthwastenA\", false) == 35 %}Atar and his sellswords hold Sanuarach Mine in Karthwasten for the Silver-Blood family until Ainethach hands over his land. {{ playerName }} offered to convince Ainethach to sell, and Atar promised {{ playerName }} a cut.{% elif get_quest_stage(\"FreeformKarthwastenA\", false) == 200 %}{{ playerName }} talked Ainethach into selling his land, which finishes Atar's contract with the Silver-Blood family. Atar paid {{ playerName }} a cut, and his sellswords are heading out of Karthwasten.{% elif get_quest_stage(\"FreeformKarthwastenA\", false) == 100 %}{{ playerName }} has forced Atar's sellswords to give up Sanuarach Mine in Karthwasten, and their work for the Silver-Blood family there is over.{% else %}Atar and his sellswords were sent by the Silver-Blood family, who practically own Markarth, to clean the Forsworn out of Sanuarach Mine in Karthwasten when the Jarl had no men to spare. They keep the mine shut and will not leave until Ainethach, whom Atar calls a native, hands over his land in payment for their services.{% endif %}",
+        "display_name": "Sanuarach Mine - Atar's Company",
+        "emotion": "",
+        "importance": 0.59,
+        "knowledge_key": "quest.reach.sanuarach_mine",
+        "location": "",
+        "tags": [
+          "Atar",
+          "Silver-Blood",
+          "sellswords",
+          "Sanuarach Mine",
+          "Ainethach",
+          "Karthwasten"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownLeftHandMineFaction\") or is_in_faction(actorUUID, \"TownKolskeggrMineFaction\") or is_in_faction(actorUUID, \"GuardFactionKolskeggr\")",
+        "content": "{% if get_quest_stage(\"FreeformKolskeggrA\", false) < 10 %}The Forsworn came to Kolskeggr Mine in the night and killed everyone there but Pavo Attius and Gat gro-Shargakh, who fought their way out and took shelter at Left Hand Mine. Skaggi Scar-Face is sending word to the Jarl, but no one knows when help will come, and the Forsworn hold the mine with axes and magic.{% elif get_quest_stage(\"FreeformKolskeggrA\", false) < 100 %}The Forsworn came to Kolskeggr Mine in the night and killed everyone there but Pavo Attius and Gat gro-Shargakh, who took shelter at Left Hand Mine. {{ playerName }} has set out to clear the Forsworn from the mine, though the folk at Left Hand Mine doubt anyone could stand alone against a band with axes and magic.{% else %}{{ playerName }} drove the Forsworn out of Kolskeggr Mine, to Pavo Attius's astonishment, after they had killed everyone there but Pavo and Gat gro-Shargakh. Pavo and Gat are back at work, and Gat doubts the Forsworn will risk holding the mine a second time, having lost many of their warriors.{% endif %}",
+        "display_name": "Kolskeggr Mine",
+        "emotion": "",
+        "importance": 0.55,
+        "knowledge_key": "quest.reach.kolskeggr_mine",
+        "location": "",
+        "tags": [
+          "Kolskeggr Mine",
+          "Forsworn",
+          "Pavo Attius",
+          "Gat gro-Shargakh",
+          "Left Hand Mine",
+          "Skaggi Scar-Face"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Eydis\" and get_quest_stage(\"FreeformOldHroldanB\", false) == 15",
+        "content": "{{ playerName }} told Eydis that the ghost wandering her inn calls {{ playerName }} \"Hjalti\" and wants a sword. Eydis has never heard of a Hjalti, though Tiber Septim had many names and it may be one of them. She remembered a legend that Tiber Septim attacked one of the enemy camps before he came to Old Hroldan, thinks the sword could be there, and marked the place on {{ playerName }}'s map.",
+        "display_name": "The Ghost of Old Hroldan",
+        "emotion": "",
+        "importance": 0.58,
+        "knowledge_key": "quest.reach.ghost_of_old_hroldan",
+        "location": "",
+        "tags": [
+          "Eydis",
+          "ghost",
+          "Hjalti",
+          "Tiber Septim",
+          "sword",
+          "Old Hroldan"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Ghost of Old Hroldan\"",
+        "content": "The ghost of a soldier haunts the inn at Old Hroldan. He calls {{ playerName }} Hjalti, with whom he served two campaigns to take back the Reach from the savages, and who saved his life time and again. Hjalti promised to make him a sworn brother when they sacked Hroldan, and he has waited ever since, even after arrows dug into his chest and hammers crushed his bones. He wants Hjalti's sword, so they may become brothers{% if get_quest_stage(\"FreeformOldHroldanB\", false) == 15 or get_quest_stage(\"FreeformOldHroldanB\", false) == 20 %}, and {{ playerName }} has promised to find it{% endif %}.",
+        "display_name": "The Ghost of Old Hroldan - The Ghost",
+        "emotion": "",
+        "importance": 0.59,
+        "knowledge_key": "quest.reach.ghost_of_old_hroldan",
+        "location": "",
+        "tags": [
+          "ghost",
+          "Hjalti",
+          "sworn brother",
+          "sword",
+          "Old Hroldan",
+          "Hroldan"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownSoljundsSinkholeFaction\") or is_in_faction(actorUUID, \"GuardFactionSoljund\")",
+        "content": "{% if get_quest_stage(\"FreeformSoljundsSinkholeA\", false) < 100 %}The miners of Soljund's Sinkhole tunneled into an old Nordic crypt crawling with draugr, so the mine is closed and strangers are warned to keep out. The guards keep watch while everyone waits on talk of a regiment the Jarl may send to clear it.{% else %}{{ playerName }} cleared the draugr out of the old crypt beneath Soljund's Sinkhole, a job the miners had been waiting on a whole regiment from the Jarl to do, and the mine is open again. With a war on, every scrap of ore counts, though Tuthul still fears more draugr will come up out of the crypt.{% endif %}",
+        "display_name": "Soljund's Sinkhole",
+        "emotion": "",
+        "importance": 0.58,
+        "knowledge_key": "quest.reach.soljunds_sinkhole",
+        "location": "",
+        "tags": [
+          "Soljund's Sinkhole",
+          "draugr",
+          "crypt",
+          "Perth",
+          "Tuthul",
+          "moonstone"
         ],
         "type": "KNOWLEDGE"
       }

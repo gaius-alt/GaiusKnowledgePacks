@@ -1,0 +1,745 @@
+{
+  "skyrimnet_knowledge_pack": {
+    "author": "_gaius",
+    "description": "The College of Winterhold storyline, from the Saarthal expedition and the Eye of Magnus to Ancano's fall, plus the College's smaller errands. College members learn the College's business as it happens, insiders such as Tolfdir, Savos Aren, Mirabelle Ervine, Arniel Gane, Ancano and the Psijic monks know more, and Winterhold townsfolk and Skyrim's guards hear only the public news.",
+    "entry_count": 40,
+    "exported_at": "2026-12-10T01:25:07Z",
+    "format_version": 2,
+    "name": "_VKP - College of Winterhold Quests",
+    "npc_groups": [],
+    "version": "1.0.0",
+    "entries": [
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"CollegeofWinterholdFaction\") and not (actorName == \"Nelacar\" or actorName == \"J'zhar\" or actorName == \"Endrast\") and get_quest_stage(\"MG01\", false) >= 30",
+        "content": "{% if get_quest_stage(\"MG01\", false) < 50 %}{{ playerName }} has just been admitted to the College of Winterhold as an Apprentice after showing some skill with magic to Faralda at the gate. Mirabelle Ervine, the Master Wizard, is showing the newcomer around the grounds.{% elif get_quest_stage(\"MG01\", false) < 200 %}{{ playerName }} has just been admitted to the College of Winterhold as an Apprentice and, after a tour of the grounds with Mirabelle Ervine, has joined Tolfdir's new Apprentices: Onmund, Brelyna Maryon and J'zargo.{% else %}{{ playerName }} joined the College of Winterhold as an Apprentice after showing some skill with magic to Faralda at the gate, and began lessons under Tolfdir with the other new Apprentices, Onmund, Brelyna Maryon and J'zargo. After a first lesson on wards, Tolfdir announced he would take them to the College's excavation at Saarthal.{% endif %}",
+        "display_name": "First Lessons",
+        "emotion": "",
+        "importance": 0.55,
+        "knowledge_key": "quest.college.first_lessons",
+        "location": "",
+        "tags": [
+          "College of Winterhold",
+          "Apprentice",
+          "Tolfdir",
+          "Mirabelle Ervine",
+          "Faralda",
+          "wards"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"CollegeofWinterholdFaction\") and not (actorName == \"Nelacar\" or actorName == \"J'zhar\" or actorName == \"Endrast\") and get_quest_stage(\"MG02\", false) >= 200",
+        "content": "Tolfdir took his new Apprentices to the College's excavation at Saarthal, one of the earliest and largest Nord settlements in Skyrim, and deep inside a newly opened part of the ruins he and {{ playerName }} found a strange orb. {{ playerName }} carried word of the find to Arch-Mage Savos Aren, and news of it spread through the College fast.",
+        "display_name": "Under Saarthal",
+        "emotion": "",
+        "importance": 0.6,
+        "knowledge_key": "quest.college.under_saarthal",
+        "location": "",
+        "tags": [
+          "Saarthal",
+          "excavation",
+          "orb",
+          "Tolfdir",
+          "Savos Aren",
+          "expedition"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(actorName == \"Onmund\" or actorName == \"Brelyna Maryon\" or actorName == \"J'zargo\" or actorName == \"Arniel Gane\") and get_quest_stage(\"MG02\", false) >= 10",
+        "content": "{% if get_quest_stage(\"MG02\", false) < 25 %}Tolfdir has asked his new Apprentices, Onmund, Brelyna Maryon, J'zargo and {{ playerName }}, to meet him at Saarthal, one of the earliest and largest Nord settlements in Skyrim, where the College has an excavation under way and Arniel Gane has been working.{% elif get_quest_stage(\"MG02\", false) < 40 %}At the College's excavation in Saarthal, Tolfdir has set his Apprentices to work: J'zargo checks the tombs for signs of tampering, Onmund looks for residual energies, Brelyna Maryon searches for warding magic, and {{ playerName }} helps Arniel Gane gather enchanted objects scattered around the ruins.{% elif get_quest_stage(\"MG02\", false) < 70 %}At the College's excavation in Saarthal, while Tolfdir's Apprentices worked alongside Arniel Gane, something {{ playerName }} set off revealed an unexplored section of the ruins. Tolfdir has led {{ playerName }} further in to explore it.{% elif get_quest_stage(\"MG02\", false) < 200 %}At the College's excavation in Saarthal, something {{ playerName }} set off revealed an unexplored section of the ruins, and deep inside it Tolfdir and {{ playerName }} found a strange orb. {{ playerName }} has been sent to carry word of the find to Arch-Mage Savos Aren.{% else %}Tolfdir took his new Apprentices to the College's excavation at Saarthal, where they worked alongside Arniel Gane. Something {{ playerName }} set off revealed an unexplored section of the ruins, and deep inside it Tolfdir and {{ playerName }} found a strange orb. {{ playerName }} carried word of it to Arch-Mage Savos Aren, and news of the find spread through the College fast.{% endif %}",
+        "display_name": "Under Saarthal - The Expedition",
+        "emotion": "",
+        "importance": 0.66,
+        "knowledge_key": "quest.college.under_saarthal",
+        "location": "",
+        "tags": [
+          "Saarthal",
+          "excavation",
+          "Tolfdir",
+          "Arniel Gane",
+          "orb",
+          "Apprentices"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Tolfdir\" and get_quest_stage(\"MG02\", false) >= 10",
+        "content": "{% if get_quest_stage(\"MG02\", false) < 25 %}Tolfdir has asked his new Apprentices, Onmund, Brelyna Maryon, J'zargo and {{ playerName }}, to meet him at Saarthal, the site of the College's excavation, to explore the more practical uses of magic.{% elif get_quest_stage(\"MG02\", false) < 40 %}At the College's excavation in Saarthal, Tolfdir has set his Apprentices to work: J'zargo checks the tombs for signs of tampering, Onmund looks for residual energies, Brelyna Maryon searches for warding magic, and {{ playerName }} helps Arniel Gane gather enchanted objects.{% elif get_quest_stage(\"MG02\", false) < 60 %}Something {{ playerName }} set off at Saarthal revealed an unexplored section of the ruins, and Tolfdir is leading {{ playerName }} further in to explore it.{% elif get_quest_stage(\"MG02\", false) < 70 %}In a newly opened part of Saarthal, {{ playerName }} told Tolfdir of a vision of a monk of the Psijic Order warning of danger ahead. Tolfdir finds it very odd: the Psijics, a powerful, secretive order older than the Empire, have not been seen in well over a hundred years and have no connection to these ruins. He has stayed to study the coffins there and sent {{ playerName }} on ahead.{% elif get_quest_stage(\"MG02\", false) < 200 %}In a newly opened part of Saarthal, {{ playerName }} told Tolfdir of a vision from a monk of the Psijic Order, unseen for well over a hundred years, warning of danger. Tolfdir found it very odd but pressed on, and deep inside they found a strange orb. He has stayed to study it and sent {{ playerName }} to tell Arch-Mage Savos Aren.{% else %}In a newly opened part of Saarthal, {{ playerName }} told Tolfdir of a vision from a monk of the Psijic Order, unseen for well over a hundred years, warning of danger. Tolfdir found it very odd but pressed on, and deep inside they found a strange orb. He stayed to study it and sent {{ playerName }} to tell Arch-Mage Savos Aren, and news of the find spread through the College fast.{% endif %}",
+        "display_name": "Under Saarthal - The Psijic Vision",
+        "emotion": "",
+        "importance": 0.69,
+        "knowledge_key": "quest.college.under_saarthal",
+        "location": "",
+        "tags": [
+          "Saarthal",
+          "Psijic Order",
+          "vision",
+          "orb",
+          "Tolfdir",
+          "Savos Aren"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"CollegeofWinterholdFaction\") and not (actorName == \"Nelacar\" or actorName == \"J'zhar\" or actorName == \"Endrast\") and get_quest_stage(\"MG03\", false) >= 60",
+        "content": "The orb found deep in Saarthal has been brought back to the College and set in the Hall of the Elements. No one can yet say what it is or what it does. J'zargo reasons that the Arch-Mage would not have had it brought here unless it were powerful, while Nirya does not see why it had to come here at all.",
+        "display_name": "Hitting the Books",
+        "emotion": "",
+        "importance": 0.6,
+        "knowledge_key": "quest.college.hitting_the_books",
+        "location": "",
+        "tags": [
+          "orb",
+          "Saarthal",
+          "Hall of the Elements",
+          "Nirya",
+          "J'zargo"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Urag gro-Shub\" and get_quest_stage(\"MG03\", false) >= 20",
+        "content": "{% if get_quest_stage(\"MG03\", false) < 60 %}Mirabelle Ervine sent {{ playerName }} to Urag gro-Shub for anything on the thing found in Saarthal, but the useful books are gone. Orthorn, a former Apprentice and not a very skilled one, stole books and supplies when he ran off to Fellglow Keep to join a group of Summoners, mages persuaded to leave over research beyond what the College allows. Urag sent {{ playerName }} after the books.{% elif get_quest_stage(\"MG03\", false) < 200 %}{{ playerName }} has found, at Fellglow Keep, the books Orthorn stole from the Arcanaeum when he ran off to join the Summoners there, and is bringing them back. Meanwhile the orb found in Saarthal has been brought to the College and set in the Hall of the Elements.{% else %}{{ playerName }} brought back the books Orthorn stole from the Arcanaeum when he ran off to Fellglow Keep. One, Night of Tears by Dranor Seleth, holds that the elves attacked Saarthal to seize a power the Nords had found buried there, and Urag suspects the orb now in the Hall of the Elements is what it was about. He urged {{ playerName }} to mention the book to Tolfdir.{% endif %}",
+        "display_name": "Hitting the Books - Urag's Missing Books",
+        "emotion": "",
+        "importance": 0.66,
+        "knowledge_key": "quest.college.hitting_the_books",
+        "location": "",
+        "tags": [
+          "Urag gro-Shub",
+          "Arcanaeum",
+          "Orthorn",
+          "Fellglow Keep",
+          "Night of Tears",
+          "stolen books"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Orthorn\" and get_quest_stage(\"MG03\", false) >= 50",
+        "content": "{% if get_quest_stage(\"MG03\", false) < 55 %}Orthorn, a High Elf and former Apprentice of the College, stole books from the Arcanaeum and ran off to Fellglow Keep, hoping to win over the mages there. Instead they caged him for use in their experiments, and their leader, the Caller, took the books; she was most interested in one volume. {{ playerName }} has come from the College for the books, and Orthorn is begging to be let out.{% elif get_quest_stage(\"MG03\", false) < 60 %}Orthorn, a former Apprentice of the College, stole books from the Arcanaeum and ran off to Fellglow Keep, where the mages caged him for their experiments and their leader, the Caller, took the books. {{ playerName }} let him out, and he has promised to help find the books, hoping the College might let him back in.{% else %}Orthorn, a former Apprentice of the College, stole books from the Arcanaeum and ran off to Fellglow Keep, where the mages caged him for their experiments and their leader, the Caller, took the books. {{ playerName }} came from the College after them.{% endif %}",
+        "display_name": "Hitting the Books - Orthorn's Folly",
+        "emotion": "",
+        "importance": 0.65,
+        "knowledge_key": "quest.college.hitting_the_books",
+        "location": "",
+        "tags": [
+          "Orthorn",
+          "Fellglow Keep",
+          "the Caller",
+          "stolen books",
+          "cage"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"CollegeofWinterholdFaction\") and not (actorName == \"Nelacar\" or actorName == \"J'zhar\" or actorName == \"Endrast\") and get_quest_stage(\"MG04\", false) >= 10",
+        "content": "{% if get_quest_stage(\"MG04\", false) < 40 %}The orb found in Saarthal sits in the Hall of the Elements, and Tolfdir can hardly tear himself away from it. It radiates magicka unlike anything he has felt, and its markings match no Ayleid, Dwemer, Daedric or even Falmer work. Urag gro-Shub suspects it is what Night of Tears, an old book by Dranor Seleth, was about: something unearthed at Saarthal that elves and Nords fought over.{% else %}A monk of the Psijic Order, an order unseen for well over a hundred years, appeared at the College asking for {{ playerName }}. Ancano brought {{ playerName }} to him in the Arch-Mage's quarters, but the monk never told the Arch-Mage what he wanted and simply left. The orb from Saarthal, which some now call the Eye of Magnus, still sits in the Hall of the Elements.{% endif %}",
+        "display_name": "Good Intentions",
+        "emotion": "",
+        "importance": 0.63,
+        "knowledge_key": "quest.college.good_intentions",
+        "location": "",
+        "tags": [
+          "Psijic Order",
+          "monk",
+          "orb",
+          "Eye of Magnus",
+          "Tolfdir",
+          "Ancano"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Savos Aren\" and get_quest_stage(\"MG04\", false) >= 40",
+        "content": "{% if get_quest_stage(\"MG04\", false) < 200 %}A monk of the Psijic Order, unseen for well over a hundred years, appeared in Savos Aren's own quarters asking for {{ playerName }}. Ancano brought {{ playerName }} there, but the monk never said what he wanted and simply left, and Savos hopes the College did not offend him. Savos considers the Augur of Dunlain a subject inappropriate for conversation and does not want it discussed.{% else %}A monk of the Psijic Order came to Savos Aren's quarters asking for {{ playerName }} and left without saying what he wanted. {{ playerName }} has since brought Savos word, by way of the Augur of Dunlain, that the Staff of Magnus must be found. Savos doubts something so ancient can be, but sent {{ playerName }} to Mirabelle Ervine, who mentioned it recently, and gave {{ playerName }} a circlet that once served him well.{% endif %}",
+        "display_name": "Good Intentions - The Arch-Mage's Counsel",
+        "emotion": "",
+        "importance": 0.69,
+        "knowledge_key": "quest.college.good_intentions",
+        "location": "",
+        "tags": [
+          "Savos Aren",
+          "Psijic Order",
+          "Augur of Dunlain",
+          "Staff of Magnus",
+          "circlet"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"CollegeofWinterholdFaction\") and not (actorName == \"Nelacar\" or actorName == \"J'zhar\" or actorName == \"Endrast\") and get_quest_stage(\"mg06\", false) >= 10",
+        "content": "{% if get_quest_stage(\"mg06\", false) < 60 %}Arch-Mage Savos Aren has sent {{ playerName }} to find the Staff of Magnus, a staff of legend said to store an incredible amount of magical power, which no one has seen in decades or longer. Not everyone at the College sees the point of the search.{% elif get_quest_stage(\"mg06\", false) < 99 %}Ancano has locked himself in the Hall of the Elements with the orb from Saarthal, behind a barrier like a ward, doing something no one understands. Arch-Mage Savos Aren and Mirabelle Ervine are throwing everything they have at it to get in and stop him.{% elif get_quest_stage(\"MG05\", false) < 30 %}Ancano locked himself in the Hall of the Elements with the orb from Saarthal, the Eye of Magnus. While Arch-Mage Savos Aren and Mirabelle Ervine tried to break through his barrier, a blast of power threw everyone back, and no one has seen the Arch-Mage since.{% else %}Ancano locked himself in the Hall of the Elements with the Eye of Magnus, and while Arch-Mage Savos Aren and Mirabelle Ervine tried to break through his barrier, a blast of power threw everyone back.{% endif %}",
+        "display_name": "Revealing the Unseen",
+        "emotion": "",
+        "importance": 0.63,
+        "knowledge_key": "quest.college.revealing_the_unseen",
+        "location": "",
+        "tags": [
+          "Staff of Magnus",
+          "Ancano",
+          "Hall of the Elements",
+          "barrier",
+          "Eye of Magnus",
+          "explosion"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Mirabelle Ervine\" and get_quest_stage(\"mg06\", false) >= 10 and get_quest_stage(\"mg06\", false) < 60",
+        "content": "{% if get_quest_stage(\"mg06\", false) < 30 %}Arch-Mage Savos Aren has sent {{ playerName }} to Mirabelle Ervine about the Staff of Magnus, a staff of legend no one has seen in decades. She mentioned it to him a few months ago, when mages of the Synod, Cyrodiil's self-styled Imperial authority on magic, came asking for it. Their questions made her uneasy; she thinks they want to hoard powerful artifacts. They asked about the ruins of Mzulft, so she pointed {{ playerName }} there.{% else %}Arch-Mage Savos Aren sent {{ playerName }} after the Staff of Magnus, and Mirabelle Ervine pointed {{ playerName }} to the ruins of Mzulft, where the Synod mages who came asking about the staff had gone. {{ playerName }} found at least one of them dead there. Mirabelle had warned them it might not be safe, and her only worry is that the Synod might blame the College.{% endif %}",
+        "display_name": "Revealing the Unseen - The Synod's Visit",
+        "emotion": "",
+        "importance": 0.69,
+        "knowledge_key": "quest.college.revealing_the_unseen",
+        "location": "",
+        "tags": [
+          "Synod",
+          "Staff of Magnus",
+          "Mzulft",
+          "Mirabelle Ervine",
+          "Cyrodiil"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Paratus Decimius\"",
+        "content": "{% if get_quest_stage(\"mg06\", false) < 35 %}Paratus Decimius, an Imperial mage on official business of the Synod's Grand Council, is left alone in the Dwemer ruin of Mzulft among Falmer and machines. The Synod's work rests on a focusing crystal, months of enchantment, to be used in the Dwemer Oculory; it was his idea, though Gavros Plinius took the credit. The cold warped the crystal, Gavros carted it back to Cyrodiil, and he has not returned with it.{% elif get_quest_stage(\"mg06\", false) < 55 %}Paratus Decimius, a mage of the Synod, is the last of the Synod expedition to Mzulft. {{ playerName }}, a mage of the College of Winterhold, recovered the focusing crystal Gavros Plinius was supposed to bring back, and Paratus has taken {{ playerName }} into the Oculory to finish the experiment. He still resents that Savos Aren would not even grant the Synod an audience.{% else %}The experiment of Paratus Decimius in the Oculory of Mzulft, years of Synod work, gave results he did not expect: the light picked out something in Winterhold creating an incredible amount of interference, and the only other place it showed was Labyrinthian. He suspects {{ playerName }} and the College of Winterhold of trying to ruin the Synod's work.{% endif %}",
+        "display_name": "Revealing the Unseen - Paratus Decimius",
+        "emotion": "",
+        "importance": 0.68,
+        "knowledge_key": "quest.college.revealing_the_unseen",
+        "location": "",
+        "tags": [
+          "Paratus Decimius",
+          "Synod",
+          "Mzulft",
+          "Oculory",
+          "focusing crystal",
+          "Gavros Plinius"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"CollegeofWinterholdFaction\") and not (actorName == \"Nelacar\" or actorName == \"J'zhar\" or actorName == \"Endrast\") and get_quest_stage(\"MG05\", false) >= 30",
+        "content": "{% if get_quest_stage(\"MG05\", false) < 50 %}Ancano has done something to the orb from Saarthal, the Eye of Magnus, and it is pouring out tremendous energy that has damaged the College and killed Arch-Mage Savos Aren. Strange magical creatures have spilled down into the town of Winterhold, and {{ playerName }} has gone to make the town safe while Tolfdir and Mirabelle Ervine try to stop it.{% elif get_quest_stage(\"MG05\", false) < 200 %}Ancano did something to the Eye of Magnus that damaged the College and killed Arch-Mage Savos Aren. {{ playerName }} has made the town of Winterhold safe from the strange magical creatures that spilled into it, but the Eye cannot be reached and still threatens the College.{% else %}Ancano did something to the Eye of Magnus that damaged the College and killed Arch-Mage Savos Aren, and strange magical creatures spilled into Winterhold until {{ playerName }} made the town safe. The Eye cannot be reached. Tolfdir and Mirabelle Ervine are keeping it contained while {{ playerName }} goes after the Staff of Magnus, which may absorb enough power to break through Ancano's magic.{% endif %}",
+        "display_name": "Containment",
+        "emotion": "",
+        "importance": 0.65,
+        "knowledge_key": "quest.college.containment",
+        "location": "",
+        "tags": [
+          "Ancano",
+          "Eye of Magnus",
+          "Savos Aren",
+          "Winterhold",
+          "magical creatures",
+          "Staff of Magnus"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Mirabelle Ervine\" and get_quest_stage(\"MG05\", false) >= 200",
+        "content": "Ancano did something to the Eye of Magnus that damaged the College and killed Arch-Mage Savos Aren, and {{ playerName }} has made Winterhold safe from the creatures it set loose. Mirabelle and Tolfdir are keeping the Eye contained while {{ playerName }} fetches the Staff of Magnus from Labyrinthian, which she thinks cannot be a coincidence: shortly before he died, Savos gave her something from Labyrinthian, very personal to him, and she has passed it on to {{ playerName }} with his amulet.",
+        "display_name": "Containment - Savos's Last Gift",
+        "emotion": "",
+        "importance": 0.72,
+        "knowledge_key": "quest.college.containment",
+        "location": "",
+        "tags": [
+          "Mirabelle Ervine",
+          "Savos Aren",
+          "Labyrinthian",
+          "amulet",
+          "Staff of Magnus"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"TownWinterholdFaction\") or (is_in_faction(actorUUID, \"CrimeFactionWinterhold\") and is_in_faction(actorUUID, \"IsGuardFaction\")) or actorName == \"Nelacar\") and get_quest_stage(\"MG05\", false) >= 30",
+        "content": "{% if get_quest_stage(\"MG05\", false) < 50 %}Something has gone terribly wrong up at the College of Winterhold. Strange magical creatures have spilled down into the town, and frightened townsfolk blame the mages: whatever they did up there, they want it stopped at once.{% elif get_quest_stage(\"MG08\", false) < 200 %}After something went terribly wrong up at the College of Winterhold, strange magical creatures spilled down into the town until {{ playerName }}, from the College, saw to them. Winterhold is safe for now, but the townsfolk blame the mages for bringing this on them.{% else %}Not long ago something went terribly wrong up at the College of Winterhold, and strange magical creatures spilled down into the town until they were put down. The townsfolk blamed the mages for it. Word is that things at the College have finally calmed down.{% endif %}",
+        "display_name": "Containment - Winterhold's View",
+        "emotion": "",
+        "importance": 0.6,
+        "knowledge_key": "quest.college.containment",
+        "location": "",
+        "tags": [
+          "Winterhold",
+          "College of Winterhold",
+          "magical creatures",
+          "attack",
+          "mages"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"CollegeofWinterholdFaction\") and not (actorName == \"Nelacar\" or actorName == \"J'zhar\" or actorName == \"Endrast\") and get_quest_stage(\"MG07\", false) >= 10",
+        "content": "{% if get_quest_stage(\"MG07\", false) < 50 %}With Arch-Mage Savos Aren dead, the mages of the College are struggling to hold back the power Ancano draws from the Eye of Magnus, and no one knows how long they can keep it up. {{ playerName }} has gone to Labyrinthian for the Staff of Magnus, their best hope of stopping him.{% else %}Mirabelle Ervine is dead. When it was clear the mages would have to fall back from Ancano and the Eye of Magnus, she stayed behind to make sure the rest got out. Ancano's power keeps growing and no one can break the magic shielding him, so everything rests on {{ playerName }} bringing the Staff of Magnus back from Labyrinthian.{% endif %}",
+        "display_name": "The Staff of Magnus",
+        "emotion": "",
+        "importance": 0.65,
+        "knowledge_key": "quest.college.the_staff_of_magnus",
+        "location": "",
+        "tags": [
+          "Staff of Magnus",
+          "Labyrinthian",
+          "Mirabelle Ervine",
+          "Ancano",
+          "Eye of Magnus"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Savos Aren\"",
+        "content": "Long ago Savos Aren went into Labyrinthian with five other College mages, Atmah, Hafnar, Takes-In-Light, Elvali and Girduin, after Shalidor's secrets; it was Atmah's idea. Girduin died first, then Elvali, and Takes-In-Light gave up and was left to die. Facing a monster none of their spells could beat, Savos lied to Hafnar that they would stay together and left him and Atmah behind so it could never escape. He sealed the place, vowed never to let anyone open it, and blames himself.",
+        "display_name": "The Staff of Magnus - Savos Aren's Secret",
+        "emotion": "",
+        "importance": 0.74,
+        "knowledge_key": "quest.college.the_staff_of_magnus",
+        "location": "",
+        "tags": [
+          "Savos Aren",
+          "Labyrinthian",
+          "Shalidor",
+          "Atmah",
+          "Hafnar",
+          "sealed"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"CollegeofWinterholdFaction\") and not (actorName == \"Nelacar\" or actorName == \"J'zhar\" or actorName == \"Endrast\") and get_quest_stage(\"MG08\", false) >= 10",
+        "content": "{% if get_quest_stage(\"MG08\", false) < 40 %}{{ playerName }} has come back from Labyrinthian with the Staff of Magnus and gone into the College with Tolfdir to strike down Ancano, who is drawing on the power of the Eye of Magnus and cannot be touched by spells.{% elif get_quest_stage(\"MG08\", false) < 200 %}{{ playerName }} has defeated Ancano with the Staff of Magnus, but a tremendous amount of energy is still pouring out of the Eye of Magnus, and Tolfdir has no idea what to do next.{% else %}Ancano is dead, defeated by {{ playerName }} with the Staff of Magnus. The Eye of Magnus had grown unstable, so monks of the Psijic Order took it away to safeguard it, saying the world is not ready for such a thing. Tolfdir then presented {{ playerName }} to the College as its new Arch-Mage, and the College is safe again.{% endif %}",
+        "display_name": "The Eye of Magnus",
+        "emotion": "",
+        "importance": 0.68,
+        "knowledge_key": "quest.college.the_eye_of_magnus",
+        "location": "",
+        "tags": [
+          "Eye of Magnus",
+          "Ancano",
+          "Arch-Mage",
+          "Psijic Order",
+          "Staff of Magnus",
+          "Tolfdir"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Ancano\" and get_quest_stage(\"MG02\", false) >= 200",
+        "content": "{% if get_quest_stage(\"MG04\", false) < 20 %}Ancano, the Thalmor adviser to the Arch-Mage, still reports to the Aldmeri Dominion and makes it his business to know everything that happens at the College. He knows the expedition to Saarthal found something significant enough that Tolfdir sent {{ playerName }}, a new member, to tell the Arch-Mage, and he expects a full report.{% elif get_quest_stage(\"mg06\", false) < 60 %}Ancano, the Thalmor adviser to the Arch-Mage, brought {{ playerName }} to a Psijic monk who asked for {{ playerName }} by name, but the monk left without explaining himself. Ancano calls the Psijics a rogue order that has clashed with the Aldmeri Dominion and thinks they want the orb from Saarthal, the Eye of Magnus, for themselves. He has sought knowledge of the Eye from the Augur of Dunlain, though he claims never to have heard of him.{% elif get_quest_stage(\"MG05\", false) < 30 %}Ancano has locked himself in the Hall of the Elements with the Eye of Magnus behind a barrier, drawing on its power, while Savos Aren and Mirabelle Ervine try to break through. He means to have the Eye for himself.{% elif get_quest_stage(\"MG07\", false) < 50 %}Ancano holds the Hall of the Elements and draws on the power of the Eye of Magnus. The power he unleashed damaged the College and killed Arch-Mage Savos Aren, and the mages cannot break the magic that shields him. He means to have the Eye for himself.{% elif get_quest_stage(\"MG08\", false) < 10 %}Ancano holds the Hall of the Elements and draws on the power of the Eye of Magnus, shielded by magic the College cannot break; Savos Aren and Mirabelle Ervine are dead because of it. He sent Thalmor agents to take the Staff of Magnus from {{ playerName }}, keep it safe, and kill {{ playerName }}.{% else %}{{ playerName }} and Tolfdir have come with the Staff of Magnus to stop Ancano, who draws on the power of the Eye of Magnus inside the College and believes no magic can touch him. He means to keep the Eye, and its power to unmake the world, for himself.{% endif %}",
+        "display_name": "The Eye of Magnus - Ancano",
+        "emotion": "",
+        "importance": 0.73,
+        "knowledge_key": "quest.college.the_eye_of_magnus",
+        "location": "",
+        "tags": [
+          "Ancano",
+          "Thalmor",
+          "Aldmeri Dominion",
+          "Eye of Magnus",
+          "Psijic Order",
+          "Hall of the Elements"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(actorName == \"Quaranir\" or actorName == \"Nerien\" or actorName == \"Tandil\" or actorName == \"Gelebros\") and get_quest_stage(\"MG02\", false) >= 50",
+        "content": "{% if get_quest_stage(\"MG04\", false) < 30 %}The Psijic Order, a secretive order of mages older than the Empire, has kept out of sight for well over a hundred years, but it watches the College of Winterhold. In Saarthal it sent {{ playerName }} a vision through Nerien: the exploration there has set in motion a chain of events that cannot be stopped, {{ playerName }} alone may prevent disaster, and the Order will judge what follows.{% elif get_quest_stage(\"MG08\", false) < 200 %}The Psijic Order watches the College of Winterhold. It warned {{ playerName }} in a vision in Saarthal, and Quaranir came to the College in person to say that the Eye of Magnus is dangerous, that its power blocks the Order's visions, and that it must be dealt with; he sent {{ playerName }} to the Augur of Dunlain. The Thalmor see the Order as a threat because it will not let them control it.{% else %}The Psijic Order has taken the Eye of Magnus from the College of Winterhold to safeguard it. It had grown unstable, and Ancano's actions proved the world is not ready for such a thing. The Order long believed {{ playerName }} would prevail, and holds {{ playerName }} worthy to guide the College as Arch-Mage.{% endif %}",
+        "display_name": "The Eye of Magnus - The Psijic Order",
+        "emotion": "",
+        "importance": 0.74,
+        "knowledge_key": "quest.college.the_eye_of_magnus",
+        "location": "",
+        "tags": [
+          "Psijic Order",
+          "Quaranir",
+          "Eye of Magnus",
+          "vision",
+          "Augur of Dunlain",
+          "Arch-Mage"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"CollegeofWinterholdFaction\") and not (actorName == \"Nelacar\" or actorName == \"J'zhar\" or actorName == \"Endrast\") and get_quest_stage(\"MGRejoinQuest\", false) >= 5 and get_quest_stage(\"MGRejoinQuest\", false) < 200",
+        "content": "{{ playerName }} has been suspended from the College of Winterhold after an incident of unacceptable behavior. Until Tolfdir has the suspension lifted, members would rather not be seen talking with {{ playerName }}.",
+        "display_name": "Rejoining the College",
+        "emotion": "",
+        "importance": 0.55,
+        "knowledge_key": "quest.college.rejoining_the_college",
+        "location": "",
+        "tags": [
+          "suspension",
+          "College of Winterhold",
+          "Tolfdir",
+          "incident"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Tolfdir\" and get_quest_stage(\"MGRejoinQuest\", false) >= 5",
+        "content": "{% if get_quest_stage(\"MGRejoinQuest\", false) >= 200 %}{{ playerName }} was suspended from the College after an incident of unacceptable behavior, paid Tolfdir a donation toward reparations, and has had the suspension lifted. Tolfdir handles such matters quietly, since it cannot become widely known that these things happen at the College, and hopes not to have that talk again.{% elif get_quest_stage(\"MGRejoinQuest\", false) >= 30 %}{{ playerName }} has been suspended from the College after yet another incident, and members would rather not be seen talking with {{ playerName }}. Tolfdir handles such matters quietly, and as they grow harder to deal with he wants 1000 gold toward reparations to lift it.{% elif get_quest_stage(\"MGRejoinQuest\", false) >= 20 %}{{ playerName }} has been suspended from the College after another incident, and members would rather not be seen talking with {{ playerName }}. It cannot become widely known that these things happen at the College, so Tolfdir wants a donation of 500 gold toward reparations to lift it.{% elif get_quest_stage(\"MGRejoinQuest\", false) >= 10 %}{{ playerName }} has been suspended from the College after an incident of unacceptable behavior, and members would rather not be seen talking with {{ playerName }}. As it is a first offense, Tolfdir will lift it for a donation of 250 gold as an act of good faith.{% else %}{{ playerName }} has been suspended from the College after an incident of unacceptable behavior, and members would rather not be seen talking with {{ playerName }}. Tolfdir handles such matters quietly, and a donation toward reparations can settle it.{% endif %}",
+        "display_name": "Rejoining the College - Tolfdir's Terms",
+        "emotion": "",
+        "importance": 0.61,
+        "knowledge_key": "quest.college.rejoining_the_college",
+        "location": "",
+        "tags": [
+          "suspension",
+          "Tolfdir",
+          "donation",
+          "reparations",
+          "gold"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Tolfdir\" and get_quest_stage(\"MGR01\", false) >= 10",
+        "content": "{% if get_quest_stage(\"MGR01\", false) < 200 %}Tolfdir has misplaced something of his somewhere around the College, rather to his embarrassment: his alembic, which has sentimental value to him, or a book he was halfway through and meant to finish. {{ playerName }} has offered to bring it back if it turns up.{% else %}Tolfdir misplaced something of his around the College, his alembic or a book he was halfway through, and {{ playerName }} found it and brought it back, much to his relief.{% endif %}",
+        "display_name": "Tolfdir the Absent-Minded",
+        "emotion": "",
+        "importance": 0.53,
+        "knowledge_key": "quest.college.tolfdir_the_absent_minded",
+        "location": "",
+        "tags": [
+          "Tolfdir",
+          "alembic",
+          "book",
+          "misplaced",
+          "lost item"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Drevis Neloren\"",
+        "content": "{% if get_quest_stage(\"MGR02\", false) < 10 or get_quest_stage(\"MGR02\", false) == 255 %}The focal points for magical energies around and beneath the College of Winterhold have become polluted and need cleansing, Drevis Neloren says. The College goes to great lengths to purify and enhance the natural energies of the world, which strengthens its connection to the realm of magic.{% elif get_quest_stage(\"MGR02\", false) < 20 %}Drevis Neloren has given {{ playerName }} specially enchanted tuning gloves to cleanse the polluted focal points for magical energies around the College, warning that there may be side effects.{% elif get_quest_stage(\"MGR02\", false) < 200 %}{{ playerName }} has cleansed the polluted focal points for magical energies around the College with Drevis Neloren's tuning gloves and is to return the gloves to him.{% else %}{{ playerName }} cleansed the polluted focal points for magical energies around the College for Drevis Neloren, who says he can already feel the difference, being far more in tune with such things than most.{% endif %}",
+        "display_name": "Out of Balance",
+        "emotion": "",
+        "importance": 0.56,
+        "knowledge_key": "quest.college.out_of_balance",
+        "location": "",
+        "tags": [
+          "Drevis Neloren",
+          "focal points",
+          "tuning gloves",
+          "magical energies",
+          "cleansing"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Sergius Turrianus\" and get_quest_stage(\"MGR11\", false) >= 10",
+        "content": "{% if get_quest_stage(\"MGR11\", false) == 255 %}Sergius Turrianus, who teaches enchanting at the College, runs low on soul gems from time to time and asks other members to bring him more.{% elif get_quest_stage(\"MGR11\", false) < 200 %}Sergius Turrianus is running low on soul gems of one kind and has asked {{ playerName }} to bring him several more, paying gold for each.{% else %}Sergius Turrianus ran low on soul gems and {{ playerName }} brought him the ones he asked for, which he says will help quite a bit. He paid gold for each.{% endif %}",
+        "display_name": "Restocking Soul Gems",
+        "emotion": "",
+        "importance": 0.53,
+        "knowledge_key": "quest.college.restocking_soul_gems",
+        "location": "",
+        "tags": [
+          "Sergius Turrianus",
+          "soul gems",
+          "enchanting",
+          "restocking"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Sergius Turrianus\" and get_quest_stage(\"MGR12\", false) >= 10",
+        "content": "{% if get_quest_stage(\"MGR12\", false) == 255 %}Sergius Turrianus needed a Grand Soul Gem filled, but {{ playerName }} put him off for some other time, which he says is not much help.{% elif get_quest_stage(\"MGR12\", false) < 200 %}Sergius Turrianus needs a Grand Soul Gem filled soon. He has given {{ playerName }} an empty one to fill and bring right back.{% else %}Sergius Turrianus needed a Grand Soul Gem filled, and {{ playerName }} filled the one he provided and brought it back for him to put to good use.{% endif %}",
+        "display_name": "Filling Soul Gems",
+        "emotion": "",
+        "importance": 0.53,
+        "knowledge_key": "quest.college.filling_soul_gems",
+        "location": "",
+        "tags": [
+          "Sergius Turrianus",
+          "Grand Soul Gem",
+          "soul gem",
+          "enchanting"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Urag gro-Shub\"",
+        "content": "{% if get_quest_stage(\"MGR21\", false) < 10 %}Urag gro-Shub is one of the few who can translate the writings of Shalidor, an immensely powerful mage of the First Era who shut himself away in Labyrinthian to study and wrote more than seems possible. His writings are scattered all over Skyrim, and the College is always looking for more of them.{% elif get_quest_stage(\"MGR21\", false) < 20 %}Urag gro-Shub, one of the few who can translate the writings of the First Era mage Shalidor, has asked {{ playerName }} to find another copy of them. Shalidor's writings are scattered all over Skyrim.{% elif get_quest_stage(\"MGR21\", false) < 200 %}{{ playerName }} has found more of the writings of Shalidor, the First Era mage, for Urag gro-Shub, one of the few who can translate them.{% else %}{{ playerName }} brought Urag gro-Shub more of the writings of Shalidor, the First Era mage, and Urag is translating them, which should take him a day or two.{% endif %}",
+        "display_name": "Shalidor's Insights",
+        "emotion": "",
+        "importance": 0.56,
+        "knowledge_key": "quest.college.shalidors_insights",
+        "location": "",
+        "tags": [
+          "Urag gro-Shub",
+          "Shalidor",
+          "Labyrinthian",
+          "translation",
+          "Arcanaeum"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Tolfdir\" and get_quest_stage(\"MGR30\", false) >= 10",
+        "content": "{% if get_quest_stage(\"MGR30\", false) < 20 %}Reports keep reaching the College of magical disturbances in parts of Skyrim, some passed on by Jarls who offer gold to have them dealt with. Tolfdir suspects the power released by the Eye of Magnus was not fully contained and has gathered in those places, and he has asked Arch-Mage {{ playerName }} to deal with the latest, preferably with the Staff of Magnus in hand.{% elif get_quest_stage(\"MGR30\", false) < 200 %}Arch-Mage {{ playerName }} has shut down the latest magical disturbance that Tolfdir feared came from power the Eye of Magnus released, and is to tell him so.{% else %}Tolfdir suspects the power released by the Eye of Magnus was not fully contained and gathers in parts of Skyrim, and Arch-Mage {{ playerName }} has shut down such a disturbance before it could become a greater problem. When a Jarl asks the College for help with one, the College is paid well for it.{% endif %}",
+        "display_name": "Aftershock",
+        "emotion": "",
+        "importance": 0.56,
+        "knowledge_key": "quest.college.aftershock",
+        "location": "",
+        "tags": [
+          "Tolfdir",
+          "magical disturbance",
+          "Eye of Magnus",
+          "Staff of Magnus",
+          "Jarl",
+          "anomaly"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Arniel Gane\" and get_quest_stage(\"MGRArniel01\", false) >= 10",
+        "content": "{% if get_quest_stage(\"MGRArniel04\", false) >= 200 %}Arniel Gane tried his experiment with Keening and the crystal {{ playerName }} helped make, hoping to recreate the disappearance of the Dwemer, and vanished, leaving only the dagger behind.{% elif get_quest_stage(\"MGRArniel04\", false) >= 40 %}{{ playerName }} brought Arniel Gane Keening, one of the great tools of Kagrenac, which the Dwemer tonal architects used with its counterpart Sunder to tap the Heart of Lorkhan. Lacking Sunder and the heart of a dead god, Arniel means to use the crystal {{ playerName }} helped make in its place, as a first step in recreating the disappearance of the Dwemer to unravel it.{% elif get_quest_stage(\"MGRArniel04\", false) >= 10 %}Arniel Gane is close to finishing his secret work on the disappearance of the Dwemer, but the last piece, an irreplaceable item he arranged through Enthir to have brought from Morrowind, has not arrived. He has kept its true value even from Enthir, fearing Enthir would sell it to the highest bidder, and has begged {{ playerName }} to set things right.{% elif get_quest_stage(\"MGRArniel03\", false) >= 200 %}Arniel Gane's secret project concerns the disappearance of the Dwemer. {{ playerName }} brought back his warped soul gem, purified in Dwarven Convectors in the ruins, and Arniel is now waiting on one more thing before he can show what it is all for.{% elif get_quest_stage(\"MGRArniel03\", false) >= 10 %}Arniel Gane has told {{ playerName }} that his secret project concerns the disappearance of the Dwemer. The Convector he built himself, with parts {{ playerName }} brought, only partly worked and was destroyed, so he taught {{ playerName }} a spell to heat his warped soul gem inside real Dwarven Convectors in the ruins, three times, to purify it.{% elif get_quest_stage(\"MGRArniel02\", false) >= 200 %}Arniel Gane keeps the nature of his project secret. {{ playerName }} brought him Dwarven cogs for it, then settled his dealings with Enthir and brought him the soul gem he wanted. Arniel says he is making progress.{% elif get_quest_stage(\"MGRArniel02\", false) >= 10 %}Arniel Gane keeps the nature of his project secret. {{ playerName }} brought him Dwarven cogs for it, and now he needs something he arranged to get from Enthir, but Enthir is refusing to deliver, so Arniel has asked {{ playerName }} to talk to him.{% elif get_quest_stage(\"MGRArniel01\", false) >= 200 %}Arniel Gane is working on a special project whose nature he keeps secret. {{ playerName }} brought him the Dwarven cogs he asked for, and he may need more help later.{% else %}Arniel Gane is working on a special project whose nature he keeps secret. He has asked {{ playerName }} to bring him Dwarven cogs and to keep the matter between them.{% endif %}",
+        "display_name": "Arniel's Endeavor",
+        "emotion": "",
+        "importance": 0.61,
+        "knowledge_key": "quest.college.arniels_endeavor",
+        "location": "",
+        "tags": [
+          "Arniel Gane",
+          "Dwemer",
+          "Keening",
+          "Dwarven Convector",
+          "soul gem",
+          "Dwarven cogs"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Enthir\" and get_quest_stage(\"MGRArniel02\", false) >= 10",
+        "content": "{% if get_quest_stage(\"MGRArniel04\", false) >= 10 %}Arniel Gane arranged to have something brought from Morrowind and Enthir agreed to see to the transport, but the courier never arrived. Enthir does not know what it is; Arniel overpaid for it, and had Enthir known it mattered so much he would have charged more. Before that he sold Arniel a soul gem warped beyond any ability to capture a soul, and cannot imagine what Arniel wants with it.{% elif get_quest_stage(\"MGRArniel02\", false) >= 40 %}Enthir sold Arniel Gane a soul gem, warped beyond any ability to capture a soul, after {{ playerName }} brought him the staff he asked for as payment. He cannot imagine what Arniel wants with it.{% elif get_quest_stage(\"MGRArniel02\", false) >= 20 %}Enthir has something Arniel Gane wants, but Arniel would not meet his price: a particular staff, wanted by a friend of Enthir's who will pay for it. Enthir has told {{ playerName }} he will consider the deal done if {{ playerName }} brings him that staff.{% else %}Enthir has something Arniel Gane wants to buy, but Arniel was unwilling to come up with the payment Enthir asked for, and now complains that Enthir is refusing to deliver.{% endif %}",
+        "display_name": "Arniel's Endeavor - Enthir's Side",
+        "emotion": "",
+        "importance": 0.58,
+        "knowledge_key": "quest.college.arniels_endeavor",
+        "location": "",
+        "tags": [
+          "Enthir",
+          "Arniel Gane",
+          "soul gem",
+          "courier",
+          "Morrowind",
+          "trade"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Faralda\" and get_quest_stage(\"MGRitual01\", false) >= 10",
+        "content": "{% if get_quest_stage(\"MGRitual01\", false) < 200 %}Over the years Faralda has heard of powerful magic lost to the ages, spells only the most skilled mages can master. Judging that {{ playerName }} had learned all she can teach of Destruction, she gave {{ playerName }} the only thing of it she ever found: a book called Power of the Elements.{% else %}Faralda gave {{ playerName }}, who had learned all she could teach of Destruction, a book called Power of the Elements, the only trace she ever found of the lost, powerful spells she had heard of. {{ playerName }} has since followed the book's clues to the end.{% endif %}",
+        "display_name": "Destruction Ritual Spell",
+        "emotion": "",
+        "importance": 0.53,
+        "knowledge_key": "quest.college.destruction_ritual",
+        "location": "",
+        "tags": [
+          "Faralda",
+          "Destruction",
+          "Power of the Elements",
+          "lost spells"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Drevis Neloren\" and get_quest_stage(\"MGRitual02\", false) >= 10",
+        "content": "{% if get_quest_stage(\"MGRitual02\", false) < 200 %}Knowledge of truly powerful Illusion spells is kept hidden at the College from those who might misuse it. Drevis Neloren, judging that {{ playerName }} has gone beyond his teaching, taught {{ playerName }} Vision of the Tenth Eye, a spell to see hidden things, to find the four hidden texts he needs to inscribe the spells.{% else %}Drevis Neloren taught {{ playerName }}, who had gone beyond his teaching, Vision of the Tenth Eye to find four texts on powerful Illusion spells hidden around the College. {{ playerName }} brought him all four, and he inscribed the first of the spells for {{ playerName }}.{% endif %}",
+        "display_name": "Illusion Ritual Spell",
+        "emotion": "",
+        "importance": 0.53,
+        "knowledge_key": "quest.college.illusion_ritual",
+        "location": "",
+        "tags": [
+          "Drevis Neloren",
+          "Illusion",
+          "Vision of the Tenth Eye",
+          "hidden texts"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Phinis Gestor\" and get_quest_stage(\"MGRitual03\", false) >= 10",
+        "content": "{% if get_quest_stage(\"MGRitual03\", false) < 70 %}To inscribe the most powerful Conjuration spells, Phinis Gestor needs a sigil stone from an Oblivion gate. He has taught {{ playerName }} to summon an Unbound Dremora in a place he prepared at the top of the Hall of Attainment. It will not simply obey: it must be bent to the summoner's will and then ordered to fetch a stone. Phinis has no wish to be harmed doing it himself.{% elif get_quest_stage(\"MGRitual03\", false) < 200 %}{{ playerName }} subdued an Unbound Dremora summoned at the top of the Hall of Attainment and had it fetch a sigil stone from an Oblivion gate, which Phinis Gestor needs to inscribe the most powerful Conjuration spells.{% else %}{{ playerName }} subdued an Unbound Dremora summoned at the top of the Hall of Attainment and had it fetch a sigil stone from an Oblivion gate. Phinis Gestor used it to inscribe the most powerful Conjuration spells and gave {{ playerName }} the first of them.{% endif %}",
+        "display_name": "Conjuration Ritual Spell",
+        "emotion": "",
+        "importance": 0.53,
+        "knowledge_key": "quest.college.conjuration_ritual",
+        "location": "",
+        "tags": [
+          "Phinis Gestor",
+          "Conjuration",
+          "sigil stone",
+          "Unbound Dremora",
+          "Hall of Attainment"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Colette Marence\" and get_quest_stage(\"MGRitual04\", false) >= 10",
+        "content": "{% if get_quest_stage(\"MGRitual04\", false) < 200 %}Colette Marence regrets that most of the College dismisses Restoration. She sent {{ playerName }} to the Augur of Dunlain in the Midden beneath the College: once a brilliant mage, especially gifted in Restoration, he is very particular about who receives his knowledge, and {{ playerName }} needs his approval first.{% else %}Colette Marence, who regrets that most of the College dismisses Restoration, sent {{ playerName }} to the Augur of Dunlain in the Midden beneath the College for his knowledge. {{ playerName }} passed the Augur's test and was granted the Bane of the Undead spell.{% endif %}",
+        "display_name": "Restoration Ritual Spell",
+        "emotion": "",
+        "importance": 0.53,
+        "knowledge_key": "quest.college.restoration_ritual",
+        "location": "",
+        "tags": [
+          "Colette Marence",
+          "Restoration",
+          "Augur of Dunlain",
+          "Midden",
+          "Bane of the Undead"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Tolfdir\" and get_quest_stage(\"MGRitual05\", false) >= 10",
+        "content": "{% if get_quest_stage(\"MGRitual05\", false) < 20 %}Tolfdir is working on a new master Alteration spell. The essence of dragon scales got him only so far, and his research points to dragon heartscales, which can be carved from a dead dragon with Kahvozein's Fang. The dagger was named for the dragon worshipped by a sect of the dragon cult that was fond of ritual sacrifice. He has asked {{ playerName }} to find the dagger and bring him heartscales.{% elif get_quest_stage(\"MGRitual05\", false) < 200 %}{{ playerName }} has used Kahvozein's Fang to carve dragon heartscales for Tolfdir, who needs them to finish his new master Alteration spell.{% else %}{{ playerName }} used Kahvozein's Fang, an old dragon cult dagger, to carve dragon heartscales for Tolfdir. They let him work out his new master Alteration spell, and he gave {{ playerName }} the first copy of the tome.{% endif %}",
+        "display_name": "Alteration Ritual Spell",
+        "emotion": "",
+        "importance": 0.53,
+        "knowledge_key": "quest.college.alteration_ritual",
+        "location": "",
+        "tags": [
+          "Tolfdir",
+          "Alteration",
+          "dragon heartscales",
+          "Kahvozein's Fang",
+          "dragon cult"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"J'zargo\" and get_quest_stage(\"MGRAppJzargo01\", false) >= 20",
+        "content": "{% if get_quest_stage(\"MGRAppJzargo01\", false) == 255 %}J'zargo gave {{ playerName }} Flame Cloak scrolls of his own making to test on undead creatures, but {{ playerName }} claimed to have run out of them. J'zargo is sure he gave more than enough and no longer wants {{ playerName }}'s help.{% elif get_quest_stage(\"MGRAppJzargo01\", false) < 200 %}J'zargo works hard at new spells so he will stand out as a mage, but has no time to test them. He has made Flame Cloak scrolls with a twist, meant to be especially potent against the undead, and gave {{ playerName }} a supply to try on undead creatures. He is eager to hear how they work.{% else %}J'zargo made Flame Cloak scrolls with a twist, meant to be especially potent against the undead, and {{ playerName }} tested them for him. They did not work as he intended and went badly wrong. J'zargo had half suspected there might be problems; he is disappointed, but will not forget the help.{% endif %}",
+        "display_name": "J'zargo's Experiment",
+        "emotion": "",
+        "importance": 0.56,
+        "knowledge_key": "quest.college.jzargos_experiment",
+        "location": "",
+        "tags": [
+          "J'zargo",
+          "Flame Cloak",
+          "scrolls",
+          "undead",
+          "experiment"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Onmund\" and get_quest_stage(\"MGRAppOnmund01\", false) >= 10",
+        "content": "{% if get_quest_stage(\"MGRAppOnmund01\", false) < 200 or get_quest_stage(\"MGRAppOnmund01\", false) == 255 %}Onmund traded Enthir an amulet that belonged to his family in exchange for something he needed, and regrets it. His family always disapproved of his learning magic instead of becoming a farmer or a hunter, but the amulet still matters to him. He wants the matter kept quiet and has asked {{ playerName }} to get it back from Enthir.{% else %}Onmund traded Enthir an amulet that belonged to his family and came to regret it. {{ playerName }} got it back for him, though Onmund never thought Enthir would really return it. He is grateful, and would still rather the matter stayed quiet.{% endif %}",
+        "display_name": "Onmund's Request",
+        "emotion": "",
+        "importance": 0.58,
+        "knowledge_key": "quest.college.onmunds_request",
+        "location": "",
+        "tags": [
+          "Onmund",
+          "amulet",
+          "Enthir",
+          "family",
+          "trade"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Enthir\" and get_quest_stage(\"MGRAppOnmund01\", false) >= 10",
+        "content": "{% if get_quest_stage(\"MGRAppOnmund01\", false) < 40 or get_quest_stage(\"MGRAppOnmund01\", false) == 255 %}Onmund traded Enthir an amulet from his family and now wants it back, but all of Enthir's trades are final and Onmund knew it. Enthir has a regret of his own: he traded a staff to someone who, he later realised, might misuse it, and he would like that staff back. He would hand over Onmund's amulet in exchange for it.{% else %}Onmund traded Enthir an amulet from his family and wanted it back. All of Enthir's trades are final, yet in the end Enthir handed the amulet to {{ playerName }} to return to Onmund.{% endif %}",
+        "display_name": "Onmund's Request - Enthir's Terms",
+        "emotion": "",
+        "importance": 0.56,
+        "knowledge_key": "quest.college.onmunds_request",
+        "location": "",
+        "tags": [
+          "Enthir",
+          "Onmund",
+          "amulet",
+          "staff",
+          "trade"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Brelyna Maryon\" and get_quest_stage(\"MGRAppBrelyna01\", false) >= 10",
+        "content": "{% if get_quest_stage(\"MGRAppBrelyna01\", false) == 255 %}Brelyna Maryon has been practicing some new spells that she cannot try on herself, and she needs a willing subject.{% elif get_quest_stage(\"MGRAppBrelyna01\", false) < 200 %}Brelyna Maryon is practicing some new spells that she cannot try on herself, and {{ playerName }} agreed to be her subject. Her first attempt went wrong, though she insists the effect will wear off and that she will get it right on the next try.{% else %}Brelyna Maryon tried out some new spells on {{ playerName }}, and after two attempts that did not go as she hoped, she has agreed she should work a bit more before trying anything else. She has a long way to go before she is ready for such advanced magic, but at least she knows where to start.{% endif %}",
+        "display_name": "Brelyna's Practice",
+        "emotion": "",
+        "importance": 0.56,
+        "knowledge_key": "quest.college.brelynas_practice",
+        "location": "",
+        "tags": [
+          "Brelyna Maryon",
+          "practice",
+          "spells",
+          "test subject"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"GuardDialogueFaction\") and (is_in_faction(actorUUID, \"CrimeFactionEastmarch\") or is_in_faction(actorUUID, \"CrimeFactionFalkreath\") or is_in_faction(actorUUID, \"CrimeFactionHaafingar\") or is_in_faction(actorUUID, \"CrimeFactionHjaalmarch\") or is_in_faction(actorUUID, \"CrimeFactionPale\") or is_in_faction(actorUUID, \"CrimeFactionReach\") or is_in_faction(actorUUID, \"CrimeFactionRift\") or is_in_faction(actorUUID, \"CrimeFactionWhiterun\") or is_in_faction(actorUUID, \"CrimeFactionWinterhold\")) and not (is_in_faction(actorUUID, \"CrimeFactionWinterhold\")) and get_quest_stage(\"MG02\", false) >= 200",
+        "content": "{% if get_quest_stage(\"MG08\", false) >= 200 %}After something went badly wrong at the College of Winterhold and the mages, as the talk goes, blew up Winterhold, word is that things there have finally calmed down, if there is such a thing as normal for that lot.{% elif get_quest_stage(\"MG05\", false) >= 30 %}News has reached the guards that something went badly wrong at the College of Winterhold. The talk is that those damn mages blew up Winterhold, that it was only a matter of time, and that the town will never be the same.{% elif get_quest_stage(\"MG04\", false) >= 200 %}Some among the guards say monks of the Psijic Order, an ancient order most had figured for dead, have been seen in Skyrim. The College mages have also been snooping around Saarthal, a place of the Nord dead.{% else %}Word among the guards is that the College mages have been snooping around Saarthal, a place of the Nord dead, and most think no good can come of it. One guard even claimed he saw a mage appear out of thin air and took it for a Psijic monk, though others put that down to skooma.{% endif %}",
+        "display_name": "News of the College - Among the Guards",
+        "emotion": "",
+        "importance": 0.43,
+        "knowledge_key": "news.college",
+        "location": "",
+        "tags": [
+          "College of Winterhold",
+          "mages",
+          "Saarthal",
+          "Psijic Order",
+          "Winterhold",
+          "rumor"
+        ],
+        "type": "KNOWLEDGE"
+      }
+    ]
+  }
+}

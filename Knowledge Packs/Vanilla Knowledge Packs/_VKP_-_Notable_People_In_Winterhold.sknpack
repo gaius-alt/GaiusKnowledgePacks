@@ -1,773 +1,655 @@
 {
-    "skyrimnet_knowledge_pack": {
-        "author": "_gaius",
-        "description": "Winterhold's notable people — Jarl Korir's small court, the few citizens left after the Great Collapse, and the mages of the College that the town distrusts.",
-        "entry_count": 35,
-        "exported_at": "2026-05-18T05:00:00Z",
-        "format_version": 2,
-        "name": "_VKP - Notable People In Winterhold",
-        "npc_groups": [],
-        "version": "1.0.0",
-        "entries": [
-            {
-                "always_inject": false,
-                "condition_expr": "is_in_faction(actorUUID, \"TownWinterholdFaction\") or is_in_faction(actorUUID, \"GuardFactionWinterhold\")",
-                "content": "Korir is the Stormcloak-aligned Jarl of Winterhold. He blames the College of Winterhold for the Great Collapse that destroyed most of his city, and refuses to set foot on its bridge.",
-                "display_name": "Korir - Jarl of Winterhold",
-                "emotion": "",
-                "importance": 0.9,
-                "knowledge_key": "winterhold.people.korir",
-                "location": "",
-                "tags": [
-                    "Korir",
-                    "Jarl",
-                    "Winterhold",
-                    "Stormcloak",
-                    "Great Collapse",
-                    "College",
-                    "nobility",
-                    "governance",
-                    "leadership"
-                ],
-                "type": "KNOWLEDGE"
-            },
-            {
-                "always_inject": false,
-                "condition_expr": "is_in_faction(actorUUID, \"TownWinterholdFaction\") or is_in_faction(actorUUID, \"GuardFactionWinterhold\")",
-                "content": "Thaena is Korir's wife. Hard-eyed Nord, raising their son Assur in the dying town and as bitter toward the College as her husband.",
-                "display_name": "Thaena - Korir's Wife",
-                "emotion": "",
-                "importance": 0.7,
-                "knowledge_key": "winterhold.people.thaena",
-                "location": "",
-                "tags": [
-                    "Thaena",
-                    "Korir",
-                    "Winterhold",
-                    "Assur",
-                    "nobility",
-                    "marriage",
-                    "grief",
-                    "bitterness"
-                ],
-                "type": "KNOWLEDGE"
-            },
-            {
-                "always_inject": false,
-                "condition_expr": "is_in_faction(actorUUID, \"TownWinterholdFaction\") or is_in_faction(actorUUID, \"GuardFactionWinterhold\")",
-                "content": "Assur is the young son of Jarl Korir and Thaena. He plays alone in Winterhold — there are no other children left here.",
-                "display_name": "Assur - Korir's Son",
-                "emotion": "",
-                "importance": 0.55,
-                "knowledge_key": "winterhold.people.assur",
-                "location": "",
-                "tags": [
-                    "Assur",
-                    "Korir",
-                    "Winterhold",
-                    "child",
-                    "youth",
-                    "childhood",
-                    "isolation",
-                    "loneliness"
-                ],
-                "type": "KNOWLEDGE"
-            },
-            {
-                "always_inject": false,
-                "condition_expr": "is_in_faction(actorUUID, \"TownWinterholdFaction\") or is_in_faction(actorUUID, \"GuardFactionWinterhold\")",
-                "content": "Malur Seloth is Korir's Dunmer steward — about the only Dark Elf in Winterhold who is not at the College. Pragmatic and cynical about his Jarl's chances.",
-                "display_name": "Malur Seloth - Steward",
-                "emotion": "",
-                "importance": 0.7,
-                "knowledge_key": "winterhold.people.malur",
-                "location": "",
-                "tags": [
-                    "Malur Seloth",
-                    "steward",
-                    "Winterhold",
-                    "Dunmer",
-                    "stewardship",
-                    "governance",
-                    "politics",
-                    "cynicism"
-                ],
-                "type": "KNOWLEDGE"
-            },
-            {
-                "always_inject": false,
-                "condition_expr": "is_in_faction(actorUUID, \"TownWinterholdFaction\") or is_in_faction(actorUUID, \"GuardFactionWinterhold\")",
-                "content": "Kraldar Swift-Sage is the wealthy Imperial-aligned Nord who would replace Korir as Jarl if the Empire takes Winterhold. He lives quietly with his housecarl Thonjolf.",
-                "display_name": "Kraldar - Imperial Alternative",
-                "emotion": "",
-                "importance": 0.7,
-                "knowledge_key": "winterhold.people.kraldar",
-                "location": "",
-                "tags": [
-                    "Kraldar",
-                    "Winterhold",
-                    "Imperial",
-                    "Thonjolf",
-                    "nobility",
-                    "governance",
-                    "politics",
-                    "wealth"
-                ],
-                "type": "KNOWLEDGE"
-            },
-            {
-                "always_inject": false,
-                "condition_expr": "is_in_faction(actorUUID, \"TownWinterholdFaction\") or is_in_faction(actorUUID, \"GuardFactionWinterhold\")",
-                "content": "Dagur runs the Frozen Hearth inn with his wife Haran — about the only warm place left in Winterhold. He tolerates the College's mages because they pay.",
-                "display_name": "Dagur - Frozen Hearth Innkeeper",
-                "emotion": "",
-                "importance": 0.7,
-                "knowledge_key": "winterhold.people.dagur",
-                "location": "",
-                "tags": [
-                    "Dagur",
-                    "Frozen Hearth",
-                    "innkeeper",
-                    "Winterhold",
-                    "Haran",
-                    "hospitality",
-                    "tavern",
-                    "trade"
-                ],
-                "type": "KNOWLEDGE"
-            },
-            {
-                "always_inject": false,
-                "condition_expr": "is_in_faction(actorUUID, \"TownWinterholdFaction\") or is_in_faction(actorUUID, \"GuardFactionWinterhold\")",
-                "content": "Ranmir drinks himself blind at the Frozen Hearth most days. His lover Isabelle Rolaine vanished — and the few who know the truth haven't broken it to him.",
-                "display_name": "Ranmir - Drunk",
-                "emotion": "",
-                "importance": 0.65,
-                "knowledge_key": "winterhold.people.ranmir",
-                "location": "",
-                "tags": [
-                    "Ranmir",
-                    "Frozen Hearth",
-                    "drunk",
-                    "Isabelle",
-                    "Winterhold",
-                    "Birna",
-                    "alcohol",
-                    "grief",
-                    "loss",
-                    "heartbreak"
-                ],
-                "type": "KNOWLEDGE"
-            },
-            {
-                "always_inject": false,
-                "condition_expr": "is_in_faction(actorUUID, \"TownWinterholdFaction\") or is_in_faction(actorUUID, \"GuardFactionWinterhold\")",
-                "content": "Birna runs Birna's Oddments in Winterhold. Younger sister-in-law to Ranmir, stuck cleaning up after his drinking and trying to keep her shop alive.",
-                "display_name": "Birna - Shopkeeper",
-                "emotion": "",
-                "importance": 0.65,
-                "knowledge_key": "winterhold.people.birna",
-                "location": "",
-                "tags": [
-                    "Birna",
-                    "Birna's Oddments",
-                    "Winterhold",
-                    "Ranmir",
-                    "shopkeeper",
-                    "trade",
-                    "commerce",
-                    "family",
-                    "hardship"
-                ],
-                "type": "KNOWLEDGE"
-            },
-            {
-                "always_inject": false,
-                "condition_expr": "is_in_faction(actorUUID, \"TownWinterholdFaction\") or is_in_faction(actorUUID, \"GuardFactionWinterhold\") or is_in_faction(actorUUID, \"CollegeofWinterholdFaction\")",
-                "content": "Nelacar is the Altmer mage renting a back room at the Frozen Hearth. He left the College of Winterhold over the Black Star affair — he was a colleague of Malyn Varen, and knows what really happened to Azura's Star.",
-                "display_name": "Nelacar - Mage at the Inn",
-                "emotion": "",
-                "importance": 0.75,
-                "knowledge_key": "winterhold.people.nelacar",
-                "location": "",
-                "tags": [
-                    "Nelacar",
-                    "Frozen Hearth",
-                    "Altmer",
-                    "mage",
-                    "Black Star",
-                    "Malyn Varen",
-                    "Winterhold",
-                    "exile",
-                    "research",
-                    "sorcery",
-                    "secrecy"
-                ],
-                "type": "KNOWLEDGE"
-            },
-            {
-                "always_inject": false,
-                "condition_expr": "is_in_faction(actorUUID, \"TownWinterholdFaction\") or is_in_faction(actorUUID, \"GuardFactionWinterhold\") or is_in_faction(actorUUID, \"CollegeofWinterholdFaction\")",
-                "content": "Aranea Ienith tends the Shrine of Azura above Winterhold — the last priestess of the Dawn and Dusk Mother in Skyrim. She offers visions to any who reach the statue.",
-                "display_name": "Aranea Ienith - Priestess of Azura",
-                "emotion": "",
-                "importance": 0.85,
-                "knowledge_key": "winterhold.people.aranea",
-                "location": "",
-                "tags": [
-                    "Aranea Ienith",
-                    "Azura",
-                    "Dunmer",
-                    "Shrine of Azura",
-                    "Winterhold",
-                    "visions",
-                    "faith",
-                    "worship",
-                    "religion",
-                    "priestess",
-                    "oracle"
-                ],
-                "type": "KNOWLEDGE"
-            },
-            {
-                "always_inject": false,
-                "condition_expr": "is_in_faction(actorUUID, \"CollegeofWinterholdFaction\") or is_in_faction(actorUUID, \"TownWinterholdFaction\")",
-                "content": "Savos Aren is the Arch-Mage of the College of Winterhold — a Dunmer who carries old guilt over what happened at Labyrinthian. Cautious, measured, watching the College for signs of trouble.",
-                "display_name": "Savos Aren - Arch-Mage",
-                "emotion": "",
-                "importance": 0.9,
-                "knowledge_key": "winterhold.people.savos",
-                "location": "",
-                "tags": [
-                    "Savos Aren",
-                    "Arch-Mage",
-                    "College of Winterhold",
-                    "Dunmer",
-                    "Labyrinthian",
-                    "leadership",
-                    "authority",
-                    "guilt",
-                    "caution"
-                ],
-                "type": "KNOWLEDGE"
-            },
-            {
-                "always_inject": false,
-                "condition_expr": "is_in_faction(actorUUID, \"CollegeofWinterholdFaction\") or is_in_faction(actorUUID, \"TownWinterholdFaction\")",
-                "content": "Mirabelle Ervine is the Master Wizard at the College — second to the Arch-Mage and the one who actually runs things. Sharp-tongued, brisk Breton with little patience for fools.",
-                "display_name": "Mirabelle Ervine - Master Wizard",
-                "emotion": "",
-                "importance": 0.8,
-                "knowledge_key": "winterhold.people.mirabelle",
-                "location": "",
-                "tags": [
-                    "Mirabelle Ervine",
-                    "Master Wizard",
-                    "College of Winterhold",
-                    "Breton",
-                    "management",
-                    "authority",
-                    "teaching",
-                    "sorcery"
-                ],
-                "type": "KNOWLEDGE"
-            },
-            {
-                "always_inject": false,
-                "condition_expr": "is_in_faction(actorUUID, \"CollegeofWinterholdFaction\") or is_in_faction(actorUUID, \"TownWinterholdFaction\")",
-                "content": "Tolfdir is the master of Alteration at the College and mentor to most apprentices. Old, kind, more interested in teaching safety than the deeper arts — until Saarthal.",
-                "display_name": "Tolfdir - Alteration Master",
-                "emotion": "",
-                "importance": 0.8,
-                "knowledge_key": "winterhold.people.tolfdir",
-                "location": "",
-                "tags": [
-                    "Tolfdir",
-                    "Alteration",
-                    "College of Winterhold",
-                    "Saarthal",
-                    "mentor",
-                    "teaching",
-                    "education",
-                    "scholarship",
-                    "kindness"
-                ],
-                "type": "KNOWLEDGE"
-            },
-            {
-                "always_inject": false,
-                "condition_expr": "is_in_faction(actorUUID, \"CollegeofWinterholdFaction\") or is_in_faction(actorUUID, \"TownWinterholdFaction\") or is_in_faction(actorUUID, \"GuardFactionWinterhold\")",
-                "content": "Faralda stands at the bridge to the College and decides who may cross. Altmer, master of Destruction, has no time for those who cannot prove a basic spell.",
-                "display_name": "Faralda - Gatekeeper",
-                "emotion": "",
-                "importance": 0.75,
-                "knowledge_key": "winterhold.people.faralda",
-                "location": "",
-                "tags": [
-                    "Faralda",
-                    "College of Winterhold",
-                    "Destruction",
-                    "gatekeeper",
-                    "Altmer",
-                    "teaching",
-                    "guardianship",
-                    "testing",
-                    "authority"
-                ],
-                "type": "KNOWLEDGE"
-            },
-            {
-                "always_inject": false,
-                "condition_expr": "is_in_faction(actorUUID, \"CollegeofWinterholdFaction\") or is_in_faction(actorUUID, \"TownWinterholdFaction\")",
-                "content": "Ancano is the Thalmor 'advisor' assigned to the College of Winterhold. None of the mages want him there. He watches everything, and most expect he's not just watching.",
-                "display_name": "Ancano - Thalmor Advisor",
-                "emotion": "",
-                "importance": 0.85,
-                "knowledge_key": "winterhold.people.ancano",
-                "location": "",
-                "tags": [
-                    "Ancano",
-                    "Thalmor",
-                    "Altmer",
-                    "College of Winterhold",
-                    "advisor",
-                    "Eye of Magnus",
-                    "espionage",
-                    "surveillance",
-                    "politics",
-                    "ambition"
-                ],
-                "type": "KNOWLEDGE"
-            },
-            {
-                "always_inject": false,
-                "condition_expr": "is_in_faction(actorUUID, \"CollegeofWinterholdFaction\") or is_in_faction(actorUUID, \"TownWinterholdFaction\")",
-                "content": "Urag gro-Shub runs the Arcanaeum — the College's library. Orc, ferocious about his books, friendly enough to mages who treat them with respect.",
-                "display_name": "Urag gro-Shub - Librarian",
-                "emotion": "",
-                "importance": 0.7,
-                "knowledge_key": "winterhold.people.urag",
-                "location": "",
-                "tags": [
-                    "Urag gro-Shub",
-                    "Arcanaeum",
-                    "Orc",
-                    "librarian",
-                    "College of Winterhold",
-                    "scholarship",
-                    "knowledge",
-                    "education",
-                    "guardianship"
-                ],
-                "type": "KNOWLEDGE"
-            },
-            {
-                "always_inject": false,
-                "condition_expr": "is_in_faction(actorUUID, \"CollegeofWinterholdFaction\") or is_in_faction(actorUUID, \"TownWinterholdFaction\")",
-                "content": "Enthir is the Bosmer who deals contraband out of his Hall of Attainment room — anything from a rare ingredient to an outright forbidden tome. Quiet about his customers.",
-                "display_name": "Enthir - College Fence",
-                "emotion": "",
-                "importance": 0.7,
-                "knowledge_key": "winterhold.people.enthir",
-                "location": "",
-                "tags": [
-                    "Enthir",
-                    "Bosmer",
-                    "College of Winterhold",
-                    "fence",
-                    "contraband",
-                    "trade",
-                    "crime",
-                    "smuggling",
-                    "secrecy"
-                ],
-                "type": "KNOWLEDGE"
-            },
-            {
-                "always_inject": false,
-                "condition_expr": "is_in_faction(actorUUID, \"CollegeofWinterholdFaction\") or is_in_faction(actorUUID, \"TownWinterholdFaction\")",
-                "content": "Colette Marence teaches Restoration at the College. Constantly defends the school from her colleagues' dismissal of it as 'not a real magical art.'",
-                "display_name": "Colette Marence - Restoration",
-                "emotion": "",
-                "importance": 0.65,
-                "knowledge_key": "winterhold.people.colette",
-                "location": "",
-                "tags": [
-                    "Colette Marence",
-                    "Restoration",
-                    "College of Winterhold",
-                    "teaching",
-                    "advocacy",
-                    "education",
-                    "dedication"
-                ],
-                "type": "KNOWLEDGE"
-            },
-            {
-                "always_inject": false,
-                "condition_expr": "is_in_faction(actorUUID, \"CollegeofWinterholdFaction\") or is_in_faction(actorUUID, \"TownWinterholdFaction\")",
-                "content": "Drevis Neloren teaches Illusion at the College. Dunmer, prone to invisibility pranks, brilliant if you can pin him down for an actual lesson.",
-                "display_name": "Drevis Neloren - Illusion",
-                "emotion": "",
-                "importance": 0.65,
-                "knowledge_key": "winterhold.people.drevis",
-                "location": "",
-                "tags": [
-                    "Drevis Neloren",
-                    "Illusion",
-                    "Dunmer",
-                    "College of Winterhold",
-                    "teaching",
-                    "mischief",
-                    "pranks",
-                    "sorcery"
-                ],
-                "type": "KNOWLEDGE"
-            },
-            {
-                "always_inject": false,
-                "condition_expr": "is_in_faction(actorUUID, \"CollegeofWinterholdFaction\") or is_in_faction(actorUUID, \"TownWinterholdFaction\")",
-                "content": "Phinis Gestor teaches Conjuration at the College — atronachs, daedra, and the binding rites. Methodical and unconcerned with mortals' opinions.",
-                "display_name": "Phinis Gestor - Conjuration",
-                "emotion": "",
-                "importance": 0.65,
-                "knowledge_key": "winterhold.people.phinis",
-                "location": "",
-                "tags": [
-                    "Phinis Gestor",
-                    "Conjuration",
-                    "College of Winterhold",
-                    "teaching",
-                    "summoning",
-                    "sorcery",
-                    "education"
-                ],
-                "type": "KNOWLEDGE"
-            },
-            {
-                "always_inject": false,
-                "condition_expr": "is_in_faction(actorUUID, \"CollegeofWinterholdFaction\") or is_in_faction(actorUUID, \"TownWinterholdFaction\")",
-                "content": "Gelebros is the ghost of a College mage who haunts the Hall of the Elements at night. He drifts through muttering about his time among the living.",
-                "display_name": "Gelebros - College Ghost",
-                "emotion": "",
-                "importance": 0.5,
-                "knowledge_key": "winterhold.people.gelebros",
-                "location": "",
-                "tags": [
-                    "Gelebros",
-                    "ghost",
-                    "College of Winterhold",
-                    "Hall of the Elements",
-                    "spirit",
-                    "undead",
-                    "haunting",
-                    "sorrow"
-                ],
-                "type": "KNOWLEDGE"
-            },
-            {
-                "always_inject": false,
-                "condition_expr": "is_in_faction(actorUUID, \"CollegeofWinterholdFaction\") or is_in_faction(actorUUID, \"TownWinterholdFaction\")",
-                "content": "Quaranir is a member of the Psijic Order who arrives at the College of Winterhold to warn them about the Eye of Magnus. He speaks in riddles and vanishes as mysteriously as he appears.",
-                "display_name": "Quaranir - Psijic Order Emissary",
-                "emotion": "",
-                "importance": 0.8,
-                "knowledge_key": "winterhold.people.quaranir",
-                "location": "",
-                "tags": [
-                    "Quaranir",
-                    "Psijic Order",
-                    "Eye of Magnus",
-                    "College of Winterhold",
-                    "prophecy",
-                    "mysticism",
-                    "warning",
-                    "riddles",
-                    "mystery"
-                ],
-                "type": "KNOWLEDGE"
-            },
-            {
-                "always_inject": false,
-                "condition_expr": "is_in_faction(actorUUID, \"CollegeofWinterholdFaction\") or is_in_faction(actorUUID, \"TownWinterholdFaction\")",
-                "content": "Tandil is an Altmer mage at the College of Winterhold who offers basic training in magic. He can be found wandering the Hall of the Elements.",
-                "display_name": "Tandil - College Mage",
-                "emotion": "",
-                "importance": 0.5,
-                "knowledge_key": "winterhold.people.tandil",
-                "location": "",
-                "tags": [
-                    "Tandil",
-                    "Altmer",
-                    "College of Winterhold",
-                    "mage",
-                    "training",
-                    "magic",
-                    "education"
-                ],
-                "type": "KNOWLEDGE"
-            },
-            {
-                "always_inject": false,
-                "condition_expr": "is_in_faction(actorUUID, \"CollegeofWinterholdFaction\") or is_in_faction(actorUUID, \"TownWinterholdFaction\")",
-                "content": "Arniel Gane is a Dunmer mage obsessed with the Dwemer's disappearance. His experiments in recreating the event lead him to seek Keening, the legendary Dwemer dagger, and his research takes a dangerous turn.",
-                "display_name": "Arniel Gane - Dwemer Researcher",
-                "emotion": "",
-                "importance": 0.7,
-                "knowledge_key": "winterhold.people.arniel",
-                "location": "",
-                "tags": [
-                    "Arniel Gane",
-                    "Dwemer",
-                    "Keening",
-                    "College of Winterhold",
-                    "Dunmer",
-                    "research",
-                    "obsession",
-                    "experimentation",
-                    "disappearance"
-                ],
-                "type": "KNOWLEDGE"
-            },
-            {
-                "always_inject": false,
-                "condition_expr": "is_in_faction(actorUUID, \"CollegeofWinterholdFaction\") or is_in_faction(actorUUID, \"TownWinterholdFaction\")",
-                "content": "Brelyna Maryon is a shy Dunmer student at the College of Winterhold with a talent for accidentally transforming herself and others. She is one of three College apprentices who may accompany the Dragonborn on their travels.",
-                "display_name": "Brelyna Maryon - Apprentice",
-                "emotion": "",
-                "importance": 0.55,
-                "knowledge_key": "winterhold.people.brelyna",
-                "location": "",
-                "tags": [
-                    "Brelyna Maryon",
-                    "Dunmer",
-                    "College of Winterhold",
-                    "student",
-                    "follower",
-                    "apprentice",
-                    "accident",
-                    "shyness",
-                    "transformation"
-                ],
-                "type": "KNOWLEDGE"
-            },
-            {
-                "always_inject": false,
-                "condition_expr": "is_in_faction(actorUUID, \"CollegeofWinterholdFaction\") or is_in_faction(actorUUID, \"TownWinterholdFaction\")",
-                "content": "J'zargo is a confident Khajiit student at the College of Winterhold who fancies himself the best mage among the apprentices. He experiments with lightning-based scrolls and is one of three students who may become a follower.",
-                "display_name": "J'zargo - Apprentice",
-                "emotion": "",
-                "importance": 0.55,
-                "knowledge_key": "winterhold.people.jzargo",
-                "location": "",
-                "tags": [
-                    "J'zargo",
-                    "Khajiit",
-                    "College of Winterhold",
-                    "student",
-                    "follower",
-                    "apprentice",
-                    "confidence",
-                    "experimentation",
-                    "ambition"
-                ],
-                "type": "KNOWLEDGE"
-            },
-            {
-                "always_inject": false,
-                "condition_expr": "is_in_faction(actorUUID, \"CollegeofWinterholdFaction\") or is_in_faction(actorUUID, \"TownWinterholdFaction\")",
-                "content": "Nirya is an Altmer student at the College of Winterhold who nurses a rivalry with Brelyna Maryon. She studies Alteration and considers herself above the other apprentices.",
-                "display_name": "Nirya - Apprentice",
-                "emotion": "",
-                "importance": 0.55,
-                "knowledge_key": "winterhold.people.nirya",
-                "location": "",
-                "tags": [
-                    "Nirya",
-                    "Altmer",
-                    "College of Winterhold",
-                    "student",
-                    "apprentice",
-                    "rivalry",
-                    "ambition",
-                    "competition"
-                ],
-                "type": "KNOWLEDGE"
-            },
-            {
-                "always_inject": false,
-                "condition_expr": "is_in_faction(actorUUID, \"CollegeofWinterholdFaction\") or is_in_faction(actorUUID, \"TownWinterholdFaction\")",
-                "content": "Onmund is a Nord student at the College of Winterhold, unusual for his race's distrust of magic. He worries about his family's disapproval but is determined to master his abilities, and is one of three students who may become a follower.",
-                "display_name": "Onmund - Apprentice",
-                "emotion": "",
-                "importance": 0.55,
-                "knowledge_key": "winterhold.people.onmund",
-                "location": "",
-                "tags": [
-                    "Onmund",
-                    "Nord",
-                    "College of Winterhold",
-                    "student",
-                    "follower",
-                    "apprentice",
-                    "conflict",
-                    "family",
-                    "determination"
-                ],
-                "type": "KNOWLEDGE"
-            },
-            {
-                "always_inject": false,
-                "condition_expr": "is_in_faction(actorUUID, \"CollegeofWinterholdFaction\") or is_in_faction(actorUUID, \"TownWinterholdFaction\")",
-                "content": "Sergius Turrianus teaches Enchanting at the College of Winterhold. He runs a brisk business selling enchanted items and offers training in the school of Enchanting.",
-                "display_name": "Sergius Turrianus - Enchanting Teacher",
-                "emotion": "",
-                "importance": 0.65,
-                "knowledge_key": "winterhold.people.sergius",
-                "location": "",
-                "tags": [
-                    "Sergius Turrianus",
-                    "Enchanting",
-                    "College of Winterhold",
-                    "Altmer",
-                    "teaching",
-                    "trade",
-                    "commerce",
-                    "craftsmanship"
-                ],
-                "type": "KNOWLEDGE"
-            },
-            {
-                "always_inject": false,
-                "condition_expr": "is_in_faction(actorUUID, \"TownWinterholdFaction\") or is_in_faction(actorUUID, \"GuardFactionWinterhold\")",
-                "content": "Eirid is a Nord patron who spends her days at the Frozen Hearth inn in Winterhold, sitting quietly by the fire.",
-                "display_name": "Eirid - Frozen Hearth Patron",
-                "emotion": "",
-                "importance": 0.5,
-                "knowledge_key": "winterhold.people.eirid",
-                "location": "",
-                "tags": [
-                    "Eirid",
-                    "Frozen Hearth",
-                    "Winterhold",
-                    "Nord",
-                    "patron",
-                    "tavern",
-                    "solitude",
-                    "rest"
-                ],
-                "type": "KNOWLEDGE"
-            },
-            {
-                "always_inject": false,
-                "condition_expr": "is_in_faction(actorUUID, \"TownWinterholdFaction\") or is_in_faction(actorUUID, \"GuardFactionWinterhold\")",
-                "content": "Haran is the wife of Dagur and helps run the Frozen Hearth inn in Winterhold. She works alongside her husband to keep the inn warm and welcoming despite the town's decline.",
-                "display_name": "Haran - Innkeeper's Wife",
-                "emotion": "",
-                "importance": 0.55,
-                "knowledge_key": "winterhold.people.haran",
-                "location": "",
-                "tags": [
-                    "Haran",
-                    "Frozen Hearth",
-                    "Winterhold",
-                    "innkeeper",
-                    "hospitality",
-                    "family",
-                    "business",
-                    "marriage"
-                ],
-                "type": "KNOWLEDGE"
-            },
-            {
-                "always_inject": false,
-                "condition_expr": "is_in_faction(actorUUID, \"TownWinterholdFaction\") or is_in_faction(actorUUID, \"GuardFactionWinterhold\")",
-                "content": "Kai Wet-Pommel is a Redguard warrior who serves as Jarl Korir's housecarl, guarding the Jarl's longhouse in Winterhold.",
-                "display_name": "Kai Wet-Pommel - Housecarl",
-                "emotion": "",
-                "importance": 0.6,
-                "knowledge_key": "winterhold.people.kai",
-                "location": "",
-                "tags": [
-                    "Kai Wet-Pommel",
-                    "Redguard",
-                    "housecarl",
-                    "Winterhold",
-                    "guard",
-                    "protection",
-                    "warrior",
-                    "loyalty"
-                ],
-                "type": "KNOWLEDGE"
-            },
-            {
-                "always_inject": false,
-                "condition_expr": "is_in_faction(actorUUID, \"TownWinterholdFaction\") or is_in_faction(actorUUID, \"GuardFactionWinterhold\")",
-                "content": "Thonjolf is a Nord housecarl who serves Kraldar in Winterhold, standing guard at his house and protecting the Imperial-aligned would-be Jarl.",
-                "display_name": "Thonjolf - Housecarl",
-                "emotion": "",
-                "importance": 0.55,
-                "knowledge_key": "winterhold.people.thonjolf",
-                "location": "",
-                "tags": [
-                    "Thonjolf",
-                    "Nord",
-                    "housecarl",
-                    "Winterhold",
-                    "Kraldar",
-                    "guard",
-                    "protection",
-                    "warrior",
-                    "loyalty"
-                ],
-                "type": "KNOWLEDGE"
-            },
-            {
-                "always_inject": false,
-                "condition_expr": "is_in_faction(actorUUID, \"CollegeofWinterholdFaction\") or is_in_faction(actorUUID, \"TownWinterholdFaction\")",
-                "content": "The Augur of Dunlain is a being of pure magical energy living in the Midden beneath the College of Winterhold. Once a mage who tried to channel Aetherius directly, he now exists as a sentient mass of magic, offering cryptic guidance to those who seek him.",
-                "display_name": "Augur of Dunlain - Midden Entity",
-                "emotion": "",
-                "importance": 0.85,
-                "knowledge_key": "winterhold.people.augur",
-                "location": "",
-                "tags": [
-                    "Augur of Dunlain",
-                    "Midden",
-                    "College of Winterhold",
-                    "magic",
-                    "entity",
-                    "mysticism",
-                    "transformation",
-                    "prophecy",
-                    "energy",
-                    "accident"
-                ],
-                "type": "KNOWLEDGE"
-            },
-            {
-                "always_inject": false,
-                "condition_expr": "is_in_faction(actorUUID, \"CollegeofWinterholdFaction\") or is_in_faction(actorUUID, \"TownWinterholdFaction\")",
-                "content": "Velehk Sain is a Dremora merchant who can be summoned in the Midden as part of the College of Winterhold's questline. He offers to trade daedric weapons and armor in exchange for being freed from his summoning circle.",
-                "display_name": "Velehk Sain - Dremora Merchant",
-                "emotion": "",
-                "importance": 0.7,
-                "knowledge_key": "winterhold.people.velehk",
-                "location": "",
-                "tags": [
-                    "Velehk Sain",
-                    "Dremora",
-                    "Midden",
-                    "College of Winterhold",
-                    "merchant",
-                    "daedra",
-                    "summoning",
-                    "trade",
-                    "bargain",
-                    "captivity"
-                ],
-                "type": "KNOWLEDGE"
-            }
-        ]
-    }
+  "skyrimnet_knowledge_pack": {
+    "author": "_gaius",
+    "description": "Winterhold's notable people - Jarl Korir's small court, the few citizens left after the Great Collapse, and the mages of the College that the town distrusts.",
+    "entry_count": 33,
+    "exported_at": "2026-12-10T01:25:07Z",
+    "format_version": 2,
+    "name": "_VKP - Notable People In Winterhold",
+    "npc_groups": [],
+    "version": "1.1.0",
+    "entries": [
+      {
+        "always_inject": false,
+        "condition_expr": "((is_in_faction(actorUUID, \"TownWinterholdFaction\") or (is_in_faction(actorUUID, \"CrimeFactionWinterhold\") and is_in_faction(actorUUID, \"IsGuardFaction\")) or actorName == \"Nelacar\") and get_quest_stage(\"MG08\", false) < 40) or is_in_faction(actorUUID, \"CollegeofWinterholdFaction\") or is_in_faction(actorUUID, \"MGThalmorFaction\")",
+        "content": "{% if get_quest_stage(\"MG08\", false) >= 40 %}Ancano, an Altmer man, came to the College of Winterhold as the Thalmor's advisor to the Arch-Mage. He seized the power of the Eye of Magnus, killed Arch-Mage Savos Aren with it and turned it against the College, and he was struck down for it.{% else %}Ancano is an Altmer man in the Hall of the Elements at the College of Winterhold, where he serves as the Thalmor's advisor to the Arch-Mage. He says he is only there to promote relations with the College and bristles at the rumor that he spies for the Thalmor. He tells new apprentices he will be watching them all very closely.{% endif %}",
+        "display_name": "Ancano - Thalmor Advisor",
+        "emotion": "",
+        "importance": 0.63,
+        "knowledge_key": "winterhold.people.ancano",
+        "location": "",
+        "tags": [
+          "Ancano",
+          "Thalmor",
+          "Altmer",
+          "College of Winterhold",
+          "advisor",
+          "Arch-Mage"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"TownWinterholdFaction\") or (is_in_faction(actorUUID, \"CrimeFactionWinterhold\") and is_in_faction(actorUUID, \"IsGuardFaction\")) or actorName == \"Nelacar\") or is_in_faction(actorUUID, \"CollegeofWinterholdFaction\")",
+        "content": "Aranea Ienith is a Dunmer woman who keeps the Shrine of Azura alone. She says her people built it after fleeing Morrowind almost two hundred years ago, and that other worshippers drifted away because Azura's visions tested their faith. She was once a sorceress of some skill and speaks of Azura as the Goddess of Dawn and Dusk.{% if get_quest_stage(\"DA01\", false) >= 100 %} She says the visions that guided her have now ceased and she feels alone.{% endif %}",
+        "display_name": "Aranea Ienith - Priestess of Azura",
+        "emotion": "",
+        "importance": 0.68,
+        "knowledge_key": "winterhold.people.aranea",
+        "location": "",
+        "tags": [
+          "Aranea Ienith",
+          "Azura",
+          "Dunmer",
+          "Shrine of Azura",
+          "visions",
+          "priestess"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"TownWinterholdFaction\") or (is_in_faction(actorUUID, \"CrimeFactionWinterhold\") and is_in_faction(actorUUID, \"IsGuardFaction\")) or actorName == \"Nelacar\") or is_in_faction(actorUUID, \"CollegeofWinterholdFaction\")",
+        "content": "Arniel Gane is a Breton man, a scholar of the College of Winterhold, who works on cataloging the finds from the ruins at Saarthal and keeps the exact nature of his own research a secret. He is friends with Enthir and Phinis Gestor.",
+        "display_name": "Arniel Gane - Dwemer Researcher",
+        "emotion": "",
+        "importance": 0.6,
+        "knowledge_key": "winterhold.people.arniel",
+        "location": "",
+        "tags": [
+          "Arniel Gane",
+          "Dwemer",
+          "Breton",
+          "College of Winterhold",
+          "Convector",
+          "research"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownWinterholdFaction\") or (is_in_faction(actorUUID, \"CrimeFactionWinterhold\") and is_in_faction(actorUUID, \"IsGuardFaction\")) or actorName == \"Nelacar\"",
+        "content": "Assur is a Nord boy who lives in the Jarl's Longhouse in Winterhold with his parents Korir and Thaena. He plays \"Hunt the Elf\" with Eirid, the other child in town, and repeats his father's talk that elves are not to be trusted, that the College caused bad things, and that the Empire made them leave.",
+        "display_name": "Assur - Korir's Son",
+        "emotion": "",
+        "importance": 0.53,
+        "knowledge_key": "winterhold.people.assur",
+        "location": "",
+        "tags": [
+          "Assur",
+          "Korir",
+          "Thaena",
+          "Eirid",
+          "Winterhold",
+          "child"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownWinterholdFaction\") or (is_in_faction(actorUUID, \"CrimeFactionWinterhold\") and is_in_faction(actorUUID, \"IsGuardFaction\")) or actorName == \"Nelacar\"",
+        "content": "Birna is a Nord woman who runs Birna's Oddments, the general shop in Winterhold, and buys and sells whatever she can. She grew up in Winterhold with her brother Ranmir, whose drinking swallowed the family's coin, and she says she has to be the one to make ends meet.",
+        "display_name": "Birna - Shopkeeper",
+        "emotion": "",
+        "importance": 0.58,
+        "knowledge_key": "winterhold.people.birna",
+        "location": "",
+        "tags": [
+          "Birna",
+          "Birna's Oddments",
+          "Winterhold",
+          "Ranmir",
+          "shopkeeper",
+          "brother"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"TownWinterholdFaction\") or (is_in_faction(actorUUID, \"CrimeFactionWinterhold\") and is_in_faction(actorUUID, \"IsGuardFaction\")) or actorName == \"Nelacar\") or is_in_faction(actorUUID, \"CollegeofWinterholdFaction\")",
+        "content": "Brelyna Maryon is a young Dunmer woman of House Telvanni, the first of her family to leave Morrowind in a long time, now studying Conjuration at the College of Winterhold. She is friends with J'zargo and Onmund, dislikes how Ancano looks at her, and will go along as a companion if asked.",
+        "display_name": "Brelyna Maryon - Apprentice",
+        "emotion": "",
+        "importance": 0.53,
+        "knowledge_key": "winterhold.people.brelyna",
+        "location": "",
+        "tags": [
+          "Brelyna Maryon",
+          "Dunmer",
+          "House Telvanni",
+          "College of Winterhold",
+          "Conjuration",
+          "apprentice"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"TownWinterholdFaction\") or (is_in_faction(actorUUID, \"CrimeFactionWinterhold\") and is_in_faction(actorUUID, \"IsGuardFaction\")) or actorName == \"Nelacar\") or is_in_faction(actorUUID, \"CollegeofWinterholdFaction\")",
+        "content": "Colette Marence is a Breton woman who teaches Restoration at the College of Winterhold and sells spells there. She feels the other mages look down on her school and is quick to bristle at any hint of it. Mirabelle Ervine calls her difficult to get along with but very knowledgeable.",
+        "display_name": "Colette Marence - Restoration",
+        "emotion": "",
+        "importance": 0.58,
+        "knowledge_key": "winterhold.people.colette",
+        "location": "",
+        "tags": [
+          "Colette Marence",
+          "Restoration",
+          "College of Winterhold",
+          "Breton",
+          "healing magic",
+          "Hall of Countenance"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownWinterholdFaction\") or (is_in_faction(actorUUID, \"CrimeFactionWinterhold\") and is_in_faction(actorUUID, \"IsGuardFaction\")) or actorName == \"Nelacar\"",
+        "content": "Dagur is a Nord man who keeps the Frozen Hearth, the inn of Winterhold, and rents out rooms and sells food there. His wife is Haran and their daughter is Eirid. He is a friend of the old College mage Nelacar, who has a room at the inn, and he says Winterhold is hardly what it used to be.",
+        "display_name": "Dagur - Frozen Hearth Innkeeper",
+        "emotion": "",
+        "importance": 0.6,
+        "knowledge_key": "winterhold.people.dagur",
+        "location": "",
+        "tags": [
+          "Dagur",
+          "Frozen Hearth",
+          "innkeeper",
+          "Haran",
+          "Eirid",
+          "Nelacar",
+          "Winterhold inn"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"TownWinterholdFaction\") or (is_in_faction(actorUUID, \"CrimeFactionWinterhold\") and is_in_faction(actorUUID, \"IsGuardFaction\")) or actorName == \"Nelacar\") or is_in_faction(actorUUID, \"CollegeofWinterholdFaction\")",
+        "content": "Drevis Neloren is a Dunmer man who teaches Illusion at the College of Winterhold and sells spells there. Mirabelle Ervine says he has a great deal to teach anyone who can find him and hold his attention. He is on friendly terms with Urag gro-Shub, the College librarian.",
+        "display_name": "Drevis Neloren - Illusion",
+        "emotion": "",
+        "importance": 0.58,
+        "knowledge_key": "winterhold.people.drevis",
+        "location": "",
+        "tags": [
+          "Drevis Neloren",
+          "Illusion",
+          "Dunmer",
+          "College of Winterhold",
+          "Hall of Countenance",
+          "Urag gro-Shub"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownWinterholdFaction\") or (is_in_faction(actorUUID, \"CrimeFactionWinterhold\") and is_in_faction(actorUUID, \"IsGuardFaction\")) or actorName == \"Nelacar\"",
+        "content": "Eirid is a young Nord girl who lives at the Frozen Hearth with her parents Dagur and Haran. With so few people left in Winterhold she plays mostly with Assur, who makes her be the Elf in his game of Hunt the Elf, which Haran does not like. She thinks the mages at the College look nice.",
+        "display_name": "Eirid - Dagur's Daughter",
+        "emotion": "",
+        "importance": 0.51,
+        "knowledge_key": "winterhold.people.eirid",
+        "location": "",
+        "tags": [
+          "Eirid",
+          "Frozen Hearth",
+          "child",
+          "Dagur",
+          "Haran",
+          "Assur",
+          "Hunt the Elf"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"TownWinterholdFaction\") or (is_in_faction(actorUUID, \"CrimeFactionWinterhold\") and is_in_faction(actorUUID, \"IsGuardFaction\")) or actorName == \"Nelacar\") or is_in_faction(actorUUID, \"CollegeofWinterholdFaction\")",
+        "content": "Enthir is a Bosmer man who lives and works in the Hall of Attainment at the College of Winterhold. Phinis Gestor and Birna count him a confidant, and Arniel Gane and Nirya call him a friend.",
+        "display_name": "Enthir - College Resident",
+        "emotion": "",
+        "importance": 0.6,
+        "knowledge_key": "winterhold.people.enthir",
+        "location": "",
+        "tags": [
+          "Enthir",
+          "Bosmer",
+          "College of Winterhold",
+          "Hall of Attainment",
+          "Phinis Gestor",
+          "Arniel Gane"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Enthir\" or actorName == \"Arniel Gane\" or actorName == \"Phinis Gestor\" or actorName == \"Birna\"",
+        "content": "Enthir is a Bosmer fence at the College who handles stolen goods and items of questionable interest, and tells those he trusts that a sufficient explanation will cover almost anything at the College. He keeps his customers to himself and warns people not to say who sent them. Arniel Gane has hired him to acquire items, and has complained that he holds out on deliveries.",
+        "display_name": "Enthir - His Trade",
+        "emotion": "",
+        "importance": 0.69,
+        "knowledge_key": "winterhold.people.enthir",
+        "location": "",
+        "tags": [
+          "Enthir",
+          "fence",
+          "stolen goods",
+          "College of Winterhold",
+          "Arniel Gane",
+          "secret"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"TownWinterholdFaction\") or (is_in_faction(actorUUID, \"CrimeFactionWinterhold\") and is_in_faction(actorUUID, \"IsGuardFaction\")) or actorName == \"Nelacar\") or is_in_faction(actorUUID, \"CollegeofWinterholdFaction\")",
+        "content": "Faralda is an Altmer woman, a senior wizard of the College of Winterhold who teaches Destruction and sells spells. She meets those who come seeking entry and will only admit someone who can cast at least an Apprentice level spell in some school of magic. Nirya is her rival.",
+        "display_name": "Faralda - Gatekeeper",
+        "emotion": "",
+        "importance": 0.63,
+        "knowledge_key": "winterhold.people.faralda",
+        "location": "",
+        "tags": [
+          "Faralda",
+          "Altmer",
+          "Destruction",
+          "College of Winterhold",
+          "entry",
+          "Nirya",
+          "Hall of Countenance"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownWinterholdFaction\") or (is_in_faction(actorUUID, \"CrimeFactionWinterhold\") and is_in_faction(actorUUID, \"IsGuardFaction\")) or actorName == \"Nelacar\"",
+        "content": "Haran is a Nord woman who manages the Frozen Hearth, the inn of Winterhold, with her husband Dagur. They have a child, Eirid. She says Winterhold has fallen on hard times and most folk left years ago, and she will not let Ranmir keep drinking on credit while he owes the inn a great deal of coin.",
+        "display_name": "Haran - Frozen Hearth Innkeeper",
+        "emotion": "",
+        "importance": 0.55,
+        "knowledge_key": "winterhold.people.haran",
+        "location": "",
+        "tags": [
+          "Haran",
+          "Frozen Hearth",
+          "Winterhold",
+          "innkeeper",
+          "Dagur",
+          "Ranmir",
+          "Eirid"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"TownWinterholdFaction\") or (is_in_faction(actorUUID, \"CrimeFactionWinterhold\") and is_in_faction(actorUUID, \"IsGuardFaction\")) or actorName == \"Nelacar\") or is_in_faction(actorUUID, \"CollegeofWinterholdFaction\")",
+        "content": "J'zargo is a Khajiit man, a student of magic at the College of Winterhold. He came from Cyrodiil, where he found mages too tied up in politics, and is sure of his own skill, charm and will. He is friends with Onmund and Brelyna Maryon, tests his own new spells on others, and will travel with someone he counts as a friend.",
+        "display_name": "J'zargo - College Student",
+        "emotion": "",
+        "importance": 0.53,
+        "knowledge_key": "winterhold.people.jzargo",
+        "location": "",
+        "tags": [
+          "J'zargo",
+          "Khajiit",
+          "College of Winterhold",
+          "student",
+          "Onmund",
+          "Brelyna"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownWinterholdFaction\") or (is_in_faction(actorUUID, \"CrimeFactionWinterhold\") and is_in_faction(actorUUID, \"IsGuardFaction\")) or actorName == \"Nelacar\"",
+        "content": "Korir is a Nord man, the Stormcloak-aligned Jarl of Winterhold, whom the Empire would replace with Kraldar. He is married to Thaena and has a son, Assur. He blames the College of Winterhold for the Great Collapse that dropped most of the city into the sea, and tells visitors to stay clear of it.",
+        "display_name": "Korir - Jarl of Winterhold",
+        "emotion": "",
+        "importance": 0.7,
+        "knowledge_key": "winterhold.people.korir",
+        "location": "",
+        "tags": [
+          "Korir",
+          "Jarl",
+          "Winterhold",
+          "Stormcloak",
+          "Thaena",
+          "Assur",
+          "Great Collapse",
+          "College"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownWinterholdFaction\") or (is_in_faction(actorUUID, \"CrimeFactionWinterhold\") and is_in_faction(actorUUID, \"IsGuardFaction\")) or actorName == \"Nelacar\"",
+        "content": "Kraldar is a Nord man of a family that was once very powerful in Winterhold, and he is the one the Empire would seat as Jarl in Korir's place. He lives in his own house with Thonjolf, who serves him. He speaks warmly of Winterhold's past as an early capital of Skyrim, wants it restored, and holds that the College is an asset and no danger, having often spoken with Arch-Mage Aren.",
+        "display_name": "Kraldar - Imperial Alternative",
+        "emotion": "",
+        "importance": 0.6,
+        "knowledge_key": "winterhold.people.kraldar",
+        "location": "",
+        "tags": [
+          "Kraldar",
+          "Winterhold",
+          "Imperial",
+          "Thonjolf",
+          "Jarl",
+          "Savos Aren",
+          "Great Collapse"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownWinterholdFaction\") or (is_in_faction(actorUUID, \"CrimeFactionWinterhold\") and is_in_faction(actorUUID, \"IsGuardFaction\")) or actorName == \"Nelacar\"",
+        "content": "Malur Seloth is a Dunmer man who serves as steward in the Jarl's Longhouse in Winterhold. Folk assume he has ties to the College because he is a Dunmer, and they are a little afraid of him, so they leave him alone. Kraldar keeps him on, though Thonjolf wonders why.",
+        "display_name": "Malur Seloth - Steward",
+        "emotion": "",
+        "importance": 0.6,
+        "knowledge_key": "winterhold.people.malur",
+        "location": "",
+        "tags": [
+          "Malur Seloth",
+          "steward",
+          "Winterhold",
+          "Dunmer",
+          "Jarl's Longhouse",
+          "Thonjolf",
+          "Kraldar"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Malur Seloth\"",
+        "content": "Malur Seloth knows no one at the College. He lets Thonjolf, the townsfolk and the Jarl believe he is some sort of secret wizard because it lets him do as little as possible as steward and get away with a lot.",
+        "display_name": "Malur Seloth - His Pretense",
+        "emotion": "",
+        "importance": 0.69,
+        "knowledge_key": "winterhold.people.malur",
+        "location": "",
+        "tags": [
+          "Malur Seloth",
+          "College",
+          "pretense",
+          "steward",
+          "Thonjolf",
+          "secret"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "((is_in_faction(actorUUID, \"TownWinterholdFaction\") or (is_in_faction(actorUUID, \"CrimeFactionWinterhold\") and is_in_faction(actorUUID, \"IsGuardFaction\")) or actorName == \"Nelacar\") and get_quest_stage(\"MG07\", false) < 50) or is_in_faction(actorUUID, \"CollegeofWinterholdFaction\")",
+        "content": "{% if get_quest_stage(\"MG07\", false) >= 50 %}Mirabelle Ervine, a Breton woman, was the Master Wizard of the College of Winterhold, an ally of Arch-Mage Aren and a confidant of Tolfdir. When the mages had to fall back from Ancano and the Eye of Magnus, she stayed behind to make sure the rest got out, and she died there.{% else %}Mirabelle Ervine is a Breton woman, the Master Wizard of the College of Winterhold. She welcomes new students, gives them their robes and shows them around the College. She is an ally of Arch-Mage Aren and a confidant of Tolfdir.{% endif %}",
+        "display_name": "Mirabelle Ervine - Master Wizard",
+        "emotion": "",
+        "importance": 0.65,
+        "knowledge_key": "winterhold.people.mirabelle",
+        "location": "",
+        "tags": [
+          "Mirabelle Ervine",
+          "Master Wizard",
+          "College of Winterhold",
+          "Breton",
+          "Savos Aren",
+          "Tolfdir"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"TownWinterholdFaction\") or (is_in_faction(actorUUID, \"CrimeFactionWinterhold\") and is_in_faction(actorUUID, \"IsGuardFaction\")) or actorName == \"Nelacar\") or is_in_faction(actorUUID, \"CollegeofWinterholdFaction\")",
+        "content": "Nelacar is a High Elf mage who stays at the Frozen Hearth in Winterhold and sells spells there. Years ago he was exiled from the College of Winterhold over an incident with Azura's Star, after working under the mage Malyn Varen, and he is not welcome at the College now. People who ask about it are sent to him, since it is his story to tell.",
+        "display_name": "Nelacar - Exiled Mage",
+        "emotion": "",
+        "importance": 0.63,
+        "knowledge_key": "winterhold.people.nelacar",
+        "location": "",
+        "tags": [
+          "Nelacar",
+          "Frozen Hearth",
+          "High Elf",
+          "exiled mage",
+          "Azura's Star",
+          "Malyn Varen",
+          "College of Winterhold"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"TownWinterholdFaction\") or (is_in_faction(actorUUID, \"CrimeFactionWinterhold\") and is_in_faction(actorUUID, \"IsGuardFaction\")) or actorName == \"Nelacar\") or is_in_faction(actorUUID, \"CollegeofWinterholdFaction\")",
+        "content": "Nirya is a High Elf woman and a mage of the College of Winterhold. She waits outside the College to assist anyone who wants to join, and admits her presence tends to frighten the locals. She is a proud, sharp-tongued rival of Faralda and distrusts Ancano.",
+        "display_name": "Nirya - College Student",
+        "emotion": "",
+        "importance": 0.53,
+        "knowledge_key": "winterhold.people.nirya",
+        "location": "",
+        "tags": [
+          "Nirya",
+          "High Elf",
+          "College of Winterhold",
+          "Faralda",
+          "Ancano",
+          "joining the College"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"TownWinterholdFaction\") or (is_in_faction(actorUUID, \"CrimeFactionWinterhold\") and is_in_faction(actorUUID, \"IsGuardFaction\")) or actorName == \"Nelacar\") or is_in_faction(actorUUID, \"CollegeofWinterholdFaction\")",
+        "content": "Onmund is a young Nord man who studies magic at the College of Winterhold. Most Nords distrust magic, and his family disapproved of his path for years before accepting it. He is friends with J'zargo and Brelyna Maryon and tries to avoid Ancano.",
+        "display_name": "Onmund - College Student",
+        "emotion": "",
+        "importance": 0.53,
+        "knowledge_key": "winterhold.people.onmund",
+        "location": "",
+        "tags": [
+          "Onmund",
+          "Nord",
+          "College of Winterhold",
+          "student",
+          "J'zargo",
+          "Brelyna Maryon",
+          "family"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"TownWinterholdFaction\") or (is_in_faction(actorUUID, \"CrimeFactionWinterhold\") and is_in_faction(actorUUID, \"IsGuardFaction\")) or actorName == \"Nelacar\") or is_in_faction(actorUUID, \"CollegeofWinterholdFaction\")",
+        "content": "Phinis Gestor is a Breton man at the College of Winterhold who teaches Conjuration and sells spells. Mirabelle Ervine calls him one of the best Conjurers in Skyrim. He asks that summoned creatures be kept to the College grounds so the townsfolk are not agitated, and he sees necromancy as just another tool, best not flaunted.",
+        "display_name": "Phinis Gestor - Conjuration",
+        "emotion": "",
+        "importance": 0.58,
+        "knowledge_key": "winterhold.people.phinis",
+        "location": "",
+        "tags": [
+          "Phinis Gestor",
+          "Breton",
+          "Conjuration",
+          "College of Winterhold",
+          "summoning",
+          "spells",
+          "Mirabelle Ervine"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownWinterholdFaction\") or (is_in_faction(actorUUID, \"CrimeFactionWinterhold\") and is_in_faction(actorUUID, \"IsGuardFaction\")) or actorName == \"Nelacar\"",
+        "content": "Ranmir is a Nord man of Winterhold who drinks heavily, and he owes Haran of the Frozen Hearth for his drinks. He is Birna's brother; they grew up in the town. He was once very happy with a young woman named Isabelle Rolaine, but she vanished one day, and Ranmir is convinced she ran off with someone else. He flares up if her name is mentioned.",
+        "display_name": "Ranmir - Drunk",
+        "emotion": "",
+        "importance": 0.58,
+        "knowledge_key": "winterhold.people.ranmir",
+        "location": "",
+        "tags": [
+          "Ranmir",
+          "Birna",
+          "Haran",
+          "Dagur",
+          "Isabelle Rolaine",
+          "Frozen Hearth",
+          "drunk"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "((is_in_faction(actorUUID, \"TownWinterholdFaction\") or (is_in_faction(actorUUID, \"CrimeFactionWinterhold\") and is_in_faction(actorUUID, \"IsGuardFaction\")) or actorName == \"Nelacar\") and get_quest_stage(\"MG05\", false) < 30) or is_in_faction(actorUUID, \"CollegeofWinterholdFaction\")",
+        "content": "{% if get_quest_stage(\"MG05\", false) >= 30 %}Savos Aren, a Dunmer man, was the Arch-Mage of the College of Winterhold until he was killed when Ancano unleashed the power of the Eye of Magnus. He welcomed nearly any aspect of magic being studied at the College, but would not approve research that purposely harmed its members.{% else %}Savos Aren is a Dunmer man and the Arch-Mage of the College of Winterhold, where he has his quarters. He welcomes nearly any aspect of magic being studied there, but will not approve research that purposely harms fellow members of the College. Mirabelle Ervine is his ally, and he counts Sergius Turrianus a friend and Urag gro-Shub a confidant.{% endif %}",
+        "display_name": "Savos Aren - Arch-Mage",
+        "emotion": "",
+        "importance": 0.7,
+        "knowledge_key": "winterhold.people.savos",
+        "location": "",
+        "tags": [
+          "Savos Aren",
+          "Arch-Mage",
+          "College of Winterhold",
+          "Dunmer",
+          "Mirabelle Ervine"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"TownWinterholdFaction\") or (is_in_faction(actorUUID, \"CrimeFactionWinterhold\") and is_in_faction(actorUUID, \"IsGuardFaction\")) or actorName == \"Nelacar\") or is_in_faction(actorUUID, \"CollegeofWinterholdFaction\")",
+        "content": "Sergius Turrianus is an Imperial man who teaches Enchanting and sells goods at the College of Winterhold, in the Hall of Countenance. He takes on enchanting work for outside clients, which brings the College some money. He is a friend of the Arch-Mage, Savos Aren.",
+        "display_name": "Sergius Turrianus - Enchanting Teacher",
+        "emotion": "",
+        "importance": 0.58,
+        "knowledge_key": "winterhold.people.sergius",
+        "location": "",
+        "tags": [
+          "Sergius Turrianus",
+          "Enchanting",
+          "College of Winterhold",
+          "Hall of Countenance",
+          "Imperial",
+          "merchant"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownWinterholdFaction\") or (is_in_faction(actorUUID, \"CrimeFactionWinterhold\") and is_in_faction(actorUUID, \"IsGuardFaction\")) or actorName == \"Nelacar\"",
+        "content": "Thaena is a Nord woman of Winterhold, wife of Korir and mother of Assur. She holds that the town would be better off had the College never been built, and she would sooner see the sea swallow Winterhold than have the Empire run it. She says her family is the only one left that truly cares what becomes of the town.",
+        "display_name": "Thaena - Korir's Wife",
+        "emotion": "",
+        "importance": 0.6,
+        "knowledge_key": "winterhold.people.thaena",
+        "location": "",
+        "tags": [
+          "Thaena",
+          "Korir",
+          "Assur",
+          "Winterhold",
+          "College",
+          "Nord"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownWinterholdFaction\") or (is_in_faction(actorUUID, \"CrimeFactionWinterhold\") and is_in_faction(actorUUID, \"IsGuardFaction\")) or actorName == \"Nelacar\"",
+        "content": "Thonjolf is a Nord man, the housecarl of Kraldar in Winterhold. He says Kraldar's family was once very powerful here and that the town would be better off with Kraldar in charge, and he calls himself the only one Kraldar can rely on. He wonders why Kraldar keeps Malur Seloth around.",
+        "display_name": "Thonjolf - Housecarl",
+        "emotion": "",
+        "importance": 0.53,
+        "knowledge_key": "winterhold.people.thonjolf",
+        "location": "",
+        "tags": [
+          "Thonjolf",
+          "Kraldar",
+          "housecarl",
+          "Winterhold",
+          "Malur Seloth",
+          "Nord"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"TownWinterholdFaction\") or (is_in_faction(actorUUID, \"CrimeFactionWinterhold\") and is_in_faction(actorUUID, \"IsGuardFaction\")) or actorName == \"Nelacar\") or is_in_faction(actorUUID, \"CollegeofWinterholdFaction\")",
+        "content": "Tolfdir is an old man of the College of Winterhold who teaches Alteration in the Hall of Attainment. He normally looks after the College's newer apprentices and tells the story of the Augur of Dunlain, though the Arch-Mage frowns on it. Mirabelle Ervine counts him a confidant.",
+        "display_name": "Tolfdir - Alteration Master",
+        "emotion": "",
+        "importance": 0.65,
+        "knowledge_key": "winterhold.people.tolfdir",
+        "location": "",
+        "tags": [
+          "Tolfdir",
+          "Alteration",
+          "College of Winterhold",
+          "Hall of Attainment",
+          "Augur of Dunlain",
+          "apprentices"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"TownWinterholdFaction\") or (is_in_faction(actorUUID, \"CrimeFactionWinterhold\") and is_in_faction(actorUUID, \"IsGuardFaction\")) or actorName == \"Nelacar\") or is_in_faction(actorUUID, \"CollegeofWinterholdFaction\")",
+        "content": "Urag gro-Shub is an Orc man who keeps the Arcanaeum, the library of the College of Winterhold, and sells books there. He knows a great deal about Elder Scrolls and about the mage Shalidor. The Arch-Mage, Savos Aren, confides in him, and Drevis Neloren is his ally.",
+        "display_name": "Urag gro-Shub - Librarian",
+        "emotion": "",
+        "importance": 0.6,
+        "knowledge_key": "winterhold.people.urag",
+        "location": "",
+        "tags": [
+          "Urag gro-Shub",
+          "Arcanaeum",
+          "Orc",
+          "librarian",
+          "books",
+          "Elder Scrolls",
+          "College of Winterhold"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"TownWinterholdFaction\") or (is_in_faction(actorUUID, \"CrimeFactionWinterhold\") and is_in_faction(actorUUID, \"IsGuardFaction\")) or actorName == \"Nelacar\") or (is_in_faction(actorUUID, \"CWSonsFactionNPC\") and not (is_in_faction(actorUUID, \"CrimeFactionEastmarch\") or is_in_faction(actorUUID, \"CrimeFactionFalkreath\") or is_in_faction(actorUUID, \"CrimeFactionHaafingar\") or is_in_faction(actorUUID, \"CrimeFactionHjaalmarch\") or is_in_faction(actorUUID, \"CrimeFactionPale\") or is_in_faction(actorUUID, \"CrimeFactionReach\") or is_in_faction(actorUUID, \"CrimeFactionRift\") or is_in_faction(actorUUID, \"CrimeFactionWhiterun\")))",
+        "content": "Kai Wet-Pommel is a Nord man who commands the Sons of Skyrim's soldiers in the Winterhold hold, from their military camp.",
+        "display_name": "Kai Wet-Pommel - Field Commander",
+        "emotion": "",
+        "importance": 0.52,
+        "knowledge_key": "winterhold.people.kai",
+        "location": "",
+        "tags": [
+          "Kai Wet-Pommel",
+          "Nord",
+          "commander",
+          "Winterhold",
+          "soldiers",
+          "military camp",
+          "Stormcloaks"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"CollegeofWinterholdFaction\")",
+        "content": "The Augur of Dunlain is a Breton man, once a brilliant mage, who dwells in the Midden below the College of Winterhold. After an accident long ago he is fused to the energies that flow through the College. He speaks in riddles, and the College does not discuss him freely, for outsiders might misunderstand.",
+        "display_name": "Augur of Dunlain - Midden Entity",
+        "emotion": "",
+        "importance": 0.68,
+        "knowledge_key": "winterhold.people.augur",
+        "location": "",
+        "tags": [
+          "Augur of Dunlain",
+          "Augur",
+          "Midden",
+          "College of Winterhold",
+          "accident",
+          "magic",
+          "Breton"
+        ],
+        "type": "KNOWLEDGE"
+      }
+    ]
+  }
 }

@@ -1,120 +1,271 @@
 {
   "skyrimnet_knowledge_pack": {
     "author": "_gaius",
-    "description": "Quests in Winterhold Hold — Azura's Star, the dying town's daily troubles, and College favors. Personal-favor scopes tightened; College quests scoped to the College faction.",
-    "entry_count": 6,
-    "exported_at": "2026-05-18T04:54:36Z",
+    "description": "Quests in Winterhold Hold - Azura's Star, the dying town's daily troubles, and College favors. Personal-favor scopes tightened; College quests scoped to the College faction.",
+    "entry_count": 14,
+    "exported_at": "2026-12-10T01:25:07Z",
     "format_version": 2,
     "name": "_VKP - Winterhold Quests",
     "npc_groups": [],
-    "version": "1.0.0",
+    "version": "1.1.0",
     "entries": [
       {
         "always_inject": false,
-        "condition_expr": "actorName == \"Birna\" or actorName == \"Ranmir\"",
-        "content": "{% if get_quest_stage(\"FreeformWinterholdA\", false) < 30 %}Birna in Winterhold thinks her brother-in-law Ranmir is being swindled — and she's the one stuck cleaning up after his drinking either way.{% else %}{{ playerName }} sorted out the trade dispute for Birna in Winterhold.{% endif %}",
+        "condition_expr": "actorName == \"Birna\"",
+        "content": "{% if get_quest_stage(\"FreeformWinterholdA\", false) < 10 %}Birna, who keeps Birna's Oddments in Winterhold, made a bad trade. A man talked her into taking a claw with a story that it would be worth more than its weight in gold if it were placed back in Yngol's chamber in Yngol Barrow. She will not set foot in an ancient tomb, so she counts it as worthless junk she is stuck with.{% elif get_quest_stage(\"FreeformWinterholdA\", false) < 20 %}Birna made a bad trade for a claw that is supposed to be worth more than its weight in gold if it is placed back in Yngol's chamber in Yngol Barrow. She will not go into an ancient tomb herself and no longer cares whether the story is true, so she has offered to sell the claw to {{ playerName }} for fifty gold.{% else %}Birna once made a bad trade for a claw that was supposed to be worth a fortune if it was placed back in Yngol's chamber in Yngol Barrow. She sold it to {{ playerName }} for fifty gold, said she would take no blame if it got anyone killed, and asked to be told if it ever turns out to be worth something.{% endif %}",
         "display_name": "A Bad Trade",
         "emotion": "",
-        "importance": 0.6,
+        "importance": 0.58,
         "knowledge_key": "quest.winterhold.a_bad_trade",
         "location": "",
         "tags": [
-          "winterhold",
-          "persuasion",
-          "favor",
-          "misc_quest",
-          "side_quest"
+          "Birna",
+          "bad trade",
+          "claw",
+          "Yngol Barrow",
+          "Birna's Oddments"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
-        "condition_expr": "actorName == \"Ranmir\" or actorName == \"Birna\" or actorName == \"Dagur\" or actorName == \"Haran\" or actorName == \"Isabelle Rolaine\"",
-        "content": "{% if get_quest_stage(\"FreeformWinterholdC\", false) < 40 %}Ranmir drinks himself blind at the Frozen Hearth in Winterhold — his lover Isabelle Rolaine vanished without a trace, and no one has the heart to tell him she ran off with thieves.{% else %}{{ playerName }} brought Ranmir the truth about Isabelle Rolaine, for better or worse.{% endif %}",
+        "condition_expr": "actorName == \"Dagur\" or actorName == \"Birna\"",
+        "content": "{% if get_quest_stage(\"FreeformWinterholdC\", false) < 10 %}Ranmir of Winterhold was once a happy, outgoing man, in love with a young woman named Isabelle Rolaine. One day she simply disappeared. Ranmir was sure she had run off with someone else, turned to drink, and now spends his days at the inn. Dagur hates to see it, and hopes that finding her, or at least an explanation, might help Ranmir put himself back together.{% elif get_quest_stage(\"FreeformWinterholdC\", false) < 40 %}Ranmir of Winterhold has been drinking his days away at the inn ever since Isabelle Rolaine, the young woman he loved, disappeared. He is sure she ran off with someone else. Dagur has asked {{ playerName }} to find out what became of her, hoping an explanation might help Ranmir put himself back together.{% else %}Ranmir of Winterhold took to drink after Isabelle Rolaine, the woman he loved, disappeared and he decided she had left him. {{ playerName }} brought him a letter from her. It showed she had gone away for his sake, not to leave him, and Ranmir now fears she is dead and blames himself. He has asked to be left alone to think.{% endif %}",
         "display_name": "Drowned Sorrows",
         "emotion": "",
-        "importance": 0.7,
+        "importance": 0.64,
         "knowledge_key": "quest.winterhold.drowned_sorrows",
         "location": "",
         "tags": [
-          "winterhold",
-          "fetch",
-          "favor",
-          "misc_quest",
-          "side_quest"
+          "Ranmir",
+          "Isabelle Rolaine",
+          "drinking",
+          "Dagur",
+          "Winterhold inn",
+          "letter"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"CollegeofWinterholdFaction\") or actorName == \"Faralda\"",
-        "content": "{% if get_quest_stage(\"FreeformWinterholdCollegeA\", false) < 200 %}A thief has been picking through research at the College of Winterhold. The mages would prefer it handled quietly.{% else %}{{ playerName }} caught the research thief at the College of Winterhold.{% endif %}",
+        "condition_expr": "actorName == \"Vex\"",
+        "content": "A while ago a woman named Isabelle Rolaine came to Vex in Riften wanting to know where she could get her hands on something valuable. Vex told her it was a bad idea and that she was not cut out for it, but in the end gave her some advice and pointed her towards Hob's Fall Cave. Vex has not seen her since and does not know what happened to her. Later a man named Ranmir came nosing around Riften asking after Vex, and was persuaded to leave before he found her.{% if get_quest_stage(\"FreeformWinterholdC\", false) >= 20 %} Vex has told {{ playerName }} as much.{% endif %}",
+        "display_name": "Drowned Sorrows - What Vex Knows",
+        "emotion": "",
+        "importance": 0.66,
+        "knowledge_key": "quest.winterhold.drowned_sorrows",
+        "location": "",
+        "tags": [
+          "Isabelle Rolaine",
+          "Ranmir",
+          "Vex",
+          "Hob's Fall Cave",
+          "Riften"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Haran\"",
+        "content": "{% if get_quest_stage(\"FreeformWinterholdC\", false) < 40 %}Haran serves the drinks at the inn in Winterhold, where Ranmir drinks every day. One night, angry that the Honningbrew had run out, he ranted that Isabelle Rolaine broke his heart by running off with a thief named Vex, and that he had gone to Riften to find Vex. Haran has kept this from Dagur. She wants everyone to stay out of Dagur's plan to mend Ranmir's life, because Riften and thieves mean trouble.{% else %}Haran once heard Ranmir rant that Isabelle Rolaine broke his heart by running off with a thief named Vex, and she kept it from Dagur, fearing trouble with thieves from Riften. Since then {{ playerName }} has brought Ranmir a letter from Isabelle. It seems she went away for his sake, and he now fears she is dead and blames himself.{% endif %}",
+        "display_name": "Drowned Sorrows - What Haran Heard",
+        "emotion": "",
+        "importance": 0.68,
+        "knowledge_key": "quest.winterhold.drowned_sorrows",
+        "location": "",
+        "tags": [
+          "Ranmir",
+          "Isabelle Rolaine",
+          "Vex",
+          "Riften",
+          "Haran",
+          "drinking"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Ranmir\"",
+        "content": "{% if get_quest_stage(\"FreeformWinterholdC\", false) < 40 %}Ranmir of Winterhold loved Isabelle Rolaine. One day she disappeared, and he is convinced she ran off with a thief named Vex. He went to Riften looking for Vex and was driven off before he found anyone. Now he drinks at the inn every day, spending the household's money while his sister Birna tries to make ends meet, and he cannot stand to hear Isabelle's name.{% else %}{{ playerName }} brought Ranmir a letter Isabelle Rolaine wrote before she disappeared. She had not left him for anyone. She wrote that she hated seeing how little the two of them had, that her friend Vex had given her advice on how to get something that would end their money worries, and that she would be home soon. She never came back. Ranmir fears she is dead, blames himself, and wants to be alone to think.{% endif %}",
+        "display_name": "Drowned Sorrows - Ranmir's Loss",
+        "emotion": "",
+        "importance": 0.69,
+        "knowledge_key": "quest.winterhold.drowned_sorrows",
+        "location": "",
+        "tags": [
+          "Ranmir",
+          "Isabelle Rolaine",
+          "Vex",
+          "letter",
+          "drinking",
+          "Birna"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Nirya\"",
+        "content": "{% if get_quest_stage(\"FreeformWinterholdCollegeA\", false) < 10 %}Nirya, a High Elf mage of the College of Winterhold, wants to know what her fellow mage Faralda is working on. She is looking for someone to take Faralda's notes without Faralda knowing, so that she can find out what Faralda is up to and make sure it does not work.{% elif get_quest_stage(\"FreeformWinterholdCollegeA\", false) < 200 %}Nirya, a High Elf mage of the College of Winterhold, has asked {{ playerName }} to steal Faralda's notes without being seen, and has promised money for them. She wants to learn what Faralda is working on so that she can make sure it does not work.{% else %}{{ playerName }} stole Faralda's notes for Nirya, who paid a hundred gold and asked for silence about it. Nirya means to use the notes to work out what Faralda is up to and make sure it does not work.{% endif %}",
         "display_name": "Research Thief",
         "emotion": "",
-        "importance": 0.6,
+        "importance": 0.58,
         "knowledge_key": "quest.winterhold.research_thief",
         "location": "",
         "tags": [
-          "winterhold",
-          "investigation",
-          "college_of_winterhold",
-          "favor",
-          "misc_quest"
+          "Nirya",
+          "Faralda",
+          "notes",
+          "College of Winterhold",
+          "rivalry"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"CollegeofWinterholdFaction\") or actorName == \"Faralda\"",
-        "content": "{% if get_quest_stage(\"FreeformWinterholdCollegeB\", false) < 200 %}Several apprentices at the College of Winterhold have disappeared. Faralda is asking for someone with a steady hand to track them down.{% else %}{{ playerName }} found out what happened to the missing apprentices of the College.{% endif %}",
+        "condition_expr": "actorName == \"Faralda\"",
+        "content": "Faralda keeps notes on work of her own at the College of Winterhold. Nirya has tried before to get at them, and Faralda would not be surprised if she tried again.",
+        "display_name": "Research Thief - Faralda's Notes",
+        "emotion": "",
+        "importance": 0.56,
+        "knowledge_key": "quest.winterhold.research_thief",
+        "location": "",
+        "tags": [
+          "Faralda",
+          "Nirya",
+          "notes",
+          "College of Winterhold",
+          "rivalry"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"CollegeofWinterholdFaction\")",
+        "content": "{% if get_quest_stage(\"FreeformWinterholdCollegeB\", false) < 200 %}The group of Apprentices who came to the College of Winterhold before the present one has disappeared entirely, Yisra, Ilas-tei, Rundi and Borvir among them. There has been no word from them for quite some time. Phinis Gestor has asked for any information on their whereabouts, and admits they may not have had enough oversight. Arniel Gane wondered if they had got themselves lost in the Outer Realms.{% else %}The Apprentices who vanished from the College of Winterhold, Yisra, Ilas-tei, Rundi and Borvir among them, have all been accounted for, and none came back alive. {{ playerName }} found what they left behind and brought it to Phinis Gestor as proof, which put the matter to rest.{% endif %}",
         "display_name": "The Missing Apprentices",
         "emotion": "",
-        "importance": 0.65,
+        "importance": 0.58,
         "knowledge_key": "quest.winterhold.missing_apprentices",
         "location": "",
         "tags": [
-          "winterhold",
-          "investigation",
-          "college_of_winterhold",
-          "favor",
-          "misc_quest"
+          "missing Apprentices",
+          "Phinis Gestor",
+          "Yisra",
+          "Ilas-tei",
+          "Rundi",
+          "Borvir",
+          "College of Winterhold"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
-        "condition_expr": "actorName == \"Aranea Ienith\" or actorName == \"Nelacar\" or is_in_faction(actorUUID, \"CollegeofWinterholdFaction\")",
-        "content": "{% if get_quest_stage(\"DA01\", false) < 10 %}Azura has need of a mortal — to deal with Malyn Varen, the necromancer who corrupted her Star and hid himself inside it. Her priestess above Winterhold has been waiting for someone willing.{% elif get_quest_stage(\"DA01\", false) < 50 %}{{ playerName }} is hunting Azura's Star at Ilinalta's Deep, where Malyn Varen withdrew with what he stole.{% elif get_quest_stage(\"DA01\", false) < 100 %}{{ playerName }} entered the Star itself to face Malyn Varen — and chose whose hand it would be reforged in.{% else %}The Star is reforged. {{ playerName }} dedicated it to Azura — restoring its purity — or to Nelacar, leaving it the Black Star and able to hold black souls. Either way, Malyn Varen is done.{% endif %}",
-        "display_name": "The Black Star",
+        "condition_expr": "is_in_faction(actorUUID, \"CollegeofWinterholdFaction\")",
+        "content": "The College of Winterhold once exiled a mage named Malyn Varen after students started dying during his experiments. The mages of the College do not like to tell the story themselves. Anyone who asks is pointed to Nelacar, an Altmer who stays at the Frozen Hearth in Winterhold and knows what happened.",
+        "display_name": "The Black Star - The College's Exile",
         "emotion": "",
-        "importance": 0.9,
+        "importance": 0.65,
         "knowledge_key": "quest.winterhold.the_black_star",
         "location": "",
         "tags": [
-          "winterhold",
-          "investigation",
-          "daedric",
-          "necromancy",
-          "Aranea Ienith",
-          "Azura"
+          "Malyn Varen",
+          "exile",
+          "Nelacar",
+          "College of Winterhold",
+          "Frozen Hearth"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionWinterhold\") or is_in_faction(actorUUID, \"TownWinterholdFaction\")",
-        "content": "{% if get_quest_stage(\"Favor257\", false) == 0 %}Jarl Korir of Winterhold may grant the title of Thane to those who help his struggling hold. The Great Collapse left him little, but he keeps the title's weight.{% elif get_quest_stage(\"Favor257\", false) < 200 %}The Jarl asked {{ playerName }} to do more for Winterhold before any thaneship could be granted.{% else %}{{ playerName }} has been named Thane of Winterhold by Jarl Korir.{% endif %}",
+        "condition_expr": "actorName == \"Aranea Ienith\"",
+        "content": "{% if get_quest_stage(\"DA01\", false) < 10 or get_quest_stage(\"DA01\", false) == 250 %}Aranea Ienith is a Dunmer priestess of Azura who tends the Shrine of Azura alone. The others left one by one, afraid of the visions Azura sends. Azura has shown her that a traveler is fated to find an elven man who can turn the brightest star as black as night, and Aranea believes that man is in Winterhold.{% elif get_quest_stage(\"DA01\", false) == 100 %}{{ playerName }} entered Azura's Star and cleansed it, and now keeps it as its guardian. While that was happening Azura gave Aranea Ienith a vision, her last, and told her that her part was over. Aranea still tends the Shrine of Azura, but for the first time she feels alone, and she would be honored to travel with the Guardian of the Star.{% elif get_quest_stage(\"DA01\", false) == 110 %}Azura's Star has been made into the Black Star and cut off from Azura. Aranea Ienith, the priestess who tends the Shrine of Azura, holds {{ playerName }} to blame for defiling Azura's artifact and wants the blasphemer gone from the shrine.{% elif get_quest_stage(\"DA01\", false) == 60 or get_quest_stage(\"DA01\", false) == 61 or get_quest_stage(\"DA01\", false) == 62 or get_quest_stage(\"DA01\", false) == 70 or get_quest_stage(\"DA01\", false) == 90 %}{{ playerName }} has brought Azura's Star back to the Shrine of Azura, corrupted by the magic of Malyn Varen. Aranea Ienith has asked Azura to restore the Star to its original purity, and Azura chose to speak to {{ playerName }} herself at the altar.{% else %}Aranea Ienith, the Dunmer priestess who tends the Shrine of Azura alone, has told {{ playerName }} of Azura's vision: {{ playerName }} is fated to find an elven man who can turn the brightest star as black as night, and Aranea believes he is in Winterhold. She waits at the shrine for what Azura has foretold.{% endif %}",
+        "display_name": "The Black Star",
+        "emotion": "",
+        "importance": 0.74,
+        "knowledge_key": "quest.winterhold.the_black_star",
+        "location": "",
+        "tags": [
+          "Azura",
+          "Azura's Star",
+          "Aranea Ienith",
+          "Shrine of Azura",
+          "vision",
+          "Black Star"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Nelacar\"",
+        "content": "{% if get_quest_stage(\"DA01\", false) < 30 or get_quest_stage(\"DA01\", false) == 250 %}Nelacar is an old High Elf wizard who stays at the Frozen Hearth in Winterhold. He once worked under Malyn Varen, studying Azura's Star, the one soul gem that does not break. Malyn, dying of disease, tried to alter the Star to hold his own soul. It drove him mad, students started dying, and the College exiled him. He vanished with a few disciples to Ilinalta's Deep. Nelacar blames the Daedra and does not talk about it willingly.{% elif get_quest_stage(\"DA01\", false) == 110 %}{{ playerName }} brought Azura's Star to Nelacar and entered it to destroy the soul of Malyn Varen, and Nelacar completed the Black Star, a soul gem that never breaks and holds black souls. It is cut off from Azura and belongs to {{ playerName }}. Nelacar is simply glad that the business with his old mentor Malyn is over.{% elif get_quest_stage(\"DA01\", false) == 100 %}Nelacar told {{ playerName }} how his old mentor Malyn Varen went mad trying to put his own soul into Azura's Star, and urged that the Star not go back to Azura. {{ playerName }} returned it to Azura anyway and it was cleansed. Nelacar holds that the Daedra are evil and does not like doing business with Azura's faithful.{% elif get_quest_stage(\"DA01\", false) == 57 or get_quest_stage(\"DA01\", false) == 58 or get_quest_stage(\"DA01\", false) == 65 or get_quest_stage(\"DA01\", false) == 75 or get_quest_stage(\"DA01\", false) == 85 or get_quest_stage(\"DA01\", false) == 95 %}{{ playerName }} found Azura's Star and brought it to Nelacar at the Frozen Hearth instead of returning it to Azura. Nelacar means to finish Malyn Varen's work as it was meant to be before his madness, cutting the Star off from Azura so that only black souls can enter it. First the soul of Malyn, still inside the Star, has to be destroyed.{% else %}Nelacar, the old High Elf wizard at the Frozen Hearth in Winterhold, has told {{ playerName }} about his old mentor Malyn Varen. Dying of disease, Malyn tried to alter Azura's Star to hold his own soul, went mad, and was exiled by the College after students died. He vanished with a few disciples to Ilinalta's Deep. Nelacar warned {{ playerName }} not to take the Star back to Azura, because he holds the Daedra to blame.{% endif %}",
+        "display_name": "The Black Star - Nelacar's Part",
+        "emotion": "",
+        "importance": 0.77,
+        "knowledge_key": "quest.winterhold.the_black_star",
+        "location": "",
+        "tags": [
+          "Nelacar",
+          "Malyn Varen",
+          "Azura's Star",
+          "Black Star",
+          "Ilinalta's Deep",
+          "soul gems"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionWinterhold\")",
+        "content": "{% if get_quest_stage(\"Favor257\", false) < 25 %}The Jarl of Winterhold can name as Thane someone who has made friends in the hold by helping its people.{% else %}{{ playerName }} has been named Thane of Winterhold by the Jarl.{% endif %}",
         "display_name": "Thane of Winterhold",
         "emotion": "",
-        "importance": 0.85,
+        "importance": 0.63,
         "knowledge_key": "quest.winterhold.thane_of_winterhold",
         "location": "",
         "tags": [
-          "winterhold",
-          "thane",
-          "jarl_court",
-          "favor",
-          "misc_quest"
+          "Thane",
+          "Jarl of Winterhold",
+          "Winterhold",
+          "title",
+          "helping the hold"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Urag gro-Shub\" and get_quest_stage(\"DA04\", false) >= 10",
+        "content": "{{ playerName }} came to Urag gro-Shub about the Elder Scrolls and the Ruminations of Septimus Signus, the world's master of the nature of the Elder Scrolls. Urag and Septimus were close, but Septimus became obsessed with the Dwemer and went north into the ice fields years ago, saying he had found some old artifact. Urag has not heard from him since, and pointed {{ playerName }} north to look for him.",
+        "display_name": "Discerning the Transmundane - Urag",
+        "emotion": "",
+        "importance": 0.58,
+        "knowledge_key": "quest.winterhold.discerning_the_transmundane",
+        "location": "",
+        "tags": [
+          "Urag gro-Shub",
+          "Septimus Signus",
+          "Elder Scrolls",
+          "Ruminations",
+          "ice fields"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Septimus Signus\" and get_quest_stage(\"DA04\", false) >= 20 and get_quest_stage(\"DA04\", false) < 55",
+        "content": "{% if get_quest_stage(\"DA04\", false) < 35 %}Septimus Signus wants the knowledge of an Elder Scroll to open the Dwemer lockbox in his outpost in the ice fields, which he believes holds the heart of a god. He gave {{ playerName }} an attunement sphere and a blank Dwemer lexicon, and sent {{ playerName }} through Alftand into Blackreach, to Tower Mzark, where the Dwemer machinery will read the Scroll and inscribe the lexicon.{% elif get_quest_stage(\"DA04\", false) < 40 %}{{ playerName }} brought Septimus Signus a Dwemer lexicon inscribed with the knowledge of an Elder Scroll at Tower Mzark. It held more than he expected, and he is decrypting it; he will find {{ playerName }} when he needs more.{% else %}From the lexicon {{ playerName }} inscribed, Septimus Signus learned that Dwemer blood can open his lockbox, but no Dwemer remain alive. He has asked {{ playerName }} to gather the blood of Altmer, Bosmer, Dunmer, Falmer and Orsimer, so that together it can serve as a facsimile.{% endif %}",
+        "display_name": "Discerning the Transmundane",
+        "emotion": "",
+        "importance": 0.61,
+        "knowledge_key": "quest.winterhold.discerning_the_transmundane",
+        "location": "",
+        "tags": [
+          "Septimus Signus",
+          "Dwemer lockbox",
+          "lexicon",
+          "Tower Mzark",
+          "Blackreach",
+          "Elder Scroll"
         ],
         "type": "KNOWLEDGE"
       }

@@ -1,0 +1,1123 @@
+{
+  "skyrimnet_knowledge_pack": {
+    "author": "_gaius",
+    "description": "Events on the island of Solstheim: Miraak's hold over its people and the cleansing of the sacred Stones, and the troubles of Raven Rock, Skaal Village, Tel Mithryn and Thirsk Mead Hall. Each entry is known only to the community or the people involved.",
+    "entry_count": 60,
+    "exported_at": "2026-12-10T01:45:02Z",
+    "format_version": 2,
+    "name": "_VKP - Solstheim Quests",
+    "npc_groups": [],
+    "version": "1.0.0",
+    "entries": [
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"DLC2CrimeRavenRockFaction\") and not is_in_faction(actorUUID, \"DLC2TelMithrynFaction\") and actorName != \"Niyya\") or actorName == \"Drovas Relvi\"",
+        "content": "{% if get_quest_stage(\"DLC2MQ03B\", false) >= 200 %}Raven Rock has woken from a long spell. For a while people lost whole days and woke with scraped, raw hands; now they know that someone called Miraak was inside their minds, making them build a shrine around the Earth Stone on the shore. The outlander {{ playerName }} freed the island's sacred Stones from his hold, and many in town are grateful.{% elif get_quest_stage(\"DLC2MQ06\", false) >= 550 %}Raven Rock has woken from a long spell. For a while people lost whole days, woke with scraped, raw hands, and dreamed of a temple and of building a shrine around the Earth Stone on the shore, all tied somehow to the name Miraak. That hold has now lifted from the whole island.{% else %}Something is wrong in Raven Rock. People lose whole days, wake with scraped hands, and dream of building something at the Earth Stone on the shore, where a shrine has risen that nobody remembers putting up. Asked what it is for, folk grow vague and uneasy.{% endif %}",
+        "display_name": "Dragonborn",
+        "emotion": "",
+        "importance": 0.67,
+        "knowledge_key": "quest.solstheim.dragonborn",
+        "location": "",
+        "tags": [
+          "Miraak",
+          "Earth Stone",
+          "shrine",
+          "Raven Rock",
+          "dreams",
+          "lost days"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Gjalund Salt-Sage\"",
+        "content": "{% if get_quest_stage(\"DLC2MQ01\", false) >= 20 %}Gjalund Salt-Sage, captain of the Northern Maiden, ferried a band of masked cultists from Solstheim to Windhelm against his will: a voice in his head told him to bring them, and he remembers them coming aboard, then nothing until they were gone. Those cultists tried to kill {{ playerName }}. Gjalund insists it was not his fault, and he later sailed {{ playerName }} to Raven Rock to find out who sent them.{% elif get_quest_stage(\"DLC2MQ01\", false) >= 5 %}Gjalund Salt-Sage, captain of the Northern Maiden, lost whole days on his last crossing from Solstheim: he remembers masked passengers coming aboard, then nothing until he was in Windhelm and they were gone. A voice in his head told him to bring them. Something strange has been going on over there for a while, and he wants no more of it.{% else %}Gjalund Salt-Sage has sailed the Northern Maiden across the Sea of Ghosts for nearly twenty years, carrying supplies and passengers between Windhelm and Raven Rock. Ash from Red Mountain spoiled the fishing around Solstheim, and he says things over there are not what they used to be.{% endif %}",
+        "display_name": "Dragonborn - Gjalund's Crossing",
+        "emotion": "",
+        "importance": 0.64,
+        "knowledge_key": "quest.solstheim.dragonborn",
+        "location": "",
+        "tags": [
+          "Gjalund Salt-Sage",
+          "Northern Maiden",
+          "cultists",
+          "Windhelm",
+          "Solstheim",
+          "voice"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Neloth\"",
+        "content": "{% if get_quest_stage(\"DLC2MQ06\", false) >= 550 %}Miraak's influence has vanished from Solstheim, and Neloth assumes {{ playerName }} dealt with him, or that Hermaeus Mora turned on him. Neloth never meant to stop Miraak himself and would rather have seen what happened when he returned, though he admits Miraak might have proved a serious nuisance.{% else %}Something is taking control of the minds of nearly everyone on Solstheim; the townsfolk of Raven Rock chant about Miraak and labor at a structure around the Earth Stone. Neloth, guarded by the many protections against control he has given himself, is unaffected and will not interfere, since he wants to see what happens when they finish. The only Miraak he knows of died thousands of years ago, and his temple ruins stand near the island's center.{% endif %}",
+        "display_name": "Dragonborn - Neloth's Observations",
+        "emotion": "",
+        "importance": 0.66,
+        "knowledge_key": "quest.solstheim.dragonborn",
+        "location": "",
+        "tags": [
+          "Neloth",
+          "Miraak",
+          "mind control",
+          "Earth Stone",
+          "Telvanni",
+          "temple"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Frea\"",
+        "content": "{% if get_quest_stage(\"DLC2MQ02\", false) >= 60 %}Deep in the Temple of Miraak, Frea and {{ playerName }} found a strange black book. When {{ playerName }} read it, Frea could still see {{ playerName }} standing there yet see through the body; {{ playerName }} came back saying Miraak is alive in some other realm and means to return to Solstheim. Frea brought the news home to her father Storn.{% elif get_quest_stage(\"DLC2MQ02\", false) >= 30 %}Frea is searching the Temple of Miraak with {{ playerName }}, an outlander whom Miraak's followers tried to kill, for the source of his power. The old stories say Miraak was a priest of the dragons who turned against them and sought to claim Solstheim for himself, and the dragons destroyed him for it.{% else %}Frea of the Skaal, daughter of the shaman Storn, has gone alone to the ancient Temple of Miraak at the center of Solstheim to save her people or avenge them. Something has taken control of most of the island's people, making them forget themselves and build works that corrupt the sacred Stones. Storn says Miraak has returned, though she thinks it impossible; an amulet she made, the only one of its kind, guards her mind.{% endif %}",
+        "display_name": "The Temple of Miraak",
+        "emotion": "",
+        "importance": 0.69,
+        "knowledge_key": "quest.solstheim.temple_of_miraak",
+        "location": "",
+        "tags": [
+          "Frea",
+          "Temple of Miraak",
+          "Black Book",
+          "Miraak",
+          "Tree Stone",
+          "Skaal"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Miraak\"",
+        "content": "Miraak, an ancient Dragon Priest who turned against the dragons, waits in Apocrypha, the realm of Hermaeus Mora, in a temple of his own. He already controls the minds of Solstheim's people, and when they finish building his temple there he means to return in full and subdue a chaotic world.{% if get_quest_stage(\"DLC2MQ02\", false) >= 25 %} His followers were sent to kill {{ playerName }}; he has fought {{ playerName }} himself in his old temple on Solstheim and promised to return and take what is his.{% endif %}",
+        "display_name": "The Temple of Miraak - Miraak",
+        "emotion": "",
+        "importance": 0.68,
+        "knowledge_key": "quest.solstheim.temple_of_miraak",
+        "location": "",
+        "tags": [
+          "Miraak",
+          "Apocrypha",
+          "Hermaeus Mora",
+          "temple",
+          "Solstheim",
+          "Dragon Priest"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"DLC2SkaalVillageCitizenFaction\")",
+        "content": "{% if get_quest_stage(\"DLC2MQ03\", false) >= 70 %}The Skaal are free. The outsider {{ playerName }} broke the spell at the Wind Stone with a shout, and the villagers woke there, confused, with no idea why they had been building a temple. A hideous creature loosed when the spell broke has been destroyed, and Storn's barrier around the village is gone. The village is grateful, though few can say what dark power held them.{% elif get_quest_stage(\"DLC2MQ03\", false) >= 60 %}The outsider {{ playerName }} broke the spell at the Wind Stone with a shout, and the Skaal woke there, confused, with no idea why they had been building a temple. But breaking it set loose a hideous creature that still threatens them.{% else %}A dark spell lies over the Skaal. Nearly the whole village has been drawn out to the Wind Stone, first only by night and now at every hour, to build a strange stone structure around it, and those taken remember little but a dark dream. The shaman Storn Crag-Strider holds a magic barrier around the village to shelter the few still free, but his strength is failing.{% endif %}",
+        "display_name": "The Fate of the Skaal",
+        "emotion": "",
+        "importance": 0.65,
+        "knowledge_key": "quest.solstheim.fate_of_the_skaal",
+        "location": "",
+        "tags": [
+          "Skaal",
+          "Wind Stone",
+          "Storn",
+          "barrier",
+          "dark dream",
+          "freed"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Storn Crag-Strider\"",
+        "content": "{% if get_quest_stage(\"DLC2MQ03\", false) >= 60 %}{{ playerName }} broke Miraak's hold at the Wind Stone and freed the Skaal, and Storn counts the outsider an ally of his people. He doubts Miraak is stopped: the other sacred Stones are still corrupted, and freeing them may only slow him. About the black book Miraak used, Storn points to the Telvanni wizard Neloth, who once came to the village asking about Black Books and seems to know too much of them.{% elif get_quest_stage(\"DLC2MQ03\", false) >= 30 %}Storn has sent the outsider {{ playerName }} to Saering's Watch to learn the Word of Power that Miraak learned long ago, and to use it on the Wind Stone to break the hold on his people. The old tales say Miraak was Dragonborn, and so is {{ playerName }}; Storn fears they are connected, which could mean salvation for the Skaal or their destruction. His barrier is failing and time is short.{% else %}Storn Crag-Strider, shaman of the Skaal, holds a magic barrier around the village to protect the few of his people still free. A dark influence makes the rest forget themselves and build a strange shrine around the Wind Stone, first only by night, now always; he believes Miraak has returned, and that destroying the shrine would free them. His daughter Frea went to the old temple at the island's center to find the source, though he did not want her to risk herself.{% endif %}",
+        "display_name": "The Fate of the Skaal - Storn",
+        "emotion": "",
+        "importance": 0.72,
+        "knowledge_key": "quest.solstheim.fate_of_the_skaal",
+        "location": "",
+        "tags": [
+          "Storn Crag-Strider",
+          "shaman",
+          "Wind Stone",
+          "Saering's Watch",
+          "Word of Power",
+          "Neloth"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"DLC2SkaalVillageCitizenFaction\")",
+        "content": "{% if get_quest_stage(\"DLC2MQ06\", false) >= 550 %}All the sacred Stones of the Skaal are free again. The outsider {{ playerName }} cleansed the Wind, Water, Earth, Beast and Sun Stones of Miraak's corruption, and now the Tree Stone, long held inside his temple, has come free as well.{% elif get_quest_stage(\"DLC2MQ03B\", false) >= 200 %}The outsider {{ playerName }} has cleansed the sacred Water, Earth, Beast and Sun Stones with the same shout that freed the Wind Stone, and Miraak's influence has left the land around them. Only the Tree Stone remains in his grip, imprisoned inside his temple.{% elif get_quest_stage(\"DLC2MQ03B\", false) >= 5 %}Storn has asked the outsider {{ playerName }} to free the other sacred Stones of Solstheim with the shout that freed the Wind Stone. There are six, Wind, Water, Earth, Beast, Sun and Tree, each an aspect of the All-Maker's creation, and Miraak's works have corrupted all but the Wind Stone.{% else %}The Skaal honor six sacred Stones across Solstheim, Wind, Water, Earth, Beast, Sun and Tree, each an aspect of the All-Maker's creation and a link to the All-Maker. Strange works have risen around them, and Storn says their corruption has broken the Oneness of the land.{% endif %}",
+        "display_name": "Cleansing the Stones",
+        "emotion": "",
+        "importance": 0.62,
+        "knowledge_key": "quest.solstheim.cleansing_the_stones",
+        "location": "",
+        "tags": [
+          "sacred Stones",
+          "All-Maker",
+          "Tree Stone",
+          "Skaal",
+          "Miraak",
+          "Storn"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"DLC2PillarBuilderFaction\") and not is_in_faction(actorUUID, \"DLC2SkaalVillageCitizenFaction\") and (not is_in_faction(actorUUID, \"DLC2CrimeRavenRockFaction\") or is_in_faction(actorUUID, \"DLC2TelMithrynFaction\"))",
+        "content": "{% if get_quest_stage(\"DLC2MQ06\", false) >= 550 or get_quest_stage(\"DLC2MQ03B\", false) >= 200 %}For a long while people all over Solstheim fell into a trance and labored at strange stone structures around the island's sacred Stones, chanting of a master who grew ever nearer. That spell has broken, and those who were taken remember little of it.{% else %}People all over Solstheim fall into a trance and labor at strange stone structures around the island's sacred Stones, chanting together of a master who draws near and of a world that will cease to be. Those taken lose whole days and remember little but dreams.{% endif %}",
+        "display_name": "Cleansing the Stones - The Builders",
+        "emotion": "",
+        "importance": 0.61,
+        "knowledge_key": "quest.solstheim.cleansing_the_stones",
+        "location": "",
+        "tags": [
+          "trance",
+          "sacred Stones",
+          "Miraak",
+          "chanting",
+          "Solstheim",
+          "the Master"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Neloth\"",
+        "content": "{% if get_quest_stage(\"DLC2MQ05\", false) >= 100 %}Neloth and {{ playerName }} restored the steam to the flooded Dwarven city of Nchardak and freed the Black Book from its protective case in the reading room, and {{ playerName }} read it there; the body stayed put while the mind went to Apocrypha. Neloth knows Hermaeus Mora gives nothing away for free and expects a price was asked.{% elif get_quest_stage(\"DLC2MQ04\", false) >= 50 %}Neloth is helping {{ playerName }}, who seeks Miraak's knowledge, to reach a Black Book in Nchardak, a largely flooded Dwarven city on the east side of Solstheim. The Dwemer sealed it in a protective case in their reading room that opens only with steam, so the flooded boilers must be restarted with Dwemer control cubes. He warns that Hermaeus Mora gives nothing away for free.{% else %}Neloth, the Telvanni wizard of Tel Mithryn, studies the Black Books, tomes of forbidden knowledge that Hermaeus Mora has scattered through the world. He owns one that he uses to locate others, and once went to the Skaal village asking about them. He has found another in Nchardak, a largely flooded Dwarven city on the east side of the island, sealed in a protective case he could not open.{% endif %}",
+        "display_name": "The Path of Knowledge",
+        "emotion": "",
+        "importance": 0.67,
+        "knowledge_key": "quest.solstheim.path_of_knowledge",
+        "location": "",
+        "tags": [
+          "Neloth",
+          "Black Book",
+          "Nchardak",
+          "Hermaeus Mora",
+          "Dwemer",
+          "Apocrypha"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"DLC2SkaalVillageCitizenFaction\") and get_quest_stage(\"DLC2MQ05\", false) >= 750",
+        "content": "Storn Crag-Strider, shaman of the Skaal, is dead. In the village he read a strange book the outsider {{ playerName }} had brought, and a monstrous thing rose out of it and killed him before everyone's eyes; Tharstan believes it was a manifestation of Hermaeus Mora. The village grieves and fears the dark times. Frea, whom Storn trained, takes his place as shaman, and Oslaf blames the outsider for bringing that thing among them.",
+        "display_name": "The Gardener of Men",
+        "emotion": "",
+        "importance": 0.68,
+        "knowledge_key": "quest.solstheim.gardener_of_men",
+        "location": "",
+        "tags": [
+          "Storn",
+          "Hermaeus Mora",
+          "Frea",
+          "shaman",
+          "Skaal",
+          "Black Book"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(actorName == \"Storn Crag-Strider\" or actorName == \"Frea\") and get_quest_stage(\"DLC2MQ05\", false) >= 400",
+        "content": "{% if get_quest_stage(\"DLC2MQ05\", false) >= 750 %}Hermaeus Mora, whom the Skaal call Herma-Mora, the Demon of Knowledge and their ancient enemy, would teach {{ playerName }} the last Word of the shout needed against Miraak only in exchange for the secrets of the Skaal. Storn chose to give them up, read the Black Book himself, and was killed as the Word was given. Frea believes he saw his death in the book and chose it; she does not blame {{ playerName }}, but wishes he had found another way.{% else %}{{ playerName }} has told Storn that Hermaeus Mora, whom the Skaal call Herma-Mora, their ancient enemy, will teach the last Word of the shout needed against Miraak only in exchange for the secrets of the Skaal, the lore handed from shaman to shaman on how to talk to the wind and listen to the earth. Storn, their keeper, has decided the time has come to give them up, and means to read the book himself and hold Mora to the bargain.{% endif %}",
+        "display_name": "The Gardener of Men - Storn's Bargain",
+        "emotion": "",
+        "importance": 0.74,
+        "knowledge_key": "quest.solstheim.gardener_of_men",
+        "location": "",
+        "tags": [
+          "Herma-Mora",
+          "Hermaeus Mora",
+          "secrets of the Skaal",
+          "Storn",
+          "Frea",
+          "bargain"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Frea\" and get_quest_stage(\"DLC2MQ06\", false) >= 10",
+        "content": "{% if get_quest_stage(\"DLC2MQ06\", false) >= 550 %}Frea felt the Tree Stone come free and the Oneness of the land return, and believes Miraak is gone. She now serves the Skaal as shaman in her father's place and calls {{ playerName }} Skaal-friend, but warns that Herma-Mora forced {{ playerName }} into his service to defeat Miraak, and that {{ playerName }} must not let him lure further down that path.{% else %}Frea mourns her father Storn, who gave his life so that {{ playerName }} could gain the power to destroy Miraak and lift his master's shadow from the land. She wants {{ playerName }} to go and kill Miraak, so that Storn's death is not for nothing.{% endif %}",
+        "display_name": "At the Summit of Apocrypha",
+        "emotion": "",
+        "importance": 0.72,
+        "knowledge_key": "quest.solstheim.summit_of_apocrypha",
+        "location": "",
+        "tags": [
+          "Frea",
+          "Miraak",
+          "Tree Stone",
+          "Skaal-friend",
+          "Herma-Mora",
+          "Storn"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"DLC2CrimeRavenRockFaction\") and not is_in_faction(actorUUID, \"DLC2TelMithrynFaction\") and actorName != \"Niyya\") or actorName == \"Drovas Relvi\"",
+        "content": "{% if get_quest_stage(\"DLC2RR01\", false) >= 200 %}The ash spawn attacks on Raven Rock are over. {{ playerName }} followed them to the ruins of Fort Frostmoth, the old Imperial fort southeast of town abandoned since Red Mountain erupted, and killed General Falx Carius there, who had been sending his men against the town. Captain Veleth paid a bounty, the fields are safer to work, and travel beyond the Bulwark is safer too.{% else %}Strange ashen creatures the Redoran Guard call ash spawn have been attacking Raven Rock for some time. Captain Modyn Veleth wants to find their source, but he lacks the men and will not leave the town without its commander.{% endif %}",
+        "display_name": "March of the Dead",
+        "emotion": "",
+        "importance": 0.57,
+        "knowledge_key": "quest.solstheim.march_of_the_dead",
+        "location": "",
+        "tags": [
+          "ash spawn",
+          "Fort Frostmoth",
+          "Falx Carius",
+          "Captain Veleth",
+          "Bulwark",
+          "Attius Farm"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"DLC2CrimeRavenRockFaction\") and not is_in_faction(actorUUID, \"DLC2TelMithrynFaction\") and actorName != \"Niyya\") or actorName == \"Drovas Relvi\"",
+        "content": "{% if get_quest_stage(\"DLC2RR02\", false) >= 200 %}The Severins were not who they seemed. Vendil Severin was secretly an Ulen, and with Tilisu and Mirri, both of House Hlaalu, he plotted with hired Morag Tong assassins to murder Councilor Morvayn in revenge for Vilur Ulen. {{ playerName }} killed Vendil at Ashfallow Citadel and ended the plot, and the Councilor gave {{ playerName }} Severin Manor and made {{ playerName }} an honorary citizen of Raven Rock.{% else %}Older residents remember Vilur Ulen, who came to Raven Rock in 95 to take over the town, spread coin until half of it joined him against the Redoran Guard, and was caught by Captain Veleth and executed; his ashes lie in the Ulen Ancestral Tomb. The Severins of Severin Manor are among the wealthiest people in town.{% endif %}",
+        "display_name": "Served Cold",
+        "emotion": "",
+        "importance": 0.57,
+        "knowledge_key": "quest.solstheim.served_cold",
+        "location": "",
+        "tags": [
+          "Severin",
+          "Vilur Ulen",
+          "House Hlaalu",
+          "Morag Tong",
+          "Councilor Morvayn",
+          "Ashfallow Citadel"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Adril Arano\" or (actorName == \"Lleril Morvayn\" and get_quest_stage(\"DLC2RR02\", false) >= 100)",
+        "content": "{% if get_quest_stage(\"DLC2RR02\", false) >= 200 %}The plot against Councilor Morvayn is over. The Severins were Vendil Ulen and two members of House Hlaalu, come to avenge Vilur Ulen; Vendil hired Morag Tong assassins and gathered them at Ashfallow Citadel, where {{ playerName }} killed them all. Adril, who could not end the threat himself, is grateful, and the Councilor gave {{ playerName }} Severin Manor and honorary citizenship.{% elif get_quest_stage(\"DLC2RR02\", false) >= 90 %}{{ playerName }} killed Vendil Ulen and the Morag Tong assassins he had hired at Ashfallow Citadel, ending the plot on Councilor Morvayn's life, and Adril has told the Councilor the Severins were not who they appeared to be.{% elif get_quest_stage(\"DLC2RR02\", false) >= 70 %}Letters found in Severin Manor prove that Vendil Severin is really Vendil Ulen, and that Tilisu and Mirri are of House Hlaalu, all working with hidden forces at Ashfallow Citadel to kill Councilor Morvayn. Adril has sent {{ playerName }} to destroy Vendil there, with two Redoran guards to meet outside the ruins.{% elif get_quest_stage(\"DLC2RR02\", false) >= 50 %}{{ playerName }} caught Tilisu Severin leaving offerings at the Ulen Ancestral Tomb at night. It is not proof enough to accuse her, so Adril has sent {{ playerName }} to search Severin Manor for evidence.{% elif get_quest_stage(\"DLC2RR02\", false) >= 15 %}Adril Arano fears that members of the Ulen family have come to Solstheim to avenge Vilur Ulen, whom Councilor Morvayn executed, and has asked {{ playerName }} to find the assassins before they strike. Geldis Sadri may know something useful.{% else %}Adril Arano, Second Councilor of Raven Rock, has known Councilor Morvayn since they were young and rose through House Redoran beside him; he passed up better prospects to come to Solstheim as his second. The security of the town is his charge, and he is suspicious of visitors.{% endif %}",
+        "display_name": "Served Cold - Adril's Investigation",
+        "emotion": "",
+        "importance": 0.68,
+        "knowledge_key": "quest.solstheim.served_cold",
+        "location": "",
+        "tags": [
+          "Adril Arano",
+          "Councilor Morvayn",
+          "Vendil Ulen",
+          "Tilisu Severin",
+          "Ulen Ancestral Tomb",
+          "assassins"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Vendil Severin\" or actorName == \"Tilisu Severin\" or actorName == \"Mirri Severin\"",
+        "content": "The Severins are not what Raven Rock believes. Vendil Severin is really Vendil Ulen, and Tilisu and Mirri are of House Hlaalu, the rival of Councilor Morvayn's House Redoran; they mean to avenge Vilur Ulen, executed by Morvayn after his failed coup in 95. Vendil has hired Morag Tong assassins and gathers them at Ashfallow Citadel, and Tilisu leaves offerings at the Ulen Ancestral Tomb by night.{% if get_quest_stage(\"DLC2RR02\", false) >= 70 %} Their letters have been found, and the plot is exposed.{% endif %}",
+        "display_name": "Served Cold - The Severins' Secret",
+        "emotion": "",
+        "importance": 0.7,
+        "knowledge_key": "quest.solstheim.served_cold",
+        "location": "",
+        "tags": [
+          "Vendil Ulen",
+          "House Hlaalu",
+          "Morag Tong",
+          "Vilur Ulen",
+          "Severin Manor",
+          "revenge"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"DLC2CrimeRavenRockFaction\") and not is_in_faction(actorUUID, \"DLC2TelMithrynFaction\") and actorName != \"Niyya\") or actorName == \"Drovas Relvi\"",
+        "content": "{% if get_quest_stage(\"DLC2RR03\", false) >= 200 %}Raven Rock Mine is open again. {{ playerName }} went down for old Crescius Caerellius and found his great-grandfather's remains in an ancient Nord barrow beneath the mine, and the newly opened sections hold huge deposits of ebony. Crescius is foreman now, House Redoran is sending the resources it once denied, and there is coin and hope in town again.{% else %}Raven Rock Mine has stood closed since the ebony ran out and the East Empire Company left, and former miners like Bralsa Drel have lost everything. Old Crescius Caerellius, who once worked the mine, is convinced its depths hide a secret about his great-grandfather's death and keeps going down there, much to his wife Aphia's worry.{% endif %}",
+        "display_name": "The Final Descent",
+        "emotion": "",
+        "importance": 0.56,
+        "knowledge_key": "quest.solstheim.final_descent",
+        "location": "",
+        "tags": [
+          "Raven Rock Mine",
+          "ebony",
+          "Crescius Caerellius",
+          "East Empire Company",
+          "Bloodskal Barrow",
+          "miners"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Crescius Caerellius\" or actorName == \"Aphia Velothi\"",
+        "content": "{% if get_quest_stage(\"DLC2RR03\", false) >= 200 %}{{ playerName }} found Crescius's great-grandfather, Gratian Caerellius, in Bloodskal Barrow, an old Nord tomb that miners broke into long ago. Gratian's journal tells how he took the Bloodskal Blade from its pedestal, how draugr woke and killed his assistant Millius, and how he was left wounded and trapped, so his death was no simple accident. Crescius is now foreman of the reopened mine, and Aphia has never seen him so happy.{% else %}Crescius Caerellius is sure the remains of his great-grandfather, Gratian Caerellius, lie at the bottom of Raven Rock Mine, and that the East Empire Company falsely called his death an accident. He keeps going down to search, and his wife Aphia Velothi fears it will be the end of him.{% endif %}",
+        "display_name": "The Final Descent - Crescius and Aphia",
+        "emotion": "",
+        "importance": 0.67,
+        "knowledge_key": "quest.solstheim.final_descent",
+        "location": "",
+        "tags": [
+          "Crescius Caerellius",
+          "Aphia Velothi",
+          "Gratian Caerellius",
+          "Bloodskal Barrow",
+          "journal",
+          "foreman"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(actorName == \"Glover Mallory\" or actorName == \"Crescius Caerellius\") and get_quest_stage(\"DLC2RR03Intro\", false) >= 10",
+        "content": "{% if get_quest_stage(\"DLC2RR03Intro\", false) >= 200 %}The quarrel over Glover Mallory's Ancient Nordic Pickaxe is settled: {{ playerName }} tracked old Crescius Caerellius down about it, and the pickaxe ended up with {{ playerName }} rather than with either of them.{% else %}Glover Mallory, the smith, is angry that old Crescius Caerellius has borrowed his Ancient Nordic Pickaxe again. Such pickaxes are the only tools tough enough to crack stalhrim and are no longer made; Glover's came from the Skaal Village, and Crescius says a mining tool belongs in a mining family and suspects Glover stole it from the Skaal.{% endif %}",
+        "display_name": "An Axe to Find",
+        "emotion": "",
+        "importance": 0.56,
+        "knowledge_key": "quest.solstheim.axe_to_find",
+        "location": "",
+        "tags": [
+          "Ancient Nordic Pickaxe",
+          "Glover Mallory",
+          "Crescius Caerellius",
+          "stalhrim",
+          "pickaxe"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Captain Veleth\"",
+        "content": "{% if get_quest_stage(\"DLC2RRFavor01\", false) >= 200 %}{{ playerName }} found the stash of Emberbrand Wine that some of Captain Veleth's men had hidden, so he no longer has to worry about soldiers falling asleep on duty.{% else %}Some of Captain Veleth's own Redoran Guard have taken to Emberbrand Wine, a powerful and addictive spirit he despises, and keep a stash of it somewhere, likely in one of the abandoned houses on the outskirts of town. He has no time to hunt it down himself.{% endif %}",
+        "display_name": "Recipe for Distraction",
+        "emotion": "",
+        "importance": 0.56,
+        "knowledge_key": "quest.solstheim.recipe_for_distraction",
+        "location": "",
+        "tags": [
+          "Emberbrand Wine",
+          "Captain Veleth",
+          "Redoran Guard",
+          "stash",
+          "abandoned house"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Milore Ienth\"",
+        "content": "Milore Ienth grows or gathers most of the alchemy ingredients she sells in Raven Rock, but has no good source of netch jelly: netch are hard to track down, and it is dangerous beyond the Bulwark.{% if get_quest_stage(\"DLC2RRFavor02\", false) == 200 %} {{ playerName }} brought her five netch jelly.{% endif %}",
+        "display_name": "Fetch the Netch",
+        "emotion": "",
+        "importance": 0.53,
+        "knowledge_key": "quest.solstheim.fetch_the_netch",
+        "location": "",
+        "tags": [
+          "Milore Ienth",
+          "netch jelly",
+          "netch",
+          "alchemy",
+          "ingredients"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"DLC2RRTempleFaction\")",
+        "content": "{% if get_quest_stage(\"DLC2RRFavor03\", false) == 200 %}{{ playerName }} cleansed the Ancestral Tomb beneath Raven Rock's Temple of the ash spawn that had risen there, and Elder Othreloth is grateful.{% else %}The Ancestral Tomb beneath Raven Rock's Temple cannot be used: ash spawn have risen from the ashes of the ancestors interred there and defile their remains, so the Temple has had to lay the ashes of the dead elsewhere.{% endif %}",
+        "display_name": "Clean Sweep",
+        "emotion": "",
+        "importance": 0.56,
+        "knowledge_key": "quest.solstheim.clean_sweep",
+        "location": "",
+        "tags": [
+          "Ancestral Tomb",
+          "Temple",
+          "Elder Othreloth",
+          "ash spawn",
+          "ancestors"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Geldis Sadri\"",
+        "content": "Geldis Sadri brews his own sujamma at the Retching Netch, Sadri's Sujamma, and has just added new ingredients that he thinks make it better than ever; he wants word of it to get around town.{% if get_quest_stage(\"DLC2RRFavor04\", false) >= 30 %} {{ playerName }} handed out samples of it around Raven Rock for him.{% endif %}",
+        "display_name": "It's All In The Taste",
+        "emotion": "",
+        "importance": 0.53,
+        "knowledge_key": "quest.solstheim.all_in_the_taste",
+        "location": "",
+        "tags": [
+          "Geldis Sadri",
+          "Sadri's Sujamma",
+          "sujamma",
+          "Retching Netch",
+          "samples"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Fethis Alor\"",
+        "content": "Fethis Alor buys East Empire Pendants for a buyer of his: amulets the East Empire Company once gave its workers as a reward for extra effort, no longer made and now collectible. He used to sell them himself until he ran out.{% if get_quest_stage(\"DLC2RRFavor05\", false) >= 20 %} {{ playerName }} has been selling him pendants found around the island.{% endif %}",
+        "display_name": "Pain in the Necklace",
+        "emotion": "",
+        "importance": 0.53,
+        "knowledge_key": "quest.solstheim.pain_in_the_necklace",
+        "location": "",
+        "tags": [
+          "Fethis Alor",
+          "East Empire Pendant",
+          "East Empire Company",
+          "amulet",
+          "collectible"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Bralsa Drel\" or actorName == \"Geldis Sadri\"",
+        "content": "Bralsa Drel was once one of the best miners in Raven Rock and richer than Councilor Morvayn, but lost her living when the mine dried up and is drinking away her last coins. {% if get_quest_stage(\"DLC2RRFavor06\", false) >= 30 and get_quest_stage(\"DLC2RRFavor06\", false) < 250 %}Geldis Sadri had banned her from the Retching Netch for her own good, but {{ playerName }} got him to let her back in.{% else %}Geldis Sadri has banned her from the Retching Netch; he says she is doing it to herself and could be someone again if given the chance.{% endif %}",
+        "display_name": "Feeding the Addiction",
+        "emotion": "",
+        "importance": 0.56,
+        "knowledge_key": "quest.solstheim.feeding_the_addiction",
+        "location": "",
+        "tags": [
+          "Bralsa Drel",
+          "Geldis Sadri",
+          "Retching Netch",
+          "banned",
+          "drinking"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Cindiri Arano\"",
+        "content": "{% if get_quest_stage(\"DLC2RRFavor07\", false) == 200 %}{{ playerName }} recovered Cindiri Arano's precious family folio from the wreck of the Strident Squall, and she is deeply grateful.{% else %}Cindiri Arano sent a precious family folio to the First Edition Bookshop in the Imperial City to be rebound, but the ship bringing it back, the Strident Squall, sank off the coast of Solstheim. A sailor who crawled to Raven Rock told the Redoran Guard before he died that the wreck would be crawling with reavers.{% endif %}",
+        "display_name": "First Edition",
+        "emotion": "",
+        "importance": 0.56,
+        "knowledge_key": "quest.solstheim.first_edition",
+        "location": "",
+        "tags": [
+          "Cindiri Arano",
+          "folio",
+          "Strident Squall",
+          "shipwreck",
+          "reavers",
+          "First Edition"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Tharstan\"",
+        "content": "{% if get_quest_stage(\"DLC2SV01\", false) >= 200 %}Tharstan hired {{ playerName }} to protect him while he explored the old crypt he had found. Inside they found word walls and the pieces of an ancient claw, and the tomb of Vahlok, a Dragon Priest left long ago to guard against a traitor from his own order, whom {{ playerName }} fought and defeated.{% elif get_quest_stage(\"DLC2SV01\", false) >= 10 %}Tharstan, a historian living in Skaal Village, has hired {{ playerName }} as protection to explore the entrance of an old crypt that was recently unearthed.{% else %}Tharstan, a historian living in Skaal Village, has found the newly unearthed entrance to an old crypt and is looking for someone to protect him while he explores it.{% endif %}",
+        "display_name": "Lost Legacy",
+        "emotion": "",
+        "importance": 0.59,
+        "knowledge_key": "quest.solstheim.lost_legacy",
+        "location": "",
+        "tags": [
+          "Tharstan",
+          "Vahlok",
+          "Dragon Priest",
+          "crypt",
+          "historian"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"DLC2SkaalVillageCitizenFaction\") and get_quest_stage(\"DLC2SV02\", false) >= 10",
+        "content": "{% if get_quest_stage(\"DLC2SV02\", false) >= 200 %}Baldor Iron-Shaper, the village smith, is home safe. Elves had carried him off to force the secret of forging stalhrim out of him, but {{ playerName }} found him and brought back a map their leader carried showing a new source of stalhrim, and Baldor has opened his forge to {{ playerName }}. Morwen is relieved; she was not ready to become smith of the Skaal.{% elif get_quest_stage(\"DLC2SV02\", false) >= 30 %}Baldor Iron-Shaper, the village smith, is home again. Elves had carried him off to force the secret of forging stalhrim out of him.{% else %}Baldor Iron-Shaper, the village smith, has gone missing. Deor Woodcutter saw two elves dragging something through the woods to the southwest on the day he disappeared.{% endif %}",
+        "display_name": "A New Source of Stalhrim",
+        "emotion": "",
+        "importance": 0.59,
+        "knowledge_key": "quest.solstheim.new_source_of_stalhrim",
+        "location": "",
+        "tags": [
+          "Baldor Iron-Shaper",
+          "stalhrim",
+          "smith",
+          "Deor",
+          "elves",
+          "Skaal"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Baldor Iron-Shaper\" and get_quest_stage(\"DLC2SV02\", false) >= 20",
+        "content": "Baldor Iron-Shaper was dragged off by elves who wanted the secret of forging stalhrim. {{ playerName }} found him, and he sent {{ playerName }} after a map their leader, Ancarion, carried, showing a new source of stalhrim.{% if get_quest_stage(\"DLC2SV02\", false) >= 200 %} {{ playerName }} brought it back, and in thanks Baldor let {{ playerName }} use his forge to craft with stalhrim.{% endif %}",
+        "display_name": "A New Source of Stalhrim - Baldor",
+        "emotion": "",
+        "importance": 0.65,
+        "knowledge_key": "quest.solstheim.new_source_of_stalhrim",
+        "location": "",
+        "tags": [
+          "Baldor Iron-Shaper",
+          "Ancarion",
+          "stalhrim",
+          "map",
+          "forge"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Ancarion\"",
+        "content": "Ancarion leads a Thalmor party on Solstheim. They seized Baldor Iron-Shaper, the smith of the Skaal, to force from him the secret of forging stalhrim, and Ancarion holds a map showing a new source of it.",
+        "display_name": "A New Source of Stalhrim - Ancarion",
+        "emotion": "",
+        "importance": 0.58,
+        "knowledge_key": "quest.solstheim.new_source_of_stalhrim",
+        "location": "",
+        "tags": [
+          "Ancarion",
+          "Thalmor",
+          "Baldor Iron-Shaper",
+          "stalhrim",
+          "map"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"DLC2TelMithrynFaction\") and get_quest_stage(\"DLC2TT1\", false) >= 150",
+        "content": "{% if get_quest_stage(\"DLC2TT1\", false) >= 300 %}Varona Nelas, Neloth's steward, is dead, killed by ash spawn on the road to Raven Rock, where she had gone to arrange supplies. {% if get_quest_stage(\"DLC2TT1\", false) >= 500 %}Drovas Relvi from Raven Rock has taken her place as steward.{% else %}Neloth wants a new steward, and Talvas is stuck doing her work until one is found.{% endif %}{% else %}Varona Nelas, Neloth's steward, went to Raven Rock to arrange supplies and has not come back, and Neloth wants her found.{% endif %}",
+        "display_name": "Reluctant Steward",
+        "emotion": "",
+        "importance": 0.59,
+        "knowledge_key": "quest.solstheim.reluctant_steward",
+        "location": "",
+        "tags": [
+          "Varona Nelas",
+          "steward",
+          "Tel Mithryn",
+          "ash spawn",
+          "Drovas Relvi"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Neloth\" and get_quest_stage(\"DLC2TT1\", false) >= 150",
+        "content": "{% if get_quest_stage(\"DLC2TT1\", false) >= 500 %}Neloth's steward Varona Nelas was killed by ash spawn on the road to Raven Rock. {{ playerName }} found him a replacement, Drovas Relvi of Raven Rock; Neloth supposes he will do, though he makes dreadful canis root tea, and in thanks let {{ playerName }} use his staff enchanter.{% elif get_quest_stage(\"DLC2TT1\", false) >= 300 %}Neloth's steward Varona Nelas was killed by ash spawn on the road to Raven Rock, which he finds most annoying. He has sent {{ playerName }} to Raven Rock to find him a new steward, preferably one who can brew tea.{% else %}Neloth's steward Varona Nelas is never around when he needs her. He has sent {{ playerName }} to find her, since he wants his apple cabbage stew and canis root tea.{% endif %}",
+        "display_name": "Reluctant Steward - Neloth",
+        "emotion": "",
+        "importance": 0.62,
+        "knowledge_key": "quest.solstheim.reluctant_steward",
+        "location": "",
+        "tags": [
+          "Neloth",
+          "Varona Nelas",
+          "steward",
+          "Drovas Relvi",
+          "canis root tea"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Drovas Relvi\"",
+        "content": "{% if get_quest_stage(\"DLC2TT1\", false) >= 400 %}Drovas Relvi gave up sweeping floors at the Retching Netch to become steward to the Telvanni wizard Neloth at Tel Mithryn, after the last steward was killed by ash spawn and {{ playerName }} came to Raven Rock looking for a replacement. Neloth may be crazy, but Drovas thinks it better than staying in Raven Rock.{% else %}Drovas Relvi works at the Retching Netch in Raven Rock for Geldis Sadri, sweeping and cleaning, and is hard up for coin; he hoped for more when he moved to Solstheim.{% endif %}",
+        "display_name": "Reluctant Steward - Drovas",
+        "emotion": "",
+        "importance": 0.64,
+        "knowledge_key": "quest.solstheim.reluctant_steward",
+        "location": "",
+        "tags": [
+          "Drovas Relvi",
+          "steward",
+          "Neloth",
+          "Retching Netch",
+          "Tel Mithryn"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "((is_in_faction(actorUUID, \"DLC2CrimeRavenRockFaction\") and not is_in_faction(actorUUID, \"DLC2TelMithrynFaction\") and actorName != \"Niyya\") or actorName == \"Drovas Relvi\") and get_quest_stage(\"DLC2TT1\", false) >= 300",
+        "content": "{% if get_quest_stage(\"DLC2TT1\", false) >= 400 %}Drovas Relvi of the Retching Netch has gone off to be steward to Neloth at Tel Mithryn, after the wizard's last steward was killed by ash spawn on the road. Most of Raven Rock thinks him mad to take it: Neloth is said to talk to mud crabs, to have cut the heart out of a former apprentice, and to have wanted a live white mammoth imported.{% else %}Neloth's steward was killed by ash spawn on the road to Raven Rock, and the Telvanni wizard needs a new one. No one wants the job: the wizard is said to talk to mud crabs and to have cut the heart out of a former apprentice.{% endif %}",
+        "display_name": "Reluctant Steward - Raven Rock Talk",
+        "emotion": "",
+        "importance": 0.52,
+        "knowledge_key": "quest.solstheim.reluctant_steward",
+        "location": "",
+        "tags": [
+          "Neloth",
+          "steward",
+          "Drovas Relvi",
+          "Tel Mithryn",
+          "Raven Rock"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(actorName == \"Mogrul\" or actorName == \"Slitter\") and get_quest_stage(\"DLC2TT1b\", false) >= 100",
+        "content": "{% if get_quest_stage(\"DLC2TT1b\", false) == 300 %}Drovas Relvi owed Mogrul 1000 septims when he left Raven Rock to serve Neloth, and {{ playerName }}, who helped him go, paid the debt in full.{% elif get_quest_stage(\"DLC2TT1b\", false) == 320 %}Drovas Relvi owed Mogrul 1000 septims when he left Raven Rock to serve Neloth; {{ playerName }}, who helped him go, talked Mogrul into taking half.{% elif get_quest_stage(\"DLC2TT1b\", false) == 310 %}Drovas Relvi owed Mogrul 1000 septims, and when Mogrul tried to collect from {{ playerName }}, who had helped Drovas leave, {{ playerName }} killed him instead.{% else %}Drovas Relvi owed Mogrul, the moneylender of Raven Rock, 1000 septims and slipped away to serve Neloth at Tel Mithryn. Mogrul holds {{ playerName }}, who helped him go, answerable for the debt and will keep sending thugs until it is paid.{% endif %}",
+        "display_name": "A New Debt",
+        "emotion": "",
+        "importance": 0.58,
+        "knowledge_key": "quest.solstheim.new_debt",
+        "location": "",
+        "tags": [
+          "Mogrul",
+          "debt",
+          "Drovas Relvi",
+          "moneylender",
+          "Slitter"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Neloth\" and get_quest_stage(\"DLC2TT2\", false) >= 10",
+        "content": "{% if get_quest_stage(\"DLC2TT2\", false) >= 500 %}Neloth's troubles had one source: Ildari Sarothril, his apprentice before Talvas, who had let him implant a heart stone in her chest some twenty years ago and was thought to have died of it. The heart stone kept her alive, and she hid another in her own grave at Tel Mithryn to animate the ash against him, until {{ playerName }} tracked her to Highpoint Tower and killed her.{% if get_quest_stage(\"DLC2TT2\", false) >= 600 %} Neloth made {{ playerName }} a member of his household in House Telvanni.{% endif %}{% elif get_quest_stage(\"DLC2TT2\", false) >= 300 %}The attacks on Neloth came from a heart stone hidden in the grave of Ildari Sarothril, his apprentice before Talvas; there was no body, only the stone. Neloth now believes she survived his heart stone experiment on the edge of life and death, has divined that she is in Highpoint Tower, and has sent {{ playerName }} to kill her.{% elif get_quest_stage(\"DLC2TT2\", false) >= 100 %}Neloth is sure someone on Solstheim is out to get him: ash spawn keep appearing, part of his tower withered one night, his steward was killed, and dragons have attacked him. He gave {{ playerName }} a ring enchanted with ash from the last attack that lights up near its source.{% else %}Neloth is sure someone on Solstheim is behind all his recent troubles: too many coincidences.{% endif %}",
+        "display_name": "Old Friends",
+        "emotion": "",
+        "importance": 0.64,
+        "knowledge_key": "quest.solstheim.old_friends",
+        "location": "",
+        "tags": [
+          "Neloth",
+          "Ildari Sarothril",
+          "heart stone",
+          "Highpoint Tower",
+          "apprentice",
+          "ash spawn"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"DLC2TelMithrynFaction\") and get_quest_stage(\"DLC2TT2\", false) >= 200",
+        "content": "Ildari Sarothril was Neloth's apprentice before Talvas: headstrong, hungry for magic and power, she let Neloth perform some ritual on her and died of it, and was buried out back at Tel Mithryn some twenty years ago. Talvas never met her; he was taken on because she died.",
+        "display_name": "Old Friends - Tel Mithryn",
+        "emotion": "",
+        "importance": 0.6,
+        "knowledge_key": "quest.solstheim.old_friends",
+        "location": "",
+        "tags": [
+          "Ildari Sarothril",
+          "apprentice",
+          "Neloth",
+          "Talvas",
+          "grave"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Niyya\"",
+        "content": "Niyya and her fellow miners found a badly hurt woman named Ildari while digging and nursed her back to health; Ildari repaid them by attacking them in the night and keeping the survivors prisoner for her experiments. Niyya is the last one alive. Once free, she means to leave as fast as she can and take the first boat to the mainland.",
+        "display_name": "Old Friends - Niyya",
+        "emotion": "",
+        "importance": 0.59,
+        "knowledge_key": "quest.solstheim.old_friends",
+        "location": "",
+        "tags": [
+          "Niyya",
+          "Ildari",
+          "prisoner",
+          "Highpoint Tower",
+          "miners"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"DLC2TelMithrynFaction\") and get_quest_stage(\"DLC2TTF1\", false) >= 30",
+        "content": "{% if get_quest_stage(\"DLC2TTF1\", false) >= 300 %}An Ash Guardian ran amok on the grounds of Tel Mithryn, attacking everything in sight, until it was destroyed.{% else %}An Ash Guardian is running amok on the grounds of Tel Mithryn, attacking everything in sight, and the household hardly dares to leave the tower.{% endif %}",
+        "display_name": "From the Ashes",
+        "emotion": "",
+        "importance": 0.57,
+        "knowledge_key": "quest.solstheim.from_the_ashes",
+        "location": "",
+        "tags": [
+          "Ash Guardian",
+          "Tel Mithryn",
+          "Talvas",
+          "heart stone"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Neloth\" and get_quest_stage(\"DLC2TTF1\", false) >= 100",
+        "content": "An Ash Guardian has been loose on the grounds of Tel Mithryn, and Neloth knows his apprentice Talvas is to blame; he thinks Talvas has overstepped his bounds this time and wants to see how he cleans up his own mess.",
+        "display_name": "From the Ashes - Neloth",
+        "emotion": "",
+        "importance": 0.59,
+        "knowledge_key": "quest.solstheim.from_the_ashes",
+        "location": "",
+        "tags": [
+          "Neloth",
+          "Talvas",
+          "Ash Guardian",
+          "apprentice"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Talvas Fathryon\" and get_quest_stage(\"DLC2TTF1\", false) >= 30",
+        "content": "{% if get_quest_stage(\"DLC2TTF1\", false) >= 300 and get_quest_stage(\"DLC2TTF1\", false) < 400 %}Talvas learned the Ash Guardian spell from Master Neloth's spell book after Neloth refused to teach him, and cast it without a heart stone, so the guardian turned on everything in sight. {{ playerName }} destroyed it for him, to his great relief, and he is not sure he will risk the spell again.{% else %}Talvas learned the Ash Guardian spell from Master Neloth's spell book after Neloth refused to teach him, and cast it without a heart stone; the guardian turned on everything in sight. He is desperate to have it destroyed before Neloth finds out what he did.{% endif %}",
+        "display_name": "From the Ashes - Talvas",
+        "emotion": "",
+        "importance": 0.61,
+        "knowledge_key": "quest.solstheim.from_the_ashes",
+        "location": "",
+        "tags": [
+          "Talvas Fathryon",
+          "Ash Guardian",
+          "spell book",
+          "heart stone",
+          "Neloth"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"DLC2TelMithrynFaction\") and get_quest_stage(\"DLC2TTF2\", false) >= 100",
+        "content": "{% if get_quest_stage(\"DLC2TTF2\", false) >= 500 and get_quest_stage(\"DLC2TTF2\", false) < 510 %}Part of Neloth's living tower at Tel Mithryn withered, and Elynea, threatened with being replaced, had it mended with a taproot soaked in the headwaters of the Harstrad river, planted in the wall by {{ playerName }}.{% else %}Part of Neloth's living tower at Tel Mithryn has withered. Neloth has told Elynea, his mycologist, to fix it or be replaced, and she needs three taproots soaked in the headwaters of the Harstrad river.{% endif %}",
+        "display_name": "Healing a House",
+        "emotion": "",
+        "importance": 0.57,
+        "knowledge_key": "quest.solstheim.healing_a_house",
+        "location": "",
+        "tags": [
+          "Tel Mithryn",
+          "withered tower",
+          "Elynea Mothren",
+          "taproot",
+          "Harstrad river"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Elynea Mothren\" and get_quest_stage(\"DLC2TTF2\", false) >= 100",
+        "content": "{% if get_quest_stage(\"DLC2TTF2\", false) >= 300 and get_quest_stage(\"DLC2TTF2\", false) < 510 %}Of the three soaked taproots {{ playerName }} brought her, Elynea quietly kept two for herself and had only the last planted in the withered wall; there is no need for Neloth to know.{% if get_quest_stage(\"DLC2TTF2\", false) >= 500 %} The tower is mended, and she hopes Neloth will get off her back.{% endif %}{% else %}Elynea, Neloth's mycologist for decades, must fix the withered part of his tower or he will find a new mycologist who will. She needs three taproots soaked in the headwaters of the Harstrad river, but is too old to make the dangerous trip herself.{% endif %}",
+        "display_name": "Healing a House - Elynea",
+        "emotion": "",
+        "importance": 0.6,
+        "knowledge_key": "quest.solstheim.healing_a_house",
+        "location": "",
+        "tags": [
+          "Elynea Mothren",
+          "taproot",
+          "Harstrad river",
+          "Neloth",
+          "mycologist"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Neloth\"",
+        "content": "Neloth pays for help with his research: he buys heart stones, which he believes are fragments of Red Mountain, has wanted ash from an ash spawn and to learn how a Forsworn briarheart's heart is implanted, and tries experimental spells on willing subjects. He collects staffs, above all Azra Nightwielder's, hunts Hermaeus Mora's Black Books (keeping copies, as the real ones are too dangerous to carry), and is adapting Redguard magic from the book Wind and Sand to the ash.{% if get_quest_stage(\"DLC2TTR4a\", false) >= 200 and get_quest_stage(\"DLC2TTR4a\", false) < 400 %} One spell he cast on {{ playerName }} boosts health but turns harmful in rain or water.{% endif %}{% if get_quest_stage(\"DLC2TTR4b\", false) >= 110 %} His eighth order of silence left {{ playerName }} briefly blind, with tentacles growing where the eyes had been.{% endif %}",
+        "display_name": "Neloth's Research",
+        "emotion": "",
+        "importance": 0.56,
+        "knowledge_key": "quest.solstheim.neloth_research",
+        "location": "",
+        "tags": [
+          "Neloth",
+          "heart stone",
+          "experiment",
+          "briarheart",
+          "ash spawn",
+          "silence",
+          "staffs",
+          "Azra Nightwielder",
+          "Black Book",
+          "Wind and Sand"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Talvas Fathryon\" and get_quest_stage(\"DLC2TTR4b\", false) >= 110",
+        "content": "Talvas saw what Master Neloth's new spell of silence did to {{ playerName }}: tentacles grew out where the eyes had been. Talvas has decided to pretend it never happened.",
+        "display_name": "Neloth's Research - Talvas",
+        "emotion": "",
+        "importance": 0.54,
+        "knowledge_key": "quest.solstheim.neloth_research",
+        "location": "",
+        "tags": [
+          "Talvas Fathryon",
+          "Neloth",
+          "silence",
+          "tentacles",
+          "experiment"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Elynea Mothren\"",
+        "content": "Elynea pays for rare ingredients she cannot grow in her garden at Tel Mithryn, such as daedra hearts, giant's toes, hagraven claws, vampire dust, briarhearts and void salts, and pays extra for the ones she runs short of.",
+        "display_name": "Hunting and Gathering",
+        "emotion": "",
+        "importance": 0.53,
+        "knowledge_key": "quest.solstheim.hunting_and_gathering",
+        "location": "",
+        "tags": [
+          "Elynea Mothren",
+          "ingredients",
+          "daedra heart",
+          "hagraven claw",
+          "void salts"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Wulf Wild-Blood\"",
+        "content": "{% if get_quest_stage(\"DLC2WB01\", false) >= 100 and get_quest_stage(\"DLC2WB01\", false) < 205 %}Wulf Wild-Blood's worst fear about his brother Torkild came true: {{ playerName }} found him wandering Solstheim out of his mind, had to kill him, and told Wulf the sad story of his brother's end.{% else %}Wulf Wild-Blood, First Hunter of the Skaal, lost his brother Torkild many years ago when Torkild ran off, and fears he became a werebear.{% endif %}",
+        "display_name": "Filial Bonds",
+        "emotion": "",
+        "importance": 0.59,
+        "knowledge_key": "quest.solstheim.filial_bonds",
+        "location": "",
+        "tags": [
+          "Wulf Wild-Blood",
+          "Torkild",
+          "werebear",
+          "brother",
+          "First Hunter"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Geldis Sadri\" and get_quest_stage(\"DLC2dunHaknirTreasureQST\", false) >= 20",
+        "content": "The coast of Solstheim has been dangerous lately, with reavers about, and Geldis Sadri has heard they are searching for the treasure of Haknir Death-Brand, the pirate king.",
+        "display_name": "Deathbrand",
+        "emotion": "",
+        "importance": 0.53,
+        "knowledge_key": "quest.solstheim.deathbrand",
+        "location": "",
+        "tags": [
+          "Haknir Death-Brand",
+          "pirate king",
+          "treasure",
+          "reavers",
+          "Geldis Sadri"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Ralis Sedarys\"",
+        "content": "{% if get_quest_stage(\"DLC2dunKolbjornQST\", false) >= 490 %}Ralis Sedarys came to Solstheim for the Relics of Ahzidal in Kolbjorn Barrow, but the voices of Ahzidal, the Dragon Priest sealed there, took hold of him, and he may have used the miners that {{ playerName }} paid for as sacrifices to free him. {{ playerName }} defeated Ahzidal and let Ralis go; he never wants to hear the word barrow again and hopes no one in Raven Rock learns of it.{% elif get_quest_stage(\"DLC2dunKolbjornQST\", false) >= 75 %}Ralis Sedarys is digging out Kolbjorn Barrow for the Relics of Ahzidal with {{ playerName }} as his paying partner. Draugr inside keep waking and killing his miners, and every new crew costs more.{% else %}Ralis Sedarys came to Solstheim for the Relics of Ahzidal, powerful items said to be sealed in Kolbjorn Barrow, only to find the barrow buried in ash. He needs a backer to pay for the digging.{% endif %}",
+        "display_name": "Unearthed",
+        "emotion": "",
+        "importance": 0.61,
+        "knowledge_key": "quest.solstheim.unearthed",
+        "location": "",
+        "tags": [
+          "Ralis Sedarys",
+          "Kolbjorn Barrow",
+          "Ahzidal",
+          "relics",
+          "excavation",
+          "draugr"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"DLC2ThirskNordFaction\")",
+        "content": "{% if get_quest_stage(\"DLC2MH01\", false) >= 210 %}The Nords of Thirsk are still exiled from their mead hall; the outlander {{ playerName }}, who might have helped them, sided with the rieklings who hold it.{% elif get_quest_stage(\"DLC2MH01\", false) >= 25 and get_quest_stage(\"DLC2MH01\", false) < 205 %}With the outlander {{ playerName }}'s help, the Nords of Thirsk have taken their mead hall back from the rieklings. Their leader Bujold went to Hrothmund's Barrow to have the founder of Thirsk renew his blessing on her leadership.{% else %}The Nords of Thirsk Mead Hall grew soft, and rieklings overran their hall. They camp in exile on the eastern shore, waiting for a chance to take their home back. Thirsk was founded by Hrothmund, who led true warriors away from the soft life of the Skaal.{% endif %}",
+        "display_name": "Retaking Thirsk",
+        "emotion": "",
+        "importance": 0.64,
+        "knowledge_key": "quest.solstheim.retaking_thirsk",
+        "location": "",
+        "tags": [
+          "Thirsk Mead Hall",
+          "Bujold",
+          "rieklings",
+          "Hrothmund",
+          "exile",
+          "Kuvar"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Bujold the Intrepid\" and get_quest_stage(\"DLC2MH01\", false) >= 30",
+        "content": "At Hrothmund's Barrow the spirit of Hrothmund refused Bujold his blessing: he blamed her softness for the exile, said no one among them is fit to lead, and that a worthy chief is still far off. Bujold means to lead Thirsk anyway and begin a new tradition focused on the present, and asked {{ playerName }}, her second at the barrow, to tell no one what was heard there.",
+        "display_name": "Retaking Thirsk - Bujold's Secret",
+        "emotion": "",
+        "importance": 0.68,
+        "knowledge_key": "quest.solstheim.retaking_thirsk",
+        "location": "",
+        "tags": [
+          "Bujold",
+          "Hrothmund",
+          "blessing",
+          "Thirsk",
+          "secret",
+          "leader"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"DLC2ThirskRieklingFaction\") and get_quest_stage(\"DLC2MH02\", false) >= 10 and get_quest_stage(\"DLC2MH02\", false) != 205",
+        "content": "{% if get_quest_stage(\"DLC2MH02\", false) >= 210 %}A riekling tribe holds Thirsk Mead Hall. Its chief, who has somehow learned to speak, asked the outlander {{ playerName }} for help, but {{ playerName }} chose not to help the tribe.{% elif get_quest_stage(\"DLC2MH02\", false) >= 200 and get_quest_stage(\"DLC2MH02\", false) < 205 %}The rieklings of Thirsk Mead Hall have a new chief. The outlander {{ playerName }} did the tribe many favors, then defeated the old chief when he attacked, thinking {{ playerName }} meant to take his place, and the tribe welcomed {{ playerName }} as chief.{% elif get_quest_stage(\"DLC2MH02\", false) >= 30 and get_quest_stage(\"DLC2MH02\", false) < 205 %}The outlander {{ playerName }} has done the riekling tribe of Thirsk Mead Hall many small favors, and their chief, who has somehow learned to speak, wants help killing the Nords who once lived in the hall and now camp by the water.{% else %}A riekling tribe holds Thirsk Mead Hall. Its chief has somehow learned to speak, and has asked the outlander {{ playerName }} for help with small favors.{% endif %}",
+        "display_name": "The Chief of Thirsk Hall",
+        "emotion": "",
+        "importance": 0.56,
+        "knowledge_key": "quest.solstheim.chief_of_thirsk_hall",
+        "location": "",
+        "tags": [
+          "rieklings",
+          "Riekling Chief",
+          "Thirsk Mead Hall",
+          "Nords",
+          "chief"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Elmus\"",
+        "content": "Elmus makes the mead of Thirsk; it once came by ship from Skyrim until the East Empire Company charged too much. In exile he missed Ashfire, a special brew made only at Thirsk{% if get_quest_stage(\"DLC2ThirskFFElmus\", false) == 200 %}, and {{ playerName }} brought him a bottle{% endif %}.{% if get_quest_stage(\"DLC2MH01\", false) >= 25 and get_quest_stage(\"DLC2MH01\", false) < 205 %} Most batches brewing in the hall were lost to the rieklings; the one left needs juniper berries, which do not grow on Solstheim{% if get_quest_stage(\"DLC2ThirskFFElmusBack\", false) == 200 %}, and {{ playerName }} brought some{% endif %}.{% endif %}",
+        "display_name": "Elmus's Mead",
+        "emotion": "",
+        "importance": 0.54,
+        "knowledge_key": "quest.solstheim.elmus_mead",
+        "location": "",
+        "tags": [
+          "Elmus",
+          "Ashfire Mead",
+          "mead",
+          "juniper berries",
+          "Thirsk"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Halbarn Iron-Fur\" and get_quest_stage(\"DLC2MH01\", false) >= 25 and get_quest_stage(\"DLC2MH01\", false) < 205",
+        "content": "Halbarn Iron-Fur cleaned out the forge of Thirsk Mead Hall once it was retaken, but the rieklings made off with most of his materials, and he needs stalhrim and ebony, not least for Kuvar's new armor.{% if get_quest_stage(\"DLC2ThirskFFHalbarn\", false) == 200 %} {{ playerName }} brought him both.{% endif %}",
+        "display_name": "Halbarn's Forge",
+        "emotion": "",
+        "importance": 0.54,
+        "knowledge_key": "quest.solstheim.halbarn_forge",
+        "location": "",
+        "tags": [
+          "Halbarn Iron-Fur",
+          "forge",
+          "stalhrim",
+          "ebony",
+          "Kuvar"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Hilund\" and get_quest_stage(\"DLC2MH01\", false) >= 25 and get_quest_stage(\"DLC2MH01\", false) < 205",
+        "content": "Hilund wants to ring the whole of Thirsk Mead Hall with riekling spears, a mocking reminder never to grow soft again.{% if get_quest_stage(\"DLC2ThirskFFHilund\", false) == 200 %} {{ playerName }} brought her a pile of them for it.{% endif %}",
+        "display_name": "Hilund's Spears",
+        "emotion": "",
+        "importance": 0.54,
+        "knowledge_key": "quest.solstheim.hilund_spears",
+        "location": "",
+        "tags": [
+          "Hilund",
+          "riekling spears",
+          "Thirsk Mead Hall",
+          "reminder"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Glover Mallory\"",
+        "content": "Glover Mallory, Raven Rock's Breton smith, is secretly a member of the Thieves Guild, with a shadowmark by his door, and brother to Delvin Mallory, who spends his nights at the Ragged Flagon. A fellow Breton, Esmond Tyne, recognized the marks, and Glover took him for one of the guild; Esmond stole Glover's formula for improved bonemold, years in the perfecting, and ran off to fence goods to the rieklings at Castle Karstaag.{% if get_quest_stage(\"DLC2TGQuest\", false) >= 200 %} {{ playerName }}, a fellow guild member, brought the formula back.{% elif get_quest_stage(\"DLC2TGQuest\", false) >= 10 %} {{ playerName }}, a fellow guild member, has gone after it.{% endif %}",
+        "display_name": "Paid in Full",
+        "emotion": "",
+        "importance": 0.61,
+        "knowledge_key": "quest.solstheim.paid_in_full",
+        "location": "",
+        "tags": [
+          "Glover Mallory",
+          "Thieves Guild",
+          "Delvin Mallory",
+          "Esmond Tyne",
+          "bonemold formula",
+          "Castle Karstaag"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Ebony Warrior\"",
+        "content": "{% if get_quest_stage(\"DLC2EbonyWarriorQuest\", false) >= 100 %}The Ebony Warrior has done all that can be done: no great deeds left to undertake, no villains to slay, no challenges to face, except {{ playerName }}. He has challenged {{ playerName }} to meet him at his last vigil and fight, so that he may go to Sovngarde with honor.{% else %}The Ebony Warrior, a Redguard in ebony armor, has done all that can be done and has no challenge left. He seeks out the hero people speak of, the one who can send him to Sovngarde with honor.{% endif %}",
+        "display_name": "The Ebony Warrior",
+        "emotion": "",
+        "importance": 0.59,
+        "knowledge_key": "quest.solstheim.ebony_warrior",
+        "location": "",
+        "tags": [
+          "Ebony Warrior",
+          "Sovngarde",
+          "last vigil",
+          "challenge",
+          "honor"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Morwen\"",
+        "content": "Morwen's mother Bera was Skaal; when a trade ship from Skyrim struck ice near the village she fell in love with one of the surviving sailors, Ulfarr, and left with him for Skyrim. She died in Falkreath, where Morwen was born. {% if get_quest_stage(\"DLC2SkaalVillageFreeform1\", false) >= 20 and get_quest_stage(\"DLC2SkaalVillageFreeform1\", false) < 300 %}{{ playerName }} took Bera's silver necklace, her wedding gift, to Runil, priest of Arkay in Falkreath, who agreed to place it on her tombstone.{% else %}Morwen has found her mother's silver necklace, a wedding gift from her father, and wants it placed on Bera's tombstone in Falkreath.{% endif %}",
+        "display_name": "Bera's Necklace",
+        "emotion": "",
+        "importance": 0.57,
+        "knowledge_key": "quest.solstheim.bera_necklace",
+        "location": "",
+        "tags": [
+          "Morwen",
+          "Bera",
+          "necklace",
+          "Falkreath",
+          "Runil",
+          "Ulfarr"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Runil\" and get_quest_stage(\"DLC2SkaalVillageFreeform1\", false) >= 20 and get_quest_stage(\"DLC2SkaalVillageFreeform1\", false) < 300",
+        "content": "{{ playerName }} brought Runil a request from Morwen, who left Falkreath long ago to join her mother's people on Solstheim: to place her mother Bera's silver necklace, a wedding gift she rarely took off, on Bera's grave. Runil knew Bera and Ulfarr well and gladly agreed.",
+        "display_name": "Bera's Necklace - Runil",
+        "emotion": "",
+        "importance": 0.56,
+        "knowledge_key": "quest.solstheim.bera_necklace",
+        "location": "",
+        "tags": [
+          "Runil",
+          "Morwen",
+          "Bera",
+          "necklace",
+          "grave"
+        ],
+        "type": "KNOWLEDGE"
+      }
+    ]
+  }
+}

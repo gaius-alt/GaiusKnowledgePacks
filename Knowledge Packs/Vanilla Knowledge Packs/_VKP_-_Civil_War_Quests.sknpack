@@ -1,0 +1,281 @@
+{
+  "skyrimnet_knowledge_pack": {
+    "author": "_gaius",
+    "description": "The opening of the civil war: joining the Legion or the Stormcloaks, the Jagged Crown at Korvanjund, Whiterun's choice of side and the battle for Whiterun. Recruiters, commanders and the soldiers of each army know their own side's business, Whiterun's court and people know what happens in their city, and the war's later outcome is not covered.",
+    "entry_count": 14,
+    "exported_at": "2026-12-10T01:25:07Z",
+    "format_version": 2,
+    "name": "_VKP - Civil War Quests",
+    "npc_groups": [],
+    "version": "1.0.0",
+    "entries": [
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"CWImperialFaction\") and (not is_in_faction(actorUUID, \"IsGuardFaction\") or is_in_faction(actorUUID, \"CWFieldCOFaction\"))) or ((is_in_faction(actorUUID, \"GuardFactionSolitude\")) and is_in_faction(actorUUID, \"CWImperialFactionNPC\"))",
+        "content": "The Imperial Legion is always looking for strong, capable warriors. Its headquarters in Skyrim is Castle Dour in Solitude, under General Tullius, and anyone serious about enlisting should speak to Legate Rikke there, who decides whether a recruit is Legion material.",
+        "display_name": "Joining the Legion",
+        "emotion": "",
+        "importance": 0.52,
+        "knowledge_key": "quest.civil_war.joining_the_legion",
+        "location": "",
+        "tags": [
+          "Imperial Legion",
+          "enlist",
+          "Castle Dour",
+          "Solitude",
+          "Legate Rikke",
+          "General Tullius"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"CWImperialFaction\") and (not is_in_faction(actorUUID, \"IsGuardFaction\") or is_in_faction(actorUUID, \"CWFieldCOFaction\")) and get_quest_stage(\"CW01A\", false) == 200",
+        "content": "{{ playerName }} passed Legate Rikke's test by clearing the bandits out of Fort Hraggstad, then swore the Legion's oath of loyalty to the Emperor before General Tullius and joined the ranks.",
+        "display_name": "Joining the Legion - Sworn In",
+        "emotion": "",
+        "importance": 0.54,
+        "knowledge_key": "quest.civil_war.joining_the_legion",
+        "location": "",
+        "tags": [
+          "Legion",
+          "oath",
+          "Fort Hraggstad",
+          "recruit",
+          "Tullius",
+          "Rikke"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(actorName == \"General Tullius\" or actorName == \"Legate Rikke\") and (get_quest_stage(\"CW00A\", false) >= 10 or (get_quest_stage(\"CW01A\", false) >= 1 and get_quest_stage(\"CW01A\", false) < 999))",
+        "content": "{% if get_quest_stage(\"CW01A\", false) == 200 %}{{ playerName }} cleared the bandits out of Fort Hraggstad, which Rikke means to garrison, and has sworn the Legion's oath of undying loyalty to the Emperor before General Tullius.{% elif get_quest_stage(\"CW01A\", false) >= 100 and get_quest_stage(\"CW01A\", false) < 999 %}{{ playerName }} has cleared the bandits out of Fort Hraggstad, north of Dragon Bridge, which Rikke means to garrison, and is to take the Legion's oath before General Tullius.{% elif get_quest_stage(\"CW01A\", false) >= 1 and get_quest_stage(\"CW01A\", false) < 999 %}As a test, Legate Rikke has sent {{ playerName }} alone to clear the bandits out of Fort Hraggstad, north of Dragon Bridge, one of the few old forts still mostly intact.{% else %}General Tullius remembers {{ playerName }} as one of the prisoners at Helgen and has sent {{ playerName }} to Legate Rikke to see whether {{ playerName }} is Legion material.{% endif %}",
+        "display_name": "Joining the Legion - Rikke's Test",
+        "emotion": "",
+        "importance": 0.64,
+        "knowledge_key": "quest.civil_war.joining_the_legion",
+        "location": "",
+        "tags": [
+          "Fort Hraggstad",
+          "test",
+          "Rikke",
+          "Tullius",
+          "Helgen",
+          "oath"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"CWSonsFaction\") and (not is_in_faction(actorUUID, \"IsGuardFaction\") or is_in_faction(actorUUID, \"CWFieldCOFaction\"))",
+        "content": "Ulfric Stormcloak wants every true son and daughter of Skyrim to come to Windhelm and fight the Empire. Galmar Stone-Fist, Ulfric's right hand, handles the new recruits there and sizes each one up before they are trusted.",
+        "display_name": "Joining the Stormcloaks",
+        "emotion": "",
+        "importance": 0.52,
+        "knowledge_key": "quest.civil_war.joining_the_stormcloaks",
+        "location": "",
+        "tags": [
+          "Stormcloaks",
+          "join",
+          "Windhelm",
+          "Galmar Stone-Fist",
+          "Ulfric Stormcloak",
+          "recruits"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"CWSonsFaction\") and (not is_in_faction(actorUUID, \"IsGuardFaction\") or is_in_faction(actorUUID, \"CWFieldCOFaction\")) and get_quest_stage(\"CW01B\", false) == 200",
+        "content": "{{ playerName }} proved worthy to Galmar Stone-Fist by killing an Ice Wraith on Serpentstone Isle, then swore the oath to Ulfric Stormcloak, Jarl of Windhelm and true High King, and was given a Stormcloak uniform.",
+        "display_name": "Joining the Stormcloaks - Sworn In",
+        "emotion": "",
+        "importance": 0.54,
+        "knowledge_key": "quest.civil_war.joining_the_stormcloaks",
+        "location": "",
+        "tags": [
+          "Stormcloak",
+          "oath",
+          "Ice Wraith",
+          "Serpentstone Isle",
+          "Galmar",
+          "recruit"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(actorName == \"Ulfric Stormcloak\" or actorName == \"Galmar Stone-Fist\") and (get_quest_stage(\"CW00B\", false) >= 10 or (get_quest_stage(\"CW01B\", false) >= 1 and get_quest_stage(\"CW01B\", false) < 999))",
+        "content": "{% if get_quest_stage(\"CW01B\", false) == 200 %}{{ playerName }} killed an Ice Wraith on Serpentstone Isle and has sworn the oath to Ulfric before Galmar, joining the Stormcloaks.{% elif get_quest_stage(\"CW01B\", false) >= 100 and get_quest_stage(\"CW01B\", false) < 999 %}{{ playerName }} has killed an Ice Wraith on Serpentstone Isle and is to swear the oath to Ulfric before Galmar.{% elif get_quest_stage(\"CW01B\", false) >= 1 and get_quest_stage(\"CW01B\", false) < 999 %}Galmar has sent {{ playerName }} alone to kill an Ice Wraith on Serpentstone Isle, where a strange stone built by the ancients draws the wraiths and men have tested their mettle for ages.{% else %}Ulfric remembers {{ playerName }} as a prisoner who was with him at Helgen, bound for the chopping block, and has sent {{ playerName }} to Galmar, who handles the new recruits.{% endif %}",
+        "display_name": "Joining the Stormcloaks - Galmar's Test",
+        "emotion": "",
+        "importance": 0.64,
+        "knowledge_key": "quest.civil_war.joining_the_stormcloaks",
+        "location": "",
+        "tags": [
+          "Serpentstone Isle",
+          "Ice Wraith",
+          "test",
+          "Galmar",
+          "Ulfric",
+          "Helgen"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "((actorName == \"General Tullius\" or actorName == \"Legate Rikke\") and get_quest_stage(\"CW02A\", false) >= 10) or ((actorName == \"Hadvar\" or is_in_faction(actorUUID, \"MQ103ImperialSoldierFaction\")) and get_quest_stage(\"CW02A\", false) >= 43)",
+        "content": "{% if get_quest_stage(\"CW02A\", false) >= 180 %}The Legion fought its way into Korvanjund past the Stormcloaks, who had got there first, and past the bonewalkers of the tomb. {{ playerName }} took the Jagged Crown from the tomb of King Borgas and was sent to carry it back to General Tullius in Solitude.{% elif get_quest_stage(\"CW02A\", false) >= 50 %}Legate Rikke has led Legion soldiers, {{ playerName }} and Hadvar among them, into Korvanjund, where the Stormcloaks got there first. They mean to seize the Jagged Crown before Galmar Stone-Fist can.{% else %}Rikke's agents report that Galmar Stone-Fist is convinced Korvanjund is the lost tomb of King Borgas, buried with the Jagged Crown, a crown said to be made of dragon bones and teeth that would give Ulfric a powerful symbol to rally behind. General Tullius calls it a fairy tale, but has given Rikke men to get there first.{% endif %}",
+        "display_name": "The Jagged Crown - The Legion at Korvanjund",
+        "emotion": "",
+        "importance": 0.61,
+        "knowledge_key": "quest.civil_war.jagged_crown",
+        "location": "",
+        "tags": [
+          "Jagged Crown",
+          "Korvanjund",
+          "King Borgas",
+          "Rikke",
+          "Hadvar",
+          "Galmar"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "((actorName == \"Ulfric Stormcloak\" or actorName == \"Galmar Stone-Fist\") and get_quest_stage(\"CW02B\", false) >= 10) or ((actorName == \"Ralof\" or is_in_faction(actorUUID, \"MQ103SonsOfSkyrimSoldierFaction\")) and get_quest_stage(\"CW02B\", false) >= 43)",
+        "content": "{% if get_quest_stage(\"CW02B\", false) >= 180 %}The Stormcloaks fought their way into Korvanjund past Imperial soldiers who had got there first, and past the bonewalkers of the tomb. {{ playerName }} took the Jagged Crown from the tomb of King Borgas and was sent to carry it to Ulfric in Windhelm.{% elif get_quest_stage(\"CW02B\", false) >= 50 %}Galmar Stone-Fist has led Stormcloaks, {{ playerName }} and Ralof among them, into Korvanjund to claim the Jagged Crown, only to find Imperial soldiers there ahead of them.{% else %}Galmar Stone-Fist is almost certain he has found the lost tomb of King Borgas at Korvanjund, buried with the Jagged Crown that the High Kings of old wore, made of dragon bones and teeth. Galmar says no one would dare deny Ulfric's claim with it on his brow. Ulfric doubts it even exists, but has let Galmar gather men there.{% endif %}",
+        "display_name": "The Jagged Crown - Galmar's Find",
+        "emotion": "",
+        "importance": 0.62,
+        "knowledge_key": "quest.civil_war.jagged_crown",
+        "location": "",
+        "tags": [
+          "Jagged Crown",
+          "Korvanjund",
+          "King Borgas",
+          "Galmar",
+          "Ralof",
+          "High King"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"TownWhiterunFaction\") or is_in_faction(actorUUID, \"GuardFactionWhiterun\") or actorName == \"Jenassa\" or actorName == \"Bjorlam\") and get_quest_stage(\"CW03\", false) >= 100 and get_quest_stage(\"CW03\", false) < 210",
+        "content": "The Jarl of Whiterun has taken the Empire's side and accepted Legion soldiers under Legate Quentin Cipius into the city, to help hold it against Ulfric Stormcloak.",
+        "display_name": "Message to Whiterun - The Legion in Whiterun",
+        "emotion": "",
+        "importance": 0.54,
+        "knowledge_key": "quest.civil_war.message_to_whiterun",
+        "location": "",
+        "tags": [
+          "Legion",
+          "Legate Cipius",
+          "Whiterun",
+          "garrison",
+          "Ulfric",
+          "Jarl"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"CWImperialFaction\") and (not is_in_faction(actorUUID, \"IsGuardFaction\") or is_in_faction(actorUUID, \"CWFieldCOFaction\")) and get_quest_stage(\"CW03\", false) >= 100 and get_quest_stage(\"CW03\", false) < 210",
+        "content": "Ulfric Stormcloak has raised enough men to attack Whiterun. The Jarl of Whiterun has now sided with the Empire, and General Tullius has lent the city Legion soldiers under Legate Quentin Cipius to hold it.",
+        "display_name": "Message to Whiterun - The Legion's Orders",
+        "emotion": "",
+        "importance": 0.56,
+        "knowledge_key": "quest.civil_war.message_to_whiterun",
+        "location": "",
+        "tags": [
+          "Whiterun",
+          "Legate Cipius",
+          "Tullius",
+          "Ulfric",
+          "attack",
+          "Legion"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"CWSonsFaction\") and (not is_in_faction(actorUUID, \"IsGuardFaction\") or is_in_faction(actorUUID, \"CWFieldCOFaction\")) and get_quest_stage(\"CW03\", false) >= 225 and get_quest_stage(\"CW03\", false) < 240",
+        "content": "The Jarl of Whiterun sent Ulfric Stormcloak's axe back to him and sided with the Empire. Ulfric means to take Whiterun by force, and the Stormcloaks are making ready to march on it.",
+        "display_name": "Message to Whiterun - Ulfric's Answer",
+        "emotion": "",
+        "importance": 0.57,
+        "knowledge_key": "quest.civil_war.message_to_whiterun",
+        "location": "",
+        "tags": [
+          "Whiterun",
+          "axe",
+          "Ulfric",
+          "war",
+          "Jarl",
+          "Stormcloaks"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(actorName == \"Balgruuf the Greater\" or actorName == \"Hrongar\" or actorName == \"Irileth\" or actorName == \"Proventus Avenicci\") and get_quest_stage(\"CW03\", false) >= 15",
+        "content": "{% if get_quest_stage(\"CW03\", false) == 240 %}The Jarl sided with the Empire and sent Ulfric Stormcloak's axe back to him, which among Nords means war, and Ulfric has answered by sending his army against Whiterun.{% elif get_quest_stage(\"CW03\", false) == 210 %}The Jarl sided with the Empire, Ulfric Stormcloak sent the Jarl's axe back, and now the Stormcloaks have come against Whiterun in force. Legate Quentin Cipius and his Legion soldiers stand with the city guard on the walls.{% elif get_quest_stage(\"CW03\", false) >= 150 and get_quest_stage(\"CW03\", false) < 210 %}{{ playerName }} came back from Windhelm with the Jarl's axe: Ulfric returned it, which means war. The Jarl had already sent word to General Tullius, who lent Whiterun Legion soldiers under Legate Quentin Cipius.{% elif get_quest_stage(\"CW03\", false) >= 50 %}The Jarl has made his choice and sided with the Empire. He sent {{ playerName }} to Ulfric Stormcloak in Windhelm with an axe as his answer, the old way for one warrior to tell another where he stands.{% elif get_quest_stage(\"CW03\", false) >= 20 %}{{ playerName }} brought the Jarl a message from one side of the war, and it is time for Whiterun to choose. The court argued it out: Irileth wants to act, Proventus urges caution, and the Jarl resents that the Jarls were told, not asked, about the White-Gold Concordat.{% elif get_quest_stage(\"CW03\", false) == 16 %}{{ playerName }} has brought the Jarl a message from one side of the war, pressing Whiterun to choose a side, but the Jarl will give no answer until the dragon threat is dealt with.{% else %}{{ playerName }} has brought the Jarl a message from one side of the war, pressing Whiterun at last to choose a side.{% endif %}",
+        "display_name": "Message to Whiterun - Dragonsreach",
+        "emotion": "",
+        "importance": 0.66,
+        "knowledge_key": "quest.civil_war.message_to_whiterun",
+        "location": "",
+        "tags": [
+          "Jarl",
+          "Dragonsreach",
+          "axe",
+          "Irileth",
+          "Proventus",
+          "White-Gold Concordat",
+          "Legate Cipius"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(actorName == \"Ulfric Stormcloak\" or actorName == \"Galmar Stone-Fist\") and ((get_quest_stage(\"CW03\", false) >= 100 and get_quest_stage(\"CW03\", false) <= 210) or (get_quest_stage(\"CW03\", false) >= 225 and get_quest_stage(\"CW03\", false) <= 240))",
+        "content": "{% if get_quest_stage(\"CW03\", false) >= 225 %}Ulfric sent the Jarl of Whiterun his axe by {{ playerName }}: had the Jarl kept it, Ulfric would have bided his time, but the Jarl sent it back and sided with the Empire. Ulfric was wrong about him and now means to take Whiterun by force{% if get_quest_stage(\"CW03\", false) == 240 %}, with {{ playerName }} sent to the front line{% endif %}.{% else %}The Jarl of Whiterun sided with the Empire and sent Ulfric his axe by an Imperial messenger, {{ playerName }}. Ulfric sent it back with word that Whiterun should prepare to entertain visitors, and means to make war on the city.{% endif %}",
+        "display_name": "Message to Whiterun - Windhelm",
+        "emotion": "",
+        "importance": 0.67,
+        "knowledge_key": "quest.civil_war.message_to_whiterun",
+        "location": "",
+        "tags": [
+          "axe",
+          "Whiterun",
+          "Jarl",
+          "war",
+          "Ulfric",
+          "Galmar"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "((is_in_faction(actorUUID, \"CrimeFactionWhiterun\")) or (is_in_faction(actorUUID, \"CWImperialFaction\") and (not is_in_faction(actorUUID, \"IsGuardFaction\") or is_in_faction(actorUUID, \"CWFieldCOFaction\"))) or (is_in_faction(actorUUID, \"CWSonsFaction\") and (not is_in_faction(actorUUID, \"IsGuardFaction\") or is_in_faction(actorUUID, \"CWFieldCOFaction\")))) and (get_quest_stage(\"CW03\", false) == 210 or get_quest_stage(\"CW03\", false) >= 240)",
+        "content": "{% if get_quest_stage(\"CWPostWhiterunObj\", false) >= 1 %}Ulfric Stormcloak's army attacked Whiterun, but the city guard and the Legion held the walls and beat the Stormcloaks back. The Jarl thanked the defenders before the people, saying Whiterun is forever in their debt and that Ulfric will not stop here.{% else %}Ulfric Stormcloak has sent his army against Whiterun. The Stormcloaks came with catapults to break through the old outer walls and drop the drawbridge, while the Legion and the city guard defended the city.{% endif %}",
+        "display_name": "Battle for Whiterun",
+        "emotion": "",
+        "importance": 0.55,
+        "knowledge_key": "quest.civil_war.battle_for_whiterun",
+        "location": "",
+        "tags": [
+          "battle",
+          "Whiterun",
+          "siege",
+          "Stormcloaks",
+          "Legion",
+          "drawbridge"
+        ],
+        "type": "KNOWLEDGE"
+      }
+    ]
+  }
+}

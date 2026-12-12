@@ -1,299 +1,1307 @@
 {
   "skyrimnet_knowledge_pack": {
     "author": "_gaius",
-    "description": "Quests in the Rift — Riften's favors, Maven's politics, and the local troubles around the Black-Briar Meadery. Personal favors scoped to NPCs; Maven's political dealings scoped to her circle.",
-    "entry_count": 16,
-    "exported_at": "2026-05-18T04:54:36Z",
+    "description": "Quests in the Rift - Riften's favors, Maven's politics, and the local troubles around the Black-Briar Meadery. Personal favors scoped to NPCs; Maven's political dealings scoped to her circle.",
+    "entry_count": 70,
+    "exported_at": "2026-12-10T01:25:07Z",
     "format_version": 2,
     "name": "_VKP - Rift Quests",
     "npc_groups": [],
-    "version": "1.0.0",
+    "version": "1.1.0",
     "entries": [
       {
         "always_inject": false,
-        "condition_expr": "actorName == \"Laila Law-Giver\" or actorName == \"Anuriel\" or actorName == \"Wylandriah\" or actorName == \"Hemming Black-Briar\" or actorName == \"Unmid Snow-Shod\" or actorName == \"Wujeeta\" or actorName == \"Sarthis Idren\"",
-        "content": "{% if get_quest_stage(\"FreeformRiften01\", false) < 20 %}Wujeeta at the fishery in Riften is hooked on skooma. Jarl Laila wants the source — Sarthis Idren — exposed and the operation broken.{% elif get_quest_stage(\"FreeformRiften01\", false) < 200 %}{{ playerName }} is hunting the skooma source for Jarl Laila Law-Giver. Cragslane Cavern is the trail's end.{% else %}The Cragslane skooma operation is broken. {{ playerName }} reported the result to Jarl Laila — the addicts of Riften will lose their supply for a while.{% endif %}",
+        "condition_expr": "(actorName == \"Laila Law-Giver\" or actorName == \"Maven Black-Briar\") and is_in_faction(actorUUID, \"JobJarlFaction\")",
+        "content": "{% if get_quest_stage(\"FreeformRiften01\", false) < 20 %}The Jarl of Riften knows who sells skooma in the city: Sarthis Idren, who works out of the Riften Warehouse. He has informants in the city guard and has escaped every attempt to arrest him, so the Jarl wants him dealt with discreetly and the source of the poison destroyed for good.{% elif get_quest_stage(\"FreeformRiften01\", false) < 200 %}Sarthis Idren, who sold skooma out of the Riften Warehouse, is dead, and {{ playerName }} has told the Jarl of Riften where his skooma came from. The Jarl has sent {{ playerName }} to destroy the skooma operation at Cragslane Cavern before Sarthis's associates learn of his death and another dealer takes his place.{% else %}Sarthis Idren, who sold skooma out of the Riften Warehouse, is dead, and {{ playerName }} has put an end to the operation at Cragslane Cavern that supplied him. The Jarl of Riften rewarded {{ playerName }} and counts it a great benefit to the people of the city.{% endif %}",
         "display_name": "Supply and Demand",
         "emotion": "",
-        "importance": 0.75,
+        "importance": 0.66,
         "knowledge_key": "quest.rift.supply_and_demand",
         "location": "",
         "tags": [
-          "rift",
-          "investigation",
-          "jarl_court",
           "skooma",
-          "Jarl Laila Law-Giver"
+          "Sarthis Idren",
+          "Cragslane Cavern",
+          "Riften Warehouse",
+          "Jarl of Riften"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
-        "condition_expr": "actorName == \"Sibbi Black-Briar\" or actorName == \"Svidi\" or actorName == \"Maven Black-Briar\"",
-        "content": "{% if get_quest_stage(\"FreeformRiften02\", false) < 200 %}Svidi has gone missing from Riften — her father Sibbi Black-Briar (locked in Riften jail) wants her found and silenced. The Black-Briars don't take such matters lightly.{% else %}{{ playerName }} handled Sibbi Black-Briar's request — by finding Svidi for him, or by warning her.{% endif %}",
+        "condition_expr": "is_in_faction(actorUUID, \"TownRiftenFaction\") or is_in_faction(actorUUID, \"GuardFactionRiften\") or is_in_faction(actorUUID, \"ThievesGuildFaction\") or actorName == \"Sigaar\"",
+        "content": "{% if get_quest_stage(\"FreeformRiften01\", false) < 200 %}Skooma has found its way into Riften. The city guard has been tearing the town apart looking for where it comes from, and few would want to be in the dealers' shoes when they are found.{% else %}Skooma found its way into Riften, and for a long while the city guard tore the town apart looking for where it came from.{% endif %}",
+        "display_name": "Supply and Demand - Town Talk",
+        "emotion": "",
+        "importance": 0.5,
+        "knowledge_key": "quest.rift.supply_and_demand",
+        "location": "",
+        "tags": [
+          "skooma",
+          "Riften",
+          "city guard",
+          "dealers",
+          "rumor"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownRiftenFaction\") or is_in_faction(actorUUID, \"GuardFactionRiften\") or is_in_faction(actorUUID, \"ThievesGuildFaction\") or actorName == \"Sigaar\"",
+        "content": "Sibbi Black-Briar is locked in Riften's jail. They say he murdered Wulfur, the brother of a Riften woman named Svidi, and that Svidi has not been seen since and is in hiding somewhere far from here.",
         "display_name": "The Lover's Requital",
+        "emotion": "",
+        "importance": 0.5,
+        "knowledge_key": "quest.rift.lovers_requital",
+        "location": "",
+        "tags": [
+          "Sibbi Black-Briar",
+          "Svidi",
+          "Wulfur",
+          "Riften jail",
+          "murder"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Sibbi Black-Briar\"",
+        "content": "{% if get_quest_stage(\"FreeformRiften02\", false) < 20 %}Sibbi Black-Briar is serving eight months in Riften's jail for killing Wulfur. He was betrothed to Wulfur's sister Svidi while carrying on an affair; she found out and told her brother, who by Sibbi's telling came at him with a knife. He blames Svidi for all of it and would do anything to learn where she is hiding.{% elif get_quest_stage(\"FreeformRiften02\", false) < 200 %}Sibbi Black-Briar, serving eight months in Riften's jail for killing Wulfur, blames Wulfur's sister Svidi, his former betrothed, who told her brother of Sibbi's affair. {{ playerName }} has agreed to find where she is hiding, and Sibbi has promised good pay for it. He means to do the rest himself.{% elif get_quest_stage(\"FreeformRiften02\", false) == 200 %}Sibbi Black-Briar, jailed in Riften for killing Wulfur, wanted to know what became of Wulfur's sister Svidi, his former betrothed, whom he blames for his sentence. {{ playerName }} brought him word of her, and he paid with a key to one of his stashes in the basement of the meadery.{% else %}Sibbi Black-Briar is serving eight months in Riften's jail for killing Wulfur, the brother of his betrothed Svidi, and he blames Svidi for it.{% endif %}",
+        "display_name": "The Lover's Requital - Sibbi's Grudge",
         "emotion": "",
         "importance": 0.65,
         "knowledge_key": "quest.rift.lovers_requital",
         "location": "",
         "tags": [
-          "rift",
-          "prison",
-          "black_briar",
-          "favor",
-          "misc_quest"
+          "Sibbi Black-Briar",
+          "Svidi",
+          "Wulfur",
+          "jail",
+          "betrothed"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
-        "condition_expr": "actorName == \"Maven Black-Briar\" or actorName == \"Indaryn\" or actorName == \"Hemming Black-Briar\"",
-        "content": "{% if get_quest_stage(\"FreeformRiften03\", false) < 200 %}Maven Black-Briar wants her contraband moved through the Black-Briar Meadery — Indaryn is holding the next lot awaiting pick-up.{% else %}{{ playerName }} moved Maven's shipments under the table. Her contraband flows.{% endif %}",
-        "display_name": "Under the Table",
+        "condition_expr": "actorName == \"Lynly Star-Sung\"",
+        "content": "Lynly Star-Sung of the Vilemyr Inn in Ivarstead is really Svidi of Riften, living under another name. She was to marry Sibbi Black-Briar until she found poetry to him from Svana; when she confronted him he threatened to kill her. Her brother Wulfur went unarmed to speak with Sibbi and was killed, so she fled, and she is sure Sibbi will kill her if he learns where she is.{% if get_quest_stage(\"FreeformRiften02\", false) == 30 %} {{ playerName }} has found her out, and she has begged {{ playerName }} not to tell Sibbi.{% endif %}",
+        "display_name": "The Lover's Requital - Lynly's Secret",
         "emotion": "",
-        "importance": 0.7,
-        "knowledge_key": "quest.rift.under_the_table",
+        "importance": 0.66,
+        "knowledge_key": "quest.rift.lovers_requital",
         "location": "",
         "tags": [
-          "rift",
-          "smuggling",
-          "black_briar",
-          "Maven Black-Briar",
-          "favor"
-        ],
-        "type": "KNOWLEDGE"
-      },
-      {
-        "always_inject": false,
-        "condition_expr": "actorName == \"Indaryn\"",
-        "content": "{% if get_quest_stage(\"FreeformRiften04\", false) < 200 %}Indaryn at Black-Briar Meadery wants someone to fetch his lost honey shipment back from skeevers.{% else %}{{ playerName }} recovered the honey shipment for Black-Briar Meadery.{% endif %}",
-        "display_name": "Few and Far Between",
-        "emotion": "",
-        "importance": 0.6,
-        "knowledge_key": "quest.rift.few_and_far_between",
-        "location": "",
-        "tags": [
-          "rift",
-          "fetch",
-          "black_briar",
-          "favor",
-          "misc_quest"
-        ],
-        "type": "KNOWLEDGE"
-      },
-      {
-        "always_inject": false,
-        "condition_expr": "actorName == \"Dinya Balu\" or actorName == \"Maramal\"",
-        "content": "{% if get_quest_stage(\"FreeformRiften05\", false) < 200 %}Dinya Balu at the Temple of Mara in Riften has Amulets of Mara to spread across Skyrim — anyone wearing one is signaling availability.{% else %}{{ playerName }} placed Mara's amulets for Dinya Balu. Love finds who it finds.{% endif %}",
-        "display_name": "Spread the Love",
-        "emotion": "",
-        "importance": 0.55,
-        "knowledge_key": "quest.rift.spread_the_love",
-        "location": "",
-        "tags": [
-          "rift",
-          "romance",
-          "favor",
-          "misc_quest",
-          "side_quest"
-        ],
-        "type": "KNOWLEDGE"
-      },
-      {
-        "always_inject": false,
-        "condition_expr": "actorName == \"Bersi Honey-Hand\" or actorName == \"Drifa\"",
-        "content": "{% if get_quest_stage(\"FreeformRiften06\", false) < 200 %}Bersi Honey-Hand at the Pawned Prawn in Riften has been threatened by the Thieves Guild. He'd rather not pay — but they don't ask twice.{% else %}{{ playerName }} settled Bersi's matter with the Thieves Guild.{% endif %}",
-        "display_name": "Sealing the Deal",
-        "emotion": "",
-        "importance": 0.6,
-        "knowledge_key": "quest.rift.sealing_the_deal",
-        "location": "",
-        "tags": [
-          "rift",
-          "persuasion",
-          "thieves_guild",
-          "favor",
-          "misc_quest"
-        ],
-        "type": "KNOWLEDGE"
-      },
-      {
-        "always_inject": false,
-        "condition_expr": "actorName == \"Talen-Jei\" or actorName == \"Keerava\"",
-        "content": "{% if get_quest_stage(\"FreeformRiften07\", false) < 200 %}Talen-Jei at the Bee and Barb wants three flawless amethysts to make a wedding ring for Keerava.{% else %}{{ playerName }} brought Talen-Jei his flawless amethysts. He can ask Keerava to marry him now.{% endif %}",
-        "display_name": "Ice Cold",
-        "emotion": "",
-        "importance": 0.55,
-        "knowledge_key": "quest.rift.ice_cold",
-        "location": "",
-        "tags": [
-          "rift",
-          "fetch",
-          "romance",
-          "favor",
-          "misc_quest"
+          "Lynly Star-Sung",
+          "Svidi",
+          "Sibbi Black-Briar",
+          "Wulfur",
+          "Ivarstead",
+          "hiding"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
         "condition_expr": "actorName == \"Romlyn Dreth\"",
-        "content": "{% if get_quest_stage(\"FreeformRiften08\", false) < 200 %}Romlyn Dreth, the Dunmer brewer at Black-Briar Meadery, will pay for honnigbrew mead smuggled in for old times' sake.{% else %}{{ playerName }} smuggled mead to Romlyn Dreth.{% endif %}",
+        "content": "{% if get_quest_stage(\"FreeformRiften03\", false) < 20 %}Romlyn Dreth, a Dark Elf who works at the Black-Briar Meadery in Riften, skims Black-Briar Mead and sells it on the quiet for half of what the inns pay. He has a small keg for Wilhelm at the Vilemyr Inn in Ivarstead, who pays in trade, and needs someone else to carry it, since his leaving Riften would raise suspicion. He wants it kept from his boss Indaryn, who would rat him out in a second.{% elif get_quest_stage(\"FreeformRiften03\", false) < 200 %}Romlyn Dreth, who skims Black-Briar Mead from the meadery where he works and sells it cheaply, has given {{ playerName }} a small keg to carry to Wilhelm at the Vilemyr Inn in Ivarstead, who will pay in trade. He warned {{ playerName }} to keep quiet around his boss Indaryn.{% elif get_quest_stage(\"FreeformRiften03\", false) == 200 %}Romlyn Dreth, who skims Black-Briar Mead from the meadery where he works, gave {{ playerName }} a small keg to carry to Wilhelm at the Vilemyr Inn in Ivarstead, and that errand is finished. A Dreth never forgets a friend, or a traitor.{% else %}Romlyn Dreth, a Dark Elf who works at the Black-Briar Meadery in Riften, skims Black-Briar Mead and sells it on the quiet for half of what the inns pay.{% endif %}",
+        "display_name": "Under the Table",
+        "emotion": "",
+        "importance": 0.64,
+        "knowledge_key": "quest.rift.under_the_table",
+        "location": "",
+        "tags": [
+          "Romlyn Dreth",
+          "Black-Briar Mead",
+          "keg",
+          "Wilhelm",
+          "Indaryn",
+          "meadery"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Indaryn\"",
+        "content": "Indaryn, the Dark Elf who is Romlyn Dreth's boss at the Black-Briar Meadery in Riften, has long suspected Romlyn of skimming from the meadery. His counts keep coming up cases short.{% if get_quest_stage(\"FreeformRiften03\", false) < 200 %} So far he has never been able to catch Romlyn with proof.{% endif %}",
+        "display_name": "Under the Table - Indaryn's Suspicion",
+        "emotion": "",
+        "importance": 0.58,
+        "knowledge_key": "quest.rift.under_the_table",
+        "location": "",
+        "tags": [
+          "Indaryn",
+          "Romlyn Dreth",
+          "Black-Briar Meadery",
+          "missing mead",
+          "skimming"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Wilhelm\"",
+        "content": "Wilhelm of the Vilemyr Inn in Ivarstead has a quiet arrangement with Romlyn Dreth of Riften, who sends him Black-Briar Mead on the side in exchange for a trade. Wilhelm does not want the whole inn to hear of it.",
+        "display_name": "Under the Table - Wilhelm's Arrangement",
+        "emotion": "",
+        "importance": 0.56,
+        "knowledge_key": "quest.rift.under_the_table",
+        "location": "",
+        "tags": [
+          "Wilhelm",
+          "Romlyn Dreth",
+          "Black-Briar Mead",
+          "Vilemyr Inn",
+          "delivery"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Ingun Black-Briar\"",
+        "content": "{% if get_quest_stage(\"FreeformRiften04\", false) < 20 %}Ingun Black-Briar is learning alchemy under Master Elgrim at Elgrim's Elixirs in Riften. Her failed formulas have cost him a fortune in ingredients, some almost irreplaceable. To restore his supply she needs 20 deathbell, 20 nightshade and 20 nirnroot, and she would rather spend her time on experiments than in the field.{% elif get_quest_stage(\"FreeformRiften04\", false) < 200 %}Ingun Black-Briar, who is learning alchemy under Master Elgrim in Riften, used up his rare ingredients with her failed formulas. {{ playerName }} has agreed to gather 20 deathbell, 20 nightshade and 20 nirnroot so she can restore his supply, and she pays coin for each lot delivered.{% elif get_quest_stage(\"FreeformRiften04\", false) == 200 %}{{ playerName }} gathered the deathbell, nightshade and nirnroot that Ingun Black-Briar needed to restore Master Elgrim's stock of rare ingredients. In thanks she gave {{ playerName }} a key to her supply chest at Elgrim's Elixirs in Riften, which she refills every few days.{% else %}Ingun Black-Briar is learning alchemy under Master Elgrim at Elgrim's Elixirs in Riften, and her failed formulas have cost him a fortune in rare ingredients.{% endif %}",
+        "display_name": "Few and Far Between",
+        "emotion": "",
+        "importance": 0.58,
+        "knowledge_key": "quest.rift.few_and_far_between",
+        "location": "",
+        "tags": [
+          "Ingun Black-Briar",
+          "Elgrim",
+          "alchemy",
+          "deathbell",
+          "nightshade",
+          "nirnroot"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Dinya Balu\"",
+        "content": "{% if get_quest_stage(\"FreeformRiften05\", false) < 20 %}Dinya Balu, a Dark Elf priestess at the Temple of Mara in Riften, believes the city is drowning in sin and wickedness. She has made it her mission to let everyone know that the warmth of Mara can see them through, and she wants a messenger to hand her missives, The Warmth of Mara, to the people of Riften.{% elif get_quest_stage(\"FreeformRiften05\", false) < 30 %}Dinya Balu, a priestess at the Temple of Mara in Riften, has sent {{ playerName }} out as Mara's messenger to hand her missives, The Warmth of Mara, to the people of the city. She advised keeping away from the Keep and the city guards, who she says have already forsaken Mara.{% elif get_quest_stage(\"FreeformRiften05\", false) < 200 %}{{ playerName }} has handed out all of Dinya Balu's missives, The Warmth of Mara, to the people of Riften, and has only to tell her so at the Temple of Mara.{% elif get_quest_stage(\"FreeformRiften05\", false) == 200 %}{{ playerName }} carried Dinya Balu's missives, The Warmth of Mara, to the people of Riften. Dinya was overjoyed, said Mara smiles upon them, and gave {{ playerName }} the goddess's blessing in return.{% else %}Dinya Balu, a Dark Elf priestess at the Temple of Mara in Riften, believes the city is drowning in sin and wickedness and has made it her mission to bring its people the warmth of Mara.{% endif %}",
+        "display_name": "Spread the Love",
+        "emotion": "",
+        "importance": 0.56,
+        "knowledge_key": "quest.rift.spread_the_love",
+        "location": "",
+        "tags": [
+          "Dinya Balu",
+          "Temple of Mara",
+          "Warmth of Mara",
+          "missives",
+          "Riften"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Talen-Jei\"",
+        "content": "{% if get_quest_stage(\"FreeformRiften06\", false) < 20 %}Talen-Jei, an Argonian at the Bee and Barb in Riften, has been smitten with Keerava since he wandered into the city a few years ago and is thinking of asking her to marry him. By the tradition of Black Marsh he must offer a wedding band set with three flawless amethysts, the outer two for the couple and the center one for the Hist. He has the gold band but cannot afford the gems on his meager earnings.{% elif get_quest_stage(\"FreeformRiften06\", false) < 200 %}Talen-Jei, an Argonian at the Bee and Barb in Riften, means to ask Keerava to marry him and needs three flawless amethysts for the wedding band that Black Marsh tradition calls for. He already has the gold band, and {{ playerName }} has offered to find the gems for him.{% elif get_quest_stage(\"FreeformRiften06\", false) == 200 %}{{ playerName }} brought Talen-Jei the three flawless amethysts for the wedding band he means to offer Keerava in the tradition of Black Marsh. He was overcome by the kindness and paid what he could in thanks.{% else %}Talen-Jei, an Argonian at the Bee and Barb in Riften, has been smitten with Keerava for years and is thinking of asking her to marry him with a wedding band in the tradition of Black Marsh.{% endif %}",
+        "display_name": "Sealing the Deal",
+        "emotion": "",
+        "importance": 0.58,
+        "knowledge_key": "quest.rift.sealing_the_deal",
+        "location": "",
+        "tags": [
+          "Talen-Jei",
+          "Keerava",
+          "flawless amethysts",
+          "wedding ring",
+          "Bee and Barb"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Marise Aravel\"",
+        "content": "{% if get_quest_stage(\"FreeformRiften07\", false) < 20 %}Marise Aravel, a Dark Elf who sells food in Riften, keeps her stock fresh with a trick she learned from a butcher in Elinhir, a small town over the border in Hammerfell: ground ice wraith teeth used as a preservative. It only works for a limited time, so she is always looking to replenish her supply and will trade for five ice wraith teeth.{% elif get_quest_stage(\"FreeformRiften07\", false) < 200 %}Marise Aravel, who sells food in Riften, keeps it fresh with ground ice wraith teeth, and {{ playerName }} has offered to bring her five of them. The last traveler who traded her some found them at Ancient's Ascent, where rumor has it a dragon makes its home.{% elif get_quest_stage(\"FreeformRiften07\", false) == 200 %}{{ playerName }} brought Marise Aravel five ice wraith teeth, enough to keep her food fresh for quite a while, and she gave the trade she had promised in return.{% else %}Marise Aravel, a Dark Elf who sells food in Riften, keeps her stock fresh with ground ice wraith teeth, a trick she learned from a butcher in Elinhir in Hammerfell.{% endif %}",
+        "display_name": "Ice Cold",
+        "emotion": "",
+        "importance": 0.56,
+        "knowledge_key": "quest.rift.ice_cold",
+        "location": "",
+        "tags": [
+          "Marise Aravel",
+          "ice wraith teeth",
+          "fresh food",
+          "Ancient's Ascent",
+          "Riften"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Brand-Shei\"",
+        "content": "{% if get_quest_stage(\"FreeformRiften08\", false) < 20 %}Brand-Shei, a Dark Elf who keeps a stand in Riften's marketplace, was raised by an Argonian father who found him wrapped in a blanket bearing the symbol of House Telvanni, one of the great houses of Morrowind long ago. It is his only clue to where he came from. He spent years chasing word of a Telvanni matron who fled Morrowind aboard a ship called The Pride of Tel Vos, but the trail ran cold.{% elif get_quest_stage(\"FreeformRiften08\", false) < 200 %}Brand-Shei, a Dark Elf merchant in Riften, knows of his past only that his Argonian father found him wrapped in a blanket bearing the symbol of House Telvanni, and that his years of searching for a ship called The Pride of Tel Vos came to nothing. {{ playerName }} has promised to keep an eye open for anything that might give him answers.{% elif get_quest_stage(\"FreeformRiften08\", false) == 200 %}{{ playerName }} brought Brand-Shei a book that held what he had sought for years about his past, succeeding where he had failed. In thanks he gave {{ playerName }} the key to the strongbox under his stand in Riften's marketplace, and he says he will never forget it.{% else %}Brand-Shei, a Dark Elf who keeps a stand in Riften's marketplace, was raised by an Argonian father who found him wrapped in a blanket bearing the symbol of House Telvanni, and he has long sought to learn where he came from.{% endif %}",
         "display_name": "Distant Memories",
         "emotion": "",
-        "importance": 0.6,
+        "importance": 0.58,
         "knowledge_key": "quest.rift.distant_memories",
         "location": "",
         "tags": [
-          "rift",
-          "smuggling",
-          "drink",
-          "black_briar",
-          "favor"
+          "Brand-Shei",
+          "House Telvanni",
+          "Pride of Tel Vos",
+          "his past",
+          "Argonian father"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
-        "condition_expr": "actorName == \"Mjoll the Lioness\" or actorName == \"Aerin\"",
-        "content": "{% if get_quest_stage(\"FreeformRiften09\", false) < 200 %}Mjoll the Lioness lost her old sword Grimsever in the Dwemer ruin of Mzinchaleft and gave up adventuring after. She'd take it back if it came to her.{% else %}{{ playerName }} brought Grimsever home to Mjoll the Lioness.{% endif %}",
+        "condition_expr": "actorName == \"Mjoll the Lioness\"",
+        "content": "{% if get_quest_stage(\"FreeformRiften09\", false) < 20 %}Mjoll the Lioness lost her blade Grimsever years ago in the Dwemer ruin of Mzinchaleft. A massive Dwemer construct attacked her in the depths, knocked the sword from her grasp and wounded her badly, and only blind luck let her crawl away. Without Grimsever she feels almost as defenseless as a newborn and doubts she will ever find a replacement.{% elif get_quest_stage(\"FreeformRiften09\", false) < 200 %}Mjoll the Lioness lost her blade Grimsever years ago in the Dwemer ruin of Mzinchaleft, where a massive construct nearly killed her. {{ playerName }} has set out to recover it, though Mjoll called it a fool's errand and does not wish to be the reason for {{ playerName }}'s death.{% elif get_quest_stage(\"FreeformRiften09\", false) == 200 %}{{ playerName }} went into the Dwemer ruin of Mzinchaleft and brought Grimsever back to Mjoll the Lioness, the blade she lost there years ago. Astonished, she says she still has much to learn and has asked to accompany {{ playerName }} on the road for a time.{% else %}Mjoll the Lioness lost her blade Grimsever years ago in the Dwemer ruin of Mzinchaleft, where a massive Dwemer construct nearly killed her.{% endif %}",
         "display_name": "Grimsever's Return",
         "emotion": "",
-        "importance": 0.7,
+        "importance": 0.64,
         "knowledge_key": "quest.rift.grimsevers_return",
         "location": "",
         "tags": [
-          "rift",
-          "fetch",
-          "dwemer",
           "Mjoll the Lioness",
-          "favor"
+          "Grimsever",
+          "Mzinchaleft",
+          "Dwemer ruin",
+          "lost sword"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
-        "condition_expr": "actorName == \"Balimund\" or actorName == \"Asbjorn Fire-Tamer\"",
-        "content": "{% if get_quest_stage(\"FreeformRiften10\", false) < 200 %}Balimund the Riften blacksmith needs ten salt piles to keep his forge running. His apprentice keeps forgetting to bring them.{% else %}{{ playerName }} brought Balimund his fire salts.{% endif %}",
+        "condition_expr": "actorName == \"Balimund\"",
+        "content": "{% if get_quest_stage(\"FreeformRiften10\", false) < 20 %}Balimund, the Nord smith of the Scorched Hammer in Riften, owes his craft to his forefathers' recipe for flame: his forge consumes fire salts, a mineral that burns as hot as Red Mountain lava. He has used the last of his fire salts and the forge is dying. Shutting down would dishonor his family's heritage, and ten pinches of fire salts would bring the forge back to life.{% elif get_quest_stage(\"FreeformRiften10\", false) < 200 %}Balimund, the smith of the Scorched Hammer in Riften, feeds his forge with fire salts and has used his last, so the forge is dying. {{ playerName }} has promised to bring him ten pinches. He says a flame atronach's body may yield them, and that alchemists sometimes have them for sale.{% elif get_quest_stage(\"FreeformRiften10\", false) == 200 %}{{ playerName }} brought Balimund ten pinches of fire salts for the dying forge of the Scorched Hammer in Riften. He says it saved his business and warmed an old smith's heart.{% else %}Balimund, the Nord smith of the Scorched Hammer in Riften, owes his craft to his forefathers' recipe for flame: his forge consumes fire salts, a mineral that burns as hot as Red Mountain lava.{% endif %}",
         "display_name": "Stoking the Flames",
         "emotion": "",
-        "importance": 0.55,
+        "importance": 0.56,
         "knowledge_key": "quest.rift.stoking_the_flames",
         "location": "",
         "tags": [
-          "rift",
-          "fetch",
-          "smithing",
-          "favor",
-          "misc_quest"
+          "Balimund",
+          "fire salts",
+          "forge",
+          "Scorched Hammer",
+          "blacksmith"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
-        "condition_expr": "actorName == \"Svana Far-Shield\" or actorName == \"Haelga\"",
-        "content": "{% if get_quest_stage(\"FreeformRiften11\", false) < 200 %}Haelga at the Bunkhouse in Riften has been broken-hearted by three men — each holding her Mark of Dibella as a token. Her niece Svana wants to humiliate her.{% else %}{{ playerName }} returned the three Marks of Dibella to Svana, exposing Haelga's affairs.{% endif %}",
+        "condition_expr": "actorName == \"Svana Far-Shield\"",
+        "content": "{% if get_quest_stage(\"FreeformRiften11\", false) < 20 %}Svana Far-Shield works at the Bunkhouse in Riften for her aunt Haelga and is disgusted by her. Svana knows that Haelga takes her worship of Dibella very far, has bedded Bolli, Hofgrir Horse-Crusher and Indaryn in the last month alone, and gives each lover a token called a Mark of Dibella. She would love to see Haelga confronted with three of the Marks but dares not do it herself.{% elif get_quest_stage(\"FreeformRiften11\", false) < 70 %}Svana Far-Shield wants to see her aunt Haelga of the Bunkhouse in Riften squirm over the men she beds. {{ playerName }} has agreed to get the Marks of Dibella that Haelga gave to Bolli, Hofgrir Horse-Crusher and Indaryn and to confront Haelga with them. Svana asked that it be done without violence.{% elif get_quest_stage(\"FreeformRiften11\", false) <= 200 %}{{ playerName }} got the Marks of Dibella that Haelga gave to Bolli, Hofgrir Horse-Crusher and Indaryn and confronted Haelga with them, just as her niece Svana Far-Shield hoped. Svana is delighted and expects things at the Bunkhouse in Riften to be very different from now on.{% else %}Svana Far-Shield works at the Bunkhouse in Riften for her aunt Haelga and is disgusted by the way Haelga carries on with men in the name of Dibella.{% endif %}",
         "display_name": "Caught Red Handed",
         "emotion": "",
-        "importance": 0.65,
+        "importance": 0.61,
         "knowledge_key": "quest.rift.caught_red_handed",
         "location": "",
         "tags": [
-          "rift",
-          "fetch",
-          "favor",
-          "misc_quest",
-          "side_quest"
+          "Svana Far-Shield",
+          "Haelga",
+          "Mark of Dibella",
+          "Bunkhouse",
+          "Bolli",
+          "Hofgrir",
+          "Indaryn"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
-        "condition_expr": "actorName == \"Shadr\" or actorName == \"Sapphire\"",
-        "content": "{% if get_quest_stage(\"FreeformRiften12\", false) < 200 %}Shadr the Redguard at the Riften stables has had his horse stolen by Sapphire of the Thieves Guild over a bad debt. He'd like it back — discreetly.{% else %}{{ playerName }} helped Shadr settle his debt with Sapphire.{% endif %}",
+        "condition_expr": "actorName == \"Haelga\"",
+        "content": "{% if get_quest_stage(\"FreeformRiften11\", false) < 70 %}Haelga, who keeps the Bunkhouse in Riften, practices what she calls her Dibellan Arts in secret. She gives each man she beds a Mark of Dibella, among them Bolli, Hofgrir Horse-Crusher and Indaryn. She believes she would be run out of town if word got out.{% elif get_quest_stage(\"FreeformRiften11\", false) <= 200 %}Haelga, who keeps the Bunkhouse in Riften, practices her Dibellan Arts in secret and gives each man she beds a Mark of Dibella. {{ playerName }} confronted her with the Marks she gave Bolli, Hofgrir Horse-Crusher and Indaryn. She paid {{ playerName }} to keep quiet, fearing she would be run out of town, and wants no one to hear of it, least of all her niece Svana.{% else %}Haelga, who keeps the Bunkhouse in Riften, practices what she calls her Dibellan Arts in secret and gives each man she beds a Mark of Dibella. She believes she would be run out of town if word got out.{% endif %}",
+        "display_name": "Caught Red Handed - Haelga's Secret",
+        "emotion": "",
+        "importance": 0.66,
+        "knowledge_key": "quest.rift.caught_red_handed",
+        "location": "",
+        "tags": [
+          "Haelga",
+          "Mark of Dibella",
+          "Dibellan Arts",
+          "Bunkhouse",
+          "lovers",
+          "secret"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Wujeeta\"",
+        "content": "{% if get_quest_stage(\"FreeformRiften12\", false) < 20 %}Wujeeta, an Argonian who works at the Riften Fishery, tried skooma a year ago and has not been able to stop since. She is sick from it, and Bolli, who owns the fishery, has told her that if she comes to work in this state once more she is out. She hopes a healing potion would set her right.{% elif get_quest_stage(\"FreeformRiften12\", false) < 25 %}Wujeeta, an Argonian who works at the Riften Fishery, is sick from skooma and close to losing her job, since her employer Bolli will not have her at work in that state again. {{ playerName }} has promised to bring her a healing potion.{% elif get_quest_stage(\"FreeformRiften12\", false) <= 200 %}{{ playerName }} gave Wujeeta a healing potion when she was sick from skooma and about to lose her job at the Riften Fishery. She feels much better for it and gave {{ playerName }} all she could offer in thanks.{% else %}Wujeeta, an Argonian who works at the Riften Fishery, tried skooma a year ago and has not been able to stop since, and her employer Bolli has threatened to dismiss her over it.{% endif %}",
         "display_name": "Helping Hand",
         "emotion": "",
-        "importance": 0.65,
+        "importance": 0.61,
         "knowledge_key": "quest.rift.helping_hand",
         "location": "",
         "tags": [
-          "rift",
-          "persuasion",
-          "thieves_guild",
-          "favor",
-          "misc_quest"
+          "Wujeeta",
+          "skooma",
+          "healing potion",
+          "Riften Fishery",
+          "Bolli"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
-        "condition_expr": "actorName == \"Dinya Balu\" or actorName == \"Maramal\"",
-        "content": "{% if get_quest_stage(\"FreeformRiften13\", false) < 200 %}Dinya Balu at Mara's Temple in Riften wants a pilgrimage made to the Shrine of Mara — a personal vision of the goddess waits there for the worthy.{% else %}{{ playerName }} made the pilgrimage to Mara's shrine for Dinya Balu.{% endif %}",
+        "condition_expr": "actorName == \"Alessandra\"",
+        "content": "{% if get_quest_stage(\"FreeformRiften13\", false) < 20 %}Alessandra, the Imperial priestess of Arkay who tends the dead in Riften's Hall of the Dead, never wanted to follow in her father's footsteps. He was the head priest who should have sanctified her training, but he died before she completed it. She still owns his ceremonial dagger and wants Andurs, caretaker of the Hall of the Dead in Whiterun, to inter it with her father's remains so she can be at peace with his memory, but she cannot leave her dead to make the journey.{% elif get_quest_stage(\"FreeformRiften13\", false) < 30 %}Alessandra, the priestess of Arkay in Riften, has entrusted {{ playerName }} with the ceremonial dagger she had from her father, to be carried to Andurs at the Hall of the Dead in Whiterun and interred with her father's remains. She hopes it will let her make peace with his memory.{% elif get_quest_stage(\"FreeformRiften13\", false) < 200 %}{{ playerName }} has delivered Alessandra's ceremonial dagger to Andurs at the Hall of the Dead in Whiterun, who promised to see it placed in her father's tomb. Alessandra, the priestess of Arkay in Riften, can feel that the pilgrimage is complete.{% elif get_quest_stage(\"FreeformRiften13\", false) == 200 %}{{ playerName }} carried Alessandra's ceremonial dagger to Andurs at the Hall of the Dead in Whiterun to be laid in her father's tomb. Alessandra, the priestess of Arkay in Riften, feels she has made peace with her father and is content for the first time in her life.{% else %}Alessandra, the Imperial priestess of Arkay who tends the dead in Riften's Hall of the Dead, never wanted to follow in her father's footsteps as a priest, and she still owns his ceremonial dagger.{% endif %}",
         "display_name": "Pilgrimage",
         "emotion": "",
-        "importance": 0.55,
+        "importance": 0.56,
         "knowledge_key": "quest.rift.pilgrimage",
         "location": "",
         "tags": [
-          "rift",
-          "pilgrimage",
-          "favor",
-          "misc_quest",
-          "side_quest"
+          "Alessandra",
+          "ceremonial dagger",
+          "Andurs",
+          "Arkay",
+          "her father",
+          "Hall of the Dead"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Andurs\"",
+        "content": "{% if get_quest_stage(\"FreeformRiften13\", false) == 30 or get_quest_stage(\"FreeformRiften13\", false) == 200 %}{{ playerName }} brought Andurs, caretaker of the Hall of the Dead in Whiterun, the ceremonial dagger of Alessandra, a priestess of Arkay in Riften. She wished it returned to her father, and Andurs promised to see it placed in his tomb.{% else %}Andurs, caretaker of the Hall of the Dead in Whiterun, knows of Alessandra, a priestess of Arkay in Riften. Her father lies entombed in his care, and she has long held a ceremonial dagger that belongs with him.{% endif %}",
+        "display_name": "Pilgrimage - Andurs",
+        "emotion": "",
+        "importance": 0.53,
+        "knowledge_key": "quest.rift.pilgrimage",
+        "location": "",
+        "tags": [
+          "Andurs",
+          "Alessandra",
+          "ceremonial dagger",
+          "Hall of the Dead",
+          "Whiterun"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
         "condition_expr": "actorName == \"Wylandriah\"",
-        "content": "{% if get_quest_stage(\"FreeformRiften14\", false) < 200 %}Wylandriah, the Mistveil Keep court mage, keeps losing her belongings around the Rift. She wants them back.{% else %}{{ playerName }} recovered Wylandriah's lost things from across the Rift.{% endif %}",
+        "content": "{% if get_quest_stage(\"FreeformRiften14\", false) < 20 %}Wylandriah, the Wood Elf mage at Mistveil Keep in Riften, is forgetful and leaves her things lying about. To begin her next set of experiments she needs her Dwemer Stirring Spoon, her Orichalcum Ingot and her Grand Soul Gem, all of which she left behind elsewhere.{% elif get_quest_stage(\"FreeformRiften14\", false) < 200 %}Wylandriah, the forgetful Wood Elf mage at Mistveil Keep in Riften, needs three things she left behind before she can begin her next experiments. {{ playerName }} has offered to fetch them: her Dwemer Stirring Spoon from her friend Boti's house at Fellstar Farm in Ivarstead, her Orichalcum Ingot from the Frozen Hearth Inn in Winterhold, and her Grand Soul Gem from the White Phial in Windhelm.{% elif get_quest_stage(\"FreeformRiften14\", false) == 200 %}{{ playerName }} brought Wylandriah the Dwemer Stirring Spoon, Orichalcum Ingot and Grand Soul Gem she had left in Ivarstead, Winterhold and Windhelm. She had half forgotten asking, but they were exactly what she needed for her next experiments, and she rewarded {{ playerName }}.{% else %}Wylandriah, the Wood Elf mage at Mistveil Keep in Riften, is forgetful and leaves her things lying about, and she is the first to say that organization is not her strong suit.{% endif %}",
         "display_name": "Hunt and Gather",
         "emotion": "",
-        "importance": 0.55,
+        "importance": 0.56,
         "knowledge_key": "quest.rift.hunt_and_gather",
         "location": "",
         "tags": [
-          "rift",
-          "fetch",
-          "jarl_court",
-          "favor",
-          "misc_quest"
+          "Wylandriah",
+          "Dwemer spoon",
+          "orichalcum ingot",
+          "soul gem",
+          "Mistveil Keep",
+          "experiments"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
-        "condition_expr": "actorName == \"Brynjolf\" or is_in_faction(actorUUID, \"ThievesGuildFaction\")",
-        "content": "{% if get_quest_stage(\"TG00\", false) < 200 %}Brynjolf in the Riften marketplace is looking for someone clever enough to plant a ring on Brand-Shei for him — an audition for the Thieves Guild.{% else %}{{ playerName }} took Brynjolf's audition and earned an invitation down to the Ratway.{% endif %}",
+        "condition_expr": "actorName == \"Brynjolf\"",
+        "content": "{% if get_quest_stage(\"TG00\", false) < 8 %}Brynjolf of the Thieves Guild has been contracted to make sure the Riften merchant Brand-Shei learns not to meddle in affairs that are not his own. Brand-Shei is not to be killed, only left to sit in the prisons for a few days. The plan is for Brynjolf to cause a distraction in the marketplace while a partner lifts Madesi's silver ring from the strongbox under Madesi's stand and slips it into Brand-Shei's pocket. He still needs that partner.{% elif get_quest_stage(\"TG00\", false) < 30 %}Brynjolf of the Thieves Guild has been contracted to see the Riften merchant Brand-Shei sit in the prisons for a few days for meddling in affairs that are not his own. {{ playerName }} has agreed to help: while Brynjolf causes a distraction in the marketplace, {{ playerName }} is to take Madesi's silver ring from the strongbox under Madesi's stand and plant it in Brand-Shei's pocket.{% elif get_quest_stage(\"TG00\", false) == 30 %}{{ playerName }} took Madesi's silver ring from the strongbox under his stand and planted it in Brand-Shei's pocket while Brynjolf distracted the marketplace, just as Brynjolf planned. The Thieves Guild was contracted to see Brand-Shei sit in the prisons for a few days for meddling in affairs that are not his own.{% elif get_quest_stage(\"TG00\", false) < 200 %}Brynjolf's scheme to plant Madesi's silver ring on the Riften merchant Brand-Shei went wrong in {{ playerName }}'s hands, and Brynjolf is waiting to have words about it.{% else %}Brynjolf's scheme to plant Madesi's silver ring on the Riften merchant Brand-Shei is over. {{ playerName }} was his partner in it, and Brynjolf has promised that there is more coin to be made together.{% endif %}",
         "display_name": "A Chance Arrangement / Brynjolf's Test",
         "emotion": "",
-        "importance": 0.75,
+        "importance": 0.66,
         "knowledge_key": "quest.rift.thieves_guild_recruit",
         "location": "",
         "tags": [
-          "rift",
-          "infiltration",
-          "thieves_guild",
           "Brynjolf",
-          "favor"
+          "Brand-Shei",
+          "Madesi's ring",
+          "Thieves Guild",
+          "marketplace",
+          "scheme"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionRift\") or is_in_faction(actorUUID, \"TownRiftenFaction\")",
-        "content": "{% if get_quest_stage(\"FreeformRiftenThane\", false) == 0 %}Jarl Laila Law-Giver of Riften may grant the title of Thane to those who serve the Rift — but she has been known to require property ownership in her city first.{% elif get_quest_stage(\"FreeformRiftenThane\", false) < 20 %}{{ playerName }} has spoken with Jarl Laila about thaneship — and been told to buy Honeyside from her steward before the title can be granted.{% elif get_quest_stage(\"FreeformRiftenThane\", false) < 200 %}{{ playerName }} owns Honeyside in Riften and is returning to Jarl Laila to claim the title of Thane.{% else %}{{ playerName }} has been named Thane of the Rift by Jarl Laila Law-Giver. The title comes with Honeyside and a personal housecarl.{% endif %}",
-        "display_name": "I Done Got Thaned!",
+        "condition_expr": "(is_in_faction(actorUUID, \"TownRiftenFaction\") or is_in_faction(actorUUID, \"GuardFactionRiften\") or is_in_faction(actorUUID, \"ThievesGuildFaction\") or actorName == \"Sigaar\") or is_in_faction(actorUUID, \"CrimeFactionRift\")",
+        "content": "{% if get_quest_stage(\"FreeformRiftenThane\", false) < 200 %}The Jarl of Riften can bestow the title Thane of Riften on someone who has become a champion of the hold by helping its people with their troubles. A Thane of Riften is expected to keep a permanent home within the city walls.{% else %}{{ playerName }} is Thane of Riften, named by the Jarl for helping the people of the hold with their troubles, and keeps the house Honeyside within the city walls. The Jarl assigned Iona as the Thane's housecarl. Riften's guards greet the Thane with respect.{% endif %}",
+        "display_name": "Thane of the Rift",
         "emotion": "",
-        "importance": 0.85,
+        "importance": 0.57,
         "knowledge_key": "quest.rift.thane_of_riften",
         "location": "",
         "tags": [
-          "rift",
-          "thane",
-          "jarl_court",
-          "Jarl Laila Law-Giver",
-          "favor"
+          "Thane of Riften",
+          "Jarl of Riften",
+          "Honeyside",
+          "title",
+          "the Rift"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"MQ202ThalmorAgentFaction\") or actorName == \"Gissur\"",
+        "content": "{% if get_quest_stage(\"MQ202\", false) < 5 %}The Thalmor are hunting an old man named Esbern, one of the Blades, who is said to know ancient dragon lore. Their informants believe he has been seen in Riften.{% elif get_quest_stage(\"MQ202\", false) < 180 %}The Thalmor are hunting an old man named Esbern, one of the Blades, who is said to know ancient dragon lore. Their informants place him in Riften, and Thalmor agents have gone into the Ratway beneath the city to take him.{% else %}The Thalmor hunted Esbern, an old man of the Blades said to know ancient dragon lore, into the Ratway beneath Riften, but {{ playerName }} meddled in their affairs and reached him first.{% endif %}",
+        "display_name": "A Cornered Rat",
+        "emotion": "",
+        "importance": 0.74,
+        "knowledge_key": "quest.rift.cornered_rat",
+        "location": "",
+        "tags": [
+          "Esbern",
+          "Thalmor",
+          "Blades",
+          "Ratway",
+          "Riften",
+          "dragon lore"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Delphine\" and get_quest_stage(\"MQ202\", false) >= 10",
+        "content": "{% if get_quest_stage(\"MQ202\", false) < 180 %}Delphine has learned through {{ playerName }} that the Thalmor are as puzzled as anyone by the return of the dragons and are hunting her old friend Esbern, a Blade and an expert on ancient dragon lore, who has been seen in Riften. She wants him found before the Thalmor reach him, and says he will trust whoever asks him where he was on the 30th of Frostfall.{% else %}Delphine learned through {{ playerName }} that the Thalmor were hunting her old friend Esbern, a Blade and an expert on ancient dragon lore, in Riften. {{ playerName }} went there to reach him before the Thalmor did.{% endif %}",
+        "display_name": "A Cornered Rat - Delphine's Search",
+        "emotion": "",
+        "importance": 0.76,
+        "knowledge_key": "quest.rift.cornered_rat",
+        "location": "",
+        "tags": [
+          "Esbern",
+          "Delphine",
+          "Thalmor",
+          "Blades",
+          "Riften",
+          "30th of Frostfall"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Esbern\"",
+        "content": "{% if get_quest_stage(\"MQ202\", false) < 150 %}Esbern is an old man of the Blades and a scholar of ancient dragon lore. He hides behind a locked door in the Ratway Warrens beneath Riften and has paid well for no one to know he is down there, because the Thalmor are hunting him. He trusts almost no one, but a stranger who asks where he was on the 30th of Frostfall he will know was sent by Delphine.{% else %}Esbern is an old man of the Blades and a scholar of ancient dragon lore who hid in the Ratway Warrens beneath Riften while the Thalmor hunted him. {{ playerName }} found him there and talked him into opening his door.{% endif %}",
+        "display_name": "A Cornered Rat - Esbern in Hiding",
+        "emotion": "",
+        "importance": 0.78,
+        "knowledge_key": "quest.rift.cornered_rat",
+        "location": "",
+        "tags": [
+          "Esbern",
+          "Blades",
+          "Ratway Warrens",
+          "Riften",
+          "Thalmor",
+          "hiding",
+          "Delphine"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownLargashburFaction\") or actorName == \"Malacath\"",
+        "content": "{% if get_quest_stage(\"DA06\", false) < 50 %}Largashbur, the Orc stronghold southwest of Riften, is besieged by giants, and Chief Yamarz has forbidden the tribe to leave its walls. Yamarz speaks of a curse upon him, and Atub, the tribe's wise woman, looks to Malacath for guidance.{% elif get_quest_stage(\"DA06\", false) < 70 %}Largashbur is besieged by giants and its Orcs are forbidden to leave the stronghold. Atub, the wise woman, has asked {{ playerName }} to bring her Troll Fat and a Daedra Heart so that she can perform a ritual to call on Malacath.{% elif get_quest_stage(\"DA06\", false) < 120 %}Malacath answered Atub's ritual in anger that the tribe let giants overrun his shrine in Fallowstone Cave. Before the whole tribe he commanded Chief Yamarz to go and reclaim it, and Yamarz has insisted that {{ playerName }} go with him.{% elif get_quest_stage(\"DA06\", false) < 200 %}Chief Yamarz did not survive Fallowstone Cave. {{ playerName }} came back to Largashbur carrying Shagrol's Hammer, which Malacath commanded be placed on his shrine in the stronghold.{% elif get_quest_stage(\"DA06\", false) == 200 %}The curse on Largashbur is lifted. Chief Yamarz died at Fallowstone Cave, shown to be a weakling in Malacath's eyes, and {{ playerName }} slew the giant that held the shrine and brought Shagrol's Hammer home. Malacath named Gularzob the new chief and {{ playerName }} his Champion.{% else %}The Orcs of Largashbur now count {{ playerName }} an enemy of the tribe.{% endif %}",
+        "display_name": "The Cursed Tribe",
+        "emotion": "",
+        "importance": 0.76,
+        "knowledge_key": "orc.stronghold.largashbur",
+        "location": "",
+        "tags": [
+          "Largashbur",
+          "Malacath",
+          "curse",
+          "giants",
+          "Chief Yamarz",
+          "Atub",
+          "Gularzob",
+          "Fallowstone Cave"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Chief Yamarz\"",
+        "content": "{% if get_quest_stage(\"DA06\", false) < 70 %}Chief Yamarz leads the Orcs of Largashbur, the stronghold southwest of Riften. Giants besiege it, he has forbidden the tribe to leave its walls, and he believes himself cursed. He has little patience for outsiders who meddle.{% elif get_quest_stage(\"DA06\", false) < 90 %}Malacath has challenged Chief Yamarz before his whole tribe to retake the shrine in Fallowstone Cave from a giant, and Yamarz blames {{ playerName }} for it. He has told {{ playerName }} to meet him at the cave and clear the way to the giant so that he can save his strength, and has promised pay for it.{% elif get_quest_stage(\"DA06\", false) < 100 %}Chief Yamarz has come to Fallowstone Cave with {{ playerName }} to face the giant that holds Malacath's shrine. Tired and sleepless for weeks, he would rather pay {{ playerName }} to kill the giant and bring him the hammer in secret, so that he can tell his tribe he did it himself.{% else %}Chief Yamarz has promised to pay {{ playerName }} handsomely to kill the giant in Fallowstone Cave, bring him the hammer and keep silent, so that he can tell Largashbur he did it himself. He does not mean to let {{ playerName }} leave the cave alive, so that no one ever finds out.{% endif %}",
+        "display_name": "The Cursed Tribe - Yamarz's Bargain",
+        "emotion": "",
+        "importance": 0.77,
+        "knowledge_key": "orc.stronghold.largashbur",
+        "location": "",
+        "tags": [
+          "Chief Yamarz",
+          "Largashbur",
+          "Malacath",
+          "giant",
+          "Fallowstone Cave",
+          "bargain"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Louis Letrush\" and get_quest_stage(\"MS03\", false) >= 10",
+        "content": "{% if get_quest_stage(\"MS03\", false) < 50 %}{{ playerName }} has taken Louis Letrush's offer: carry his message to Sibbi Black-Briar in Riften's jail, find out where the horse Frost and its Lineage Papers are, and bring them to Louis outside Riften for good pay. Louis will not go near the jail himself.{% elif get_quest_stage(\"MS03\", false) < 275 %}{{ playerName }} has stolen Frost from Black-Briar Lodge and come to Louis Letrush outside Riften to make the exchange.{% else %}{{ playerName }} stole Frost from Black-Briar Lodge and met Louis Letrush with the horse outside Riften, where their business over Frost was settled.{% endif %}",
+        "display_name": "Promises to Keep",
+        "emotion": "",
+        "importance": 0.58,
+        "knowledge_key": "quest.rift.promises_to_keep",
+        "location": "",
+        "tags": [
+          "Louis Letrush",
+          "Frost",
+          "horse",
+          "Lineage Papers",
+          "Sibbi Black-Briar",
+          "Black-Briar Lodge"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Sibbi Black-Briar\" and get_quest_stage(\"MS03\", false) >= 15",
+        "content": "{% if get_quest_stage(\"MS03\", false) < 50 %}Louis Letrush sent {{ playerName }} to Sibbi in Riften's jail about Frost. The horse belongs to the Black-Briar estate, so technically to Sibbi's mother Maven; Sibbi meant to take it from the family lodge and deliver it to Louis at the stables before he was jailed. Not wanting to cross Louis, he has asked {{ playerName }} to steal Frost and its Lineage Papers from Black-Briar Lodge and deliver them, for the second half of the payment.{% else %}At Sibbi's suggestion {{ playerName }} stole Frost from Black-Briar Lodge to deliver to Louis Letrush. Sibbi is not fond of Letrush, but admits Louis has the upper hand.{% endif %}",
+        "display_name": "Promises to Keep - Sibbi's Offer",
+        "emotion": "",
+        "importance": 0.59,
+        "knowledge_key": "quest.rift.promises_to_keep",
+        "location": "",
+        "tags": [
+          "Sibbi Black-Briar",
+          "Frost",
+          "Louis Letrush",
+          "Black-Briar Lodge",
+          "Maven",
+          "jail"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Maven Black-Briar\" and get_quest_stage(\"MS03\", false) >= 50",
+        "content": "Frost, the Black-Briar breeding horse, has been stolen from the family's lodge along with its Lineage Papers. Maven Black-Briar knows who stole it, and why: Sibbi had promised the horse to Louis Letrush before she had him jailed.",
+        "display_name": "Promises to Keep - Maven's Horse",
+        "emotion": "",
+        "importance": 0.6,
+        "knowledge_key": "quest.rift.promises_to_keep",
+        "location": "",
+        "tags": [
+          "Maven Black-Briar",
+          "Frost",
+          "stolen horse",
+          "Black-Briar Lodge",
+          "Louis Letrush",
+          "Sibbi"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"From-Deepest-Fathoms\"",
+        "content": "{% if get_quest_stage(\"MS04\", false) < 100 %}From-Deepest-Fathoms went into the Dwemer ruin of Avanchnzel with another Argonian, Watches-The-Roots, and two hired hands, Breya and Drennen, to steal the Lexicon, a Dwemer cube said to hold the memories of centuries of Dwemer. Of the four, only she came back, and the Lexicon's memories torment her. She wanders the Riften docks begging someone to take it and return it to Avanchnzel, for she will never go back.{% else %}From-Deepest-Fathoms went into Avanchnzel with Watches-The-Roots and two hired hands, Breya and Drennen, to steal the Lexicon, a Dwemer cube holding the memories of centuries of Dwemer. Of the four, only she came back. She has given the Lexicon to {{ playerName }} to return to Avanchnzel and will not take it back.{% endif %}",
+        "display_name": "Unfathomable Depths",
+        "emotion": "",
+        "importance": 0.61,
+        "knowledge_key": "quest.rift.unfathomable_depths",
+        "location": "",
+        "tags": [
+          "From-Deepest-Fathoms",
+          "Lexicon",
+          "Avanchnzel",
+          "Watches-The-Roots",
+          "Breya",
+          "Drennen"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Dinya Balu\" and get_quest_stage(\"t02\", false) >= 10",
+        "content": "{% if get_quest_stage(\"t02\", false) < 30 %}Dinya Balu has sent {{ playerName }} out as Mara's hands in the world. Mara showed her a young woman of Ivarstead named Fastred, almost a girl, whose fickle love must resolve itself.{% elif get_quest_stage(\"t02\", false) < 40 %}{{ playerName }} has helped the young lovers of Ivarstead, as Mara showed Dinya Balu, and may yet serve the goddess further.{% elif get_quest_stage(\"t02\", false) < 80 %}{{ playerName }} has helped the young lovers of Ivarstead for Dinya Balu, who has now sent {{ playerName }} to Markarth to help Calcelmo, wise, acid and reclusive, to emerge and state his intentions.{% elif get_quest_stage(\"t02\", false) < 200 %}For Dinya Balu, {{ playerName }} has helped the young lovers of Ivarstead and the forlorn lovers of Markarth. Dinya has given {{ playerName }} a symbol of Mara to guide the way to the wandering souls of two lovers whose love was so great that it binds them to this world.{% else %}For Dinya Balu and the goddess, {{ playerName }} helped the young lovers of Ivarstead, the forlorn lovers of Markarth, and two long-dead lovers who found each other again. Dinya says these efforts have illuminated the whole province, and Mara has given {{ playerName }} her blessing.{% endif %}",
+        "display_name": "The Book of Love",
+        "emotion": "",
+        "importance": 0.61,
+        "knowledge_key": "quest.rift.book_of_love",
+        "location": "",
+        "tags": [
+          "Dinya Balu",
+          "Mara",
+          "lovers",
+          "Ivarstead",
+          "Markarth",
+          "Temple of Mara"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Fastred\" and get_quest_stage(\"t02\", false) >= 10 and get_quest_stage(\"t02\", false) < 30",
+        "content": "Fastred prayed to Mara for help with her heart, and Mara spoke to her in a dream, saying a stranger would appear to help her. {{ playerName }} has come, and Fastred hopes {{ playerName }} is the one Mara sent.",
+        "display_name": "The Book of Love - Fastred's Prayer",
+        "emotion": "",
+        "importance": 0.58,
+        "knowledge_key": "quest.rift.book_of_love",
+        "location": "",
+        "tags": [
+          "Fastred",
+          "Mara",
+          "dream",
+          "prayer",
+          "Bassianus",
+          "Klimmek"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Calcelmo\" and get_quest_stage(\"t02\", false) < 70",
+        "content": "Calcelmo has been thinking a great deal about Faleen, whom he knows from the Keep. He finds her resplendent and striking, but he cannot speak around her: his mouth goes dry and he starts to shake. He has no idea what she likes and fears offending her, having seen how quickly she can turn on a man.{% if get_quest_stage(\"t02\", false) >= 40 %} {{ playerName }}, saying Mara sent help, has offered to aid him.{% endif %}",
+        "display_name": "The Book of Love - Calcelmo's Heart",
+        "emotion": "",
+        "importance": 0.59,
+        "knowledge_key": "quest.rift.book_of_love",
+        "location": "",
+        "tags": [
+          "Calcelmo",
+          "Faleen",
+          "love",
+          "shy",
+          "Markarth"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(actorName == \"Calcelmo\" or actorName == \"Faleen\") and get_quest_stage(\"t02\", false) >= 70",
+        "content": "Calcelmo, the wizard of Markarth, long admired Faleen but could never speak around her. With {{ playerName }}'s help, Faleen received a love poem in Calcelmo's name, never having guessed he had such feeling in him, and sent him a letter in return. Calcelmo went to her and told her he loves her, and Faleen welcomed it.",
+        "display_name": "The Book of Love - Calcelmo and Faleen",
+        "emotion": "",
+        "importance": 0.6,
+        "knowledge_key": "quest.rift.book_of_love",
+        "location": "",
+        "tags": [
+          "Calcelmo",
+          "Faleen",
+          "love poem",
+          "letter",
+          "Markarth"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"RiftenTempleofMaraFaction\") and get_quest_stage(\"RelationshipMarriage\", false) >= 30",
+        "content": "{% if get_quest_stage(\"RelationshipMarriage\", false) == 100 %}{{ playerName }} was married at the Temple of Mara in Riften. Maramal performed the ceremony, declared the couple wed under the authority of Mara, and gave them matching rings blessed by her grace.{% elif get_quest_stage(\"RelationshipMarriage\", false) == 250 or get_quest_stage(\"RelationshipMarriageWedding\", false) >= 200 %}{{ playerName }} arranged a wedding at the Temple of Mara in Riften, but it did not go through. Maramal says {{ playerName }} embarrassed the temple and spat in the face of love; the temple will marry them only if the betrothed is still willing.{% else %}{{ playerName }} has arranged a wedding at the Temple of Mara in Riften. Maramal will perform the ceremony, set for the day after it was arranged, from dawn until dusk.{% endif %}",
+        "display_name": "The Bonds of Matrimony",
+        "emotion": "",
+        "importance": 0.58,
+        "knowledge_key": "quest.rift.bonds_of_matrimony",
+        "location": "",
+        "tags": [
+          "wedding",
+          "Temple of Mara",
+          "Maramal",
+          "marriage",
+          "Amulet of Mara"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Kesh the Clean\"",
+        "content": "{% if get_quest_stage(\"DA13\", false) < 10 %}Kesh the Clean, a Khajiit, keeps the Shrine to Peryite west of Karthwasten in the Reach. He worships Peryite, the Taskmaster, holding that sometimes the world can only be cleansed by disease. He can help a worthy pilgrim commune with Peryite through a sacred incense made from a deathbell flower, a silver ingot, a flawless ruby and some vampire dust.{% elif get_quest_stage(\"DA13\", false) < 20 %}{{ playerName }} wishes to commune with Peryite, and Kesh the Clean has asked for a deathbell flower, a silver ingot, a flawless ruby and some vampire dust to make the incense.{% elif get_quest_stage(\"DA13\", false) < 40 %}{{ playerName }} brought Kesh the Clean the ingredients, and Kesh prepared the incense at the Shrine to Peryite so that {{ playerName }} could breathe its fumes and commune with Peryite.{% elif get_quest_stage(\"DA13\", false) < 75 %}Through the incense at Kesh's shrine, Peryite has sent {{ playerName }} to Bthardamz, the Dwarven ruin to the west at the foot of the mountain, after Orchendor, an Overseer Kesh once knew, who gathers Peryite's Afflicted and holds them ready to spread His Blessing.{% else %}{{ playerName }} went to Bthardamz at Peryite's command, and Orchendor, the Overseer of the Afflicted, is dead.{% endif %}",
+        "display_name": "The Only Cure",
+        "emotion": "",
+        "importance": 0.64,
+        "knowledge_key": "quest.rift.only_cure",
+        "location": "",
+        "tags": [
+          "Kesh the Clean",
+          "Peryite",
+          "incense",
+          "Bthardamz",
+          "Orchendor",
+          "Afflicted"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"DA13AfflictedFaction\") and get_quest_stage(\"DA13\", false) < 75",
+        "content": "The Afflicted are sufferers of a wasting plague from the Breton villages who live only by Peryite's protection. Orchendor, an elf who serves Peryite as their Overseer, led them into the Dwarven ruin of Bthardamz, promising a place where they would be accepted and cared for and that Peryite would always be with them. He teaches that their suffering is a blessing, not a punishment, and convenes with Peryite in the Arcanex. Some of them no longer feel Peryite's presence.",
+        "display_name": "The Only Cure - The Afflicted",
+        "emotion": "",
+        "importance": 0.58,
+        "knowledge_key": "quest.rift.only_cure",
+        "location": "",
+        "tags": [
+          "Afflicted",
+          "Orchendor",
+          "Peryite",
+          "Bthardamz",
+          "plague"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Avrusa Sarethi\" and get_quest_stage(\"NN01\", false) >= 200",
+        "content": "{{ playerName }} brought Avrusa Sarethi thirty Crimson Nirnroot from Blackreach, a strain she had heard of but never thought to see, finishing the field work of her old teacher Sinderion, who died there searching for it. Avrusa was overjoyed, gave {{ playerName }} a tome that is one of Sinderion's greatest works, and has pledged to continue his research in his memory.",
+        "display_name": "A Return To Your Roots",
+        "emotion": "",
+        "importance": 0.58,
+        "knowledge_key": "quest.rift.return_to_your_roots",
+        "location": "",
+        "tags": [
+          "Avrusa Sarethi",
+          "Crimson Nirnroot",
+          "Sinderion",
+          "Blackreach",
+          "alchemy"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Froki Whetted-Blade\" and get_quest_stage(\"dunHunterQST\", false) >= 20 and get_quest_stage(\"dunHunterQST\", false) <= 100",
+        "content": "{% if get_quest_stage(\"dunHunterQST\", false) < 50 %}{{ playerName }} has taken up Kyne's Sacred Trials under Froki Whetted-Blade, an old Nord tradition to prove a true hunter and no simple butcher. Froki anointed {{ playerName }} with the symbols of the wolf, the crab and the skeever, so that each guardian beast appears when {{ playerName }} reaches its lair.{% elif get_quest_stage(\"dunHunterQST\", false) < 70 %}{{ playerName }} has defeated Kyne's guardian wolf, crab and skeever, and Froki Whetted-Blade has anointed {{ playerName }} with the symbols of the bear, the sabre cat and the mammoth, warning that these are mighty beasts.{% elif get_quest_stage(\"dunHunterQST\", false) < 100 %}{{ playerName }} has defeated six of Kyne's guardian beasts, from the skeever to the mammoth. Froki Whetted-Blade says {{ playerName }} does Kyne proud, and only one challenge remains: the guardian troll.{% else %}{{ playerName }} completed Kyne's Sacred Trials under Froki Whetted-Blade, defeating the guardian wolf, crab, skeever, bear, sabre cat, mammoth and troll. Froki says {{ playerName }} now knows what it means to be a true hunter in the Nord way, has earned the Blessing of Kyne, and can count him as a friend.{% endif %}",
+        "display_name": "Kyne's Sacred Trials",
+        "emotion": "",
+        "importance": 0.58,
+        "knowledge_key": "quest.rift.kynes_sacred_trials",
+        "location": "",
+        "tags": [
+          "Froki Whetted-Blade",
+          "Kyne",
+          "Sacred Trials",
+          "guardian spirits",
+          "hunter",
+          "Blessing of Kyne"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Illia\"",
+        "content": "{% if get_quest_stage(\"dunDarklightQST\", false) < 10 %}Illia, an Imperial woman, lived in Darklight Tower as part of a coven serving the hagravens there, and so did her mother Silvia. Her mother is to go through the Initiation and become a hagraven, and Illia was supposed to find a human sacrifice for it. She has done horrible things there but never taken an innocent life, so she refused, and killed a witch who attacked to keep her from leaving. Now she means to stop her mother.{% elif get_quest_stage(\"dunDarklightQST\", false) < 20 %}{{ playerName }} is fighting up through Darklight Tower with Illia, a witch who turned against her coven, to stop her mother Silvia from becoming a hagraven.{% elif get_quest_stage(\"dunDarklightQST\", false) < 40 %}{{ playerName }} has fought up Darklight Tower with Illia to stop her mother Silvia from becoming a hagraven. Illia means to present {{ playerName }} as the sacrifice and strike while her mother begins the ritual; she believes her mother is too corrupted by the hags, and that only in death can she be free again.{% elif get_quest_stage(\"dunDarklightQST\", false) < 50 %}Illia's mother Silvia was killed at the top of Darklight Tower before she could become a hagraven, with {{ playerName }} at Illia's side. Illia grieves, wishing she had known it would come to this.{% elif get_quest_stage(\"dunDarklightQST\", false) < 55 %}Illia's mother Silvia was killed at the top of Darklight Tower before she could become a hagraven, with {{ playerName }} at Illia's side. Illia gave {{ playerName }} her mother's staff as payment and wants to leave everything from that cursed place behind.{% else %}Illia's mother Silvia was killed at the top of Darklight Tower before she could become a hagraven, with {{ playerName }} at Illia's side. Illia has left the tower to travel with {{ playerName }}, hoping to do some good for a change.{% endif %}",
+        "display_name": "Repentance",
+        "emotion": "",
+        "importance": 0.61,
+        "knowledge_key": "quest.rift.repentance",
+        "location": "",
+        "tags": [
+          "Illia",
+          "Darklight Tower",
+          "hagraven",
+          "Silvia",
+          "coven",
+          "sacrifice"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Stalleo\" or is_in_faction(actorUUID, \"dunTrevasWatchFaction\")",
+        "content": "{% if get_quest_stage(\"dunTrevasWatchQST\", false) < 10 %}Stalleo came home from the war to find bandits had seized his family's castle, Treva's Watch, with his family inside. He suspects Brurid, a rogue mage who defected at the beginning of the war; Stalleo turned him in, but he escaped, and there has been bad blood between them since the king's death. Their last attack went sour, and only Stalleo and two bodyguards are left. The front gate is locked, but the mine entrance behind them leads inside.{% elif get_quest_stage(\"dunTrevasWatchQST\", false) < 60 %}{{ playerName }} has agreed to slip into Treva's Watch through the mine entrance and open the front gate from inside, so that Stalleo and his bodyguards can retake the castle from Brurid's bandits.{% elif get_quest_stage(\"dunTrevasWatchQST\", false) < 100 %}{{ playerName }} has opened the front gate of Treva's Watch from inside for Stalleo and his bodyguards.{% else %}With {{ playerName }}'s help, Stalleo has taken back Treva's Watch from the bandits who seized it while he was at the war. There was no sign of his family inside; he hopes they reached safety before the attack and will begin searching for them once he has restocked.{% endif %}",
+        "display_name": "Infiltration",
+        "emotion": "",
+        "importance": 0.58,
+        "knowledge_key": "quest.rift.infiltration",
+        "location": "",
+        "tags": [
+          "Stalleo",
+          "Treva's Watch",
+          "Brurid",
+          "bandits",
+          "family",
+          "castle"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Captain Valmir\" and get_quest_stage(\"dunForelhostQST\", false) < 70",
+        "content": "Captain Valmir, a High Elf, passes himself off as an officer of whichever army a capable stranger serves, Legion or Stormcloak, and claims his General sent him to Forelhost, the last great bastion of the Dragon Cult, to recover its leader's powerful mask for the war effort. He is no soldier at all: he tricks soldiers into the haunted ruin to fetch it while he waits outside, too important, he says, to risk himself. He has read that Skorm Snow-Strider, who besieged the place, left part of his journal inside.{% if get_quest_stage(\"dunForelhostQST\", false) >= 10 %} {{ playerName }} has gone into Forelhost after the mask for him.{% endif %}",
+        "display_name": "Siege on the Dragon Cult",
+        "emotion": "",
+        "importance": 0.61,
+        "knowledge_key": "quest.rift.siege_on_the_dragon_cult",
+        "location": "",
+        "tags": [
+          "Captain Valmir",
+          "Forelhost",
+          "Dragon Cult",
+          "mask",
+          "dragon priest",
+          "Skorm Snow-Strider"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Telrav\" and get_quest_stage(\"dunNilheimQST\", false) < 100",
+        "content": "{% if get_quest_stage(\"dunNilheimQST\", false) < 10 %}Telrav plays a merchant hurt on the road near Nilheim, east of Ivarstead, saying bandits attacked and ransacked his cart, and begs travelers to see him safely to his camp in the ruins of Nilheim, promising to pay. It is a trap: his men wait at the camp for whoever brings him there, and more than one fool has fallen for it.{% elif get_quest_stage(\"dunNilheimQST\", false) < 20 %}Telrav plays a merchant robbed by bandits to lure travelers to his men at Nilheim, east of Ivarstead. {{ playerName }} has fallen for it and is escorting him to his camp there for the promised pay.{% else %}Telrav plays a merchant robbed by bandits to lure travelers to his men at Nilheim. {{ playerName }} brought him to the camp, where his men were waiting and the trap was sprung.{% endif %}",
+        "display_name": "Telrav's Request",
+        "emotion": "",
+        "importance": 0.58,
+        "knowledge_key": "quest.rift.telravs_request",
+        "location": "",
+        "tags": [
+          "Telrav",
+          "Nilheim",
+          "merchant",
+          "trap",
+          "bandits",
+          "escort"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Wilhelm\" and get_quest_stage(\"FreeformIvarstead01\", false) < 250",
+        "content": "{% if get_quest_stage(\"FreeformIvarstead01\", false) < 20 %}Wilhelm swears Shroud Hearth Barrow, beside Ivarstead, is haunted: he has seen one of its spirits with his own eyes, and its glare burned right through his soul. A year or two ago a treasure hunter named Wyndelius came through; Wilhelm warned him off, but the next night there were screams from the barrow, and he was never seen again.{% elif get_quest_stage(\"FreeformIvarstead01\", false) < 30 %}Wilhelm swears Shroud Hearth Barrow, beside Ivarstead, is haunted, and a treasure hunter named Wyndelius who went in a year or two ago was never seen again. {{ playerName }} has gone into the barrow to investigate.{% else %}{{ playerName }} brought Wilhelm a journal from Shroud Hearth Barrow: the spirits that kept Ivarstead away were the treasure hunter Wyndelius, glowing with a mixture he made and haunting the entrance at night so he could hunt for a claw undisturbed. Wilhelm cannot believe they were so foolish, and gave {{ playerName }} something for taking care of him.{% endif %}",
+        "display_name": "Lifting the Shroud",
+        "emotion": "",
+        "importance": 0.58,
+        "knowledge_key": "quest.rift.lifting_the_shroud",
+        "location": "",
+        "tags": [
+          "Wilhelm",
+          "Shroud Hearth Barrow",
+          "Wyndelius",
+          "ghosts",
+          "haunted",
+          "journal"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Narfi\" and get_quest_stage(\"FreeformIvarstead02\", false) == 200",
+        "content": "{{ playerName }} brought Narfi the necklace of his sister Reyda, who went to gather plants over a year ago and never came home. Narfi keeps it, because it reminds him of her.",
+        "display_name": "The Straw that Broke",
+        "emotion": "",
+        "importance": 0.58,
+        "knowledge_key": "quest.rift.straw_that_broke",
+        "location": "",
+        "tags": [
+          "Narfi",
+          "Reyda",
+          "necklace",
+          "sister",
+          "Ivarstead"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Wilhelm\" and get_quest_stage(\"FreeformIvarstead02\", false) >= 30 and get_quest_stage(\"FreeformIvarstead02\", false) < 250",
+        "content": "{{ playerName }} asked Wilhelm about Reyda, Narfi's sister. He admitted he only told Narfi she would come back to make the poor man feel better, and that he looked for her himself without luck. He pointed {{ playerName }} to the small island in the river east of Ivarstead where she gathered ingredients, and warned that the cave there that folk call Geirmund's Hall did Reyda no good.",
+        "display_name": "The Straw that Broke - Wilhelm",
+        "emotion": "",
+        "importance": 0.56,
+        "knowledge_key": "quest.rift.straw_that_broke",
+        "location": "",
+        "tags": [
+          "Wilhelm",
+          "Reyda",
+          "Narfi",
+          "Geirmund's Hall",
+          "island"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Temba Wide-Arm\" and get_quest_stage(\"FreeformIvarstead03\", false) >= 20 and get_quest_stage(\"FreeformIvarstead03\", false) < 250",
+        "content": "{% if get_quest_stage(\"FreeformIvarstead03\", false) < 200 %}{{ playerName }} has offered to thin out the bears that are ruining Temba Wide-Arm's trees, rearing up and scratching them to bits, and she will pay for ten bear pelts from anywhere in Skyrim. As it is she must scour Skyrim for untouched trees of the right size, which costs her too much time and money.{% else %}{{ playerName }} brought Temba Wide-Arm ten bear pelts for the bears ruining her trees, and she paid as promised, remarking that it was nice to finally meet someone who can follow simple instructions.{% endif %}",
+        "display_name": "Grin and Bear It",
+        "emotion": "",
+        "importance": 0.53,
+        "knowledge_key": "quest.rift.grin_and_bear_it",
+        "location": "",
+        "tags": [
+          "Temba Wide-Arm",
+          "bear pelts",
+          "bears",
+          "mill",
+          "trees"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Klimmek\" and get_quest_stage(\"FreeformIvarstead04\", false) >= 20 and get_quest_stage(\"FreeformIvarstead04\", false) < 250",
+        "content": "{% if get_quest_stage(\"FreeformIvarstead04\", false) < 200 %}{{ playerName }} has offered to carry Klimmek's bag of supplies up the 7,000 Steps and leave it in the offering chest at High Hrothgar, since the climb is hard on his legs. He never charges the Greybeards for the food; it is an understanding between them.{% else %}{{ playerName }} carried Klimmek's supplies up the 7,000 Steps to the offering chest at High Hrothgar, and Klimmek paid for the trouble.{% endif %}",
+        "display_name": "Climb the Steps",
+        "emotion": "",
+        "importance": 0.53,
+        "knowledge_key": "quest.rift.climb_the_steps",
+        "location": "",
+        "tags": [
+          "Klimmek",
+          "High Hrothgar",
+          "7,000 Steps",
+          "supplies",
+          "Greybeards"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(actorName == \"Dravin Llanith\" or actorName == \"Synda Llanith\") and get_quest_stage(\"FreeformMerryfairFarm\", false) < 250",
+        "content": "{% if get_quest_stage(\"FreeformMerryfairFarm\", false) < 20 %}Thieves from Riften broke into Merryfair Farm and stole Dravin Llanith's bow, a family heirloom and the only thing of value the Llaniths had. Dravin ran into them as he came home from buying supplies, and by the stench they left he knows they took it back to the Ratway. He will pay what he can to anyone with the guts to get it back.{% elif get_quest_stage(\"FreeformMerryfairFarm\", false) < 200 %}{{ playerName }} has gone after Dravin Llanith's bow, a family heirloom that thieves stole from Merryfair Farm and took back to the Ratway beneath Riften.{% else %}{{ playerName }} got back Dravin Llanith's bow, the family heirloom thieves stole from Merryfair Farm. Dravin was so glad to see it again that he did not want to know how, and paid what little he could afford.{% endif %}",
+        "display_name": "Bow to the Master",
+        "emotion": "",
+        "importance": 0.56,
+        "knowledge_key": "quest.rift.bow_to_the_master",
+        "location": "",
+        "tags": [
+          "Dravin Llanith",
+          "bow",
+          "heirloom",
+          "Ratway",
+          "thieves",
+          "Merryfair Farm"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Bolli\" and get_quest_stage(\"FreeformRiften15\", false) < 250",
+        "content": "{% if get_quest_stage(\"FreeformRiften15\", false) < 20 %}Bolli sells his catch across a good portion of Skyrim, and the only untapped market left is Markarth. He has word that Kleppr of the Silver-Blood Inn might be interested, and wants a purchase agreement carried to him; Kleppr will pay the courier.{% else %}{{ playerName }} took Bolli's purchase agreement to carry to Kleppr at the Silver-Blood Inn in Markarth, the last untapped market for the Riften Fishery's catch.{% endif %}",
+        "display_name": "Special Delivery - Bolli's Agreement",
+        "emotion": "",
+        "importance": 0.53,
+        "knowledge_key": "quest.rift.special_delivery_bolli",
+        "location": "",
+        "tags": [
+          "Bolli",
+          "purchase agreement",
+          "Kleppr",
+          "Markarth",
+          "fish"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Kleppr\" and get_quest_stage(\"FreeformRiften15\", false) < 250",
+        "content": "{% if get_quest_stage(\"FreeformRiften15\", false) < 200 %}Kleppr of the Silver-Blood Inn in Markarth means to buy fish from Bolli of the Riften Fishery, and has been waiting weeks for Bolli to send him a purchase agreement.{% else %}{{ playerName }} finally brought Kleppr the purchase agreement from Bolli of the Riften Fishery that he had waited weeks for, and after being reminded, Kleppr paid for the delivery.{% endif %}",
+        "display_name": "Special Delivery - Kleppr",
+        "emotion": "",
+        "importance": 0.54,
+        "knowledge_key": "quest.rift.special_delivery_bolli",
+        "location": "",
+        "tags": [
+          "Kleppr",
+          "Bolli",
+          "purchase agreement",
+          "Silver-Blood Inn",
+          "fish"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(actorName == \"Harrald\" or actorName == \"Balimund\") and get_quest_stage(\"FreeformRiften16\", false) < 250",
+        "content": "{% if get_quest_stage(\"FreeformRiften16\", false) < 20 %}Harrald, son of Laila Law-Giver, was sparring in the yard of Mistveil Keep when the guard he told to duck feinted instead, and his blade bit into the stonework beside the keep. The sword is with Balimund at the Scorched Hammer for repairs, and Harrald wants someone to fetch it.{% elif get_quest_stage(\"FreeformRiften16\", false) < 30 %}{{ playerName }} has offered to fetch Harrald's sword from Balimund at the Scorched Hammer, where it is being repaired after Harrald drove it into the stonework of Mistveil Keep while sparring.{% elif get_quest_stage(\"FreeformRiften16\", false) < 200 %}Balimund has given Harrald's repaired sword to {{ playerName }} to take to Mistveil Keep, grumbling that Harrald is too lazy to walk a stone's throw and should stop slaying walls.{% else %}{{ playerName }} fetched Harrald's repaired sword from Balimund at the Scorched Hammer and brought it to him at Mistveil Keep. Harrald complained it took long, but paid for the trouble. Balimund thinks Harrald should stop slaying walls.{% endif %}",
+        "display_name": "Bring It!",
+        "emotion": "",
+        "importance": 0.53,
+        "knowledge_key": "quest.rift.bring_it",
+        "location": "",
+        "tags": [
+          "Harrald",
+          "Balimund",
+          "sword",
+          "Mistveil Keep",
+          "Scorched Hammer",
+          "repair"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(actorName == \"Hafjorg\" or actorName == \"Filnjar\" or actorName == \"Elgrim\") and get_quest_stage(\"FreeformRiften17\", false) < 250",
+        "content": "{% if get_quest_stage(\"FreeformRiften17\", false) < 20 %}Filnjar of Shor's Stone found a chunk of ore in Redbelly Mine like nothing he had seen, just before the spiders moved in, though the mine is supposed to hold only iron. He wrote to Elgrim's Elixirs in Riften weeks ago, offering good pay to have it identified, but nobody has come for the sample, and Hafjorg says Elgrim will not lift a finger to fetch it.{% elif get_quest_stage(\"FreeformRiften17\", false) < 30 %}Filnjar of Shor's Stone wants a strange ore from Redbelly Mine identified by Elgrim of Elgrim's Elixirs in Riften, and pays well for it. Hafjorg has sent {{ playerName }} to Shor's Stone to pick up the sample.{% elif get_quest_stage(\"FreeformRiften17\", false) < 200 %}{{ playerName }} is carrying Filnjar's strange ore sample from Redbelly Mine to Hafjorg at Elgrim's Elixirs in Riften for Elgrim to identify. Filnjar said Hafjorg may chip off whatever she thinks a fair trade for their time.{% else %}{{ playerName }} brought Filnjar's strange ore sample from Redbelly Mine to Hafjorg at Elgrim's Elixirs, for Elgrim to examine when his busy schedule allows. Hafjorg had Elgrim make {{ playerName }} a few things for the travel.{% endif %}",
+        "display_name": "Truth Ore Consequences",
+        "emotion": "",
+        "importance": 0.56,
+        "knowledge_key": "quest.rift.truth_ore_consequences",
+        "location": "",
+        "tags": [
+          "ore sample",
+          "Filnjar",
+          "Hafjorg",
+          "Elgrim",
+          "Redbelly Mine",
+          "Shor's Stone"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Madesi\" and get_quest_stage(\"FreeformRiften18\", false) < 250",
+        "content": "{% if get_quest_stage(\"FreeformRiften18\", false) < 20 %}Madesi, one of the few traditional Saxhleel jewelers left in Tamriel, needs two flawless sapphires, a mammoth tusk and a chunk of gold ore for his next creation. The roads to the mines and the other cities are thick with bandits and worse, so he will pay anyone who gathers them for him.{% elif get_quest_stage(\"FreeformRiften18\", false) < 200 %}{{ playerName }} is gathering materials for Madesi's next creation: two flawless sapphires for the settings of his rings, a mammoth tusk for the ivory inlay of his amulets, and gold ore to melt down for the necklaces he has started. He pays for each as it comes in.{% else %}{{ playerName }} brought Madesi the flawless sapphires, mammoth tusk and gold ore he needed for his rings, amulets and necklaces, and he gave {{ playerName }} a necklace in thanks.{% endif %}",
+        "display_name": "Ringmaker",
+        "emotion": "",
+        "importance": 0.56,
+        "knowledge_key": "quest.rift.ringmaker",
+        "location": "",
+        "tags": [
+          "Madesi",
+          "jeweler",
+          "flawless sapphires",
+          "mammoth tusk",
+          "gold ore",
+          "Saxhleel"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Hofgrir Horse-Crusher\" and get_quest_stage(\"FreeformRiften19\", false) >= 30 and get_quest_stage(\"FreeformRiften19\", false) < 250",
+        "content": "{% if get_quest_stage(\"FreeformRiften19\", false) < 200 %}{{ playerName }} matched Hofgrir Horse-Crusher's bet of a hundred gold and fought him bare-handed, a clean fight with no weapons, tricks or spells, but has not beaten him yet. Hofgrir is always ready for a rematch and glad to take more of {{ playerName }}'s gold.{% else %}{{ playerName }} took Hofgrir Horse-Crusher's wager of a hundred gold and beat him in a bare-handed brawl, besting the man who boasts the strongest arms in Skyrim.{% endif %}",
+        "display_name": "Bloody Nose",
+        "emotion": "",
+        "importance": 0.53,
+        "knowledge_key": "quest.rift.bloody_nose",
+        "location": "",
+        "tags": [
+          "Hofgrir Horse-Crusher",
+          "brawl",
+          "wager",
+          "fistfight",
+          "strongest arms"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Wujeeta\" and get_quest_stage(\"FreeformRiften20\", false) < 250",
+        "content": "{% if get_quest_stage(\"FreeformRiften20\", false) < 20 %}Wujeeta gets her skooma from Sarthis Idren, who has some sort of setup at the Riften Warehouse and usually waits for her outside with his bodyguard. The warehouse has been locked up tight since the war began, and she has overheard Bolli say that only the Jarl carries the key. She dares not tell anyone, sure they would kill her.{% else %}Wujeeta has told {{ playerName }} that her skooma came from Sarthis Idren at the Riften Warehouse, which only the Jarl's key opens. All her gold is gone and she must start over; she swears she will never use skooma again, though a little mead now and then would be harmless.{% endif %}",
+        "display_name": "The Raid - Wujeeta's Dealer",
+        "emotion": "",
+        "importance": 0.58,
+        "knowledge_key": "quest.rift.the_raid",
+        "location": "",
+        "tags": [
+          "Wujeeta",
+          "skooma",
+          "Sarthis Idren",
+          "Riften Warehouse",
+          "dealer"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Sarthis Idren\"",
+        "content": "Sarthis Idren, a Dark Elf, sells skooma out of the Riften Warehouse, which has been locked since the war began, and meets his buyers outside it with his bodyguard; Wujeeta of the Riften Fishery is one of them. He has ears in the city guard, and every time the Jarl's people have moved to arrest him or raid the warehouse, he has slipped away.",
+        "display_name": "The Raid - Sarthis Idren",
+        "emotion": "",
+        "importance": 0.59,
+        "knowledge_key": "quest.rift.the_raid",
+        "location": "",
+        "tags": [
+          "Sarthis Idren",
+          "skooma",
+          "Riften Warehouse",
+          "Wujeeta",
+          "city guard"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(actorName == \"Laila Law-Giver\" or actorName == \"Maven Black-Briar\") and is_in_faction(actorUUID, \"JobJarlFaction\") and get_quest_stage(\"FreeformRiften20\", false) >= 30 and get_quest_stage(\"FreeformRiften20\", false) < 200",
+        "content": "{{ playerName }} came to the Jarl of Riften about the skooma dealer Sarthis Idren, who works out of the Riften Warehouse and has slipped every arrest thanks to his ears in the city guard. The Jarl has given {{ playerName }} the key to the warehouse to deal with him quietly.",
+        "display_name": "The Raid",
+        "emotion": "",
+        "importance": 0.61,
+        "knowledge_key": "quest.rift.the_raid",
+        "location": "",
+        "tags": [
+          "Sarthis Idren",
+          "Riften Warehouse",
+          "warehouse key",
+          "skooma",
+          "Jarl of Riften"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Vekel the Man\" and get_quest_stage(\"FreeformRiften21\", false) < 250",
+        "content": "{% if get_quest_stage(\"FreeformRiften21\", false) < 20 %}Vekel the Man has a buyer with an odd taste in literature who pays well for the journals of Arondil, a wizard rumored to have done unspeakable experiments in reanimation; there are four volumes, hard to come by. Arondil's home in Dawnstar was burned down, and he went to the ice caves of Yngvild and was never heard from again. His client is offering a good deal of gold, which Vekel would split with whoever fetches them.{% elif get_quest_stage(\"FreeformRiften21\", false) < 200 %}{{ playerName }} has agreed to bring Vekel the Man all four volumes of Arondil's journals from Yngvild, for a buyer of his. A woman was recently found naked and shivering on the road to Dawnstar, telling of strange experiments and Arondil scribbling in his journals.{% else %}{{ playerName }} brought Vekel the Man all four volumes of Arondil's journals from Yngvild for his buyer, and Vekel paid with something he got in fair trade from his client.{% endif %}",
+        "display_name": "Toying With The Dead",
+        "emotion": "",
+        "importance": 0.56,
+        "knowledge_key": "quest.rift.toying_with_the_dead",
+        "location": "",
+        "tags": [
+          "Vekel the Man",
+          "Arondil",
+          "journals",
+          "Yngvild",
+          "necromancer",
+          "buyer"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Shadr\" and get_quest_stage(\"FreeformRiften22\", false) >= 20 and get_quest_stage(\"FreeformRiften22\", false) < 250",
+        "content": "{% if get_quest_stage(\"FreeformRiften22\", false) < 30 %}{{ playerName }} has offered to help Shadr with the gold he owes Sapphire and has gone to talk to her. Shadr warned {{ playerName }} to be careful, since Sapphire mixes with all sorts of nasty people.{% elif get_quest_stage(\"FreeformRiften22\", false) < 200 %}{{ playerName }} has spoken with Sapphire on Shadr's behalf about the gold he owes her.{% else %}{{ playerName }} spoke with Sapphire on Shadr's behalf about the gold he owes her and brought him her answer.{% endif %}",
+        "display_name": "Stabilized",
+        "emotion": "",
+        "importance": 0.56,
+        "knowledge_key": "quest.rift.stabilized",
+        "location": "",
+        "tags": [
+          "Shadr",
+          "Sapphire",
+          "debt",
+          "stables",
+          "Riften"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Sapphire\" and get_quest_stage(\"FreeformRiften22\", false) < 250",
+        "content": "Sapphire lent Shadr gold to buy tack and harnesses from the Whiterun stables, and the shipment was robbed before it arrived. It was a setup that has already made her a good deal of coin, and she still squeezes Shadr for the loan, since anything more she gets out of him is a bonus. She has not cut the Thieves Guild in, though she says she meant to speak to Delvin about it.{% if get_quest_stage(\"FreeformRiften22\", false) >= 30 %} {{ playerName }} has had words with her over Shadr's debt, and she has settled the matter with {{ playerName }}; as far as she is concerned it stays between them.{% endif %}",
+        "display_name": "Stabilized - Sapphire's Setup",
+        "emotion": "",
+        "importance": 0.58,
+        "knowledge_key": "quest.rift.stabilized",
+        "location": "",
+        "tags": [
+          "Sapphire",
+          "Shadr",
+          "debt",
+          "shipment",
+          "setup",
+          "Thieves Guild"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Maven Black-Briar\"",
+        "content": "{% if get_quest_stage(\"FreeformValdDebt\", false) < 20 %}A few years back Maven Black-Briar commissioned a unique quill from a friend in Winterhold, the Quill of Gemination, which cost a tremendous amount of gold. It copies any writing in exacting detail, signatures included, though only with an ink whose formula she alone knows. She had Vald meet the caravan from Winterhold at the western end of Lake Honrich and bring it by boat to avoid the roads, but he got lost in the mist and ran onto rocks, sending it to the bottom. He owes her a steep debt for it, and she forced him to work for Mercer Frey.{% elif get_quest_stage(\"FreeformValdDebt\", false) < 40 %}Maven Black-Briar has agreed to forgive Vald's debt if {{ playerName }} recovers her Quill of Gemination, which Vald sank in Lake Honrich. {{ playerName }} is searching the lake bed near the small islands between the docks and Goldenglow Estate.{% else %}{{ playerName }} recovered Maven Black-Briar's Quill of Gemination from the bottom of Lake Honrich, long after she had written it off. Keeping her end of the bargain, she gave {{ playerName }} a document freeing Vald of his debt, though she never wants to see him in Riften again.{% endif %}",
+        "display_name": "Vald's Debt",
+        "emotion": "",
+        "importance": 0.58,
+        "knowledge_key": "quest.rift.valds_debt",
+        "location": "",
+        "tags": [
+          "Maven Black-Briar",
+          "Vald",
+          "Quill of Gemination",
+          "Lake Honrich",
+          "debt"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Vald\" and get_quest_stage(\"FreeformValdDebt\", false) < 40",
+        "content": "Vald owes Maven Black-Briar a steep debt: he was to bring a costly quill of hers across Lake Honrich, got lost in the mist and ran his rowboat onto rocks, and the quill went to the bottom. To work it off he guards the yard of Mercer Frey's house in Riften, and only Maven can let him out of the debt.",
+        "display_name": "Vald's Debt - Vald",
+        "emotion": "",
+        "importance": 0.56,
+        "knowledge_key": "quest.rift.valds_debt",
+        "location": "",
+        "tags": [
+          "Vald",
+          "Maven Black-Briar",
+          "debt",
+          "Mercer Frey",
+          "Lake Honrich"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Filnjar\" and get_quest_stage(\"FreeformShorsStone01\", false) >= 20 and get_quest_stage(\"FreeformShorsStone01\", false) < 250",
+        "content": "{% if get_quest_stage(\"FreeformShorsStone01\", false) < 200 %}{{ playerName }} has promised Filnjar to clear the spiders out of Redbelly Mine. They moved in overnight and nearly killed him and Grogmar, and he will pay as much as he can scrape up, since without the mine Shor's Stone is sunk.{% else %}{{ playerName }} cleared the spiders out of Redbelly Mine for Filnjar, who gave {{ playerName }} a gift in the town's gratitude. He means to reopen the mine and put Shor's Stone back on the map.{% endif %}",
+        "display_name": "Mine or Yours",
+        "emotion": "",
+        "importance": 0.53,
+        "knowledge_key": "quest.rift.mine_or_yours",
+        "location": "",
+        "tags": [
+          "Filnjar",
+          "Redbelly Mine",
+          "spiders",
+          "Shor's Stone",
+          "Grogmar"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Sylgja\" and get_quest_stage(\"FreeformShorsStone02\", false) >= 20 and get_quest_stage(\"FreeformShorsStone02\", false) < 250",
+        "content": "{% if get_quest_stage(\"FreeformShorsStone02\", false) < 200 %}Since her fall in the mine Sylgja has not been well enough to make her usual journey to her parents in Darkwater Crossing, so {{ playerName }} has offered to carry her satchel of letters to her father, Verner, who will likely send something back.{% else %}{{ playerName }} carried Sylgja's satchel of letters to her father Verner in Darkwater Crossing and brought it back stuffed with letters from home. Sylgja insisted on paying for the trouble.{% endif %}",
+        "display_name": "Special Delivery - Sylgja's Satchel",
+        "emotion": "",
+        "importance": 0.53,
+        "knowledge_key": "quest.rift.special_delivery_sylgja",
+        "location": "",
+        "tags": [
+          "Sylgja",
+          "satchel",
+          "letters",
+          "Verner",
+          "Darkwater Crossing"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Verner Rock-Chucker\" and get_quest_stage(\"FreeformShorsStone02\", false) >= 30 and get_quest_stage(\"FreeformShorsStone02\", false) < 250",
+        "content": "{{ playerName }} brought Verner Rock-Chucker a satchel of letters from his daughter Sylgja in Shor's Stone, who could not make the journey herself, and took a satchel back to her from him. He thinks it a shame she could not come, but at least she still thinks of them.",
+        "display_name": "Special Delivery - Verner",
+        "emotion": "",
+        "importance": 0.54,
+        "knowledge_key": "quest.rift.special_delivery_sylgja",
+        "location": "",
+        "tags": [
+          "Verner Rock-Chucker",
+          "Sylgja",
+          "satchel",
+          "letters",
+          "Shor's Stone"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Grosta\" and get_quest_stage(\"FreeformHeartwoodMill\", false) >= 20 and get_quest_stage(\"FreeformHeartwoodMill\", false) < 250",
+        "content": "{% if get_quest_stage(\"FreeformHeartwoodMill\", false) < 200 %}Men came by the local farms and mills promising double what the markets pay, so Grosta's husband Leifnarr took grain and wood from Heartwood Mill east to sell at Broken Helm Hollow, and never came back; the supplies are lost too. {{ playerName }} has offered to look for him, and Grosta said to tell him he can go straight to Oblivion.{% else %}{{ playerName }} found the body of Grosta's husband Leifnarr, who had taken grain and wood from Heartwood Mill to sell at Broken Helm Hollow for a promised double price. All this time Grosta thought he had been unfaithful; she feels a fool, wishes she had sent help sooner, and thanked {{ playerName }} for bringing her closure.{% endif %}",
+        "display_name": "Flight or Fight",
+        "emotion": "",
+        "importance": 0.56,
+        "knowledge_key": "quest.rift.flight_or_fight",
+        "location": "",
+        "tags": [
+          "Grosta",
+          "Leifnarr",
+          "Broken Helm Hollow",
+          "Heartwood Mill",
+          "husband"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Avrusa Sarethi\" and get_quest_stage(\"FreeformSarethiFarm\", false) >= 20 and get_quest_stage(\"FreeformSarethiFarm\", false) < 250",
+        "content": "{% if get_quest_stage(\"FreeformSarethiFarm\", false) < 200 %}Avrusa Sarethi needs twenty jazbay grapes for her current crop of nirnroot, since their acidic juice is perfect for the soil. Between the farm chores, her nirnroot and her sister Aduri she has little time to rest, and {{ playerName }} has offered to find the grapes.{% else %}{{ playerName }} brought Avrusa Sarethi the twenty jazbay grapes she needed for her nirnroot, whose acidic juice is perfect for the soil, and she gave {{ playerName }} something for the trouble.{% endif %}",
+        "display_name": "Smooth Jazbay",
+        "emotion": "",
+        "importance": 0.53,
+        "knowledge_key": "quest.rift.smooth_jazbay",
+        "location": "",
+        "tags": [
+          "Avrusa Sarethi",
+          "jazbay grapes",
+          "nirnroot",
+          "Sarethi Farm",
+          "soil"
         ],
         "type": "KNOWLEDGE"
       }

@@ -1,0 +1,843 @@
+{
+  "skyrimnet_knowledge_pack": {
+    "author": "_gaius",
+    "description": "The main dragon storyline from Helgen to Alduin's defeat, plus the Blades side errands. Skyrim at large hears only the public news (Helgen, the Whiterun dragon, the Greybeards' summons, the dragon attacks), while the Blades, the Greybeards, Paarthurnax, the Thalmor and the people involved know the rest from the stage they learn it.",
+    "entry_count": 44,
+    "exported_at": "2026-12-10T01:25:07Z",
+    "format_version": 2,
+    "name": "_VKP - Main Story Quests",
+    "npc_groups": [],
+    "version": "1.0.0",
+    "entries": [
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Hadvar\" and get_quest_stage(\"MQ101\", false) >= 150",
+        "content": "{% if get_quest_stage(\"MQ102A\", false) >= 10 %}Hadvar, an Imperial soldier of General Tullius's guard, was at Helgen when a dragon attacked in the middle of the executions of captured Stormcloak rebels. {{ playerName }}, who should never have been on that prisoner cart, escaped through the keep with him, and he pointed {{ playerName }} to his uncle Alvor, the blacksmith in Riverwood.{% else %}Hadvar, an Imperial soldier of General Tullius's guard, was at Helgen when a dragon attacked in the middle of the executions of captured Stormcloak rebels, and he got out of the burning town alive.{% endif %}",
+        "display_name": "Unbound - Hadvar at Helgen",
+        "emotion": "",
+        "importance": 0.69,
+        "knowledge_key": "quest.main.unbound",
+        "location": "",
+        "tags": [
+          "Hadvar",
+          "Helgen",
+          "dragon",
+          "execution",
+          "escape",
+          "Alvor",
+          "Riverwood"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Ralof\" and get_quest_stage(\"MQ101\", false) >= 150",
+        "content": "{% if get_quest_stage(\"MQ102B\", false) >= 10 %}Ralof, a Stormcloak of Ulfric's guard, was captured with Ulfric Stormcloak in an Imperial ambush near Darkwater Crossing and taken to Helgen to be executed. A dragon attacked before the headsman was done, and Ralof escaped through the keep with {{ playerName }}, a fellow prisoner, and pointed {{ playerName }} to his sister Gerdur in Riverwood.{% else %}Ralof, a Stormcloak of Ulfric's guard, was captured with Ulfric Stormcloak in an Imperial ambush near Darkwater Crossing and taken to Helgen to be executed. A dragon attacked before the headsman was done, and Ralof got away alive.{% endif %}",
+        "display_name": "Unbound - Ralof at Helgen",
+        "emotion": "",
+        "importance": 0.7,
+        "knowledge_key": "quest.main.unbound",
+        "location": "",
+        "tags": [
+          "Ralof",
+          "Helgen",
+          "Ulfric",
+          "Darkwater Crossing",
+          "execution",
+          "Gerdur",
+          "Riverwood"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(actorName == \"Ulfric Stormcloak\" or actorName == \"General Tullius\") and get_quest_stage(\"MQ101\", false) >= 900",
+        "content": "General Tullius had Ulfric Stormcloak, taken with his men in an ambush near Darkwater Crossing, brought to Helgen to be executed. A dragon fell on the town before it was done and burned it to ruins, and in the chaos Ulfric escaped. {{ playerName }} was one of the prisoners on the carts that day, though no one seems to know how {{ playerName }} got mixed up in it, and also got out alive.",
+        "display_name": "Unbound - The Executions at Helgen",
+        "emotion": "",
+        "importance": 0.71,
+        "knowledge_key": "quest.main.unbound",
+        "location": "",
+        "tags": [
+          "Helgen",
+          "Ulfric",
+          "Tullius",
+          "execution",
+          "dragon",
+          "prisoners"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownRiverwoodFaction\") and get_quest_stage(\"MQ102\", false) >= 30",
+        "content": "{% if get_quest_stage(\"MQ102\", false) < 160 %}Since a dragon destroyed Helgen, just down the road, Riverwood fears it will be next and has no defenses of its own. {{ playerName }}, who escaped Helgen, has gone to Whiterun to tell Jarl Balgruuf and ask him to send soldiers.{% else %}After a dragon destroyed Helgen, Riverwood feared it would be next. {{ playerName }}, who escaped Helgen, carried word to Jarl Balgruuf in Whiterun, and the Jarl sent a detachment of soldiers to guard the town.{% endif %}",
+        "display_name": "Before the Storm",
+        "emotion": "",
+        "importance": 0.6,
+        "knowledge_key": "quest.main.before_the_storm",
+        "location": "",
+        "tags": [
+          "Riverwood",
+          "Helgen",
+          "dragon",
+          "Jarl Balgruuf",
+          "soldiers",
+          "Whiterun"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(actorName == \"Alvor\" or actorName == \"Sigrid\" or actorName == \"Dorthe\") and get_quest_stage(\"MQ102A\", false) >= 50",
+        "content": "{% if get_quest_stage(\"MQ102\", false) < 160 %}Alvor's nephew Hadvar, an Imperial soldier, escaped the dragon that destroyed Helgen together with {{ playerName }}, who came to Alvor's house in Riverwood as Hadvar's friend. Alvor gave {{ playerName }} food and supplies, and asked {{ playerName }} to tell Jarl Balgruuf in Whiterun and ask him for soldiers, since Riverwood is defenseless.{% else %}Alvor's nephew Hadvar, an Imperial soldier, escaped the dragon that destroyed Helgen together with {{ playerName }}, who came to Alvor's house in Riverwood as Hadvar's friend. Alvor asked {{ playerName }} to take the news to Jarl Balgruuf, and the Jarl sent soldiers to guard Riverwood.{% endif %}",
+        "display_name": "Before the Storm - Alvor's House",
+        "emotion": "",
+        "importance": 0.66,
+        "knowledge_key": "quest.main.before_the_storm",
+        "location": "",
+        "tags": [
+          "Alvor",
+          "Hadvar",
+          "Helgen",
+          "Riverwood",
+          "Jarl Balgruuf",
+          "soldiers"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(actorName == \"Gerdur\" or actorName == \"Hod\") and get_quest_stage(\"MQ102B\", false) >= 50",
+        "content": "{% if get_quest_stage(\"MQ102\", false) < 160 %}Gerdur's brother Ralof, a Stormcloak, escaped the dragon that destroyed Helgen together with {{ playerName }}, who came to Gerdur in Riverwood as Ralof's friend. Gerdur gave {{ playerName }} supplies and asked {{ playerName }} to tell Jarl Balgruuf in Whiterun and ask him for soldiers to protect Riverwood.{% else %}Gerdur's brother Ralof, a Stormcloak, escaped the dragon that destroyed Helgen together with {{ playerName }}, who came to Gerdur in Riverwood as Ralof's friend. Gerdur asked {{ playerName }} to take the news to Jarl Balgruuf, and the Jarl sent soldiers to guard Riverwood.{% endif %}",
+        "display_name": "Before the Storm - Gerdur's House",
+        "emotion": "",
+        "importance": 0.67,
+        "knowledge_key": "quest.main.before_the_storm",
+        "location": "",
+        "tags": [
+          "Gerdur",
+          "Ralof",
+          "Helgen",
+          "Riverwood",
+          "Jarl Balgruuf",
+          "soldiers"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(actorName == \"Balgruuf the Greater\" or actorName == \"Irileth\" or actorName == \"Proventus Avenicci\") and get_quest_stage(\"MQ102\", false) >= 110",
+        "content": "{% if get_quest_stage(\"MQ102\", false) < 160 %}{{ playerName }} came to Dragonsreach with first-hand news that a dragon had burned Helgen, proving Irileth right. Irileth urged troops for Riverwood, the town in most immediate danger, and over the steward Proventus's warning that the Jarl of Falkreath would take it as a provocation, Jarl Balgruuf ordered a detachment sent there at once.{% else %}{{ playerName }} brought Jarl Balgruuf first-hand news that a dragon had burned Helgen. Over the steward Proventus's warning that the Jarl of Falkreath would take it as a provocation, the Jarl sent a detachment to guard Riverwood. He gave {{ playerName }} a gift for coming forward and took {{ playerName }} to his court wizard Farengar, who has been looking into the dragons.{% endif %}",
+        "display_name": "Before the Storm - News at Dragonsreach",
+        "emotion": "",
+        "importance": 0.68,
+        "knowledge_key": "quest.main.before_the_storm",
+        "location": "",
+        "tags": [
+          "Dragonsreach",
+          "Helgen",
+          "Irileth",
+          "Proventus",
+          "Riverwood",
+          "Falkreath"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Balgruuf the Greater\" and get_quest_stage(\"MQ103\", false) >= 50",
+        "content": "{% if get_quest_stage(\"MQ103\", false) < 190 %}Farengar Secret-Fire, the Jarl's court wizard, has sent {{ playerName }} to Bleak Falls Barrow for the Dragonstone, a stone tablet he believes holds a map of ancient dragon burial sites. He hopes it will help him understand how and why the dragons are returning.{% else %}{{ playerName }} brought the Dragonstone back from Bleak Falls Barrow to Farengar Secret-Fire, the Jarl's court wizard, who believes it holds a map of ancient dragon burial sites and hopes it will explain how and why the dragons are returning.{% endif %}",
+        "display_name": "Bleak Falls Barrow",
+        "emotion": "",
+        "importance": 0.64,
+        "knowledge_key": "quest.main.bleak_falls_barrow",
+        "location": "",
+        "tags": [
+          "Dragonstone",
+          "Bleak Falls Barrow",
+          "Farengar",
+          "dragon burial sites",
+          "map"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Farengar Secret-Fire\" and get_quest_stage(\"MQ103\", false) >= 50",
+        "content": "{% if get_quest_stage(\"MQ103\", false) < 190 %}Farengar Secret-Fire has sent {{ playerName }} to Bleak Falls Barrow for the Dragonstone, a stone tablet he believes holds a map of ancient dragon burial sites. A woman he calls his associate discovered where it lay, by means she has so far declined to share with him.{% else %}{{ playerName }} brought Farengar Secret-Fire the Dragonstone from Bleak Falls Barrow, a stone tablet he believes holds a map of ancient dragon burial sites. He studies it with a woman he calls his associate, who found where it lay by means she declined to share, and whose employers are anxious for answers.{% endif %}",
+        "display_name": "Bleak Falls Barrow - Farengar's Associate",
+        "emotion": "",
+        "importance": 0.66,
+        "knowledge_key": "quest.main.bleak_falls_barrow",
+        "location": "",
+        "tags": [
+          "Farengar",
+          "Dragonstone",
+          "Bleak Falls Barrow",
+          "associate",
+          "dragon burial sites"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Delphine\" and get_quest_stage(\"MQ103\", false) >= 50",
+        "content": "{% if get_quest_stage(\"MQ103\", false) < 190 %}Delphine found where the Dragonstone lay in Bleak Falls Barrow and arranged for Farengar, the Jarl's court wizard, to have it recovered for her. She wants the map of ancient dragon burial sites it holds.{% else %}Delphine arranged for Farengar, the Jarl's court wizard, to recover the Dragonstone from Bleak Falls Barrow for her, and {{ playerName }} brought it back. She came to Dragonsreach in disguise, as Farengar's associate, to study its map of ancient dragon burial sites.{% endif %}",
+        "display_name": "Bleak Falls Barrow - Delphine",
+        "emotion": "",
+        "importance": 0.68,
+        "knowledge_key": "quest.main.bleak_falls_barrow",
+        "location": "",
+        "tags": [
+          "Delphine",
+          "Dragonstone",
+          "Farengar",
+          "Bleak Falls Barrow",
+          "map",
+          "disguise"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"CrimeFactionWhiterun\")) and get_quest_stage(\"MQ104\", false) >= 50",
+        "content": "{% if get_quest_stage(\"MQ104\", false) < 80 %}A dragon is attacking the Western Watchtower outside Whiterun, and Irileth, the Jarl's housecarl, has led guards out of the city to fight it.{% else %}A dragon attacked the Western Watchtower outside Whiterun and wrecked it. Irileth, the Jarl's housecarl, led guards out from the city to fight it, and they brought the dragon down.{% endif %}",
+        "display_name": "Dragon Rising - Whiterun Hold",
+        "emotion": "",
+        "importance": 0.53,
+        "knowledge_key": "quest.main.dragon_rising",
+        "location": "",
+        "tags": [
+          "dragon",
+          "Western Watchtower",
+          "Irileth",
+          "Whiterun",
+          "guards"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"TownWhiterunFaction\") or is_in_faction(actorUUID, \"GuardFactionWhiterun\") or actorName == \"Jenassa\" or actorName == \"Bjorlam\") and get_quest_stage(\"MQ104\", false) >= 90",
+        "content": "{% if get_quest_stage(\"MQ104\", false) < 110 %}A dragon attacked the Western Watchtower outside Whiterun. Irileth led guards out to fight it, and {{ playerName }}, the survivor of Helgen, fought beside them and helped bring it down. The guards who were there say that as it died, {{ playerName }} absorbed its power, as the old tales say the Dragonborn could.{% else %}A dragon attacked the Western Watchtower outside Whiterun. Irileth led guards out to fight it, and {{ playerName }}, the survivor of Helgen, helped bring it down and, the guards say, absorbed its power as it died. Right after, the Greybeards' thundering summons was heard across the land, and the guards whisper that {{ playerName }} may be the Dragonborn of legend, though many find it hard to believe.{% endif %}",
+        "display_name": "Dragon Rising - Whiterun City",
+        "emotion": "",
+        "importance": 0.61,
+        "knowledge_key": "quest.main.dragon_rising",
+        "location": "",
+        "tags": [
+          "dragon",
+          "Western Watchtower",
+          "Irileth",
+          "Dragonborn",
+          "Greybeards",
+          "guards"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(actorName == \"Balgruuf the Greater\" or actorName == \"Irileth\" or actorName == \"Hrongar\" or actorName == \"Proventus Avenicci\" or actorName == \"Farengar Secret-Fire\") and get_quest_stage(\"MQ104\", false) >= 15",
+        "content": "{% if get_quest_stage(\"MQ104\", false) < 80 %}A dragon is attacking the Western Watchtower. Jarl Balgruuf has sent Irileth with guardsmen to deal with it, and asked {{ playerName }}, who survived Helgen and has more experience of dragons than anyone at court, to go with her.{% elif get_quest_stage(\"MQ104\", false) < 110 %}{{ playerName }} helped Irileth's guards kill the dragon at the Western Watchtower, though the tower was destroyed. The guards say {{ playerName }} absorbed the dragon's power as it died.{% elif get_quest_stage(\"MQ104\", false) < 160 %}{{ playerName }} helped Irileth's guards kill the dragon at the Western Watchtower and, the guards say, absorbed its power. Then the Greybeards' thundering summons rolled across the land. Hrongar, the Jarl's brother, says it called {{ playerName }} to High Hrothgar, something not heard since Tiber Septim was summoned.{% else %}{{ playerName }} helped Irileth's guards kill the dragon at the Western Watchtower and absorbed its power, and the Greybeards' summons that followed called {{ playerName }} to High Hrothgar. Jarl Balgruuf, convinced the Greybeards believe {{ playerName }} is Dragonborn, named {{ playerName }} Thane of Whiterun and urged {{ playerName }} to answer them.{% endif %}",
+        "display_name": "Dragon Rising - The Jarl's Court",
+        "emotion": "",
+        "importance": 0.72,
+        "knowledge_key": "quest.main.dragon_rising",
+        "location": "",
+        "tags": [
+          "dragon",
+          "Western Watchtower",
+          "Irileth",
+          "Hrongar",
+          "Greybeards",
+          "Thane"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(actorName == \"Arngeir\" or actorName == \"Borri\" or actorName == \"Einarth\" or actorName == \"Wulfgar\") and get_quest_stage(\"MQ104\", false) >= 110",
+        "content": "{% if get_quest_stage(\"MQ105\", false) < 30 %}The Greybeards have Shouted a summons across the land for the first time in centuries, calling to High Hrothgar the one who killed a dragon near Whiterun and absorbed its power, whom they believe to be Dragonborn. They await the one they called.{% elif get_quest_stage(\"MQ105\", false) < 160 %}{{ playerName }} answered the Greybeards' summons, Shouted for them at High Hrothgar, and was recognized by Arngeir as Dragonborn. The masters are teaching {{ playerName }} the Way of the Voice, and Arngeir marvels at how quickly {{ playerName }} learns new Words of Power.{% elif get_quest_stage(\"MQ105\", false) < 240 %}{{ playerName }} answered the Greybeards' summons, was recognized by Arngeir as Dragonborn, and has learned to Shout from the masters. Arngeir has sent {{ playerName }} on a last trial: to bring back the Horn of Jurgen Windcaller, founder of the Greybeards, from his tomb in the ancient fane of Ustengrav.{% else %}{{ playerName }} answered the Greybeards' summons, was recognized by Arngeir as Dragonborn, learned to Shout from the masters, and brought back the Horn of Jurgen Windcaller from Ustengrav as the last trial. The four masters then greeted {{ playerName }} formally with their Voices as Dovahkiin, and High Hrothgar is open to {{ playerName }}.{% endif %}",
+        "display_name": "The Way of the Voice - High Hrothgar",
+        "emotion": "",
+        "importance": 0.69,
+        "knowledge_key": "quest.main.way_of_the_voice",
+        "location": "",
+        "tags": [
+          "Greybeards",
+          "Arngeir",
+          "High Hrothgar",
+          "Thu'um",
+          "Unrelenting Force",
+          "Horn of Jurgen Windcaller"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Delphine\" and get_quest_stage(\"MQ105Ustengrav\", false) >= 10",
+        "content": "{% if get_quest_stage(\"MQ105Ustengrav\", false) < 30 %}Delphine knew the Greybeards would send the one they believe is Dragonborn to Ustengrav for the Horn of Jurgen Windcaller, so she took the horn from the tomb first and left a note asking whoever came for it to meet her at the Sleeping Giant Inn in Riverwood. It was the only way she could be sure this was not a Thalmor trap.{% else %}Delphine took the Horn of Jurgen Windcaller from Ustengrav before {{ playerName }}, sent by the Greybeards, could reach it, and left a note asking to meet at the Sleeping Giant Inn in Riverwood, to be sure it was not a Thalmor trap. When {{ playerName }} came, she gave the horn back.{% endif %}",
+        "display_name": "The Horn of Jurgen Windcaller",
+        "emotion": "",
+        "importance": 0.66,
+        "knowledge_key": "quest.main.horn_of_jurgen_windcaller",
+        "location": "",
+        "tags": [
+          "Horn of Jurgen Windcaller",
+          "Ustengrav",
+          "Delphine",
+          "note",
+          "Sleeping Giant Inn",
+          "Thalmor"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownKynesgroveFaction\") and get_quest_stage(\"MQ106\", false) >= 60",
+        "content": "{% if get_quest_stage(\"MQ106\", false) < 150 %}A dragon flew over Kynesgrove and landed on the old dragon burial mound on the hill east of town. The town's guards have been killed, and the townsfolk are hiding, afraid to go out while it is there.{% else %}A dragon flew over Kynesgrove and landed on the old dragon burial mound on the hill east of town, and the town's guards were killed. The fighting at the mound is over now, but it was nearly the death of the town, and all Kynesgrove can do is rebuild.{% endif %}",
+        "display_name": "A Blade in the Dark - Kynesgrove",
+        "emotion": "",
+        "importance": 0.66,
+        "knowledge_key": "quest.main.blade_in_the_dark",
+        "location": "",
+        "tags": [
+          "Kynesgrove",
+          "dragon",
+          "burial mound",
+          "guards",
+          "rebuild"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Orgnar\" and get_quest_stage(\"MQ106\", false) >= 50",
+        "content": "Delphine has gone travelling and left the Sleeping Giant Inn in Orgnar's hands until she gets back. Whatever she is up to is her business, not his, and he does not ask.",
+        "display_name": "A Blade in the Dark - Orgnar Keeps the Inn",
+        "emotion": "",
+        "importance": 0.64,
+        "knowledge_key": "quest.main.blade_in_the_dark",
+        "location": "",
+        "tags": [
+          "Orgnar",
+          "Delphine",
+          "Sleeping Giant Inn",
+          "Riverwood",
+          "travelling"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Delphine\" and get_quest_stage(\"MQ106\", false) >= 30",
+        "content": "{% if get_quest_stage(\"MQ106\", false) < 50 %}Delphine has dropped her harmless innkeeper act for {{ playerName }}, whom the Greybeards believe is Dragonborn. It was she who arranged for Farengar to recover the Dragonstone, a map of ancient dragon burial sites. She believes the dragons are not just returning but coming back to life, after being killed off centuries ago by her predecessors, and that only the Dragonborn can kill one for good by devouring its soul.{% elif get_quest_stage(\"MQ106\", false) < 150 %}Delphine has read the Dragonstone's map: the dragon burial sites are emptying in a pattern spreading from the Jeralls near Riften, and the mound near Kynesgrove is next. She has left the inn to Orgnar and gone there with {{ playerName }} to see whether a dragon rises, and whether {{ playerName }} can kill it for good.{% else %}At the burial mound east of Kynesgrove, Delphine saw a big black dragon Shout the dragon Sahloknir back to life. {{ playerName }} killed Sahloknir and absorbed its soul, and Delphine now accepts {{ playerName }} as Dragonborn. She has revealed that she is one of the last of the Blades, who long ago were dragonslayers in the service of the Dragonborn and mean to stop the dragons again.{% endif %}",
+        "display_name": "A Blade in the Dark - Delphine",
+        "emotion": "",
+        "importance": 0.72,
+        "knowledge_key": "quest.main.blade_in_the_dark",
+        "location": "",
+        "tags": [
+          "Delphine",
+          "Blades",
+          "Kynesgrove",
+          "Sahloknir",
+          "dragon burial sites",
+          "Dragonstone",
+          "black dragon"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"TownSolitudeFaction\") or is_in_faction(actorUUID, \"GuardFactionSolitude\") or actorName == \"Thaer\") and get_quest_stage(\"MQ201\", false) >= 250",
+        "content": "There was a commotion at one of Ambassador Elenwen's parties at the Thalmor Embassy: one of the guests went somewhere they should not have, and word is that Elenwen is furious.",
+        "display_name": "Diplomatic Immunity",
+        "emotion": "",
+        "importance": 0.52,
+        "knowledge_key": "quest.main.diplomatic_immunity",
+        "location": "",
+        "tags": [
+          "Thalmor Embassy",
+          "Elenwen",
+          "party",
+          "commotion",
+          "Solitude"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Malborn\" and get_quest_stage(\"MQ201\", false) >= 50",
+        "content": "{% if get_quest_stage(\"MQ201\", false) < 210 %}Malborn, a Wood Elf who serves drinks at the Thalmor Embassy and hates the Thalmor for wiping out his family in Valenwood, is secretly helping Delphine. He is smuggling gear into the Embassy for {{ playerName }}, who is coming as a guest to Ambassador Elenwen's party, and will help {{ playerName }} slip away from it to search the Ambassador's files.{% else %}Malborn, a Wood Elf servant at the Thalmor Embassy, smuggled gear inside for {{ playerName }} at Delphine's request and helped {{ playerName }} slip away from Ambassador Elenwen's party. He was exposed and had to flee, and expects the Thalmor to hunt him for the rest of his life. He wishes he had never let Delphine talk him into it.{% endif %}",
+        "display_name": "Diplomatic Immunity - Malborn",
+        "emotion": "",
+        "importance": 0.66,
+        "knowledge_key": "quest.main.diplomatic_immunity",
+        "location": "",
+        "tags": [
+          "Malborn",
+          "Thalmor Embassy",
+          "Delphine",
+          "Elenwen",
+          "party",
+          "smuggling"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Etienne Rarnis\" and get_quest_stage(\"MQ201\", false) >= 150",
+        "content": "Etienne Rarnis was taken by the Thalmor and held in the dungeon beneath their Embassy, where Rulindil questioned him under torture again and again about an old man in Riften who might be Esbern, a man the Thalmor are hunting. All Etienne knows is that he has seen such an old man in Riften, perhaps down in the Ratway.",
+        "display_name": "Diplomatic Immunity - Etienne Rarnis",
+        "emotion": "",
+        "importance": 0.64,
+        "knowledge_key": "quest.main.diplomatic_immunity",
+        "location": "",
+        "tags": [
+          "Etienne Rarnis",
+          "Thalmor",
+          "Rulindil",
+          "torture",
+          "Esbern",
+          "Riften"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(actorName == \"Elenwen\" or actorName == \"Rulindil\")",
+        "content": "{% if get_quest_stage(\"MQ201\", false) < 230 %}The Thalmor at the Embassy are as puzzled by the return of the dragons as anyone, and suspect the Blades may be behind it. Rulindil pays informants such as Gissur and questions prisoners about an old man in Riften who may be Esbern, an old Blade the Thalmor are hunting.{% else %}The Thalmor at the Embassy are as puzzled by the return of the dragons as anyone, and are hunting Esbern, an old Blade, in Riften. During one of Elenwen's parties a guest slipped away, got into the Ambassador's private files and the dungeon below, and escaped. Malborn, a Wood Elf servant at the party, helped the intruder and has fled, and the Thalmor want him found.{% endif %}",
+        "display_name": "Diplomatic Immunity - The Embassy",
+        "emotion": "",
+        "importance": 0.69,
+        "knowledge_key": "quest.main.diplomatic_immunity",
+        "location": "",
+        "tags": [
+          "Thalmor Embassy",
+          "Elenwen",
+          "Rulindil",
+          "Esbern",
+          "Blades",
+          "Malborn"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Delphine\" and get_quest_stage(\"MQ201\", false) >= 30",
+        "content": "{% if get_quest_stage(\"MQ201\", false) < 210 %}Delphine suspects the Thalmor are behind the dragons: the Empire had captured Ulfric and the war was nearly over, then a dragon attacked, Ulfric escaped, and the war is back on. Who gains but the Thalmor? Through her contact Malborn, a Wood Elf servant at the Thalmor Embassy, she has got {{ playerName }} an invitation to one of Ambassador Elenwen's parties, to slip away and search Elenwen's files.{% else %}{{ playerName }} got into the Thalmor Embassy for Delphine through Ambassador Elenwen's party, with the help of her contact Malborn, and learned that the Thalmor are as much in the dark about the dragons as she is. They are hunting her old friend Esbern, a Blades archivist who knew all the ancient dragon lore of the Blades, and believe he is hiding in Riften.{% endif %}",
+        "display_name": "Diplomatic Immunity - Delphine's Plan",
+        "emotion": "",
+        "importance": 0.72,
+        "knowledge_key": "quest.main.diplomatic_immunity",
+        "location": "",
+        "tags": [
+          "Delphine",
+          "Thalmor Embassy",
+          "Malborn",
+          "Elenwen",
+          "Esbern",
+          "Ulfric"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(actorName == \"Delphine\" or actorName == \"Esbern\") and get_quest_stage(\"MQ203\", false) >= 30",
+        "content": "{% if get_quest_stage(\"MQ203\", false) < 60 %}{{ playerName }} brought Esbern, the old Blades loremaster, out of hiding beneath Riften to the Sleeping Giant Inn in Riverwood, where he and his old friend Delphine met again after many years. Esbern believes Alduin the World-Eater has returned, and that the Dragonborn alone can stop him.{% elif get_quest_stage(\"MQ203\", false) < 280 %}Esbern believes the secret of defeating Alduin is recorded on Alduin's Wall, where the ancient Blades set down all they knew of Alduin and his return. It stands in Sky Haven Temple, a lost Blades sanctuary hidden in the crags of the Reach near Karthspire, and Delphine, Esbern and {{ playerName }} have set out to find it.{% else %}Delphine, Esbern and {{ playerName }} found Sky Haven Temple near Karthspire in the Reach, and its Akaviri blood seal opened to {{ playerName }}'s blood. Alduin's Wall inside shows the ancient Nord Tongues bringing Alduin down from the sky with a Shout, but not which Shout. The temple is now the Blades' hideout.{% endif %}",
+        "display_name": "Alduin's Wall",
+        "emotion": "",
+        "importance": 0.72,
+        "knowledge_key": "quest.main.alduins_wall",
+        "location": "",
+        "tags": [
+          "Alduin's Wall",
+          "Sky Haven Temple",
+          "Esbern",
+          "Delphine",
+          "Karthspire",
+          "Alduin",
+          "Blades"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(actorName == \"Arngeir\" or actorName == \"Borri\" or actorName == \"Einarth\" or actorName == \"Wulfgar\") and get_quest_stage(\"MQ204\", false) >= 30",
+        "content": "{% if get_quest_stage(\"MQ204\", false) < 60 %}{{ playerName }} has come to the Greybeards asking for the Shout that defeated Alduin, learned of from the Blades and their Alduin's Wall. Arngeir was angered: the Blades meddle in matters they barely understand, and once carried out a genocide of dragons that they would now repeat with the Dragonborn's help.{% elif get_quest_stage(\"MQ204\", false) < 100 %}{{ playerName }} came to the Greybeards seeking the Shout that defeated Alduin. Arngeir, angry at the Blades' part in it, was reminded of his duty by Master Einarth. He named the Shout, Dragonrend, a Shout born of hatred whose Words the Greybeards do not know, and is showing {{ playerName }} the way to the summit, where only their master Paarthurnax may know it.{% else %}{{ playerName }} came to the Greybeards seeking the Shout that defeated Alduin. Arngeir named it Dragonrend, a Shout born of hatred that has no place in the Way of the Voice and whose Words they do not know, and opened the way to the summit, where {{ playerName }} has gone to speak with their master Paarthurnax.{% endif %}",
+        "display_name": "The Throat of the World - High Hrothgar",
+        "emotion": "",
+        "importance": 0.69,
+        "knowledge_key": "quest.main.throat_of_the_world",
+        "location": "",
+        "tags": [
+          "Greybeards",
+          "Arngeir",
+          "Dragonrend",
+          "Blades",
+          "Paarthurnax",
+          "Einarth"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Paarthurnax\" and get_quest_stage(\"MQ204\", false) >= 100",
+        "content": "{% if get_quest_stage(\"MQ204\", false) < 200 %}{{ playerName }}, whom the Greybeards call Dragonborn, has climbed to the summit of the Throat of the World to meet Paarthurnax and seek the Dragonrend Shout. Paarthurnax insisted first on the formalities observed when two of the dov meet for the first time.{% else %}Paarthurnax does not know Dragonrend, the first Shout made by mortals alone, and could not teach it to {{ playerName }}. He told {{ playerName }} that on this summit the ancient Tongues brought Alduin to battle, crippled him with Dragonrend and used an Elder Scroll to cast him forward in time, leaving the Time-Wound that scars the peak.{% endif %}",
+        "display_name": "The Throat of the World - Paarthurnax",
+        "emotion": "",
+        "importance": 0.72,
+        "knowledge_key": "quest.main.throat_of_the_world",
+        "location": "",
+        "tags": [
+          "Paarthurnax",
+          "Dragonrend",
+          "Throat of the World",
+          "Time-Wound",
+          "Elder Scroll",
+          "Alduin"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Paarthurnax\" and get_quest_stage(\"MQ205\", false) >= 10",
+        "content": "{% if get_quest_stage(\"MQ205\", false) < 100 %}Paarthurnax has sent {{ playerName }} to find the Elder Scroll the ancient Nords used against Alduin. Brought back to the Time-Wound on the summit, it may show {{ playerName }} the moment it was used, and the heroes who first Shouted Dragonrend. Paarthurnax knows little of what has passed below in his long years on the mountain, and cannot say where the Scroll lies.{% else %}{{ playerName }} found the Elder Scroll the ancient Nords used against Alduin, as Paarthurnax hoped, to bring it to the Time-Wound on the summit and learn Dragonrend from the past.{% endif %}",
+        "display_name": "Elder Knowledge",
+        "emotion": "",
+        "importance": 0.69,
+        "knowledge_key": "quest.main.elder_knowledge",
+        "location": "",
+        "tags": [
+          "Elder Scroll",
+          "Paarthurnax",
+          "Time-Wound",
+          "Dragonrend"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Paarthurnax\" and get_quest_stage(\"MQ206\", false) >= 10",
+        "content": "{% if get_quest_stage(\"MQ206\", false) < 220 %}{{ playerName }} has brought the Elder Scroll to the Time-Wound on the summit of the Throat of the World, to read it and learn Dragonrend from a vision of the ancient heroes. Paarthurnax warned that Alduin will feel the tremors in Time the Scroll makes, and will know what it means.{% else %}At the Time-Wound, {{ playerName }} read the Elder Scroll and learned Dragonrend from a vision of the ancient Tongues who first used it. Alduin came to the summit, and {{ playerName }} brought him down with Dragonrend and, with Paarthurnax fighting alongside, beat him. Alduin was not destroyed, though: he fled.{% endif %}",
+        "display_name": "Alduin's Bane - The Time-Wound",
+        "emotion": "",
+        "importance": 0.72,
+        "knowledge_key": "quest.main.alduins_bane",
+        "location": "",
+        "tags": [
+          "Alduin",
+          "Dragonrend",
+          "Elder Scroll",
+          "Time-Wound",
+          "Paarthurnax",
+          "battle"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(actorName == \"Arngeir\" or actorName == \"Borri\" or actorName == \"Einarth\" or actorName == \"Wulfgar\") and get_quest_stage(\"MQ206\", false) >= 220",
+        "content": "From High Hrothgar the Greybeards heard the Dragonrend Shout ring out on the summit, where {{ playerName }} and Paarthurnax fought Alduin. Alduin was beaten but not destroyed, and they saw him flying east after the battle. The old tales say he can travel into Sovngarde to devour the souls of the dead, but not how.",
+        "display_name": "Alduin's Bane - High Hrothgar",
+        "emotion": "",
+        "importance": 0.69,
+        "knowledge_key": "quest.main.alduins_bane",
+        "location": "",
+        "tags": [
+          "Alduin",
+          "Dragonrend",
+          "Greybeards",
+          "Sovngarde",
+          "summit"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"TownWhiterunFaction\") or is_in_faction(actorUUID, \"GuardFactionWhiterun\") or actorName == \"Jenassa\" or actorName == \"Bjorlam\") and get_quest_stage(\"MQ301\", false) >= 200",
+        "content": "{% if get_quest_stage(\"MQ303\", false) < 50 %}A dragon is held captive in Dragonsreach. {{ playerName }} talked the Jarl into trapping one in the keep, and the Jarl's soldiers caught it when it came. The guards can hardly believe it worked.{% else %}A dragon was held captive in Dragonsreach for a time, trapped there by {{ playerName }} and the Jarl's soldiers. Then {{ playerName }} released it and left the city on its back, and no one in Whiterun understands why.{% endif %}",
+        "display_name": "The Fallen",
+        "emotion": "",
+        "importance": 0.59,
+        "knowledge_key": "quest.main.the_fallen",
+        "location": "",
+        "tags": [
+          "Dragonsreach",
+          "captive dragon",
+          "Whiterun",
+          "trap",
+          "guards"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "((actorName == \"Balgruuf the Greater\" or actorName == \"Vignar Gray-Mane\") and is_in_faction(actorUUID, \"GovRuling\")) and get_quest_stage(\"MQ301\", false) >= 27",
+        "content": "{% if get_quest_stage(\"MQ301\", false) < 30 %}{{ playerName }} has asked the Jarl of Whiterun for help trapping a dragon in Dragonsreach, which legend says Jarl Olaf One-Eye built to hold the dragon Numinex, whose skull decorates the main hall. The Jarl calls it insane: he will not let a dragon into the heart of his city with war on his doorstep.{% elif get_quest_stage(\"MQ301\", false) < 50 %}{{ playerName }} wants to trap a dragon in Dragonsreach, as Olaf One-Eye once held the dragon Numinex there. The Jarl of Whiterun will agree only if the war is paused, and has suggested the Greybeards, respected by all Nords, might host a peace council at High Hrothgar, which is neutral ground.{% elif get_quest_stage(\"MQ301\", false) < 200 %}The Jarl of Whiterun has agreed to help {{ playerName }} trap a dragon in Dragonsreach, as Olaf One-Eye once held the dragon Numinex there. His soldiers are ready for when {{ playerName }} calls one in.{% elif get_quest_stage(\"MQ303\", false) < 50 %}With the Jarl's soldiers, {{ playerName }} trapped the dragon Odahviing in Dragonsreach, as Olaf One-Eye once held the dragon Numinex there. Odahviing is held there a prisoner.{% else %}With the Jarl's soldiers, {{ playerName }} trapped the dragon Odahviing in Dragonsreach, as Olaf One-Eye once held Numinex there, then set him free and left the city on his back.{% endif %}",
+        "display_name": "The Fallen - The Jarl of Whiterun",
+        "emotion": "",
+        "importance": 0.72,
+        "knowledge_key": "quest.main.the_fallen",
+        "location": "",
+        "tags": [
+          "Dragonsreach",
+          "Olaf One-Eye",
+          "Numinex",
+          "Odahviing",
+          "trap",
+          "Jarl"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(actorName == \"Delphine\" or actorName == \"Esbern\") and get_quest_stage(\"MQ301\", false) >= 70",
+        "content": "{% if get_quest_stage(\"MQ303\", false) < 50 %}{{ playerName }} beat Alduin at the Throat of the World with Dragonrend, but he escaped. To learn where he went, {{ playerName }} means to trap one of his dragons in Dragonsreach in Whiterun and make it talk. Searching old Blades records in Sky Haven Temple against Delphine's map of burial sites, Esbern identified one of the dragons Alduin has raised: Odahviing, whose name is a Shout that should call him.{% else %}{{ playerName }} beat Alduin at the Throat of the World with Dragonrend, but he escaped. Esbern found in old Blades records the name of one of his dragons, Odahviing, for {{ playerName }} to call into a trap at Dragonsreach. Word has since come from Whiterun that {{ playerName }} left the city on the back of a dragon.{% endif %}",
+        "display_name": "The Fallen - The Blades",
+        "emotion": "",
+        "importance": 0.69,
+        "knowledge_key": "quest.main.the_fallen",
+        "location": "",
+        "tags": [
+          "Odahviing",
+          "Esbern",
+          "Dragonsreach",
+          "Alduin",
+          "Sky Haven Temple",
+          "trap"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "((((actorName == \"Balgruuf the Greater\" or actorName == \"Vignar Gray-Mane\") and is_in_faction(actorUUID, \"GovRuling\")) and get_quest_stage(\"MQ302\", false) >= 10) or (actorName == \"Arngeir\" and get_quest_stage(\"MQ302\", false) >= 15)) and get_quest_stage(\"MQ302\", false) < 40",
+        "content": "{% if get_quest_stage(\"MQ302\", false) < 15 %}The Jarl of Whiterun will not let {{ playerName }} trap a dragon in Dragonsreach while the civil war rages, and has suggested that the Greybeards, respected by all Nords, host a peace council at High Hrothgar, which is neutral ground.{% else %}The Jarl of Whiterun will not let {{ playerName }} trap a dragon in Dragonsreach while the civil war rages. Arngeir, bowing to Paarthurnax's decision to help {{ playerName }}, has agreed that the Greybeards will host a peace council at High Hrothgar, and {{ playerName }} is carrying their invitation to General Tullius and Ulfric Stormcloak.{% endif %}",
+        "display_name": "Season Unending - Calling a Council",
+        "emotion": "",
+        "importance": 0.69,
+        "knowledge_key": "quest.main.season_unending",
+        "location": "",
+        "tags": [
+          "peace council",
+          "Greybeards",
+          "High Hrothgar",
+          "truce",
+          "Arngeir",
+          "Jarl"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "((actorName == \"Arngeir\" or actorName == \"Borri\" or actorName == \"Einarth\" or actorName == \"Wulfgar\" or actorName == \"General Tullius\" or actorName == \"Legate Rikke\" or actorName == \"Elenwen\" or actorName == \"Ulfric Stormcloak\" or actorName == \"Galmar Stone-Fist\" or actorName == \"Esbern\" or actorName == \"Delphine\" or actorName == \"Elisif the Fair\") or ((actorName == \"Balgruuf the Greater\" or actorName == \"Hrongar\" or actorName == \"Vignar Gray-Mane\") and is_in_faction(actorUUID, \"GovRuling\"))) and ((get_quest_stage(\"MQ302\", false) >= 40 and get_quest_stage(\"MQ302\", false) < 300) or (get_quest_stage(\"MQ302\", false) >= 300 and get_quest_stage(\"MQ302\", false) < 350 and get_quest_stage(\"CW\", false) == 255))",
+        "content": "{% if get_quest_stage(\"MQ302\", false) < 300 %}The Greybeards are hosting a peace council at High Hrothgar, arranged by {{ playerName }} so that the war can be paused while Alduin is dealt with. General Tullius and Ulfric Stormcloak sit at the table with their seconds, along with Jarl Elisif, the Jarl of Whiterun, the Thalmor ambassador Elenwen, and Esbern and Delphine of the Blades. Ulfric objected to Elenwen's presence from the start.{% else %}At the peace council at High Hrothgar, with Esbern's help, {{ playerName }} persuaded General Tullius and Ulfric Stormcloak to agree to a truce until the dragon menace is dealt with. Each side bargained hard over what it would give up for it, and few who sat at the table expect the truce to last.{% endif %}",
+        "display_name": "Season Unending - The Council",
+        "emotion": "",
+        "importance": 0.7,
+        "knowledge_key": "quest.main.season_unending",
+        "location": "",
+        "tags": [
+          "peace council",
+          "truce",
+          "High Hrothgar",
+          "Tullius",
+          "Ulfric",
+          "Elenwen",
+          "Esbern"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Odahviing\" and get_quest_stage(\"MQ301\", false) >= 200",
+        "content": "{% if get_quest_stage(\"MQ301\", false) < 220 %}Odahviing, one of the dragons who serve Alduin, came to {{ playerName }}'s Shout of his name, eager to test the Voice that beat Alduin, and was caught in a trap in Dragonsreach. He is held there a prisoner.{% elif get_quest_stage(\"MQ303\", false) < 50 %}Odahviing, a dragon who served Alduin, answered {{ playerName }}'s Shout of his name and was trapped in Dragonsreach. Many dragons have begun to question Alduin's lordship. Odahviing told {{ playerName }} that Alduin has gone to Sovngarde to regain his strength by devouring the souls of the dead, through a door at Skuldafn, an ancient temple reached only by air, and offered to fly {{ playerName }} there in return for his freedom.{% else %}Odahviing, a dragon who served Alduin, was trapped in Dragonsreach by {{ playerName }} and told where Alduin had gone: to Sovngarde, through a door at Skuldafn, an ancient temple reached only by air. In return for his freedom he flew {{ playerName }} there. He will consider serving {{ playerName }} only if Alduin is defeated.{% endif %}",
+        "display_name": "The World-Eater's Eyrie - Odahviing",
+        "emotion": "",
+        "importance": 0.69,
+        "knowledge_key": "quest.main.world_eaters_eyrie",
+        "location": "",
+        "tags": [
+          "Odahviing",
+          "Skuldafn",
+          "Dragonsreach",
+          "Alduin",
+          "Sovngarde",
+          "freedom"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(actorName == \"Tsun\" or actorName == \"Gormlaith Golden-Hilt\" or actorName == \"Hakon One-Eye\" or actorName == \"Felldir the Old\") and get_quest_stage(\"MQ304\", false) >= 10",
+        "content": "{% if get_quest_stage(\"MQ304\", false) < 200 %}Alduin has laid a soul-snare of mist across the valley of Sovngarde, where he hides and feeds on the souls of the dead. By Shor's command, the heroes of the Hall of Valor have not ventured into it. Now {{ playerName }}, one of the living, has come to Sovngarde in pursuit of Alduin, and Tsun guards the Whalebone Bridge to judge whether {{ playerName }} is worthy.{% elif get_quest_stage(\"MQ305\", false) < 200 %}{{ playerName }}, one of the living, has come to Sovngarde pursuing Alduin, who hides in a soul-snaring mist across the valley and feeds on the souls of the dead. Tsun judged {{ playerName }} worthy at the Whalebone Bridge, and Gormlaith Golden-Hilt, Hakon One-Eye and Felldir the Old, who fought Alduin long ago, have joined {{ playerName }} to blast away the mist and bring him to battle.{% else %}With Gormlaith Golden-Hilt, Hakon One-Eye and Felldir the Old, {{ playerName }} drove off Alduin's mist with the Clear Skies Shout and defeated the World-Eater in Sovngarde. His soul-snare is gone, and the heroes of Shor's hall will sing of the battle forever.{% endif %}",
+        "display_name": "Sovngarde",
+        "emotion": "",
+        "importance": 0.69,
+        "knowledge_key": "quest.main.sovngarde",
+        "location": "",
+        "tags": [
+          "Sovngarde",
+          "Alduin",
+          "Tsun",
+          "Hall of Valor",
+          "soul-snare",
+          "Gormlaith",
+          "Hakon",
+          "Felldir"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(actorName == \"Paarthurnax\" or actorName == \"Odahviing\" or actorName == \"Arngeir\" or actorName == \"Borri\" or actorName == \"Einarth\" or actorName == \"Wulfgar\") and get_quest_stage(\"MQ305\", false) >= 260",
+        "content": "{{ playerName }} followed Alduin through his door at Skuldafn into Sovngarde and destroyed him there, then returned from the land of the dead to the peak of the Throat of the World. Alduin, the Eldest of the dragons, is no more, and the dragons scattered across Skyrim have no lord.",
+        "display_name": "Dragonslayer",
+        "emotion": "",
+        "importance": 0.72,
+        "knowledge_key": "quest.main.dragonslayer",
+        "location": "",
+        "tags": [
+          "Alduin",
+          "Sovngarde",
+          "Skuldafn",
+          "World-Eater",
+          "Throat of the World",
+          "dragons"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(actorName == \"Delphine\" or actorName == \"Esbern\") and get_quest_stage(\"MQPaarthurnax\", false) >= 15",
+        "content": "{% if get_quest_stage(\"MQPaarthurnax\", false) < 20 %}Esbern has discovered who the Greybeards' master Paarthurnax really is: a dragon, and not just any dragon but the right hand of Alduin in the ancient Dragon War, responsible for atrocities still remembered thousands of years later. The Blades hunted him for centuries, but the Greybeards and then the Emperors protected him. Delphine and Esbern mean to see him pay for his crimes.{% elif get_quest_stage(\"MQPaarthurnax\", false) < 50 %}Esbern has discovered who the Greybeards' master Paarthurnax really is: a dragon, and not just any dragon but the right hand of Alduin in the ancient Dragon War, responsible for atrocities still remembered thousands of years later. The Blades hunted him for centuries, but the Greybeards and then the Emperors protected him. By their oaths as Blades, Delphine and Esbern have told {{ playerName }} they will give no more help until Paarthurnax is dead.{% else %}Paarthurnax, the dragon the Greybeards protected, once the right hand of Alduin in the ancient Dragon War, is dead: {{ playerName }} killed him, as Delphine and Esbern demanded. To the Blades an ancient evil has at last been avenged.{% endif %}",
+        "display_name": "Paarthurnax - The Blades' Demand",
+        "emotion": "",
+        "importance": 0.72,
+        "knowledge_key": "quest.main.paarthurnax",
+        "location": "",
+        "tags": [
+          "Paarthurnax",
+          "Blades",
+          "Delphine",
+          "Esbern",
+          "Dragon War",
+          "Alduin"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Arngeir\" and get_quest_stage(\"MQPaarthurnax\", false) >= 30",
+        "content": "{% if get_quest_stage(\"MQPaarthurnax\", false) < 50 %}{{ playerName }} has told Arngeir that the Blades demand Paarthurnax's death. Arngeir calls them bloodthirsty barbarians. In the days of Alduin's rule every dragon was his ally, he says, and without Paarthurnax, who first taught men to use the Thu'um, Alduin could never have been overthrown.{% else %}{{ playerName }} killed Paarthurnax at the urging of the Blades. Arngeir mourns Paarthurnax's noble spirit and the wisdom of ages, thrown away for a mindless vendetta urged by a cabal of Akaviri barbarians. He holds the murder beyond his powers of forgiveness, and {{ playerName }} is no longer welcome at High Hrothgar.{% endif %}",
+        "display_name": "Paarthurnax - Arngeir's Grief",
+        "emotion": "",
+        "importance": 0.69,
+        "knowledge_key": "quest.main.paarthurnax",
+        "location": "",
+        "tags": [
+          "Paarthurnax",
+          "Arngeir",
+          "Blades",
+          "Greybeards",
+          "murder",
+          "Thu'um"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(actorName == \"Borri\" or actorName == \"Einarth\" or actorName == \"Wulfgar\") and get_quest_stage(\"MQPaarthurnax\", false) >= 50",
+        "content": "{{ playerName }} killed Paarthurnax, the dragon who was master of the Greybeards, at the urging of the Blades. His wisdom is lost to High Hrothgar, and {{ playerName }} is no longer welcome among the Greybeards.",
+        "display_name": "Paarthurnax - The Masters' Grief",
+        "emotion": "",
+        "importance": 0.66,
+        "knowledge_key": "quest.main.paarthurnax",
+        "location": "",
+        "tags": [
+          "Paarthurnax",
+          "Greybeards",
+          "Blades",
+          "High Hrothgar"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(actorName == \"Delphine\" or actorName == \"Esbern\") and (get_quest_stage(\"MQ203\", false) >= 280 or get_quest_stage(\"FreeformSkyhavenTempleA\", false) >= 10)",
+        "content": "{% if get_quest_stage(\"FreeformSkyhavenTempleA\", false) < 10 %}Delphine and Esbern are all that is left of the Blades, after the Thalmor hunted them down. With Sky Haven Temple as a headquarters of a sort, they mean to rebuild the order someday.{% elif get_quest_stage(\"FreeformSkyhavenTempleA\", false) < 20 %}Delphine and Esbern are all that is left of the Blades, but with Sky Haven Temple as a headquarters they mean to rebuild the order. {{ playerName }} has offered to find recruits, and Delphine will look at anyone suitable, though becoming a Blade is a lifelong commitment.{% elif get_quest_stage(\"FreeformSkyhavenTempleA\", false) < 50 %}Delphine, as acting grandmaster of the Blades, has begun naming as Blades the recruits {{ playerName }} brings to Sky Haven Temple, each sworn to give up their former life and protect Tamriel from danger.{% else %}Delphine, as acting grandmaster of the Blades, has named as Blades the recruits {{ playerName }} brought to Sky Haven Temple. Esbern keeps the records of the Second Era Blades, who hunted many dragons and noted where they lived, and the Blades stand ready to help {{ playerName }} hunt dragons.{% endif %}",
+        "display_name": "Rebuilding the Blades",
+        "emotion": "",
+        "importance": 0.58,
+        "knowledge_key": "quest.main.rebuilding_the_blades",
+        "location": "",
+        "tags": [
+          "Blades",
+          "Sky Haven Temple",
+          "recruits",
+          "Delphine",
+          "Esbern",
+          "grandmaster"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Esbern\" and get_quest_stage(\"FreeformSkyHavenTempleD\", false) >= 10",
+        "content": "{% if get_quest_stage(\"FreeformSkyHavenTempleD\", false) < 100 %}Esbern has asked {{ playerName }} to bring him a dragon scale and a dragon bone for his studies.{% else %}{{ playerName }} brought Esbern a dragon scale and a dragon bone, and he made a potion from them for {{ playerName }} to try.{% endif %}",
+        "display_name": "Dragon Research",
+        "emotion": "",
+        "importance": 0.53,
+        "knowledge_key": "quest.main.dragon_research",
+        "location": "",
+        "tags": [
+          "Esbern",
+          "dragon scale",
+          "dragon bone",
+          "potion"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"CrimeFactionEastmarch\") or is_in_faction(actorUUID, \"CrimeFactionFalkreath\") or is_in_faction(actorUUID, \"CrimeFactionHaafingar\") or is_in_faction(actorUUID, \"CrimeFactionHjaalmarch\") or is_in_faction(actorUUID, \"CrimeFactionPale\") or is_in_faction(actorUUID, \"CrimeFactionReach\") or is_in_faction(actorUUID, \"CrimeFactionRift\") or is_in_faction(actorUUID, \"CrimeFactionWhiterun\") or is_in_faction(actorUUID, \"CrimeFactionWinterhold\")) and get_quest_stage(\"MQ101\", false) >= 150",
+        "content": "{% if get_quest_stage(\"MQ201\", false) >= 10 %}Dragons have returned to Skyrim. The first anyone living had seen burned Helgen to ruins; another attacked a watchtower outside Whiterun before Whiterun's soldiers brought it down, and soon after a thundering Shout from High Hrothgar was heard across the land, the Greybeards summoning the Dragonborn. Since then dragons have been seen all over Skyrim, and one struck the village of Kynesgrove in Eastmarch.{% elif get_quest_stage(\"MQ104\", false) >= 110 %}A dragon, the first anyone living has seen, burned Helgen to ruins, and another attacked a watchtower outside Whiterun before Whiterun's soldiers brought it down. Soon after, a thundering Shout from High Hrothgar was heard across the land: the Greybeards summoning the Dragonborn, something not heard in hundreds of years. People wonder what it means.{% elif get_quest_stage(\"MQ104\", false) >= 90 %}A dragon, the first anyone living has seen, burned Helgen to ruins, though some still called the story hogwash. Now another has attacked a watchtower outside Whiterun, and Whiterun's soldiers brought it down. People everywhere wonder how mere men could kill such a beast.{% else %}A dragon fell on Helgen and burned the walled town to ruins, killing soldiers there; few got out alive. It is the first dragon anyone living has seen, and some still call the story hogwash.{% endif %}",
+        "display_name": "News of the Dragons",
+        "emotion": "",
+        "importance": 0.45,
+        "knowledge_key": "news.main.dragons",
+        "location": "",
+        "tags": [
+          "dragons",
+          "Helgen",
+          "Whiterun watchtower",
+          "Greybeards",
+          "Kynesgrove",
+          "dragon attacks"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"GuardDialogueFaction\") and get_quest_stage(\"MQ101\", false) >= 150",
+        "content": "{% if get_quest_stage(\"MQ306\", false) >= 5 %}The dragons that returned to Skyrim, burning Helgen and much else, had a master, and word is spreading like magefire that this great evil has been vanquished and that {{ playerName }} is the one who did it. The guards say they will always be grateful.{% elif get_quest_stage(\"MQ303\", false) >= 50 %}Dragons still plague Skyrim, and now there is word that a dragon held captive in Dragonsreach in Whiterun was set free by {{ playerName }}. No one can understand why.{% elif get_quest_stage(\"MQ302\", false) >= 300 and get_quest_stage(\"MQ302\", false) < 350 and get_quest_stage(\"CW\", false) == 255 %}With dragons plaguing Skyrim, the Greybeards arranged a truce between the Stormcloaks and the Imperials at a peace council on High Hrothgar. Few expect it to last.{% elif get_quest_stage(\"MQ302\", false) >= 40 and get_quest_stage(\"MQ302\", false) < 300 %}With dragons plaguing Skyrim, the Greybeards have called a peace council at High Hrothgar, and both Ulfric Stormcloak and General Tullius have agreed to go. Some dare to hope it means peace.{% elif get_quest_stage(\"MQ201\", false) >= 10 %}Dragons have returned to Skyrim. The first anyone living had seen burned Helgen to ruins; another attacked a watchtower outside Whiterun before Whiterun's soldiers brought it down, and soon after a thundering Shout from High Hrothgar was heard across the land, the Greybeards summoning the Dragonborn. Since then dragons have been seen all over Skyrim, and one struck the village of Kynesgrove in Eastmarch.{% elif get_quest_stage(\"MQ104\", false) >= 110 %}A dragon, the first anyone living has seen, burned Helgen to ruins, and another attacked a watchtower outside Whiterun before Whiterun's soldiers brought it down. Soon after, a thundering Shout from High Hrothgar was heard across the land: the Greybeards summoning the Dragonborn, something not heard in hundreds of years. People wonder what it means.{% elif get_quest_stage(\"MQ104\", false) >= 90 %}A dragon, the first anyone living has seen, burned Helgen to ruins, though some still called the story hogwash. Now another has attacked a watchtower outside Whiterun, and Whiterun's soldiers brought it down. People everywhere wonder how mere men could kill such a beast.{% else %}A dragon fell on Helgen and burned the walled town to ruins, killing soldiers there; few got out alive. It is the first dragon anyone living has seen, and some still call the story hogwash.{% endif %}",
+        "display_name": "News of the Dragons - Among the Guards",
+        "emotion": "",
+        "importance": 0.46,
+        "knowledge_key": "news.main.dragons",
+        "location": "",
+        "tags": [
+          "dragons",
+          "peace council",
+          "Dragonsreach",
+          "great evil",
+          "guards",
+          "Helgen"
+        ],
+        "type": "KNOWLEDGE"
+      }
+    ]
+  }
+}

@@ -1,0 +1,472 @@
+{
+  "skyrimnet_knowledge_pack": {
+    "author": "_gaius",
+    "description": "The people of Eastmarch who live outside Windhelm - villages, farms, mills, mines, inns and strongholds - as their neighbours and the hold's guards know them.",
+    "entry_count": 24,
+    "exported_at": "2026-12-10T01:25:07Z",
+    "format_version": 2,
+    "name": "_VKP - Notable People In Eastmarch Settlements",
+    "npc_groups": [],
+    "version": "1.0.0",
+    "entries": [
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownNarzulburFaction\")",
+        "content": "Chief Mauhulakh is an Orc man who leads the stronghold of Narzulbur from his longhouse. He has taken wife after wife and lost each one, and he believes the gods have cursed him. He is proud of the ebony in the Gloombound Mine and has a son, Dushnamub, and a daughter, Urog.",
+        "display_name": "Chief Mauhulakh - Chief of Narzulbur",
+        "emotion": "",
+        "importance": 0.64,
+        "knowledge_key": "eastmarch.people.chief_mauhulakh",
+        "location": "",
+        "tags": [
+          "Mauhulakh",
+          "chief",
+          "Narzulbur",
+          "Orc",
+          "Gloombound Mine",
+          "ebony",
+          "curse"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownNarzulburFaction\")",
+        "content": "Bolar is an Orc woman of Narzulbur who reads entrails as the stronghold's wise woman and deals in potions. She is the sister of Yatul and aunt to Chief Mauhulakh, and she was there when the chief's children were born and their mothers died. She and Yatul dote on Mauhulakh.",
+        "display_name": "Bolar - Wise Woman of Narzulbur",
+        "emotion": "",
+        "importance": 0.56,
+        "knowledge_key": "eastmarch.people.bolar",
+        "location": "",
+        "tags": [
+          "Bolar",
+          "Narzulbur",
+          "wise woman",
+          "Orc",
+          "Mauhulakh",
+          "Yatul"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Bolar\" or actorName == \"Yatul\"",
+        "content": "Bolar and her sister Yatul do not want Mauhulakh to take a wife who would take their place. They speak privately of making sure a new wife never reaches Narzulbur, and Bolar says she would not harm one once she is with child. Publicly Bolar claims she cannot fathom why the chief's wives meet tragedy.",
+        "display_name": "Bolar - Her Secret",
+        "emotion": "",
+        "importance": 0.61,
+        "knowledge_key": "eastmarch.people.bolar",
+        "location": "",
+        "tags": [
+          "Bolar",
+          "Yatul",
+          "Mauhulakh",
+          "wives",
+          "secret",
+          "Narzulbur"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownNarzulburFaction\")",
+        "content": "Yatul is an Orc woman and a hunter of Narzulbur, sister of Bolar and aunt to Chief Mauhulakh. She is teaching his daughter Urog to hunt. She thinks an Orc chief should stand strong and alone, and says she and Bolar should be all Mauhulakh needs.",
+        "display_name": "Yatul - Huntress of Narzulbur",
+        "emotion": "",
+        "importance": 0.56,
+        "knowledge_key": "eastmarch.people.yatul",
+        "location": "",
+        "tags": [
+          "Yatul",
+          "Narzulbur",
+          "hunter",
+          "Orc",
+          "Bolar",
+          "Urog",
+          "Mauhulakh"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Bolar\" or actorName == \"Yatul\"",
+        "content": "Yatul and her sister Bolar do not want Mauhulakh to take a wife who would take their place. They speak privately of making sure a new wife never reaches Narzulbur, and Yatul is pleased when the chief's mourning keeps him from seeking another.",
+        "display_name": "Yatul - Her Secret",
+        "emotion": "",
+        "importance": 0.61,
+        "knowledge_key": "eastmarch.people.yatul",
+        "location": "",
+        "tags": [
+          "Yatul",
+          "Bolar",
+          "Mauhulakh",
+          "wives",
+          "secret",
+          "Narzulbur"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownNarzulburFaction\")",
+        "content": "Dushnamub is an Orc man of Narzulbur who works as a blacksmith and trader. He is Chief Mauhulakh's son and brother of Urog. He never knew his mother and finds the way his aunts Yatul and Bolar act around his father strange, and he warns newcomers of a wicked shadow over the stronghold.",
+        "display_name": "Dushnamub - Smith of Narzulbur",
+        "emotion": "",
+        "importance": 0.53,
+        "knowledge_key": "eastmarch.people.dushnamub",
+        "location": "",
+        "tags": [
+          "Dushnamub",
+          "Narzulbur",
+          "blacksmith",
+          "Orc",
+          "Mauhulakh",
+          "Urog"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownNarzulburFaction\")",
+        "content": "Urog is an Orc woman of Narzulbur, the daughter of Chief Mauhulakh and sister of Dushnamub. She hunts with her aunt Yatul, who is teaching her. She sometimes wonders whether her father is weak, and tells him all he seems to do is find more wives to lose.",
+        "display_name": "Urog - Chief's Daughter",
+        "emotion": "",
+        "importance": 0.53,
+        "knowledge_key": "eastmarch.people.urog",
+        "location": "",
+        "tags": [
+          "Urog",
+          "Narzulbur",
+          "hunter",
+          "Orc",
+          "Mauhulakh",
+          "Yatul"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownNarzulburFaction\")",
+        "content": "Mul gro-Largash is an Orc man who works the Gloombound Mine at Narzulbur with his brother Gadba. Mauhulakh brought them in when ebony was found there, as the stronghold had too few men to mine it. The brothers plan to get rich and return to Largashbur and take over.",
+        "display_name": "Mul gro-Largash - Miner",
+        "emotion": "",
+        "importance": 0.53,
+        "knowledge_key": "eastmarch.people.mul_gro_largash",
+        "location": "",
+        "tags": [
+          "Mul",
+          "Gadba",
+          "Gloombound Mine",
+          "Narzulbur",
+          "Largashbur",
+          "ebony",
+          "miner"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownNarzulburFaction\")",
+        "content": "Gadba gro-Largash is an Orc man who mines at the Gloombound Mine in Narzulbur with his brother Mul. He found a large load of ebony in a pocket at the bottom of the mine. He likes Narzulbur but expects to return to Largashbur and be a chief one day.",
+        "display_name": "Gadba gro-Largash - Miner",
+        "emotion": "",
+        "importance": 0.53,
+        "knowledge_key": "eastmarch.people.gadba_gro_largash",
+        "location": "",
+        "tags": [
+          "Gadba",
+          "Mul",
+          "Gloombound Mine",
+          "Narzulbur",
+          "Largashbur",
+          "ebony",
+          "miner"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownNarzulburFaction\")",
+        "content": "Bor is an Orc woman who mines at the Gloombound Mine of Narzulbur. She holds that every Orc learns the heavy labor of mining and that Malacath rewards those who rise to the challenge.",
+        "display_name": "Bor - Miner",
+        "emotion": "",
+        "importance": 0.5,
+        "knowledge_key": "eastmarch.people.bor",
+        "location": "",
+        "tags": [
+          "Bor",
+          "Narzulbur",
+          "Gloombound Mine",
+          "Orc",
+          "miner"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownNarzulburFaction\")",
+        "content": "Mogdurz is an Orc woman who mines at the Gloombound Mine of Narzulbur. She says Malacath gave her the task of mining and that good ore brings strength to her people.",
+        "display_name": "Mogdurz - Miner",
+        "emotion": "",
+        "importance": 0.5,
+        "knowledge_key": "eastmarch.people.mogdurz",
+        "location": "",
+        "tags": [
+          "Mogdurz",
+          "Narzulbur",
+          "Gloombound Mine",
+          "Orc",
+          "miner"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownDarkwaterCrossingFaction\") or (is_in_faction(actorUUID, \"CrimeFactionEastmarch\") and is_in_faction(actorUUID, \"IsGuardFaction\") and not is_in_faction(actorUUID, \"GuardFactionWindhelm\"))",
+        "content": "Annekke Crag-Jumper is a Nord woman of Darkwater Crossing, wife of Verner Rock-Chucker and mother of Sylgja. She was an adventurer and is the one who first found the mine the settlement was built around. She knows the surrounding land better than anyone and still scouts it.",
+        "display_name": "Annekke Crag-Jumper - Former Adventurer",
+        "emotion": "",
+        "importance": 0.51,
+        "knowledge_key": "eastmarch.people.annekke_crag_jumper",
+        "location": "",
+        "tags": [
+          "Annekke",
+          "Darkwater Crossing",
+          "Verner",
+          "adventurer",
+          "scout",
+          "Sylgja"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownDarkwaterCrossingFaction\") or (is_in_faction(actorUUID, \"CrimeFactionEastmarch\") and is_in_faction(actorUUID, \"IsGuardFaction\") and not is_in_faction(actorUUID, \"GuardFactionWindhelm\"))",
+        "content": "{% if get_quest_stage(\"DarkwaterCrossingDerkeethusRescueQuest\", false) < 200 %}Derkeethus is an Argonian of Darkwater Crossing who swam to the falls to look for fish in the pools and has not been heard from in a long while. Sondas fears the falls are dangerous, and Hrefna misses him.{% else %}Derkeethus is an Argonian of Darkwater Crossing who got stuck at the falls while looking for fish and was freed by {{ playerName }}. Hrefna misses the deep dives he used to take her on.{% endif %}",
+        "display_name": "Derkeethus - Argonian of Darkwater Crossing",
+        "emotion": "",
+        "importance": 0.51,
+        "knowledge_key": "eastmarch.people.derkeethus",
+        "location": "",
+        "tags": [
+          "Derkeethus",
+          "Argonian",
+          "Darkwater Crossing",
+          "falls",
+          "missing",
+          "Hrefna"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownDarkwaterCrossingFaction\") or (is_in_faction(actorUUID, \"CrimeFactionEastmarch\") and is_in_faction(actorUUID, \"IsGuardFaction\") and not is_in_faction(actorUUID, \"GuardFactionWindhelm\"))",
+        "content": "Hrefna is a Nord girl of Darkwater Crossing, daughter of Tormir. Sondas looks after her when her mother is away, and she misses Derkeethus, who used to take her diving in the river. She asks newcomers whether they are miners too.",
+        "display_name": "Hrefna - Child of Darkwater Crossing",
+        "emotion": "",
+        "importance": 0.48,
+        "knowledge_key": "eastmarch.people.hrefna",
+        "location": "",
+        "tags": [
+          "Hrefna",
+          "Darkwater Crossing",
+          "child",
+          "Tormir",
+          "Sondas",
+          "Derkeethus"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownDarkwaterCrossingFaction\") or (is_in_faction(actorUUID, \"CrimeFactionEastmarch\") and is_in_faction(actorUUID, \"IsGuardFaction\") and not is_in_faction(actorUUID, \"GuardFactionWindhelm\"))",
+        "content": "Sondas Drenim is a Dunmer man who has dug ore for over a century and works the mine at Darkwater Crossing. He worries about coughs and foul air as the tunnels grow deeper, and he sometimes minds Hrefna. He was born in Skyrim and has no wish to leave.",
+        "display_name": "Sondas Drenim - Dunmer Miner",
+        "emotion": "",
+        "importance": 0.51,
+        "knowledge_key": "eastmarch.people.sondas_drenim",
+        "location": "",
+        "tags": [
+          "Sondas Drenim",
+          "Darkwater Crossing",
+          "Dunmer",
+          "miner",
+          "Hrefna",
+          "Derkeethus"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownDarkwaterCrossingFaction\") or (is_in_faction(actorUUID, \"CrimeFactionEastmarch\") and is_in_faction(actorUUID, \"IsGuardFaction\") and not is_in_faction(actorUUID, \"GuardFactionWindhelm\"))",
+        "content": "Tormir is a Nord woman of Darkwater Crossing and the mother of Hrefna. Hrefna's father is not around and she is not proud of him. She is glad Sondas looks after her daughter but worries about what the elf teaches her. She says the settlement fishes, keeps to itself and hopes the war passes by.",
+        "display_name": "Tormir - Hrefna's Mother",
+        "emotion": "",
+        "importance": 0.51,
+        "knowledge_key": "eastmarch.people.tormir",
+        "location": "",
+        "tags": [
+          "Tormir",
+          "Darkwater Crossing",
+          "Hrefna",
+          "Sondas",
+          "war",
+          "fishing"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownDarkwaterCrossingFaction\") or (is_in_faction(actorUUID, \"CrimeFactionEastmarch\") and is_in_faction(actorUUID, \"IsGuardFaction\") and not is_in_faction(actorUUID, \"GuardFactionWindhelm\"))",
+        "content": "Verner Rock-Chucker is a Nord man of Darkwater Crossing, husband of Annekke Crag-Jumper and father of Sylgja, who lives elsewhere. He works the mine and pays for any corundum that is dug out. He grumbles that Annekke would rather chase new rocks and deposits than stay home with him, though he says he loves her.",
+        "display_name": "Verner Rock-Chucker - Darkwater Crossing Miner",
+        "emotion": "",
+        "importance": 0.51,
+        "knowledge_key": "eastmarch.people.verner_rock_chucker",
+        "location": "",
+        "tags": [
+          "Verner",
+          "Annekke",
+          "Sylgja",
+          "Darkwater Crossing",
+          "corundum",
+          "mine"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownKynesgroveFaction\") or (is_in_faction(actorUUID, \"CrimeFactionEastmarch\") and is_in_faction(actorUUID, \"IsGuardFaction\") and not is_in_faction(actorUUID, \"GuardFactionWindhelm\"))",
+        "content": "Dravynea the Stoneweaver is a Dunmer woman who says she was a mage in Morrowind. She stays at the Braidwood Inn in Kynesgrove and lends her magic to the mine, helping keep the tunnels safe. She teaches Alteration, and sends anyone who wants to learn other magic to the College in Winterhold. Roggi is the one person in town she counts as a friend.",
+        "display_name": "Dravynea the Stoneweaver - Kynesgrove Mage",
+        "emotion": "",
+        "importance": 0.53,
+        "knowledge_key": "eastmarch.people.dravynea_the_stoneweaver",
+        "location": "",
+        "tags": [
+          "Dravynea",
+          "Kynesgrove",
+          "Dunmer",
+          "Alteration",
+          "mage",
+          "Braidwood Inn"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownKynesgroveFaction\") or (is_in_faction(actorUUID, \"CrimeFactionEastmarch\") and is_in_faction(actorUUID, \"IsGuardFaction\") and not is_in_faction(actorUUID, \"GuardFactionWindhelm\"))",
+        "content": "Ganna Uriel is an Imperial woman, sister of Gemma Uriel, who came from Cyrodiil to start a lumber mill. She and her sister cut down the sacred trees of Kyne's Grove, and now they work the Steamscorch Mine until they have worked it off. She is bitter at being left poor in a place where she once had a life.",
+        "display_name": "Ganna Uriel - Kynesgrove Lumberjack",
+        "emotion": "",
+        "importance": 0.51,
+        "knowledge_key": "eastmarch.people.ganna_uriel",
+        "location": "",
+        "tags": [
+          "Ganna",
+          "Gemma",
+          "Kynesgrove",
+          "lumber mill",
+          "Kyne's Grove",
+          "Imperial"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownKynesgroveFaction\") or (is_in_faction(actorUUID, \"CrimeFactionEastmarch\") and is_in_faction(actorUUID, \"IsGuardFaction\") and not is_in_faction(actorUUID, \"GuardFactionWindhelm\"))",
+        "content": "Iddra is a Nord woman who keeps the Braidwood Inn in Kynesgrove and rents rooms there. She is married to Kjeld. She thinks magic is nothing but trouble, and she says Roggi owes her a lot of coin for drinks but is too proud to stop worrying about it.",
+        "display_name": "Iddra - Braidwood Inn Innkeeper",
+        "emotion": "",
+        "importance": 0.55,
+        "knowledge_key": "eastmarch.people.iddra",
+        "location": "",
+        "tags": [
+          "Iddra",
+          "Braidwood Inn",
+          "Kynesgrove",
+          "innkeeper",
+          "Kjeld",
+          "Roggi"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownKynesgroveFaction\") or (is_in_faction(actorUUID, \"CrimeFactionEastmarch\") and is_in_faction(actorUUID, \"IsGuardFaction\") and not is_in_faction(actorUUID, \"GuardFactionWindhelm\"))",
+        "content": "{% if get_quest_stage(\"MQ106\", false) < 100 %}Kjeld is a Nord man of Kynesgrove, husband of Iddra and father of young Kjeld. He speaks for the town, buys any malachite dug from Steamscorch Mine, and works alongside Roggi. He scorns the townsfolk who fear the dragon burial mound above the mine.{% else %}Kjeld is a Nord man of Kynesgrove, husband of Iddra and father of young Kjeld. He speaks for the town and buys any malachite dug from Steamscorch Mine. He says a dragon was nearly the death of the town and all that is left is to rebuild.{% endif %}",
+        "display_name": "Kjeld - Kynesgrove's Headman",
+        "emotion": "",
+        "importance": 0.58,
+        "knowledge_key": "eastmarch.people.kjeld",
+        "location": "",
+        "tags": [
+          "Kjeld",
+          "Kynesgrove",
+          "malachite",
+          "Steamscorch Mine",
+          "Iddra",
+          "dragon"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownKynesgroveFaction\") or (is_in_faction(actorUUID, \"CrimeFactionEastmarch\") and is_in_faction(actorUUID, \"IsGuardFaction\") and not is_in_faction(actorUUID, \"GuardFactionWindhelm\"))",
+        "content": "Kjeld the Younger is the young son of Kjeld and Iddra, who live at the Braidwood Inn in Kynesgrove. He is a handful, boasts that his pa runs the town, and is eager to go hunting with his father.",
+        "display_name": "Kjeld the Younger - Kynesgrove Boy",
+        "emotion": "",
+        "importance": 0.48,
+        "knowledge_key": "eastmarch.people.kjeld_the_younger",
+        "location": "",
+        "tags": [
+          "Kjeld the Younger",
+          "Kynesgrove",
+          "Kjeld",
+          "Iddra",
+          "boy",
+          "hunting"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownKynesgroveFaction\") or (is_in_faction(actorUUID, \"CrimeFactionEastmarch\") and is_in_faction(actorUUID, \"IsGuardFaction\") and not is_in_faction(actorUUID, \"GuardFactionWindhelm\"))",
+        "content": "Roggi Knot-Beard is a Nord miner of Kynesgrove, whose clan was among the first to settle there. He works Steamscorch Mine beside Kjeld, is a great storyteller and a lover of mead, and has wandered a bit but always comes back. He owes Iddra coin for drinks and is proud about paying it back himself.",
+        "display_name": "Roggi Knot-Beard - Kynesgrove Miner",
+        "emotion": "",
+        "importance": 0.51,
+        "knowledge_key": "eastmarch.people.roggi_knot_beard",
+        "location": "",
+        "tags": [
+          "Roggi",
+          "Kynesgrove",
+          "miner",
+          "mead",
+          "storyteller",
+          "Iddra"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"MixwaterMillGilfreHouseFaction\") or actorName == \"Gilfre\" or actorName == \"Ganna Uriel\" or actorName == \"Gemma Uriel\"",
+        "content": "Gilfre is an Imperial woman who runs the lumber mill at Mixwater Mill. Five men once worked the mill with her, but they ran off when the war started, and she cannot harvest all the good wood alone. The Uriel sisters of Kynesgrove avoid stealing her trees so as not to anger her.",
+        "display_name": "Gilfre - Mixwater Mill Lumberjack",
+        "emotion": "",
+        "importance": 0.53,
+        "knowledge_key": "eastmarch.people.gilfre",
+        "location": "",
+        "tags": [
+          "Gilfre",
+          "Mixwater Mill",
+          "lumber mill",
+          "Imperial",
+          "war",
+          "wood"
+        ],
+        "type": "KNOWLEDGE"
+      }
+    ]
+  }
+}

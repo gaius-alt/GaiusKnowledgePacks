@@ -1,0 +1,34 @@
+{
+  "skyrimnet_knowledge_pack": {
+    "author": "_gaius",
+    "description": "The working mines of Winterhold Hold and what is dug there, as the hold's people know them.",
+    "entry_count": 1,
+    "exported_at": "2026-12-10T01:25:07Z",
+    "format_version": 2,
+    "name": "_VKP - Mines of Winterhold Hold",
+    "npc_groups": [],
+    "version": "1.0.0",
+    "entries": [
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionWinterhold\")",
+        "content": "Whistling Mine is an iron mine southeast of Winterhold. Angvid, Badnir, Gunding and Thorgar work there.",
+        "display_name": "Whistling Mine - Iron",
+        "emotion": "",
+        "importance": 0.52,
+        "knowledge_key": "mine.winterhold.whistling_mine",
+        "location": "",
+        "tags": [
+          "Whistling Mine",
+          "iron",
+          "Winterhold",
+          "Angvid",
+          "Badnir",
+          "Gunding",
+          "Thorgar"
+        ],
+        "type": "KNOWLEDGE"
+      }
+    ]
+  }
+}

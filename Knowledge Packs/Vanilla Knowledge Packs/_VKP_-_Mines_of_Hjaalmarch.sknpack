@@ -1,30 +1,31 @@
 {
   "skyrimnet_knowledge_pack": {
     "author": "_gaius",
-    "description": "Iron mining in Hjaalmarch — modest output, but steady through the war.",
+    "description": "Mining in Hjaalmarch - the iron of Rockwallow Mine at Stonehills.",
     "entry_count": 1,
-    "exported_at": "2026-05-18T04:54:36Z",
+    "exported_at": "2026-12-10T01:25:07Z",
     "format_version": 2,
     "name": "_VKP - Mines of Hjaalmarch",
     "npc_groups": [],
-    "version": "1.0.0",
+    "version": "1.1.0",
     "entries": [
       {
         "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"TownMorthalFaction\") or is_in_faction(actorUUID, \"GuardFactionMorthal\")",
-        "content": "Stonehills is a small iron-mining settlement east of Morthal — Sorli the Builder runs the operation. Modest output, but every bar feeds Stormcloak forges through the war.",
-        "display_name": "Stonehills - Iron",
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionHjaalmarch\")",
+        "content": "Rockwallow Mine at Stonehills, in the hills east of Morthal, is Hjaalmarch's iron mine. It is owned by Bryling of Solitude and overseen for her by Sorli the Builder and her husband Pactur, with Gestur Rockbreaker as foreman over the miners. The ore is shipped to Solitude, and Bryling is quick to anger when a shipment runs late.",
+        "display_name": "Stonehills - Rockwallow Mine",
         "emotion": "",
-        "importance": 0.7,
+        "importance": 0.6,
         "knowledge_key": "mine.hjaalmarch.stonehills",
         "location": "",
         "tags": [
           "Stonehills",
+          "Rockwallow Mine",
           "iron",
           "Hjaalmarch",
           "Sorli the Builder",
-          "settlement",
-          "Stormcloak supply"
+          "Bryling",
+          "Gestur Rockbreaker"
         ],
         "type": "KNOWLEDGE"
       }

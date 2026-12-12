@@ -1,0 +1,382 @@
+{
+  "skyrimnet_knowledge_pack": {
+    "author": "_gaius",
+    "description": "The people of Haafingar who live outside Solitude - villages, farms, mills, mines, inns and strongholds - as their neighbours and the hold's guards know them.",
+    "entry_count": 20,
+    "exported_at": "2026-12-10T01:25:07Z",
+    "format_version": 2,
+    "name": "_VKP - Notable People In Haafingar Settlements",
+    "npc_groups": [],
+    "version": "1.0.0",
+    "entries": [
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownDragonBridgeFaction\") or (is_in_faction(actorUUID, \"CrimeFactionHaafingar\") and is_in_faction(actorUUID, \"IsGuardFaction\") and not is_in_faction(actorUUID, \"GuardFactionSolitude\"))",
+        "content": "Azzada Lylvieve is a Redguard farmer in Dragon Bridge, husband of Michel and father of Julienne and Clinton. He grew up an orphan on the streets of Markarth and was helped out of the city by an old warrior named Logrolf the Bent. He worries about the war and dragons, but says he must stay strong for his family.",
+        "display_name": "Azzada Lylvieve - Farmer",
+        "emotion": "",
+        "importance": 0.51,
+        "knowledge_key": "haafingar.people.azzada_lylvieve",
+        "location": "",
+        "tags": [
+          "Azzada",
+          "Lylvieve",
+          "Dragon Bridge",
+          "farmer",
+          "Markarth",
+          "Logrolf"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownDragonBridgeFaction\") or (is_in_faction(actorUUID, \"CrimeFactionHaafingar\") and is_in_faction(actorUUID, \"IsGuardFaction\") and not is_in_faction(actorUUID, \"GuardFactionSolitude\"))",
+        "content": "Michel Lylvieve is a Breton woman who farms in Dragon Bridge with her husband Azzada. She is the mother of Julienne and Clinton. She sends travelers who need a bed to the Four Shields and hopes the war never reaches the town.",
+        "display_name": "Michel Lylvieve - Farmer's Wife",
+        "emotion": "",
+        "importance": 0.51,
+        "knowledge_key": "haafingar.people.michel_lylvieve",
+        "location": "",
+        "tags": [
+          "Michel",
+          "Lylvieve",
+          "Dragon Bridge",
+          "farmer",
+          "Azzada",
+          "Four Shields"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownDragonBridgeFaction\") or (is_in_faction(actorUUID, \"CrimeFactionHaafingar\") and is_in_faction(actorUUID, \"IsGuardFaction\") and not is_in_faction(actorUUID, \"GuardFactionSolitude\"))",
+        "content": "Clinton Lylvieve is a Breton boy of Dragon Bridge, son of Azzada and Michel and brother of Julienne. He dreams of being a soldier and \"patrols\" the town with his pet goat Lucky.",
+        "display_name": "Clinton Lylvieve - Boy",
+        "emotion": "",
+        "importance": 0.51,
+        "knowledge_key": "haafingar.people.clinton_lylvieve",
+        "location": "",
+        "tags": [
+          "Clinton",
+          "Lylvieve",
+          "Dragon Bridge",
+          "boy",
+          "Lucky",
+          "goat"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownDragonBridgeFaction\") or (is_in_faction(actorUUID, \"CrimeFactionHaafingar\") and is_in_faction(actorUUID, \"IsGuardFaction\") and not is_in_faction(actorUUID, \"GuardFactionSolitude\")) or actorName == \"Julienne Lylvieve\"",
+        "content": "Julienne Lylvieve is a young Breton woman, daughter of Azzada and Michel Lylvieve and sister of Clinton. She is learning the innkeeper's trade from Faida at the Four Shields in Dragon Bridge and hopes to run her own inn someday.",
+        "display_name": "Julienne Lylvieve - Inn Helper",
+        "emotion": "",
+        "importance": 0.51,
+        "knowledge_key": "haafingar.people.julienne_lylvieve",
+        "location": "",
+        "tags": [
+          "Julienne",
+          "Lylvieve",
+          "Dragon Bridge",
+          "Four Shields",
+          "innkeeper"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownDragonBridgeFaction\") or (is_in_faction(actorUUID, \"CrimeFactionHaafingar\") and is_in_faction(actorUUID, \"IsGuardFaction\") and not is_in_faction(actorUUID, \"GuardFactionSolitude\")) or actorName == \"Corpulus Vinius\" or actorName == \"Minette Vinius\"",
+        "content": "Faida is a Nord woman who keeps the Four Shields Tavern in Dragon Bridge, serving meals and renting rooms. She is a widow who once worked as a barmaid at the Winking Skeever in Solitude, and is cousin to Corpulus Vinius. She is teaching Julienne Lylvieve the trade.",
+        "display_name": "Faida - Innkeeper",
+        "emotion": "",
+        "importance": 0.58,
+        "knowledge_key": "haafingar.people.faida",
+        "location": "",
+        "tags": [
+          "Faida",
+          "Dragon Bridge",
+          "Four Shields",
+          "innkeeper",
+          "tavern",
+          "Winking Skeever"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownDragonBridgeFaction\") or (is_in_faction(actorUUID, \"CrimeFactionHaafingar\") and is_in_faction(actorUUID, \"IsGuardFaction\") and not is_in_faction(actorUUID, \"GuardFactionSolitude\"))",
+        "content": "Horgeir is a Nord lumberjack of Dragon Bridge who runs the lumber mill, and Olda's husband. Money has been tight since the old mill burned down, though timber sells well with the war on. He drinks hard and complains bitterly about his wife.",
+        "display_name": "Horgeir - Lumberjack",
+        "emotion": "",
+        "importance": 0.51,
+        "knowledge_key": "haafingar.people.horgeir",
+        "location": "",
+        "tags": [
+          "Horgeir",
+          "Dragon Bridge",
+          "lumberjack",
+          "lumber mill",
+          "Olda"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownDragonBridgeFaction\") or (is_in_faction(actorUUID, \"CrimeFactionHaafingar\") and is_in_faction(actorUUID, \"IsGuardFaction\") and not is_in_faction(actorUUID, \"GuardFactionSolitude\"))",
+        "content": "Olda is a sharp-tongued Nord woman of Dragon Bridge, wife of the lumberjack Horgeir and sister-in-law to his brother Lodvar. She scorns her husband's drinking and fears the family will lose the mill to debt or to soldiers seizing it for the war.",
+        "display_name": "Olda - Horgeir's Wife",
+        "emotion": "",
+        "importance": 0.51,
+        "knowledge_key": "haafingar.people.olda",
+        "location": "",
+        "tags": [
+          "Olda",
+          "Dragon Bridge",
+          "Horgeir",
+          "lumber mill",
+          "drunk"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"TownDragonBridgeFaction\") or (is_in_faction(actorUUID, \"CrimeFactionHaafingar\") and is_in_faction(actorUUID, \"IsGuardFaction\") and not is_in_faction(actorUUID, \"GuardFactionSolitude\"))) and not (actorName == \"Horgeir\")",
+        "content": "The town talks of Olda's affair behind her husband Horgeir's back, and Lodvar, his brother, is the one she is always happy with. Nobody has told Horgeir. Olda is a sharp-tongued Nord woman of Dragon Bridge who scorns his drinking.",
+        "display_name": "Olda - Town Gossip",
+        "emotion": "",
+        "importance": 0.55,
+        "knowledge_key": "haafingar.people.olda",
+        "location": "",
+        "tags": [
+          "Olda",
+          "Lodvar",
+          "Horgeir",
+          "affair",
+          "gossip",
+          "Dragon Bridge"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownDragonBridgeFaction\") or (is_in_faction(actorUUID, \"CrimeFactionHaafingar\") and is_in_faction(actorUUID, \"IsGuardFaction\") and not is_in_faction(actorUUID, \"GuardFactionSolitude\"))",
+        "content": "Lodvar is a Nord lumberjack of Dragon Bridge, brother of Horgeir, and lives in Horgeir's house. He is curt with strangers and has nothing to spare for travelers or beggars.",
+        "display_name": "Lodvar - Horgeir's Brother",
+        "emotion": "",
+        "importance": 0.51,
+        "knowledge_key": "haafingar.people.lodvar",
+        "location": "",
+        "tags": [
+          "Lodvar",
+          "Dragon Bridge",
+          "lumberjack",
+          "Horgeir",
+          "brother"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"TownDragonBridgeFaction\") or (is_in_faction(actorUUID, \"CrimeFactionHaafingar\") and is_in_faction(actorUUID, \"IsGuardFaction\") and not is_in_faction(actorUUID, \"GuardFactionSolitude\"))) and not (actorName == \"Horgeir\")",
+        "content": "Lodvar is a Nord lumberjack of Dragon Bridge and Horgeir's brother. The town whispers that he and Horgeir's wife Olda are carrying on, and nobody has told Horgeir.",
+        "display_name": "Lodvar - Town Gossip",
+        "emotion": "",
+        "importance": 0.55,
+        "knowledge_key": "haafingar.people.lodvar",
+        "location": "",
+        "tags": [
+          "Lodvar",
+          "Olda",
+          "Horgeir",
+          "affair",
+          "gossip",
+          "Dragon Bridge"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Elenwen\" or actorName == \"Rulindil\" or actorName == \"Malborn\" or actorName == \"Tsavani\" or actorName == \"Brelas\" or actorName == \"Gissur\" or actorName == \"Razelan\"",
+        "content": "Brelas is a Bosmer woman who works at the Thalmor Embassy, pouring drinks and serving food at its parties. She dislikes the work, and wants to get away from the place.",
+        "display_name": "Brelas - Embassy Servant",
+        "emotion": "",
+        "importance": 0.5,
+        "knowledge_key": "haafingar.people.brelas",
+        "location": "",
+        "tags": [
+          "Brelas",
+          "Thalmor Embassy",
+          "Bosmer",
+          "servant",
+          "parties"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Elenwen\" or actorName == \"Rulindil\" or actorName == \"Malborn\" or actorName == \"Tsavani\" or actorName == \"Brelas\" or actorName == \"Gissur\" or actorName == \"Razelan\"",
+        "content": "Gissur is a Nord man, a beggar by trade, who has been seen about the Thalmor Embassy in Haafingar. He keeps to himself and wants no conversation with the other people there.",
+        "display_name": "Gissur - Beggar at the Embassy",
+        "emotion": "",
+        "importance": 0.53,
+        "knowledge_key": "haafingar.people.gissur",
+        "location": "",
+        "tags": [
+          "Gissur",
+          "Thalmor Embassy",
+          "beggar",
+          "Haafingar"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Gissur\" or actorName == \"Rulindil\" or actorName == \"Tsavani\" or actorName == \"Malborn\"",
+        "content": "Gissur is a Nord beggar who sells information to the Thalmor. Rulindil questions him and pays the rest only once a story is confirmed. Gissur resents Rulindil and says one day the shoe will be on the other foot, while Rulindil warns him not to presume.",
+        "display_name": "Gissur - His Dealings",
+        "emotion": "",
+        "importance": 0.58,
+        "knowledge_key": "haafingar.people.gissur",
+        "location": "",
+        "tags": [
+          "Gissur",
+          "Rulindil",
+          "informant",
+          "Thalmor",
+          "information"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Elenwen\" or actorName == \"Rulindil\" or actorName == \"Malborn\" or actorName == \"Tsavani\" or actorName == \"Brelas\" or actorName == \"Gissur\" or actorName == \"Razelan\"",
+        "content": "Malborn is a Bosmer man who serves at the Thalmor Embassy in Haafingar. He is on hand to bring drinks to guests at the Ambassador's parties.",
+        "display_name": "Malborn - Wood Elf at the Embassy",
+        "emotion": "",
+        "importance": 0.56,
+        "knowledge_key": "haafingar.people.malborn",
+        "location": "",
+        "tags": [
+          "Malborn",
+          "Bosmer",
+          "Thalmor Embassy",
+          "Elenwen",
+          "party"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Malborn\" or actorName == \"Delphine\"",
+        "content": "Malborn is a Bosmer whose family the Thalmor wiped out in a purge in Valenwood, and he hates them as much as Delphine does. He fears a Thalmor assassin is hunting him, and he works with Delphine to smuggle equipment into the Embassy and open a door for her chosen agent at one of Elenwen's parties.",
+        "display_name": "Malborn - His Fear",
+        "emotion": "",
+        "importance": 0.61,
+        "knowledge_key": "haafingar.people.malborn",
+        "location": "",
+        "tags": [
+          "Malborn",
+          "Delphine",
+          "Thalmor",
+          "assassin",
+          "Valenwood",
+          "secret"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Elenwen\" or actorName == \"Rulindil\" or actorName == \"Malborn\" or actorName == \"Tsavani\" or actorName == \"Brelas\" or actorName == \"Gissur\" or actorName == \"Razelan\"",
+        "content": "Razelan is a Redguard trader in imports and exports, with a stake in shipping ventures across Tamriel, and he gives the Thalmor access to his business. He is a heavy drinker who attends Ambassador Elenwen's parties at the Embassy and is known for causing scenes. The East Empire Company's Vittoria Vici calls him a disgrace to the Company.",
+        "display_name": "Razelan - Trader and Party Guest",
+        "emotion": "",
+        "importance": 0.53,
+        "knowledge_key": "haafingar.people.razelan",
+        "location": "",
+        "tags": [
+          "Razelan",
+          "Redguard",
+          "trader",
+          "East Empire Company",
+          "Elenwen",
+          "drunk"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Elenwen\" or actorName == \"Rulindil\" or actorName == \"Malborn\" or actorName == \"Tsavani\" or actorName == \"Brelas\" or actorName == \"Gissur\" or actorName == \"Razelan\"",
+        "content": "Rulindil is an Altmer man of the Thalmor at the Embassy in Haafingar. Elenwen's staff call him Master Rulindil, and he is the one who asks the questions.",
+        "display_name": "Rulindil - Thalmor Interrogator",
+        "emotion": "",
+        "importance": 0.56,
+        "knowledge_key": "haafingar.people.rulindil",
+        "location": "",
+        "tags": [
+          "Rulindil",
+          "Altmer",
+          "Thalmor",
+          "Thalmor Embassy",
+          "Elenwen"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Rulindil\" or actorName == \"Gissur\" or actorName == \"Tsavani\" or actorName == \"Malborn\"",
+        "content": "Rulindil is an Altmer of the Thalmor who questions prisoners in the cells below the Embassy, where guards demand silence unless spoken to. He also pays informants such as Gissur and holds back part of the payment until their story is confirmed.",
+        "display_name": "Rulindil - The Cells",
+        "emotion": "",
+        "importance": 0.61,
+        "knowledge_key": "haafingar.people.rulindil",
+        "location": "",
+        "tags": [
+          "Rulindil",
+          "interrogation",
+          "prisoners",
+          "Gissur",
+          "Thalmor",
+          "secret"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Elenwen\" or actorName == \"Rulindil\" or actorName == \"Malborn\" or actorName == \"Tsavani\" or actorName == \"Brelas\" or actorName == \"Gissur\" or actorName == \"Razelan\"",
+        "content": "Tsavani is a Khajiit woman who works in the kitchens of the Thalmor Embassy in Haafingar. She does not like strangers or strange smells in her kitchen and sends guests out of it.",
+        "display_name": "Tsavani - Embassy Cook",
+        "emotion": "",
+        "importance": 0.53,
+        "knowledge_key": "haafingar.people.tsavani",
+        "location": "",
+        "tags": [
+          "Tsavani",
+          "Khajiit",
+          "Thalmor Embassy",
+          "kitchen",
+          "cook"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Tsavani\" or actorName == \"Malborn\"",
+        "content": "Tsavani eats moon sugar in the Embassy kitchens, which the rules do not allow. Malborn knows it and has teased her about it, and when he brings a guest through she says she saw nothing.",
+        "display_name": "Tsavani - Moon Sugar",
+        "emotion": "",
+        "importance": 0.58,
+        "knowledge_key": "haafingar.people.tsavani",
+        "location": "",
+        "tags": [
+          "Tsavani",
+          "moon sugar",
+          "Malborn",
+          "kitchen",
+          "secret"
+        ],
+        "type": "KNOWLEDGE"
+      }
+    ]
+  }
+}

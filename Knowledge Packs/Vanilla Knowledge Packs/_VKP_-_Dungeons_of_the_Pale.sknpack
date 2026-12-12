@@ -1,234 +1,165 @@
 {
   "skyrimnet_knowledge_pack": {
     "author": "_gaius",
-    "description": "Nordic ruins, Dwemer ruins, and ice caves of the Pale — including Nightcaller Temple, Frostmere Crypt, and Mzinchaleft.",
+    "description": "Nordic ruins, Dwemer ruins, and ice caves of the Pale - including Nightcaller Temple, Frostmere Crypt, and Mzinchaleft.",
     "entry_count": 13,
-    "exported_at": "2026-05-18T04:54:36Z",
+    "exported_at": "2026-12-10T01:25:07Z",
     "format_version": 2,
     "name": "_VKP - Dungeons of the Pale",
     "npc_groups": [],
-    "version": "1.0.0",
+    "version": "1.1.0",
     "entries": [
       {
         "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"TownDawnstarFaction\") or is_in_faction(actorUUID, \"GuardFactionDawnstar\")",
-        "content": "Nightcaller Temple lies beneath the Tower of Dawn in Dawnstar — once a Vaermina cult, now sealed by sleeping cultists. The Skull of Corruption inside is the source of the town's nightmares.",
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionPale\")",
+        "content": "{% if get_quest_stage(\"DA16\", false) < 200 %}Nightcaller Temple is the old ruined tower on the hill overlooking Dawnstar from the southeast. Nobody from the town goes up there.{% else %}Nightcaller Temple is the old ruined tower on the hill overlooking Dawnstar from the southeast. The nightmares that plagued the town came from inside it, and they ended after Erandur and {{ playerName }} went up there.{% endif %}",
         "display_name": "Nightcaller Temple",
         "emotion": "",
-        "importance": 0.9,
+        "importance": 0.66,
         "knowledge_key": "dungeon.pale.nightcaller_temple",
         "location": "",
         "tags": [
           "Nightcaller Temple",
-          "Pale",
+          "Dawnstar",
           "Vaermina",
-          "Skull of Corruption",
           "Erandur",
-          "Tower of Dawn",
           "nightmares"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"TownDawnstarFaction\") or is_in_faction(actorUUID, \"GuardFactionDawnstar\")",
-        "content": "Frostmere Crypt is the Nordic ruin north of Dawnstar haunted by the Pale Lady. Bandits broke in seeking her sword The Pale Blade, woke the spirit, and most of them never walked out.",
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionPale\")",
+        "content": "Frostmere Crypt is an old crypt southwest of Dawnstar that bandits have made their camp.",
         "display_name": "Frostmere Crypt",
         "emotion": "",
-        "importance": 0.8,
+        "importance": 0.61,
         "knowledge_key": "dungeon.pale.frostmere_crypt",
         "location": "",
         "tags": [
           "Frostmere Crypt",
-          "Nordic ruin",
-          "Pale",
-          "Pale Lady",
-          "Eisa Blackthorn",
-          "The Pale Blade",
-          "Loki Giant-Bane",
+          "Dawnstar",
+          "crypt",
           "bandits"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"TownDawnstarFaction\") or is_in_faction(actorUUID, \"GuardFactionDawnstar\")",
-        "content": "Mzinchaleft is the Dwemer ruin west of Dawnstar where Mjoll the Lioness once lost her sword Grimsever — Falmer hold the upper halls, and worse waits in the deeper machine-floors.",
-        "display_name": "Mzinchaleft",
-        "emotion": "",
-        "importance": 0.85,
-        "knowledge_key": "dungeon.pale.mzinchaleft",
-        "location": "",
-        "tags": [
-          "Mzinchaleft",
-          "Dwemer ruin",
-          "Pale",
-          "Grimsever",
-          "Mjoll",
-          "Falmer",
-          "Dwarven Centurion"
-        ],
-        "type": "KNOWLEDGE"
-      },
-      {
-        "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"TownDawnstarFaction\") or is_in_faction(actorUUID, \"GuardFactionDawnstar\")",
-        "content": "The Dawnstar Sanctuary lies hidden beyond a Black Door in a cliffside south of Dawnstar — the old sanctuary of the Dark Brotherhood, abandoned for years and waiting for new tenants.",
+        "condition_expr": "(is_in_faction(actorUUID, \"DarkBrotherhoodFaction\") and actorName != \"Agnis\" and actorName != \"Maluril\")",
+        "content": "The Dawnstar Sanctuary is an old refuge of the Dark Brotherhood, hidden in the cliffs on the shore just north of Dawnstar.",
         "display_name": "Dawnstar Sanctuary",
         "emotion": "",
-        "importance": 0.85,
+        "importance": 0.68,
         "knowledge_key": "dungeon.pale.dawnstar_sanctuary",
         "location": "",
         "tags": [
           "Dawnstar Sanctuary",
-          "Pale",
-          "Dark Brotherhood",
-          "Black Door",
-          "Astrid"
+          "Dawnstar",
+          "cliffs",
+          "hideout"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"TownDawnstarFaction\") or is_in_faction(actorUUID, \"GuardFactionDawnstar\")",
-        "content": "Yngvild is the Nordic ruin on a peninsula north of Dawnstar — the necromancer Arondil has taken it over, raising ghosts of women he could not have in life.",
-        "display_name": "Yngvild",
-        "emotion": "",
-        "importance": 0.75,
-        "knowledge_key": "dungeon.pale.yngvild",
-        "location": "",
-        "tags": [
-          "Yngvild",
-          "Nordic ruin",
-          "Pale",
-          "Arondil",
-          "necromancer",
-          "ghosts",
-          "ice wraiths"
-        ],
-        "type": "KNOWLEDGE"
-      },
-      {
-        "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"TownDawnstarFaction\") or is_in_faction(actorUUID, \"GuardFactionDawnstar\")",
-        "content": "Forelhost is the Nordic mountain fortress on the Pale–Rift border — the dragon priest Rahgot still rules the deepest chamber, surrounded by his cult's drowned draugr.",
-        "display_name": "Forelhost",
-        "emotion": "",
-        "importance": 0.85,
-        "knowledge_key": "dungeon.pale.forelhost",
-        "location": "",
-        "tags": [
-          "Forelhost",
-          "Nordic ruin",
-          "Pale",
-          "dragon cult",
-          "Rahgot",
-          "draugr",
-          "Dragon Priest"
-        ],
-        "type": "KNOWLEDGE"
-      },
-      {
-        "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"TownDawnstarFaction\") or is_in_faction(actorUUID, \"GuardFactionDawnstar\")",
-        "content": "High Gate Ruins is the Nordic citadel of the dragon priest Vokun, on the Pale's western mountains — his mask waits at the back of the keep, beyond his draugr legions.",
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionPale\")",
+        "content": "High Gate Ruins is an ancient Nordic ruin on the coast north of Stonehills and northeast of Morthal, said to be the tomb of a dragon priest whose dead do not rest.",
         "display_name": "High Gate Ruins",
         "emotion": "",
-        "importance": 0.8,
+        "importance": 0.61,
         "knowledge_key": "dungeon.pale.high_gate_ruins",
         "location": "",
         "tags": [
           "High Gate Ruins",
-          "Nordic ruin",
-          "Pale",
+          "dragon priest",
           "Vokun",
-          "Dragon Priest",
-          "draugr"
+          "draugr",
+          "Stonehills"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"TownDawnstarFaction\") or is_in_faction(actorUUID, \"GuardFactionDawnstar\")",
-        "content": "Tumble Arch Pass is a stone-arch landmark on the road through central Pale — a navigation point for travelers braving the snow.",
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionPale\")",
+        "content": "Tumble Arch Pass is a giants' camp in the hills a short way south of Nightgate Inn. Travelers do well to keep clear of it.",
         "display_name": "Tumble Arch Pass",
         "emotion": "",
-        "importance": 0.5,
+        "importance": 0.47,
         "knowledge_key": "dungeon.pale.tumble_arch_pass",
         "location": "",
         "tags": [
           "Tumble Arch Pass",
-          "Pale",
-          "road",
-          "stone arch"
+          "giants",
+          "Nightgate Inn",
+          "camp"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"TownDawnstarFaction\") or is_in_faction(actorUUID, \"GuardFactionDawnstar\")",
-        "content": "Windward Ruins is a small set of broken Imperial stones north of Dawnstar — bandits use the place as a forward camp when the watch isn't looking.",
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionPale\")",
+        "content": "Windward Ruins is a small tumbledown ruin a short way southwest of Dawnstar.",
         "display_name": "Windward Ruins",
         "emotion": "",
-        "importance": 0.55,
+        "importance": 0.49,
         "knowledge_key": "dungeon.pale.windward_ruins",
         "location": "",
         "tags": [
           "Windward Ruins",
-          "Pale",
-          "ruins",
-          "bandits"
+          "Dawnstar",
+          "ruins"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"TownDawnstarFaction\") or is_in_faction(actorUUID, \"GuardFactionDawnstar\")",
-        "content": "Silverdrift Lair is the Nordic ruin in the Pale's southern mountains — draugr hold the chambers, and the dead bandits littering the floor suggest the treasure wasn't taken without cost.",
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionPale\")",
+        "content": "Silverdrift Lair is an old Nordic tomb northwest of Nightgate Inn. Bandits have taken up in it, and the dead below are said not to rest.",
         "display_name": "Silverdrift Lair",
         "emotion": "",
-        "importance": 0.7,
+        "importance": 0.56,
         "knowledge_key": "dungeon.pale.silverdrift_lair",
         "location": "",
         "tags": [
           "Silverdrift Lair",
-          "Nordic ruin",
-          "Pale",
-          "draugr",
-          "treasure chests"
-        ],
-        "type": "KNOWLEDGE"
-      },
-      {
-        "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"TownDawnstarFaction\") or is_in_faction(actorUUID, \"GuardFactionDawnstar\")",
-        "content": "Duskglow Crevice is a cave south of Dawnstar where Falmer have built a camp in the deep chambers — the few bandits still inside are losing their war with the blind cave-dwellers.",
-        "display_name": "Duskglow Crevice",
-        "emotion": "",
-        "importance": 0.65,
-        "knowledge_key": "dungeon.pale.duskglow_crevice",
-        "location": "",
-        "tags": [
-          "Duskglow Crevice",
-          "Pale",
-          "Falmer",
-          "chaurus",
+          "Nightgate Inn",
+          "tomb",
+          "skeletons",
           "bandits"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"TownDawnstarFaction\") or is_in_faction(actorUUID, \"GuardFactionDawnstar\")",
-        "content": "Weynon Stones is a small standing-stone circle in the Pale — older than the Empire, older than the holds. People still leave offerings out of habit.",
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionPale\")",
+        "content": "Duskglow Crevice is a cave far to the south of Dawnstar, northwest of Nightgate Inn, where Falmer nest. Bandits have been seen there as well.",
+        "display_name": "Duskglow Crevice",
+        "emotion": "",
+        "importance": 0.54,
+        "knowledge_key": "dungeon.pale.duskglow_crevice",
+        "location": "",
+        "tags": [
+          "Duskglow Crevice",
+          "Falmer",
+          "hive",
+          "bandits",
+          "Nightgate Inn"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionPale\")",
+        "content": "Weynon Stones is a landmark of old stones in the snow west of Nightgate Inn.",
         "display_name": "Weynon Stones",
         "emotion": "",
-        "importance": 0.5,
+        "importance": 0.47,
         "knowledge_key": "dungeon.pale.weynon_stones",
         "location": "",
         "tags": [
           "Weynon Stones",
-          "Pale",
+          "Nightgate Inn",
           "standing stones",
           "landmark"
         ],
@@ -236,20 +167,71 @@
       },
       {
         "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"TownDawnstarFaction\") or is_in_faction(actorUUID, \"GuardFactionDawnstar\")",
-        "content": "Forsaken Cave is a Nordic ruin in the Pale west of Windhelm, where the legendary White Phial waits in a hidden alchemist's chamber beyond the draugr crypts.",
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionPale\")",
+        "content": "Forsaken Cave is a cave a short way east of Nightgate Inn that opens into an old Nordic crypt. The dead are said to walk there.",
         "display_name": "Forsaken Cave",
         "emotion": "",
-        "importance": 0.7,
+        "importance": 0.56,
         "knowledge_key": "dungeon.pale.forsaken_cave",
         "location": "",
         "tags": [
           "Forsaken Cave",
-          "Nordic ruin",
-          "Pale",
+          "Forsaken Crypt",
+          "Nightgate Inn",
           "draugr",
-          "White Phial",
-          "alchemist"
+          "tomb"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionPale\")",
+        "content": "Shrouded Grove is a wooded hollow west of Nightgate Inn where spriggans dwell. Trespassers are not welcome.",
+        "display_name": "Shrouded Grove",
+        "emotion": "",
+        "importance": 0.49,
+        "knowledge_key": "dungeon.pale.shrouded_grove",
+        "location": "",
+        "tags": [
+          "Shrouded Grove",
+          "spriggans",
+          "Nightgate Inn",
+          "grove"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionPale\")",
+        "content": "Mzinchaleft is a Dwemer ruin in the hills southwest of Dawnstar, northeast of Stonehills. Bandits have been seen picking over it.",
+        "display_name": "Mzinchaleft",
+        "emotion": "",
+        "importance": 0.61,
+        "knowledge_key": "dungeon.pale.mzinchaleft",
+        "location": "",
+        "tags": [
+          "Mzinchaleft",
+          "Dwemer ruin",
+          "the Pale",
+          "Dawnstar",
+          "Stonehills"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionPale\")",
+        "content": "Raldbthar is a Dwemer ruin in the mountains southeast of Nightgate Inn.",
+        "display_name": "Raldbthar",
+        "emotion": "",
+        "importance": 0.52,
+        "knowledge_key": "dungeon.pale.raldbthar",
+        "location": "",
+        "tags": [
+          "Raldbthar",
+          "Dwemer ruin",
+          "the Pale",
+          "Nightgate Inn"
         ],
         "type": "KNOWLEDGE"
       }

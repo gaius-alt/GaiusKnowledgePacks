@@ -1,325 +1,325 @@
 {
   "skyrimnet_knowledge_pack": {
     "author": "_gaius",
-    "description": "Nordic tombs, Dwemer ruins, Orc strongholds, dragon lairs, and bandit forts of the Rift — Avanchnzel, Forelhost, Goldenglow, and the foothills of the mountains south of Riften.",
-    "entry_count": 17,
-    "exported_at": "2026-05-18T04:54:36Z",
+    "description": "Nordic tombs, Dwemer ruins, Orc strongholds, dragon lairs, and bandit forts of the Rift - Avanchnzel, Forelhost, Goldenglow, and the foothills of the mountains south of Riften.",
+    "entry_count": 18,
+    "exported_at": "2026-12-10T01:25:07Z",
     "format_version": 2,
     "name": "_VKP - Dungeons of the Rift",
     "npc_groups": [],
-    "version": "1.0.0",
+    "version": "1.1.0",
     "entries": [
       {
         "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"TownRiftenFaction\") or is_in_faction(actorUUID, \"GuardFactionRiften\")",
-        "content": "Ivarstead is the small settlement at the foot of the Seven Thousand Steps. Klimmek climbs the path to deliver supplies to the Greybeards once a month; most other pilgrims need their own legs.",
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionRift\")",
+        "content": "Ivarstead is a small town with an inn, in the western Rift, far west of Riften at the foot of the Throat of the World.",
         "display_name": "Ivarstead",
         "emotion": "",
-        "importance": 0.7,
+        "importance": 0.52,
         "knowledge_key": "dungeon.rift.ivarstead",
         "location": "",
         "tags": [
           "Ivarstead",
           "Rift",
-          "settlement",
-          "Klimmek",
-          "pilgrims",
-          "Seven Thousand Steps",
-          "mill"
+          "town",
+          "inn",
+          "Riverwood"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"TownRiftenFaction\") or is_in_faction(actorUUID, \"GuardFactionRiften\")",
-        "content": "Shor's Stone is a tiny mining settlement east of Riften — Filnjar runs the forge, and Redbelly Mine below the village pulls iron from a vein the spiders are trying to reclaim.",
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionRift\")",
+        "content": "Shor's Stone is a small mining town north of Riften. Redbelly Mine, with its ebony veins, lies under the town.",
         "display_name": "Shor's Stone",
         "emotion": "",
-        "importance": 0.65,
+        "importance": 0.5,
         "knowledge_key": "dungeon.rift.shors_stone",
         "location": "",
         "tags": [
           "Shor's Stone",
           "Rift",
-          "settlement",
+          "town",
           "Redbelly Mine",
-          "iron",
-          "Filnjar",
-          "Sylgja"
+          "ebony"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"TownRiftenFaction\") or is_in_faction(actorUUID, \"GuardFactionRiften\")",
-        "content": "Largashbur is the Orc stronghold in the southeastern Rift, besieged by giants and cursed by Malacath until their Chief redeems them. Atub the wise woman tends the rite.",
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionRift\")",
+        "content": "Largashbur is an Orc stronghold in the southern Rift, west of Riften.",
         "display_name": "Largashbur",
         "emotion": "",
-        "importance": 0.8,
+        "importance": 0.55,
         "knowledge_key": "dungeon.rift.largashbur",
         "location": "",
         "tags": [
           "Largashbur",
           "Orc stronghold",
           "Rift",
-          "Yamarz",
-          "Atub",
-          "Malacath",
-          "Cursed Tribe",
-          "giant"
+          "Orcs"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"TownRiftenFaction\") or is_in_faction(actorUUID, \"GuardFactionRiften\")",
-        "content": "Avanchnzel is the Dwemer ruin in the eastern Rift — the ghost of the scholar Katria haunts it, retracing the expedition that ended in her death.",
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionRift\")",
+        "content": "Avanchnzel is a Dwemer ruin, full of the old automatons, in the southern Rift, well west of Riften.",
         "display_name": "Avanchnzel",
         "emotion": "",
-        "importance": 0.85,
+        "importance": 0.57,
         "knowledge_key": "dungeon.rift.avanchnzel",
         "location": "",
         "tags": [
           "Avanchnzel",
           "Dwemer ruin",
           "Rift",
-          "Lost to the Ages",
-          "Aetherium",
-          "Katria",
-          "ghost"
+          "automatons"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"TownRiftenFaction\") or is_in_faction(actorUUID, \"GuardFactionRiften\")",
-        "content": "Faldar's Tooth is an old keep north of Riften, held by bandits with a kennel of trained dogs. Travelers on the road have learned to circle wide.",
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionRift\")",
+        "content": "Faldar's Tooth is a bandit camp a short way west of Riften. Travelers do well to steer clear of it.",
         "display_name": "Faldar's Tooth",
         "emotion": "",
-        "importance": 0.6,
+        "importance": 0.48,
         "knowledge_key": "dungeon.rift.faldars_tooth",
         "location": "",
         "tags": [
           "Faldar's Tooth",
-          "bandit fort",
+          "bandit camp",
           "Rift",
-          "old keep",
-          "watchdogs"
-        ],
-        "type": "KNOWLEDGE"
-      },
-      {
-        "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"TownRiftenFaction\") or is_in_faction(actorUUID, \"GuardFactionRiften\")",
-        "content": "Boulderfall Cave is a small necromancer-held cave on the Rift–Eastmarch border. They've been raising skeletons from old graves in the hills above.",
-        "display_name": "Boulderfall Cave",
-        "emotion": "",
-        "importance": 0.55,
-        "knowledge_key": "dungeon.rift.boulderfall_cave",
-        "location": "",
-        "tags": [
-          "Boulderfall Cave",
-          "Rift",
-          "necromancers",
-          "skeletons",
-          "Stony Creek border"
-        ],
-        "type": "KNOWLEDGE"
-      },
-      {
-        "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"TownRiftenFaction\") or is_in_faction(actorUUID, \"GuardFactionRiften\")",
-        "content": "Treva's Watch is an old Imperial border keep in the eastern Rift, now bandit-held. Stalleo, the keep's rightful owner, camps outside hoping to reclaim it.",
-        "display_name": "Treva's Watch",
-        "emotion": "",
-        "importance": 0.65,
-        "knowledge_key": "dungeon.rift.treva_watch",
-        "location": "",
-        "tags": [
-          "Treva's Watch",
-          "bandit fort",
-          "Rift",
-          "Stalleo",
-          "old border keep"
-        ],
-        "type": "KNOWLEDGE"
-      },
-      {
-        "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"TownRiftenFaction\") or is_in_faction(actorUUID, \"GuardFactionRiften\")",
-        "content": "Goldenglow Estate sits on an island just outside Riften — Aringoth runs the apiaries that supply Black-Briar Meadery. The new mercenary force he's hired has Maven Black-Briar furious.",
-        "display_name": "Goldenglow Estate",
-        "emotion": "",
-        "importance": 0.85,
-        "knowledge_key": "dungeon.rift.goldenglow_estate",
-        "location": "",
-        "tags": [
-          "Goldenglow Estate",
-          "Rift",
-          "Aringoth",
-          "mead",
-          "Maven Black-Briar",
-          "Thieves Guild",
-          "bees"
-        ],
-        "type": "KNOWLEDGE"
-      },
-      {
-        "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"TownRiftenFaction\") or is_in_faction(actorUUID, \"GuardFactionRiften\")",
-        "content": "Honeystrand Cave is a quiet cave in the central Rift where spriggans tend their bees and the bears that wander in for the honey.",
-        "display_name": "Honeystrand Cave",
-        "emotion": "",
-        "importance": 0.55,
-        "knowledge_key": "dungeon.rift.honeystrand_cave",
-        "location": "",
-        "tags": [
-          "Honeystrand Cave",
-          "Rift",
-          "spriggans",
-          "bears",
-          "honey"
-        ],
-        "type": "KNOWLEDGE"
-      },
-      {
-        "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"TownRiftenFaction\") or is_in_faction(actorUUID, \"GuardFactionRiften\")",
-        "content": "Autumnshade Clearing is a small wooded hollow in the Rift — a single spriggan guards a ring of stones where the leaves never fall.",
-        "display_name": "Autumnshade Clearing",
-        "emotion": "",
-        "importance": 0.5,
-        "knowledge_key": "dungeon.rift.autumnshade_clearing",
-        "location": "",
-        "tags": [
-          "Autumnshade Clearing",
-          "Rift",
-          "spriggans",
-          "sacred grove"
-        ],
-        "type": "KNOWLEDGE"
-      },
-      {
-        "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"TownRiftenFaction\") or is_in_faction(actorUUID, \"GuardFactionRiften\")",
-        "content": "Autumnwatch Tower is a ruined keep in the southern Rift mountains — a dragon roosts at the top, and a Word Wall waits at the foot of its tower.",
-        "display_name": "Autumnwatch Tower - Dragon Lair",
-        "emotion": "",
-        "importance": 0.75,
-        "knowledge_key": "dungeon.rift.autumnwatch_tower",
-        "location": "",
-        "tags": [
-          "Autumnwatch Tower",
-          "dragon lair",
-          "Rift",
-          "Word of Power"
-        ],
-        "type": "KNOWLEDGE"
-      },
-      {
-        "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"TownRiftenFaction\") or is_in_faction(actorUUID, \"GuardFactionRiften\")",
-        "content": "Northwind Summit is a high mountain shrine in the Rift's eastern peaks — a dragon holds the summit and the Word Wall it surrounds. Before the dragons returned, the wall was guarded only by skeletons.",
-        "display_name": "Northwind Summit - Dragon Lair",
-        "emotion": "",
-        "importance": 0.75,
-        "knowledge_key": "dungeon.rift.northwind_summit",
-        "location": "",
-        "tags": [
-          "Northwind Summit",
-          "dragon lair",
-          "Rift",
-          "Word of Power",
-          "skeletons"
-        ],
-        "type": "KNOWLEDGE"
-      },
-      {
-        "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"TownRiftenFaction\") or is_in_faction(actorUUID, \"GuardFactionRiften\")",
-        "content": "Snow-Shod Farm is the Snow-Shod family's farm outside Riften — run by Vulwulf and his wife Boti. Stormcloak in sympathy, like the rest of their clan.",
-        "display_name": "Snow-Shod Farm",
-        "emotion": "",
-        "importance": 0.55,
-        "knowledge_key": "dungeon.rift.snow_shod_farm",
-        "location": "",
-        "tags": [
-          "Snow-Shod Farm",
-          "Rift",
-          "Vulwulf",
-          "Boti",
-          "farm"
-        ],
-        "type": "KNOWLEDGE"
-      },
-      {
-        "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"TownRiftenFaction\") or is_in_faction(actorUUID, \"GuardFactionRiften\")",
-        "content": "Broken Helm Hollow is a small bandit cave south of Riften — a few raiders prey on travelers along the road south.",
-        "display_name": "Broken Helm Hollow",
-        "emotion": "",
-        "importance": 0.55,
-        "knowledge_key": "dungeon.rift.broken_helm_hollow",
-        "location": "",
-        "tags": [
-          "Broken Helm Hollow",
-          "bandit cave",
-          "Rift",
-          "Wujeeta gold"
-        ],
-        "type": "KNOWLEDGE"
-      },
-      {
-        "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"TownRiftenFaction\") or is_in_faction(actorUUID, \"GuardFactionRiften\")",
-        "content": "Greenwall Cave is the cavern beneath Fort Greenwall in the Rift — bandits use it as a hideout, and soldiers garrison it when the fort is taken.",
-        "display_name": "Greenwall Cave",
-        "emotion": "",
-        "importance": 0.5,
-        "knowledge_key": "dungeon.rift.greenwall_cave",
-        "location": "",
-        "tags": [
-          "Greenwall Cave",
-          "Rift",
-          "Fort Greenwall",
           "bandits"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"TownRiftenFaction\") or is_in_faction(actorUUID, \"GuardFactionRiften\")",
-        "content": "Lost Tongue Overlook is a dragon perch in the mountains south of Riften — a high stone outcrop with a Word Wall, and a dragon that returns to it.",
-        "display_name": "Lost Tongue Overlook - Dragon Lair",
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionRift\")",
+        "content": "Boulderfall Cave is a cave northwest of Riften, a short way southwest of Shor's Stone, where mages of the dark sort have made a lair.",
+        "display_name": "Boulderfall Cave",
         "emotion": "",
-        "importance": 0.7,
-        "knowledge_key": "dungeon.rift.lost_tongue_overlook",
+        "importance": 0.47,
+        "knowledge_key": "dungeon.rift.boulderfall_cave",
         "location": "",
         "tags": [
-          "Lost Tongue Overlook",
-          "dragon lair",
+          "Boulderfall Cave",
           "Rift",
-          "Word of Power"
+          "warlocks",
+          "necromancers",
+          "cave"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"TownRiftenFaction\") or is_in_faction(actorUUID, \"GuardFactionRiften\")",
-        "content": "Black-Briar Lodge is the Black-Briar family's hunting estate north of Riften — Sibbi kept his horse Frost here before he was jailed. Maven still uses it for quiet meetings.",
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionRift\")",
+        "content": "Treva's Watch is a bandit camp well west of Riften, southeast of Ivarstead.",
+        "display_name": "Treva's Watch",
+        "emotion": "",
+        "importance": 0.5,
+        "knowledge_key": "dungeon.rift.treva_watch",
+        "location": "",
+        "tags": [
+          "Treva's Watch",
+          "bandit camp",
+          "Rift",
+          "bandits"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionRift\")",
+        "content": "Goldenglow Estate is a bee farm just west of Riften, kept for its honey.",
+        "display_name": "Goldenglow Estate",
+        "emotion": "",
+        "importance": 0.57,
+        "knowledge_key": "dungeon.rift.goldenglow_estate",
+        "location": "",
+        "tags": [
+          "Goldenglow Estate",
+          "Rift",
+          "estate",
+          "Shor's Stone"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionRift\")",
+        "content": "Honeystrand Cave is a cave a short way south of Ivarstead.",
+        "display_name": "Honeystrand Cave",
+        "emotion": "",
+        "importance": 0.47,
+        "knowledge_key": "dungeon.rift.honeystrand_cave",
+        "location": "",
+        "tags": [
+          "Honeystrand Cave",
+          "Rift",
+          "cave",
+          "Ivarstead"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionRift\")",
+        "content": "Autumnshade Clearing is a wooded grove a short way northwest of Riften where spriggans dwell.",
+        "display_name": "Autumnshade Clearing",
+        "emotion": "",
+        "importance": 0.45,
+        "knowledge_key": "dungeon.rift.autumnshade_clearing",
+        "location": "",
+        "tags": [
+          "Autumnshade Clearing",
+          "Rift",
+          "spriggans",
+          "grove"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionRift\")",
+        "content": "Autumnwatch Tower is a ruined tower in the mountains south of Ivarstead, and a dragon has made its lair there.",
+        "display_name": "Autumnwatch Tower - Dragon Lair",
+        "emotion": "",
+        "importance": 0.53,
+        "knowledge_key": "dungeon.rift.autumnwatch_tower",
+        "location": "",
+        "tags": [
+          "Autumnwatch Tower",
+          "dragon",
+          "Rift",
+          "lair",
+          "tower"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionRift\")",
+        "content": "Northwind Summit is a mountain peak northwest of Shor's Stone where a dragon has made its lair.",
+        "display_name": "Northwind Summit - Dragon Lair",
+        "emotion": "",
+        "importance": 0.53,
+        "knowledge_key": "dungeon.rift.northwind_summit",
+        "location": "",
+        "tags": [
+          "Northwind Summit",
+          "dragon",
+          "Rift",
+          "lair",
+          "peak"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionRift\")",
+        "content": "Snow-Shod Farm is a farm just southwest of Riften.",
+        "display_name": "Snow-Shod Farm",
+        "emotion": "",
+        "importance": 0.47,
+        "knowledge_key": "dungeon.rift.snow_shod_farm",
+        "location": "",
+        "tags": [
+          "Snow-Shod Farm",
+          "Rift",
+          "farm",
+          "Shor's Stone"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionRift\")",
+        "content": "Broken Helm Hollow is a bandit camp a short way southeast of Riften, in the far southeastern Rift.",
+        "display_name": "Broken Helm Hollow",
+        "emotion": "",
+        "importance": 0.47,
+        "knowledge_key": "dungeon.rift.broken_helm_hollow",
+        "location": "",
+        "tags": [
+          "Broken Helm Hollow",
+          "bandit camp",
+          "Rift",
+          "bandits"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionRift\")",
+        "content": "Fort Greenwall is a military fort north of Riften, just southeast of Shor's Stone.",
+        "display_name": "Fort Greenwall",
+        "emotion": "",
+        "importance": 0.45,
+        "knowledge_key": "dungeon.rift.greenwall_cave",
+        "location": "",
+        "tags": [
+          "Fort Greenwall",
+          "fort",
+          "Rift",
+          "Shor's Stone",
+          "soldiers"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionRift\")",
+        "content": "Lost Tongue Overlook is a high lookout in the mountains south of Riften, and a dragon has made its lair there.",
+        "display_name": "Lost Tongue Overlook - Dragon Lair",
+        "emotion": "",
+        "importance": 0.52,
+        "knowledge_key": "dungeon.rift.lost_tongue_overlook",
+        "location": "",
+        "tags": [
+          "Lost Tongue Overlook",
+          "dragon",
+          "Rift",
+          "lair",
+          "overlook"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionRift\")",
+        "content": "Black-Briar Lodge is the Black-Briar family's lodge, a short way east of Riften.",
         "display_name": "Black-Briar Lodge",
         "emotion": "",
-        "importance": 0.7,
+        "importance": 0.52,
         "knowledge_key": "dungeon.rift.black_briar_lodge",
         "location": "",
         "tags": [
           "Black-Briar Lodge",
           "Rift",
-          "Maven Black-Briar",
-          "Sibbi",
-          "hunting lodge",
-          "Frost",
-          "horse"
+          "lodge",
+          "Black-Briar"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionRift\")",
+        "content": "Forelhost is an old Nordic fortress southeast of Riften, in the mountains of the southern Rift. It is a dragon priest's lair, and few who go in come back out.",
+        "display_name": "Forelhost",
+        "emotion": "",
+        "importance": 0.55,
+        "knowledge_key": "dungeon.rift.forelhost",
+        "location": "",
+        "tags": [
+          "Forelhost",
+          "dragon priest",
+          "Rift",
+          "Nordic fortress",
+          "ruin"
         ],
         "type": "KNOWLEDGE"
       }

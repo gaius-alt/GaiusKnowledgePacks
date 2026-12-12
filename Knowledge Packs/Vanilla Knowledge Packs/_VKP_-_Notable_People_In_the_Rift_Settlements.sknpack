@@ -1,0 +1,633 @@
+{
+  "skyrimnet_knowledge_pack": {
+    "author": "_gaius",
+    "description": "The people of the Rift who live outside Riften - villages, farms, mills, mines, inns and strongholds - as their neighbours and the hold's guards know them.",
+    "entry_count": 33,
+    "exported_at": "2026-12-10T01:25:07Z",
+    "format_version": 2,
+    "name": "_VKP - Notable People In the Rift Settlements",
+    "npc_groups": [],
+    "version": "1.0.0",
+    "entries": [
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"CrimeFactionRift\") and is_in_faction(actorUUID, \"IsGuardFaction\") and not is_in_faction(actorUUID, \"GuardFactionRiften\")) or is_in_faction(actorUUID, \"TownIvarsteadFaction\")",
+        "content": "Bassianus Axius is a Nord man of Ivarstead who lives in Klimmek's house and is a friend of Klimmek. He goes out fishing in the mornings, even when nothing bites, and likes to propose ideas to expand their business.",
+        "display_name": "Bassianus Axius - Klimmek's Friend",
+        "emotion": "",
+        "importance": 0.47,
+        "knowledge_key": "rift.people.bassianus_axius",
+        "location": "",
+        "tags": [
+          "Bassianus Axius",
+          "Bassianus",
+          "Ivarstead",
+          "Klimmek",
+          "fishing"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Bassianus Axius\" or actorName == \"Fastred\" or actorName == \"Boti\" or actorName == \"Jofthor\"",
+        "content": "Bassianus Axius is in love with Fastred, the daughter of Jofthor and Boti, and wants to marry her and move to Riften. He is terrified of Jofthor, who will not let his daughter leave Ivarstead.",
+        "display_name": "Bassianus Axius - His Love",
+        "emotion": "",
+        "importance": 0.57,
+        "knowledge_key": "rift.people.bassianus_axius",
+        "location": "",
+        "tags": [
+          "Bassianus Axius",
+          "Fastred",
+          "Jofthor",
+          "Riften",
+          "love",
+          "secret"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"CrimeFactionRift\") and is_in_faction(actorUUID, \"IsGuardFaction\") and not is_in_faction(actorUUID, \"GuardFactionRiften\")) or is_in_faction(actorUUID, \"TownIvarsteadFaction\")",
+        "content": "Boti is a Nord woman who farms Fellstar Farm in Ivarstead with her husband Jofthor and their daughter Fastred. She is a friend of Wylandriah, and she finds living below High Hrothgar unsettling, since strange noises like thunder roll down from it.",
+        "display_name": "Boti - Fellstar Farm",
+        "emotion": "",
+        "importance": 0.47,
+        "knowledge_key": "rift.people.boti",
+        "location": "",
+        "tags": [
+          "Boti",
+          "Ivarstead",
+          "Fellstar Farm",
+          "Jofthor",
+          "Fastred",
+          "farmer"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Boti\"",
+        "content": "Boti does not mind Fastred loving Bassianus Axius, even if it means Fastred leaving Ivarstead. She wants her daughter to be happy and would be glad if the two simply slipped away, but she keeps this from her husband Jofthor.",
+        "display_name": "Boti - Her Hope",
+        "emotion": "",
+        "importance": 0.57,
+        "knowledge_key": "rift.people.boti",
+        "location": "",
+        "tags": [
+          "Boti",
+          "Fastred",
+          "Bassianus Axius",
+          "Jofthor",
+          "secret"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"CrimeFactionRift\") and is_in_faction(actorUUID, \"IsGuardFaction\") and not is_in_faction(actorUUID, \"GuardFactionRiften\")) or is_in_faction(actorUUID, \"TownIvarsteadFaction\")",
+        "content": "Fastred is a young Nord woman of Ivarstead, the daughter of Jofthor and Boti of Fellstar Farm, where she does the chores. She is bored with the quiet town and longs to hear about the world beyond it from every traveler.",
+        "display_name": "Fastred - Fellstar Farm Daughter",
+        "emotion": "",
+        "importance": 0.47,
+        "knowledge_key": "rift.people.fastred",
+        "location": "",
+        "tags": [
+          "Fastred",
+          "Ivarstead",
+          "Fellstar Farm",
+          "Jofthor",
+          "Boti",
+          "traveler"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Fastred\" or actorName == \"Bassianus Axius\" or actorName == \"Boti\" or actorName == \"Jofthor\"",
+        "content": "Fastred is in love with Bassianus Axius, who wants to marry her and move to Riften. Her father Jofthor will not allow it, and she is torn, having also been fond of Klimmek until a few months ago.",
+        "display_name": "Fastred - Her Love",
+        "emotion": "",
+        "importance": 0.57,
+        "knowledge_key": "rift.people.fastred",
+        "location": "",
+        "tags": [
+          "Fastred",
+          "Bassianus Axius",
+          "Klimmek",
+          "Jofthor",
+          "Riften",
+          "secret"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"CrimeFactionRift\") and is_in_faction(actorUUID, \"IsGuardFaction\") and not is_in_faction(actorUUID, \"GuardFactionRiften\")) or is_in_faction(actorUUID, \"TownIvarsteadFaction\")",
+        "content": "Gwilin is a cheerful Bosmer man of Ivarstead who works for Temba Wide-Arm at her mill, cutting boards. He took his father's advice to go out and be whatever he wanted, and he stays patient with Temba's temper.{% if get_quest_stage(\"FreeformIvarstead03\", false) >= 200 %} He says Temba is happier now that the bears have been dealt with.{% endif %}",
+        "display_name": "Gwilin - Temba's Apprentice",
+        "emotion": "",
+        "importance": 0.47,
+        "knowledge_key": "rift.people.gwilin",
+        "location": "",
+        "tags": [
+          "Gwilin",
+          "Ivarstead",
+          "Temba Wide-Arm",
+          "mill",
+          "Bosmer"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"CrimeFactionRift\") and is_in_faction(actorUUID, \"IsGuardFaction\") and not is_in_faction(actorUUID, \"GuardFactionRiften\")) or is_in_faction(actorUUID, \"TownIvarsteadFaction\")",
+        "content": "Jofthor is a Nord farmer of Fellstar Farm in Ivarstead, husband of Boti and father of their only child, Fastred. He fears the town is dying as folk move to Riften, and he does not want his daughter to leave.",
+        "display_name": "Jofthor - Fellstar Farmer",
+        "emotion": "",
+        "importance": 0.47,
+        "knowledge_key": "rift.people.jofthor",
+        "location": "",
+        "tags": [
+          "Jofthor",
+          "Ivarstead",
+          "Fellstar Farm",
+          "Boti",
+          "Fastred",
+          "farmer"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"CrimeFactionRift\") and is_in_faction(actorUUID, \"IsGuardFaction\") and not is_in_faction(actorUUID, \"GuardFactionRiften\")) or is_in_faction(actorUUID, \"TownIvarsteadFaction\")",
+        "content": "Klimmek is a Nord man of Ivarstead who lives in his own house with his friend Bassianus Axius. Every few weeks, weather permitting, he carries dried fish and salted meats up the 7,000 Steps to the Greybeards at High Hrothgar, though his legs are not what they were.",
+        "display_name": "Klimmek - Supplier to High Hrothgar",
+        "emotion": "",
+        "importance": 0.47,
+        "knowledge_key": "rift.people.klimmek",
+        "location": "",
+        "tags": [
+          "Klimmek",
+          "Ivarstead",
+          "High Hrothgar",
+          "7,000 Steps",
+          "Greybeards",
+          "supplies"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"CrimeFactionRift\") and is_in_faction(actorUUID, \"IsGuardFaction\") and not is_in_faction(actorUUID, \"GuardFactionRiften\")) or is_in_faction(actorUUID, \"TownIvarsteadFaction\")",
+        "content": "Lynly Star-Sung is a Nord woman who keeps the Vilemyr Inn in Ivarstead, renting rooms and selling food and drink. She plays the lute for five gold a song, and she says she would love a journey up the 7,000 Steps to break the boredom of the town.",
+        "display_name": "Lynly Star-Sung - Vilemyr Innkeeper",
+        "emotion": "",
+        "importance": 0.54,
+        "knowledge_key": "rift.people.lynly_star_sung",
+        "location": "",
+        "tags": [
+          "Lynly Star-Sung",
+          "Lynly",
+          "Vilemyr Inn",
+          "Ivarstead",
+          "innkeeper",
+          "lute"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "((is_in_faction(actorUUID, \"CrimeFactionRift\") and is_in_faction(actorUUID, \"IsGuardFaction\") and not is_in_faction(actorUUID, \"GuardFactionRiften\")) or is_in_faction(actorUUID, \"TownIvarsteadFaction\")) and get_quest_stage(\"DBSideContract01\", false) < 20",
+        "content": "Narfi is a Nord beggar of Ivarstead, a drunk and gentle soul who speaks of himself in the third person. His parents are dead, and his sister Reyda went out to gather plants and never came home; Wilhelm told him she would return.",
+        "display_name": "Narfi - Ivarstead Beggar",
+        "emotion": "",
+        "importance": 0.47,
+        "knowledge_key": "rift.people.narfi",
+        "location": "",
+        "tags": [
+          "Narfi",
+          "Ivarstead",
+          "beggar",
+          "Reyda",
+          "sister",
+          "Wilhelm"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"CrimeFactionRift\") and is_in_faction(actorUUID, \"IsGuardFaction\") and not is_in_faction(actorUUID, \"GuardFactionRiften\")) or is_in_faction(actorUUID, \"TownIvarsteadFaction\")",
+        "content": "Temba Wide-Arm is a short-tempered Nord woman who runs the mill in Ivarstead and has sunk all her gold into it. Gwilin works for her.{% if get_quest_stage(\"FreeformIvarstead03\", false) >= 200 %} Bears were wrecking the trees she needs until she paid for ten bear pelts to be brought to her, and she is happier for it.{% else %} Bears scratching up the trees are ruining her logs, and she says they will drive her out of business.{% endif %}",
+        "display_name": "Temba Wide-Arm - Mill Owner",
+        "emotion": "",
+        "importance": 0.49,
+        "knowledge_key": "rift.people.temba_wide_arm",
+        "location": "",
+        "tags": [
+          "Temba Wide-Arm",
+          "Temba",
+          "Ivarstead",
+          "mill",
+          "Gwilin",
+          "bears"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"CrimeFactionRift\") and is_in_faction(actorUUID, \"IsGuardFaction\") and not is_in_faction(actorUUID, \"GuardFactionRiften\")) or is_in_faction(actorUUID, \"TownIvarsteadFaction\")",
+        "content": "Wilhelm is a Nord man who keeps the Vilemyr Inn in Ivarstead. He is wary of the haunted barrow near the village and says the spirits there hurt his trade, and he has no use for mages. He has said Reyda, who vanished a year or more ago while gathering plants on the island in the river east of the village, will come back, though he privately thinks she is dead.",
+        "display_name": "Wilhelm - Innkeeper of the Vilemyr Inn",
+        "emotion": "",
+        "importance": 0.54,
+        "knowledge_key": "rift.people.wilhelm",
+        "location": "",
+        "tags": [
+          "Wilhelm",
+          "Ivarstead",
+          "Vilemyr Inn",
+          "innkeeper",
+          "Reyda",
+          "barrow"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownLargashburFaction\")",
+        "content": "Atub is an Orc woman, the wise woman of Largashbur. She sells potions and ingredients and teaches Illusion in the longhouse. She advises the chief and fears that the tribe is cursed.{% if get_quest_stage(\"DA06\", false) == 200 %} The curse has been lifted, and she is glad of it.{% endif %}",
+        "display_name": "Atub - Wise Woman of Largashbur",
+        "emotion": "",
+        "importance": 0.56,
+        "knowledge_key": "rift.people.atub",
+        "location": "",
+        "tags": [
+          "Atub",
+          "Largashbur",
+          "wise woman",
+          "Orc",
+          "Illusion",
+          "alchemist"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownLargashburFaction\")",
+        "content": "{% if get_quest_stage(\"DA06\", false) == 200 %}Yamarz was the Orc chief of Largashbur, who won the chiefship by killing Shagrol in combat. Malacath cast him down, and the tribe now follows Gularzob.{% else %}Yamarz is an Orc and the chief of Largashbur. He took the chiefship by killing Shagrol in combat. He has kept the tribe inside the stronghold walls while giants press on its land, and the tribe says he is cursed.{% endif %}",
+        "display_name": "Chief Yamarz - Chief of Largashbur",
+        "emotion": "",
+        "importance": 0.64,
+        "knowledge_key": "rift.people.chief_yamarz",
+        "location": "",
+        "tags": [
+          "Yamarz",
+          "Largashbur",
+          "Orc chief",
+          "Shagrol",
+          "giants",
+          "curse"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownLargashburFaction\")",
+        "content": "Garakh is an Orc woman, the blacksmith of Largashbur. She sells weapons and armor and says every blade she makes honors Malacath. She is teaching her son Lob to take her place.",
+        "display_name": "Garakh - Blacksmith of Largashbur",
+        "emotion": "",
+        "importance": 0.53,
+        "knowledge_key": "rift.people.garakh",
+        "location": "",
+        "tags": [
+          "Garakh",
+          "Largashbur",
+          "blacksmith",
+          "Orc",
+          "Lob",
+          "Orichalcum"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownLargashburFaction\")",
+        "content": "{% if get_quest_stage(\"DA06\", false) == 200 %}Gularzob is an Orc warrior of Largashbur whom Malacath named chief after Yamarz fell. He doubts why he was chosen, but he heeds the wise woman Atub and means to lead the tribe well.{% else %}Gularzob is a young Orc warrior of Largashbur who stands guard in the stronghold and is loyal to Chief Yamarz.{% endif %}",
+        "display_name": "Gularzob - Orc of Largashbur",
+        "emotion": "",
+        "importance": 0.56,
+        "knowledge_key": "rift.people.gularzob",
+        "location": "",
+        "tags": [
+          "Gularzob",
+          "Largashbur",
+          "Orc",
+          "chief",
+          "warrior"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownLargashburFaction\")",
+        "content": "Lob is an Orc man of Largashbur, the son of the blacksmith Garakh. He works the forge with her and learns from her daily, so that one day he may take her place.",
+        "display_name": "Lob - Garakh's Son",
+        "emotion": "",
+        "importance": 0.53,
+        "knowledge_key": "rift.people.lob",
+        "location": "",
+        "tags": [
+          "Lob",
+          "Largashbur",
+          "Garakh",
+          "smithing",
+          "Orc"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownLargashburFaction\")",
+        "content": "Ogol is an Orc man of Largashbur, an elder of the tribe. He says all there are one family, one tribe. He was surprised when Gularzob was named chief, though he is Gularzob's elder and says he will serve him.",
+        "display_name": "Ogol - Orc Elder of Largashbur",
+        "emotion": "",
+        "importance": 0.5,
+        "knowledge_key": "rift.people.ogol",
+        "location": "",
+        "tags": [
+          "Ogol",
+          "Largashbur",
+          "Orc",
+          "elder",
+          "Gularzob"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownLargashburFaction\")",
+        "content": "{% if get_quest_stage(\"DA06\", false) == 200 %}Ugor is an Orc woman of Largashbur who once kept outsiders away on Yamarz's orders. She now says the days of staying within the walls are over and the tribe must not fail Malacath again.{% else %}Ugor is an Orc woman of Largashbur. Yamarz charged her with keeping outsiders away from the stronghold, and she turns strangers back.{% endif %}",
+        "display_name": "Ugor - Orc Warden of Largashbur",
+        "emotion": "",
+        "importance": 0.5,
+        "knowledge_key": "rift.people.ugor",
+        "location": "",
+        "tags": [
+          "Ugor",
+          "Largashbur",
+          "Orc",
+          "guard",
+          "outsiders"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownShorsStoneFaction\") or (is_in_faction(actorUUID, \"CrimeFactionRift\") and is_in_faction(actorUUID, \"IsGuardFaction\") and not is_in_faction(actorUUID, \"GuardFactionRiften\"))",
+        "content": "Filnjar is a Nord man, the blacksmith of Shor's Stone, who sells weapons and armor. He has worked Redbelly Mine for years with Grogmar and Odfel as his miners.{% if get_quest_stage(\"FreeformShorsStone01\", false) >= 200 %} Spiders overran the mine until they were cleared out, and Filnjar reopened it.{% else %} Spiders have overrun the mine, he is angry that the town guards will not help, and he fears they will come out looking for food.{% endif %}",
+        "display_name": "Filnjar - Blacksmith of Shor's Stone",
+        "emotion": "",
+        "importance": 0.53,
+        "knowledge_key": "rift.people.filnjar",
+        "location": "",
+        "tags": [
+          "Filnjar",
+          "Shor's Stone",
+          "blacksmith",
+          "Redbelly Mine",
+          "spiders",
+          "Grogmar",
+          "Odfel"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownShorsStoneFaction\") or (is_in_faction(actorUUID, \"CrimeFactionRift\") and is_in_faction(actorUUID, \"IsGuardFaction\") and not is_in_faction(actorUUID, \"GuardFactionRiften\"))",
+        "content": "Grogmar gro-Burzag is an Orc miner who works Redbelly Mine for Filnjar in Shor's Stone. He boasts he is the best miner in Skyrim and can sniff out a vein of iron. He shares Odfel's house and the two bicker over the housework.",
+        "display_name": "Grogmar gro-Burzag - Miner",
+        "emotion": "",
+        "importance": 0.51,
+        "knowledge_key": "rift.people.grogmar_gro-burzag",
+        "location": "",
+        "tags": [
+          "Grogmar",
+          "Shor's Stone",
+          "Orc",
+          "miner",
+          "Redbelly Mine",
+          "iron"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownShorsStoneFaction\") or (is_in_faction(actorUUID, \"CrimeFactionRift\") and is_in_faction(actorUUID, \"IsGuardFaction\") and not is_in_faction(actorUUID, \"GuardFactionRiften\"))",
+        "content": "Odfel is a Nord man and a former soldier who now mines iron at Redbelly Mine for Filnjar in Shor's Stone. He shares his house with the Orc miner Grogmar, who he says is untidy, and he cuts stone with a pickaxe he calls Rocksplinter.",
+        "display_name": "Odfel - Miner",
+        "emotion": "",
+        "importance": 0.51,
+        "knowledge_key": "rift.people.odfel",
+        "location": "",
+        "tags": [
+          "Odfel",
+          "Shor's Stone",
+          "miner",
+          "Redbelly Mine",
+          "Grogmar",
+          "Rocksplinter"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownShorsStoneFaction\") or (is_in_faction(actorUUID, \"CrimeFactionRift\") and is_in_faction(actorUUID, \"IsGuardFaction\") and not is_in_faction(actorUUID, \"GuardFactionRiften\"))",
+        "content": "Sylgja is a young Nord woman who works in the mine at Shor's Stone and boasts she can crack rock with the best of the men. Her parents, Annekke Crag-Jumper and Verner Rock-Chucker, live in Darkwater Crossing. She took a bad fall in the mine, was healed as far as he could manage by a passing priest of Mara, and is still sore and slow on her feet.",
+        "display_name": "Sylgja - Miner of Shor's Stone",
+        "emotion": "",
+        "importance": 0.51,
+        "knowledge_key": "rift.people.sylgja",
+        "location": "",
+        "tags": [
+          "Sylgja",
+          "Shor's Stone",
+          "miner",
+          "Darkwater Crossing",
+          "Verner",
+          "Annekke"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Froki Whetted-Blade\" or actorName == \"Haming\"",
+        "content": "Froki Whetted-Blade is an old man and a hunter who lives in a shack in the Rift with a boy named Haming. He honors the old Nord ways, calls Kynareth by the name Kyne, Shor's widow and mother of men and beasts, and has no use for the Temple or the Divines. He sets the Sacred Trials, an old test of a hunter's worth in Kyne's eyes.",
+        "display_name": "Froki Whetted-Blade - Hunter of Kyne",
+        "emotion": "",
+        "importance": 0.53,
+        "knowledge_key": "rift.people.froki_whetted_blade",
+        "location": "",
+        "tags": [
+          "Froki",
+          "Whetted-Blade",
+          "hunter",
+          "Kyne",
+          "Sacred Trials",
+          "Haming"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Froki Whetted-Blade\" or actorName == \"Haming\"",
+        "content": "Haming is an eleven-year-old Nord boy who lives with the old hunter Froki Whetted-Blade in his shack in the Rift. He misses his parents and his old home in Helgen, finds Froki a poor cook and dull company, and boasts that someday he will kill a dragon all by himself. Froki will not yet let him hunt alone.",
+        "display_name": "Haming - Boy at Froki's Shack",
+        "emotion": "",
+        "importance": 0.53,
+        "knowledge_key": "rift.people.haming",
+        "location": "",
+        "tags": [
+          "Haming",
+          "boy",
+          "child",
+          "Froki",
+          "Helgen",
+          "dragon"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Haming\"",
+        "content": "Haming is a Nord boy of eleven living with Froki Whetted-Blade. His parents were killed at Helgen when the dragon attacked, and he knows it. He asks that nobody mention it to Froki, because he does not think the old hunter understands.",
+        "display_name": "Haming - His Parents",
+        "emotion": "",
+        "importance": 0.56,
+        "knowledge_key": "rift.people.haming",
+        "location": "",
+        "tags": [
+          "Haming",
+          "parents",
+          "Helgen",
+          "dragon attack",
+          "Froki"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownHeartwoodMillFaction\") or (is_in_faction(actorUUID, \"CrimeFactionRift\") and is_in_faction(actorUUID, \"IsGuardFaction\") and not is_in_faction(actorUUID, \"GuardFactionRiften\"))",
+        "content": "{% if get_quest_stage(\"FreeformHeartwoodMill\", false) < 200 %}Gralnach is a Nord boy who lives at Heartwood Mill with his mother Grosta. His father Leifnarr is gone and nobody knows what happened to him. His mother taught him which trees to cut and which to pass up, and he says that someday he will take over the mill.{% else %}Gralnach is a Nord boy who lives at Heartwood Mill with his mother Grosta. His father Leifnarr turned out to be dead, not a runaway, and the boy is proud of him. His mother taught him which trees to cut, and he says that someday he will take over the mill.{% endif %}",
+        "display_name": "Gralnach - Mill Boy",
+        "emotion": "",
+        "importance": 0.48,
+        "knowledge_key": "rift.people.gralnach",
+        "location": "",
+        "tags": [
+          "Gralnach",
+          "Heartwood Mill",
+          "Grosta",
+          "Leifnarr",
+          "lumber",
+          "boy"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownHeartwoodMillFaction\") or (is_in_faction(actorUUID, \"CrimeFactionRift\") and is_in_faction(actorUUID, \"IsGuardFaction\") and not is_in_faction(actorUUID, \"GuardFactionRiften\"))",
+        "content": "{% if get_quest_stage(\"FreeformHeartwoodMill\", false) < 200 %}Grosta is a Nord woman who runs Heartwood Mill with her young son Gralnach. Her husband Leifnarr went east to trade grain at Broken Helm Hollow and never came back, and she bitterly believes he abandoned them for another woman. With only one child to help, she says the mill may not last more than a few seasons.{% else %}Grosta is a Nord woman who runs Heartwood Mill with her young son Gralnach. Her husband Leifnarr went east to trade grain at Broken Helm Hollow and never came back. He is now known to be dead, and she is ashamed she believed he had abandoned her. The mill is hard to run with only one child to help.{% endif %}",
+        "display_name": "Grosta - Mill Owner",
+        "emotion": "",
+        "importance": 0.53,
+        "knowledge_key": "rift.people.grosta",
+        "location": "",
+        "tags": [
+          "Grosta",
+          "Heartwood Mill",
+          "Leifnarr",
+          "Broken Helm Hollow",
+          "lumberjack",
+          "Gralnach"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownSarethiFarmFaction\") or (is_in_faction(actorUUID, \"CrimeFactionRift\") and is_in_faction(actorUUID, \"IsGuardFaction\") and not is_in_faction(actorUUID, \"GuardFactionRiften\"))",
+        "content": "Aduri Sarethi is a Dunmer woman who lives and works at Sarethi Farm with her sister Avrusa. She is restless and bored on the farm, loves to wander the fall forest for hours, and dreams of learning to paint in Solitude or going back to Mournhold. Avrusa insists that the farm is what keeps them alive.",
+        "display_name": "Aduri Sarethi - Would-Be Painter",
+        "emotion": "",
+        "importance": 0.51,
+        "knowledge_key": "rift.people.aduri_sarethi",
+        "location": "",
+        "tags": [
+          "Aduri",
+          "Sarethi Farm",
+          "painter",
+          "Avrusa",
+          "Dunmer",
+          "sister"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownSarethiFarmFaction\") or (is_in_faction(actorUUID, \"CrimeFactionRift\") and is_in_faction(actorUUID, \"IsGuardFaction\") and not is_in_faction(actorUUID, \"GuardFactionRiften\"))",
+        "content": "{% if get_quest_stage(\"NN01\", false) < 200 %}Avrusa Sarethi is a Dunmer woman who farms Sarethi Farm and cultivates nirnroot. She once owned an alchemy shop in Vivec City and fled Morrowind when Red Mountain erupted. She keeps a tight rein on her free-spirited sister Aduri. Her old alchemy teacher Sinderion, who taught her about nirnroot, has not been seen in years.{% else %}Avrusa Sarethi is a Dunmer woman who farms Sarethi Farm and cultivates nirnroot. She once owned an alchemy shop in Vivec City and fled Morrowind when Red Mountain erupted. She keeps a tight rein on her sister Aduri. Her old teacher, the Altmer alchemist Sinderion, left for Blackreach on his field research and never returned; his remains have been found.{% endif %}",
+        "display_name": "Avrusa Sarethi - Farmer and Alchemist",
+        "emotion": "",
+        "importance": 0.53,
+        "knowledge_key": "rift.people.avrusa_sarethi",
+        "location": "",
+        "tags": [
+          "Avrusa",
+          "Sarethi Farm",
+          "nirnroot",
+          "alchemist",
+          "Sinderion",
+          "Aduri"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownGoldenglowEstateFaction\") or is_in_faction(actorUUID, \"GuardFactionRiften\")",
+        "content": "Aringoth is an Altmer who owns Goldenglow Estate, a bee farm in the Rift that raises bees for honey. He is haughty and does not welcome visitors.",
+        "display_name": "Aringoth - Goldenglow Owner",
+        "emotion": "",
+        "importance": 0.52,
+        "knowledge_key": "rift.people.aringoth",
+        "location": "",
+        "tags": [
+          "Aringoth",
+          "Goldenglow Estate",
+          "honey",
+          "bees",
+          "Altmer"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Aringoth\" or actorName == \"Maven Black-Briar\" or is_in_faction(actorUUID, \"ThievesGuildFaction\")",
+        "content": "Aringoth is an Altmer who owns Goldenglow Estate. Maven Black-Briar and the Thieves Guild long took a cut of its honey, keeping watch over the estate, roughing up workers and stealing shipments from rival buyers. Aringoth stopped sending the Guild its share.{% if get_quest_stage(\"TG02\", false) >= 40 %} He has since sold the estate to a buyer he will not name, and fears that Maven and Mercer will have him killed for it.{% endif %}",
+        "display_name": "Aringoth - His Troubles",
+        "emotion": "",
+        "importance": 0.6,
+        "knowledge_key": "rift.people.aringoth",
+        "location": "",
+        "tags": [
+          "Aringoth",
+          "Goldenglow Estate",
+          "Maven",
+          "Thieves Guild",
+          "honey",
+          "secret"
+        ],
+        "type": "KNOWLEDGE"
+      }
+    ]
+  }
+}

@@ -1,41 +1,41 @@
 {
   "skyrimnet_knowledge_pack": {
     "author": "_gaius",
-    "description": "Layouts of Winterhold's surviving buildings — the Jarl's Longhouse, the Frozen Hearth, and what the Great Collapse left standing.",
+    "description": "Layouts of Winterhold's surviving buildings - the Jarl's Longhouse, the Frozen Hearth, and what the Great Collapse left standing.",
     "entry_count": 6,
-    "exported_at": "2026-05-18T04:54:36Z",
+    "exported_at": "2026-12-10T01:25:07Z",
     "format_version": 2,
     "name": "_VKP - Buildings In Winterhold",
     "npc_groups": [],
-    "version": "1.0.0",
+    "version": "1.1.0",
     "entries": [
       {
         "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"WinterholdJarlsLonghouseFaction\") or is_in_faction(actorUUID, \"TownWinterholdFaction\")",
-        "content": "Winterhold's Jarl's Longhouse — sometimes called the Chill — is a small timber hall at the south end of the dying town. Through the front door is a single main hall with a long fire pit down the center; the Jarl's chair sits at the far end. Korir holds court with his wife Thaena, their son Assur, and the steward Malur Seloth. The hall's smaller scale reflects what's left of Winterhold after the Great Collapse.",
+        "condition_expr": "is_in_faction(actorUUID, \"TownWinterholdFaction\") or (is_in_faction(actorUUID, \"CrimeFactionWinterhold\") and is_in_faction(actorUUID, \"IsGuardFaction\")) or actorName == \"Nelacar\"",
+        "content": "The Jarl's Longhouse is the hall where the Jarl of Winterhold holds court, with a throne, many chairs, racks of weapons along the walls and a few beds. Korir has long held the seat, for the Stormcloaks. His Nord wife Thaena, their son Assur and the steward Malur Seloth live and work inside.",
         "display_name": "Winterhold Jarl's Longhouse - Layout",
         "emotion": "",
-        "importance": 0.85,
+        "importance": 0.68,
         "knowledge_key": "winterhold.building.jarls_longhouse",
         "location": "",
         "tags": [
-          "Winterhold Jarl's Longhouse",
+          "Jarl's Longhouse",
           "Winterhold",
           "Korir",
           "Thaena",
           "Assur",
           "Malur Seloth",
-          "Great Collapse"
+          "throne"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"WinterholdFrozenHearthFaction\") or is_in_faction(actorUUID, \"TownWinterholdFaction\")",
-        "content": "The Frozen Hearth is Winterhold's only inn — a sturdy stone building bracing against the north wind. The common room has a long bar where Dagur and his wife Haran serve drinks, a fire pit in the center, and a handful of tables. Ranmir spends his days drinking against the wall. The mage Nelacar rents a back room and rarely emerges. Upstairs are the rented rooms.",
+        "condition_expr": "is_in_faction(actorUUID, \"TownWinterholdFaction\") or (is_in_faction(actorUUID, \"CrimeFactionWinterhold\") and is_in_faction(actorUUID, \"IsGuardFaction\")) or actorName == \"Nelacar\"",
+        "content": "The Frozen Hearth is the inn of Winterhold. Dagur is the innkeeper and rents rooms, and Haran and Eirid are about the place. The common room has benches, chairs and counters to lean on, there are beds for guests, and a door leads down to a cellar with two more beds. The mage Nelacar, who sells spells, lodges there.",
         "display_name": "The Frozen Hearth - Layout",
         "emotion": "",
-        "importance": 0.75,
+        "importance": 0.63,
         "knowledge_key": "winterhold.building.frozen_hearth",
         "location": "",
         "tags": [
@@ -43,7 +43,7 @@
           "Winterhold",
           "Dagur",
           "Haran",
-          "Ranmir",
+          "Eirid",
           "Nelacar",
           "inn"
         ],
@@ -51,11 +51,11 @@
       },
       {
         "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"WinterholdBirnasOddmentsFaction\") or is_in_faction(actorUUID, \"TownWinterholdFaction\")",
-        "content": "Birna's Oddments is the small general store across from the Frozen Hearth. The single-room shop has a counter against the back wall where Birna stands, with shelves of mismatched goods — gear left behind by mages, broken trinkets, traveler's supplies — climbing every wall. She lives in a tiny bedroom off the shop, sharing the house with her brother-in-law Ranmir who is rarely sober.",
+        "condition_expr": "is_in_faction(actorUUID, \"TownWinterholdFaction\") or (is_in_faction(actorUUID, \"CrimeFactionWinterhold\") and is_in_faction(actorUUID, \"IsGuardFaction\")) or actorName == \"Nelacar\"",
+        "content": "Birna's Oddments is a small shop in Winterhold where Birna sells goods across a counter. It is also her home: she and Ranmir live in the same single room, which holds a table, a cooking pot and only one bed.",
         "display_name": "Birna's Oddments - Layout",
         "emotion": "",
-        "importance": 0.65,
+        "importance": 0.58,
         "knowledge_key": "winterhold.building.birnas_oddments",
         "location": "",
         "tags": [
@@ -63,7 +63,7 @@
           "Winterhold",
           "Birna",
           "Ranmir",
-          "general store",
+          "shop",
           "oddments"
         ],
         "type": "KNOWLEDGE"
@@ -71,10 +71,10 @@
       {
         "always_inject": false,
         "condition_expr": "is_in_faction(actorUUID, \"WinterholdKraldarsHouseFaction\")",
-        "content": "Kraldar's house is one of the better-kept timber homes still standing in Winterhold. The front door opens onto a small entryway and a single living room with a hearth and table. Kraldar — Imperial sympathizer, and the man who would replace Korir if the Empire takes Winterhold — lives here with his housecarl Thonjolf.",
+        "content": "Kraldar's house is a small home in Winterhold with two beds, a table, a chair and a cooking pot. Kraldar, who sides with the Empire and is the one the Empire would seat as Jarl if Winterhold changed hands, lives here with his housecarl Thonjolf.",
         "display_name": "Kraldar's House - Layout",
         "emotion": "",
-        "importance": 0.6,
+        "importance": 0.58,
         "knowledge_key": "winterhold.building.kraldars_house",
         "location": "",
         "tags": [
@@ -82,17 +82,17 @@
           "Winterhold",
           "Kraldar",
           "Thonjolf",
-          "Imperial sympathizer"
+          "Empire"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"WinterholdShrineOfAzuraFaction\")",
-        "content": "The Shrine of Azura stands on a mountain pass north of Winterhold — a towering statue of the Daedric Prince looking out over the sea. Aranea Ienith, the last devout priestess of Azura, tends the altar at the statue's feet, offering visions to those who reach her. The path is hard and few pilgrims still come — but Azura's hand is still here for those who climb to find it.",
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionWinterhold\")",
+        "content": "The Shrine of Azura lies south of Winterhold, a shrine to Azura built by the Dunmer who fled Morrowind after Vvardenfell erupted. Aranea Ienith, a Dunmer woman, tends it and holds to her visions of the future, though the others who first came to the shrine drifted away one by one.",
         "display_name": "Shrine of Azura - Layout",
         "emotion": "",
-        "importance": 0.85,
+        "importance": 0.63,
         "knowledge_key": "winterhold.building.shrine_of_azura",
         "location": "",
         "tags": [
@@ -100,27 +100,25 @@
           "Winterhold",
           "Aranea Ienith",
           "Azura",
-          "statue",
-          "Dunmer pilgrims",
-          "Black Star"
+          "Dunmer",
+          "visions"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"CollegeofWinterholdFaction\") or is_in_faction(actorUUID, \"TownWinterholdFaction\")",
-        "content": "The College of Winterhold rises on a great bridge of stone reaching out from the cliff above the dying town. Past Faralda at the bridge gate, the College yard opens to the Hall of the Elements, where instruction is given; the Hall of Attainment houses the apprentices in dorm rooms ringing a central staircase; the Hall of Countenance holds the senior mages. The Arch-Mage's Quarters sit at the top of the central tower.",
+        "condition_expr": "(is_in_faction(actorUUID, \"TownWinterholdFaction\") or (is_in_faction(actorUUID, \"CrimeFactionWinterhold\") and is_in_faction(actorUUID, \"IsGuardFaction\")) or actorName == \"Nelacar\") or is_in_faction(actorUUID, \"CollegeofWinterholdFaction\")",
+        "content": "The College of Winterhold stands northeast of the town. Ancano is usually in the Hall of the Elements, which leads to the Arch-Mage's Quarters, where Savos Aren keeps an enchanter and an alchemy lab, and to the Arcanaeum, Urag gro-Shub's library. Mirabelle Ervine, Tolfdir and the students live in the Hall of Attainment; Faralda and other masters live in the Hall of Countenance, which has a door down to the Midden.",
         "display_name": "College of Winterhold - Layout",
         "emotion": "",
-        "importance": 0.85,
+        "importance": 0.68,
         "knowledge_key": "winterhold.building.college_hall_of_attainment",
         "location": "",
         "tags": [
           "College of Winterhold",
-          "Winterhold",
           "Hall of the Elements",
           "Arch-Mage's Quarters",
-          "mages",
+          "Arcanaeum",
           "Mirabelle Ervine",
           "Tolfdir",
           "Faralda"

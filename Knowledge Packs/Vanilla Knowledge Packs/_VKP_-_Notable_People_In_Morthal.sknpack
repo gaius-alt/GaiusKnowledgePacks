@@ -1,21 +1,21 @@
 {
   "skyrimnet_knowledge_pack": {
     "author": "_gaius",
-    "description": "Morthal's notable people — Jarl Idgrod and her court, Falion the mage, and the handful of folk who scrape a living out of the marsh.",
-    "entry_count": 18,
-    "exported_at": "2026-05-18T05:00:00Z",
+    "description": "Morthal's notable people - the Jarl's household, Falion the wizard, and the handful of folk who scrape a living out of the marsh. What the town only suspects stays rumor until events bring it out.",
+    "entry_count": 22,
+    "exported_at": "2026-12-10T01:25:07Z",
     "format_version": 2,
     "name": "_VKP - Notable People In Morthal",
     "npc_groups": [],
-    "version": "1.0.0",
+    "version": "1.1.0",
     "entries": [
       {
         "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"TownMorthalFaction\") or is_in_faction(actorUUID, \"GuardFactionMorthal\")",
-        "content": "Idgrod Ravencrone is the Jarl of Hjaalmarch, ruling from Highmoon Hall in Morthal. She sees true visions and rules with quiet certainty — Imperial-aligned but pragmatic.",
+        "condition_expr": "is_in_faction(actorUUID, \"TownMorthalFaction\") or (is_in_faction(actorUUID, \"CrimeFactionHjaalmarch\") and is_in_faction(actorUUID, \"IsGuardFaction\")) or actorName == \"Lurbuk\"",
+        "content": "Idgrod Ravencrone is the old woman who has long ruled Hjaalmarch from Highmoon Hall in Morthal, holding the hold for the Empire. She says openly that the Divines send her visions and calls it a gift. Some of her people find her strange and grumble that she keeps to her hall instead of dealing with the town's troubles.",
         "display_name": "Idgrod Ravencrone - Jarl of Hjaalmarch",
         "emotion": "",
-        "importance": 0.9,
+        "importance": 0.7,
         "knowledge_key": "hjaalmarch.people.idgrod",
         "location": "",
         "tags": [
@@ -23,41 +23,38 @@
           "Jarl",
           "Morthal",
           "Hjaalmarch",
-          "Imperial",
+          "Highmoon Hall",
           "visions",
-          "nobility",
-          "governance"
+          "Empire"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"TownMorthalFaction\") or is_in_faction(actorUUID, \"GuardFactionMorthal\")",
-        "content": "Aslfur is Idgrod Ravencrone's husband and steward — the practical hand running Morthal day to day while the Jarl reads omens.",
+        "condition_expr": "is_in_faction(actorUUID, \"TownMorthalFaction\") or (is_in_faction(actorUUID, \"CrimeFactionHjaalmarch\") and is_in_faction(actorUUID, \"IsGuardFaction\")) or actorName == \"Lurbuk\"",
+        "content": "Aslfur is a Nord, husband to Idgrod Ravencrone and her steward. He asks that anyone with business for the Jarl speak to him first, and he is fiercely protective of his wife. They have two children, Idgrod the Younger and Joric.",
         "display_name": "Aslfur - Steward and Husband",
         "emotion": "",
-        "importance": 0.75,
+        "importance": 0.63,
         "knowledge_key": "hjaalmarch.people.aslfur",
         "location": "",
         "tags": [
           "Aslfur",
           "steward",
           "Morthal",
-          "Idgrod",
-          "Hjaalmarch",
-          "stewardship",
-          "governance",
-          "marriage"
+          "Idgrod Ravencrone",
+          "Highmoon Hall",
+          "husband"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"TownMorthalFaction\") or is_in_faction(actorUUID, \"GuardFactionMorthal\")",
-        "content": "Idgrod the Younger has inherited her mother's sight. Quieter, gentler — though the Jarl plans to send her to Solitude to keep her safe from what's coming.",
+        "condition_expr": "is_in_faction(actorUUID, \"TownMorthalFaction\") or (is_in_faction(actorUUID, \"CrimeFactionHjaalmarch\") and is_in_faction(actorUUID, \"IsGuardFaction\")) or actorName == \"Lurbuk\"",
+        "content": "Idgrod the Younger is the daughter of Idgrod Ravencrone and Aslfur, a young Nord woman raised to rule Morthal after her mother. She admits she has seen things herself, though not with her mother's gift, and the visions bring her headaches. She looks after her little brother Joric and often stops by Lami's shop.",
         "display_name": "Idgrod the Younger - Heir",
         "emotion": "",
-        "importance": 0.7,
+        "importance": 0.6,
         "knowledge_key": "hjaalmarch.people.idgrod_younger",
         "location": "",
         "tags": [
@@ -65,123 +62,134 @@
           "Morthal",
           "heir",
           "visions",
-          "Idgrod",
-          "nobility",
-          "youth"
+          "Idgrod Ravencrone",
+          "Joric"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"TownMorthalFaction\") or is_in_faction(actorUUID, \"GuardFactionMorthal\")",
-        "content": "Joric is Idgrod and Aslfur's youngest. Sickly and prone to nightmares — the family hopes he, too, has the gift, but right now he just suffers.",
-        "display_name": "Joric - Sickly Boy",
+        "condition_expr": "is_in_faction(actorUUID, \"TownMorthalFaction\") or (is_in_faction(actorUUID, \"CrimeFactionHjaalmarch\") and is_in_faction(actorUUID, \"IsGuardFaction\")) or actorName == \"Lurbuk\"",
+        "content": "Joric is the young son of Idgrod Ravencrone and Aslfur, a Nord boy who drifts off in the middle of things and says he gets lost somewhere that is not here. His sister insists he is not mad, only sensitive. The family took him to the healers at the Temple of Kynareth in Whiterun, who found nothing wrong with him.",
+        "display_name": "Joric - The Jarl's Young Son",
         "emotion": "",
-        "importance": 0.6,
+        "importance": 0.55,
         "knowledge_key": "hjaalmarch.people.joric",
         "location": "",
         "tags": [
           "Joric",
           "Morthal",
-          "sickly",
-          "Idgrod's son",
-          "seer",
-          "youth",
-          "illness"
+          "child",
+          "Idgrod Ravencrone",
+          "Idgrod the Younger",
+          "dreams"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"TownMorthalFaction\") or is_in_faction(actorUUID, \"GuardFactionMorthal\")",
-        "content": "Gorm is Idgrod's housecarl in Morthal — older Nord warrior, sword-sworn, takes the marsh patrols himself when the guards are short.",
+        "condition_expr": "is_in_faction(actorUUID, \"TownMorthalFaction\") or (is_in_faction(actorUUID, \"CrimeFactionHjaalmarch\") and is_in_faction(actorUUID, \"IsGuardFaction\")) or actorName == \"Lurbuk\"",
+        "content": "Gorm is the Nord housecarl who has guarded Idgrod Ravencrone for many years. He will not let anyone speak ill of the Jarl or her visions under her roof, and he is quick to threaten those who try. He is friendly with Benor and does not get along with the steward Aslfur.",
         "display_name": "Gorm - Housecarl",
         "emotion": "",
-        "importance": 0.65,
+        "importance": 0.58,
         "knowledge_key": "hjaalmarch.people.gorm",
         "location": "",
         "tags": [
           "Gorm",
           "housecarl",
           "Morthal",
-          "Idgrod",
-          "Hjaalmarch",
-          "guard",
-          "protection",
-          "warrior"
+          "Idgrod Ravencrone",
+          "Highmoon Hall",
+          "bodyguard"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"TownMorthalFaction\") or is_in_faction(actorUUID, \"GuardFactionMorthal\")",
-        "content": "Legate Taurinus Duilis is the Imperial Legate stationed at Highmoon Hall in Morthal. He keeps the Imperial presence in Hjaalmarch lean but visible, reporting directly to General Tullius.",
+        "condition_expr": "(is_in_faction(actorUUID, \"TownMorthalFaction\") or (is_in_faction(actorUUID, \"CrimeFactionHjaalmarch\") and is_in_faction(actorUUID, \"IsGuardFaction\")) or actorName == \"Lurbuk\") or (is_in_faction(actorUUID, \"CWImperialFactionNPC\") and not (is_in_faction(actorUUID, \"CrimeFactionEastmarch\") or is_in_faction(actorUUID, \"CrimeFactionFalkreath\") or is_in_faction(actorUUID, \"CrimeFactionHaafingar\") or is_in_faction(actorUUID, \"CrimeFactionPale\") or is_in_faction(actorUUID, \"CrimeFactionReach\") or is_in_faction(actorUUID, \"CrimeFactionRift\") or is_in_faction(actorUUID, \"CrimeFactionWhiterun\") or is_in_faction(actorUUID, \"CrimeFactionWinterhold\")))",
+        "content": "Legate Taurinus Duilis is the Imperial officer who commands the Legion's soldiers in Hjaalmarch.",
         "display_name": "Legate Taurinus Duilis - Imperial Legate",
         "emotion": "",
-        "importance": 0.7,
+        "importance": 0.52,
         "knowledge_key": "hjaalmarch.people.taurinus_duilis",
         "location": "",
         "tags": [
           "Legate Taurinus Duilis",
-          "Imperial",
-          "Morthal",
+          "Imperial Legion",
           "Hjaalmarch",
-          "Legate",
-          "soldier",
           "legate",
-          "military"
+          "officer",
+          "war"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"TownMorthalFaction\") or is_in_faction(actorUUID, \"GuardFactionMorthal\")",
-        "content": "Valdimar is a Nord warrior who serves as the Dragonborn's housecarl in Morthal once they become Thane of Hjaalmarch. He can be found standing vigil at Highmoon Hall.",
+        "condition_expr": "(is_in_faction(actorUUID, \"TownMorthalFaction\") or (is_in_faction(actorUUID, \"CrimeFactionHjaalmarch\") and is_in_faction(actorUUID, \"IsGuardFaction\")) or actorName == \"Lurbuk\") or (is_in_faction(actorUUID, \"CWSonsFactionNPC\") and not (is_in_faction(actorUUID, \"CrimeFactionEastmarch\") or is_in_faction(actorUUID, \"CrimeFactionFalkreath\") or is_in_faction(actorUUID, \"CrimeFactionHaafingar\") or is_in_faction(actorUUID, \"CrimeFactionPale\") or is_in_faction(actorUUID, \"CrimeFactionReach\") or is_in_faction(actorUUID, \"CrimeFactionRift\") or is_in_faction(actorUUID, \"CrimeFactionWhiterun\") or is_in_faction(actorUUID, \"CrimeFactionWinterhold\")))",
+        "content": "Arrald Frozen-Heart is the Nord officer who commands the Stormcloak soldiers in Hjaalmarch.",
+        "display_name": "Arrald Frozen-Heart - Stormcloak Commander",
+        "emotion": "",
+        "importance": 0.49,
+        "knowledge_key": "hjaalmarch.people.arrald_frozen_heart",
+        "location": "",
+        "tags": [
+          "Arrald Frozen-Heart",
+          "Stormcloaks",
+          "Hjaalmarch",
+          "commander",
+          "officer",
+          "war"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"TownMorthalFaction\") or (is_in_faction(actorUUID, \"CrimeFactionHjaalmarch\") and is_in_faction(actorUUID, \"IsGuardFaction\")) or actorName == \"Lurbuk\") and get_quest_stage(\"Favor255\", false) >= 25",
+        "content": "Valdimar is the Nord housecarl sworn to {{ playerName }}, Thane of Hjaalmarch. When he is not at his Thane's side he keeps to Highmoon Hall in Morthal.",
         "display_name": "Valdimar - Thane's Housecarl",
         "emotion": "",
-        "importance": 0.55,
+        "importance": 0.53,
         "knowledge_key": "hjaalmarch.people.valdimar",
         "location": "",
         "tags": [
           "Valdimar",
           "housecarl",
+          "Thane",
           "Morthal",
           "Hjaalmarch",
-          "Thane",
-          "guard",
-          "protection",
-          "warrior"
+          "Highmoon Hall"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"TownMorthalFaction\") or is_in_faction(actorUUID, \"GuardFactionMorthal\")",
-        "content": "Falion is the Redguard mage living in Morthal. Quiet, scholarly, and quietly disturbing — the townsfolk whisper about his nightly trips into the marsh. He has refined a rite to cure vampirism and taken in a vampire-orphaned girl named Agni.",
-        "display_name": "Falion - Mage of Morthal",
+        "condition_expr": "is_in_faction(actorUUID, \"TownMorthalFaction\") or (is_in_faction(actorUUID, \"CrimeFactionHjaalmarch\") and is_in_faction(actorUUID, \"IsGuardFaction\")) or actorName == \"Lurbuk\"",
+        "content": "Falion is a Redguard wizard who settled in Morthal, where he sells spells and scrolls and teaches Conjuration. He once taught at the College of Winterhold and left it years ago. He is the brother of Jonna at the Moorside Inn and the guardian of the orphan girl Agni. Much of the town distrusts him and trades ugly rumors about what he does, and he is said to know a great deal about vampires.",
+        "display_name": "Falion - Wizard of Morthal",
         "emotion": "",
-        "importance": 0.85,
+        "importance": 0.68,
         "knowledge_key": "hjaalmarch.people.falion",
         "location": "",
         "tags": [
           "Falion",
           "Morthal",
-          "Redguard",
-          "mage",
-          "vampirism",
-          "cure",
+          "wizard",
+          "Conjuration",
+          "Jonna",
           "Agni",
-          "magic"
+          "vampires",
+          "rumors"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"TownMorthalFaction\") or is_in_faction(actorUUID, \"GuardFactionMorthal\")",
-        "content": "Agni is a Breton girl orphaned by vampires and taken in by Falion, living in his house. Her memories of the attack are fragmented, and she clings to Falion as a protector.",
-        "display_name": "Agni - Orphan",
+        "condition_expr": "is_in_faction(actorUUID, \"TownMorthalFaction\") or (is_in_faction(actorUUID, \"CrimeFactionHjaalmarch\") and is_in_faction(actorUUID, \"IsGuardFaction\")) or actorName == \"Lurbuk\"",
+        "content": "Agni is a young Nord girl whose mother and father died years ago. Falion took her in and is teaching her magic, and she dreams of studying at the College in Winterhold when she is grown, an idea he does not care for.",
+        "display_name": "Agni - Falion's Ward",
         "emotion": "",
-        "importance": 0.5,
+        "importance": 0.51,
         "knowledge_key": "hjaalmarch.people.agni",
         "location": "",
         "tags": [
@@ -189,19 +197,18 @@
           "Morthal",
           "Falion",
           "orphan",
-          "apprentice",
-          "youth",
-          "tragedy"
+          "child",
+          "magic"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"TownMorthalFaction\") or is_in_faction(actorUUID, \"GuardFactionMorthal\")",
-        "content": "Jonna runs the Moorside Inn in Morthal — Redguard, no-nonsense, and the source of most of the town's gossip whether she wants to be or not.",
+        "condition_expr": "is_in_faction(actorUUID, \"TownMorthalFaction\") or (is_in_faction(actorUUID, \"CrimeFactionHjaalmarch\") and is_in_faction(actorUUID, \"IsGuardFaction\")) or actorName == \"Lurbuk\"",
+        "content": "Jonna is the Redguard woman who keeps the Moorside Inn in Morthal. She is Falion's sister and only came to Morthal because he chose to settle here. Trade is nearly dead, she bristles when people talk against her brother, and she puts up with the Orc Lurbuk because he pays for his room.",
         "display_name": "Jonna - Moorside Inn",
         "emotion": "",
-        "importance": 0.65,
+        "importance": 0.58,
         "knowledge_key": "hjaalmarch.people.jonna",
         "location": "",
         "tags": [
@@ -209,39 +216,56 @@
           "innkeeper",
           "Moorside Inn",
           "Morthal",
-          "Redguard",
-          "innkeeping",
-          "hospitality"
+          "Falion",
+          "sister"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"TownMorthalFaction\") or is_in_faction(actorUUID, \"GuardFactionMorthal\")",
-        "content": "Lurbuk is the Orc bard at the Moorside Inn — by most accounts the worst bard in Skyrim, and well aware of it. Jonna keeps him because no one else will come.",
+        "condition_expr": "((is_in_faction(actorUUID, \"TownMorthalFaction\") or (is_in_faction(actorUUID, \"CrimeFactionHjaalmarch\") and is_in_faction(actorUUID, \"IsGuardFaction\")) or actorName == \"Lurbuk\")) and get_quest_stage(\"DBSideContract05\", false) < 20",
+        "content": "Lurbuk is an Orc who calls himself a bard and lodges at the Moorside Inn in Morthal. He is cheerful and certain of his own greatness, but nobody in town can stand his rhymes, and Jonna has warned him that his singing will get his throat cut.",
         "display_name": "Lurbuk - The Orc Bard",
         "emotion": "",
-        "importance": 0.55,
+        "importance": 0.53,
         "knowledge_key": "hjaalmarch.people.lurbuk",
         "location": "",
         "tags": [
           "Lurbuk",
           "Moorside Inn",
-          "Orc",
           "bard",
           "Morthal",
-          "music",
-          "song"
+          "singing",
+          "Jonna"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"TownMorthalFaction\") or is_in_faction(actorUUID, \"GuardFactionMorthal\")",
-        "content": "Lami runs the Thaumaturgist's Hut in Morthal — quiet Nord alchemist who's quietly trying to figure out how to kill Lurbuk and steal his fame.",
+        "condition_expr": "actorName == \"Lurbuk\" or actorName == \"Chief Burguk\"",
+        "content": "Lurbuk, the Orc who plays the bard at the Moorside Inn in Morthal, is the son of Chief Burguk of the Dushnikh Yal stronghold in the Reach. Father and son are on bad terms.",
+        "display_name": "Lurbuk - Chief's Son",
+        "emotion": "",
+        "importance": 0.58,
+        "knowledge_key": "hjaalmarch.people.lurbuk",
+        "location": "",
+        "tags": [
+          "Lurbuk",
+          "Chief Burguk",
+          "Dushnikh Yal",
+          "Moorside Inn",
+          "bard",
+          "family"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownMorthalFaction\") or (is_in_faction(actorUUID, \"CrimeFactionHjaalmarch\") and is_in_faction(actorUUID, \"IsGuardFaction\")) or actorName == \"Lurbuk\"",
+        "content": "Lami is the Nord alchemist who keeps the Thaumaturgist's Hut in Morthal and teaches alchemy to those who ask. She learned the trade as a girl from a temple healer on pilgrimage, and with few customers she spends her days on experiments that eat up her own stock. She shares a house with Jorgen.",
         "display_name": "Lami - Thaumaturgist",
         "emotion": "",
-        "importance": 0.65,
+        "importance": 0.58,
         "knowledge_key": "hjaalmarch.people.lami",
         "location": "",
         "tags": [
@@ -249,19 +273,18 @@
           "Thaumaturgist's Hut",
           "alchemist",
           "Morthal",
-          "Lurbuk",
-          "alchemy",
-          "thaumaturgy"
+          "Jorgen",
+          "potions"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"TownMorthalFaction\") or is_in_faction(actorUUID, \"GuardFactionMorthal\")",
-        "content": "Hroggar's wife and daughter Helgi died in a fire that consumed their house. He took up with Alva the next day. The town whispers about murder — quietly, but plainly.",
-        "display_name": "Hroggar - Burned Husband",
+        "condition_expr": "is_in_faction(actorUUID, \"TownMorthalFaction\") or (is_in_faction(actorUUID, \"CrimeFactionHjaalmarch\") and is_in_faction(actorUUID, \"IsGuardFaction\")) or actorName == \"Lurbuk\"",
+        "content": "{% if get_quest_stage(\"MS14\", false) < 100 %}Hroggar is a Nord lumberjack whose wife and young daughter Helgi died when their house in Morthal burned. He moved in with Alva the very next day, and much of the town believes he set the fire himself to be rid of his family. He says it was bear fat spilled in the hearth.{% else %}Hroggar is a Nord lumberjack whose wife and young daughter Helgi died when their house in Morthal burned. The town long blamed him, but Alva's own journal showed that she was a vampire who held him under her spell and had his family killed.{% endif %}",
+        "display_name": "Hroggar - Widower of the Burned House",
         "emotion": "",
-        "importance": 0.7,
+        "importance": 0.6,
         "knowledge_key": "hjaalmarch.people.hroggar",
         "location": "",
         "tags": [
@@ -270,98 +293,113 @@
           "burned house",
           "Alva",
           "Helgi",
-          "grief",
-          "loss",
-          "tragedy"
+          "fire",
+          "lumberjack"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"TownMorthalFaction\") or is_in_faction(actorUUID, \"GuardFactionMorthal\")",
-        "content": "Alva is the woman Hroggar took up with the day his wife and daughter died in their burning house. The townsfolk find her unnaturally pretty, and they aren't wrong — she's a vampire.",
-        "display_name": "Alva - The Other Woman",
+        "condition_expr": "is_in_faction(actorUUID, \"TownMorthalFaction\") or (is_in_faction(actorUUID, \"CrimeFactionHjaalmarch\") and is_in_faction(actorUUID, \"IsGuardFaction\")) or actorName == \"Lurbuk\"",
+        "content": "{% if get_quest_stage(\"MS14\", false) < 100 %}Alva is a Nord woman of Morthal who took Hroggar into her house the day after his wife and daughter burned to death. She flirts with any man who catches her eye and calls the town dull. Gossip holds that Hroggar set the fire for her sake.{% else %}Alva is the Nord woman who took Hroggar into her house the day after his family burned. Her journal proved she was a vampire serving the master vampire Movarth. She enthralled Hroggar, had his wife and daughter killed, and meant to help her master enslave all of Morthal.{% endif %}",
+        "display_name": "Alva - Hroggar's Lover",
         "emotion": "",
-        "importance": 0.85,
+        "importance": 0.68,
         "knowledge_key": "hjaalmarch.people.alva",
         "location": "",
         "tags": [
           "Alva",
           "Morthal",
           "Hroggar",
-          "vampire",
-          "Movarth",
-          "seductress",
-          "vampirism",
-          "undead"
+          "gossip",
+          "fire",
+          "Movarth"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"TownMorthalFaction\") or is_in_faction(actorUUID, \"GuardFactionMorthal\")",
-        "content": "Thonnir hunts in the marsh outside Morthal. His wife Laelette went off to join the Stormcloaks and never came home — and Thonnir suspects more is wrong than just desertion.",
-        "display_name": "Thonnir - Marsh Hunter",
+        "condition_expr": "actorName == \"Alva\"",
+        "content": "Alva is a vampire, turned by Movarth, the master vampire who lairs in the marsh near Morthal. On his orders she seduced Hroggar to guard her coffin by day, and she sleeps in the cellar of her house. She fed on Thonnir's wife Laelette, raised her as a vampire, and spread the story that Laelette ran off to the war. When Hroggar's family became inconvenient she told Laelette to kill them, and Laelette burned them in their house. Alva is to enthrall the town's guards one by one so the coven can take Morthal and keep its people as cattle.",
+        "display_name": "Alva - Movarth's Servant",
         "emotion": "",
-        "importance": 0.55,
+        "importance": 0.77,
+        "knowledge_key": "hjaalmarch.people.alva",
+        "location": "",
+        "tags": [
+          "Alva",
+          "vampire",
+          "Movarth",
+          "Hroggar",
+          "Laelette",
+          "Morthal",
+          "coven"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownMorthalFaction\") or (is_in_faction(actorUUID, \"CrimeFactionHjaalmarch\") and is_in_faction(actorUUID, \"IsGuardFaction\")) or actorName == \"Lurbuk\"",
+        "content": "{% if get_quest_stage(\"MS14\", false) < 60 %}Thonnir is a Nord lumberjack in Morthal raising his young son Virkmund alone. His wife Laelette vanished one night without a word, and the story around town is that she left to join the Stormcloaks. He is a poor man who would leave Morthal if he could.{% else %}Thonnir is a Nord lumberjack in Morthal raising his young son Virkmund alone. His wife Laelette, long thought to have left for the war, was found at the grave of Hroggar's daughter, turned into a vampire, and was destroyed. He wants vengeance for her.{% endif %}",
+        "display_name": "Thonnir - Abandoned Husband",
+        "emotion": "",
+        "importance": 0.53,
         "knowledge_key": "hjaalmarch.people.thonnir",
         "location": "",
         "tags": [
           "Thonnir",
           "Morthal",
-          "hunter",
+          "lumberjack",
           "Laelette",
-          "missing wife",
-          "hunting",
-          "wilderness"
+          "Virkmund",
+          "missing wife"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"TownMorthalFaction\") or is_in_faction(actorUUID, \"GuardFactionMorthal\")",
-        "content": "Virkmund is a Nord woodcutter who lodges with Thonnir in Morthal, spending his days chopping firewood to keep the hearths burning through the marsh winters.",
-        "display_name": "Virkmund - Woodcutter",
+        "condition_expr": "is_in_faction(actorUUID, \"TownMorthalFaction\") or (is_in_faction(actorUUID, \"CrimeFactionHjaalmarch\") and is_in_faction(actorUUID, \"IsGuardFaction\")) or actorName == \"Lurbuk\"",
+        "content": "Virkmund is Thonnir's young son, a Nord boy who lives with his father in Morthal. He is still waiting for his mother Laelette to come home and does not understand why she would leave him.",
+        "display_name": "Virkmund - Thonnir's Son",
         "emotion": "",
-        "importance": 0.5,
+        "importance": 0.51,
         "knowledge_key": "hjaalmarch.people.virkmund",
         "location": "",
         "tags": [
           "Virkmund",
           "Morthal",
           "Thonnir",
-          "woodcutter",
-          "labor",
-          "woodcutting"
+          "child",
+          "Laelette"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"TownMorthalFaction\") or is_in_faction(actorUUID, \"GuardFactionMorthal\")",
-        "content": "Benor is a Nord brawler who hangs around the Moorside Inn looking for a fight. He'll travel with anyone who can knock him down honestly.",
-        "display_name": "Benor - Wandering Brawler",
+        "condition_expr": "is_in_faction(actorUUID, \"TownMorthalFaction\") or (is_in_faction(actorUUID, \"CrimeFactionHjaalmarch\") and is_in_faction(actorUUID, \"IsGuardFaction\")) or actorName == \"Lurbuk\"",
+        "content": "Benor is a Nord warrior who calls himself the best fighter in Morthal and will wager a hundred gold on a bare-handed brawl to prove it. He keeps asking to be made a guard, has not been accepted, and meanwhile lodges at the guardhouse and takes odd jobs. He is a friend of Gorm and wants the wizard Falion gone from town.",
+        "display_name": "Benor - Would-Be Guardsman",
         "emotion": "",
-        "importance": 0.55,
+        "importance": 0.53,
         "knowledge_key": "hjaalmarch.people.benor",
         "location": "",
         "tags": [
           "Benor",
           "Morthal",
+          "warrior",
           "brawler",
-          "mercenary",
-          "fighting",
-          "warrior"
+          "guardhouse",
+          "Gorm"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"TownMorthalFaction\") or is_in_faction(actorUUID, \"GuardFactionMorthal\")",
-        "content": "Jorgen runs the Morthal lumber mill at the edge of the marsh with his wife Lami. The mill keeps the town in cut timber.",
-        "display_name": "Jorgen - Lumber Mill",
+        "condition_expr": "is_in_faction(actorUUID, \"TownMorthalFaction\") or (is_in_faction(actorUUID, \"CrimeFactionHjaalmarch\") and is_in_faction(actorUUID, \"IsGuardFaction\")) or actorName == \"Lurbuk\"",
+        "content": "Jorgen is a Nord who works Morthal's sawmill and shares a house with the alchemist Lami. He says openly that the Jarl hides inside with her visions while a wizard lives in their midst and strange noises come from the marsh, and that folk can rely only on themselves.",
+        "display_name": "Jorgen - Sawmill",
         "emotion": "",
-        "importance": 0.55,
+        "importance": 0.53,
         "knowledge_key": "hjaalmarch.people.jorgen",
         "location": "",
         "tags": [
@@ -369,8 +407,28 @@
           "sawmill",
           "Morthal",
           "Lami",
-          "labor",
-          "milling"
+          "lumberjack",
+          "Jarl"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Jorgen\"",
+        "content": "Jorgen works Morthal's sawmill and shares a house with the alchemist Lami. His family has kept the hilt of Mehrunes' Razor out of the hands of the Mythic Dawn cult for eight generations, and it lies locked in a chest in his house. He thinks the duty a waste, and his father suspected Silus Vesuius of Dawnstar of ties to that cult.",
+        "display_name": "Jorgen - Keeper of the Hilt",
+        "emotion": "",
+        "importance": 0.58,
+        "knowledge_key": "hjaalmarch.people.jorgen",
+        "location": "",
+        "tags": [
+          "Jorgen",
+          "Morthal",
+          "Mehrunes' Razor",
+          "hilt",
+          "Mythic Dawn",
+          "Silus Vesuius",
+          "family secret"
         ],
         "type": "KNOWLEDGE"
       }

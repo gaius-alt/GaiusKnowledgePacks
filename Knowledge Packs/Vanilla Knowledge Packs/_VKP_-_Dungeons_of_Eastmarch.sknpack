@@ -1,274 +1,414 @@
 {
   "skyrimnet_knowledge_pack": {
     "author": "_gaius",
-    "description": "Nordic tombs, Dwemer ruins, hot springs, and Falmer warrens of Eastmarch — including Mzulft, Ansilvund, and the giant's camp at Kynesgrove.",
-    "entry_count": 14,
-    "exported_at": "2026-05-18T04:54:36Z",
+    "description": "Nordic tombs, Dwemer ruins, hot springs, and Falmer warrens of Eastmarch - including Mzulft, Ansilvund, and the giant's camp at Kynesgrove.",
+    "entry_count": 23,
+    "exported_at": "2026-12-10T01:25:07Z",
     "format_version": 2,
     "name": "_VKP - Dungeons of Eastmarch",
     "npc_groups": [],
-    "version": "1.0.0",
+    "version": "1.1.0",
     "entries": [
       {
         "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"TownWindhelmFaction\") or is_in_faction(actorUUID, \"GuardFactionWindhelm\")",
-        "content": "Mzulft is the great Dwemer ruin in southern Eastmarch — the Synod has been trying to operate its Oculory and failing. Falmer hold most of the lower works.",
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionEastmarch\")",
+        "content": "Mzulft is a Dwemer ruin southeast of Kynesgrove, one of the old Dwarven cities left empty since the Dwemer vanished.",
         "display_name": "Mzulft",
         "emotion": "",
-        "importance": 0.85,
+        "importance": 0.63,
         "knowledge_key": "dungeon.eastmarch.mzulft",
         "location": "",
         "tags": [
           "Mzulft",
           "Dwemer ruin",
-          "Eastmarch",
-          "Synod",
-          "Oculory",
-          "Crystal",
-          "Paratus"
+          "Kynesgrove"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"TownWindhelmFaction\") or is_in_faction(actorUUID, \"GuardFactionWindhelm\")",
-        "content": "Ansilvund is the Nordic tomb of the lovers Fjori and Holgeir — the necromancer Lu'ah Al-Skaven has overrun it, raising the dead to break Fjori's grave-curse on her husband-killer.",
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionEastmarch\")",
+        "content": "Ansilvund is an old Nordic burial site northeast of Shor's Stone, with an excavation dug at its entrance.",
         "display_name": "Ansilvund",
         "emotion": "",
-        "importance": 0.8,
+        "importance": 0.61,
         "knowledge_key": "dungeon.eastmarch.ansilvund",
         "location": "",
         "tags": [
           "Ansilvund",
           "Nordic ruin",
-          "Eastmarch",
-          "Lu'ah Al-Skaven",
-          "Fjori",
-          "Holgeir",
-          "necromancy",
-          "ghost"
+          "burial chambers"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"TownWindhelmFaction\") or is_in_faction(actorUUID, \"GuardFactionWindhelm\")",
-        "content": "Cragwallow Slope is a cave in the eastern Windhelm mountains — necromancers have taken it over, practicing their art far from the city's watch.",
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionEastmarch\")",
+        "content": "Cragwallow Slope is a cave southeast of Kynesgrove that mages and necromancers have made their lair.",
         "display_name": "Cragwallow Slope",
         "emotion": "",
-        "importance": 0.7,
+        "importance": 0.56,
         "knowledge_key": "dungeon.eastmarch.cragwallow_slope",
         "location": "",
         "tags": [
           "Cragwallow Slope",
-          "Eastmarch",
+          "cave",
           "necromancers",
-          "cave"
+          "mages",
+          "Kynesgrove"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"TownWindhelmFaction\") or is_in_faction(actorUUID, \"GuardFactionWindhelm\")",
-        "content": "Mistwatch is a bandit-held watchtower in central Eastmarch — the leader Fjola runs a kidnapping racket out of it, demanding ransom from desperate husbands.",
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionEastmarch\")",
+        "content": "Mistwatch is a fort of three towers east of Darkwater Crossing, held by bandits. A man named Christer is among them, and a bandit leader holds the east tower.",
         "display_name": "Mistwatch",
         "emotion": "",
-        "importance": 0.7,
+        "importance": 0.56,
         "knowledge_key": "dungeon.eastmarch.mistwatch",
         "location": "",
         "tags": [
           "Mistwatch",
           "bandit fort",
-          "Eastmarch",
           "Christer",
-          "Fjola",
-          "road raiders",
-          "kidnappers"
+          "Darkwater Crossing",
+          "bandits"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"TownWindhelmFaction\") or is_in_faction(actorUUID, \"GuardFactionWindhelm\")",
-        "content": "Steamscorch Mine outside Kynesgrove is Eastmarch's main corundum mine — heated by the hot springs that give the village its steam, feeding the Stormcloak forges.",
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionEastmarch\")",
+        "content": "Steamscorch Mine is the mine at Kynesgrove, worked for malachite. Roggi Knot-Beard, Ganna Uriel and Gemma Uriel are found there.",
         "display_name": "Steamscorch Mine",
         "emotion": "",
-        "importance": 0.65,
+        "importance": 0.54,
         "knowledge_key": "dungeon.eastmarch.steamscorch_mine",
         "location": "",
         "tags": [
           "Steamscorch Mine",
-          "corundum mine",
+          "malachite",
           "Kynesgrove",
-          "Eastmarch",
-          "Stormcloak"
+          "Roggi Knot-Beard",
+          "Ganna Uriel",
+          "Gemma Uriel"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"TownWindhelmFaction\") or is_in_faction(actorUUID, \"GuardFactionWindhelm\")",
-        "content": "Goldenrock Mine at Darkwater Crossing is a small corundum operation in southern Eastmarch — Verner Rock-Chucker and Sondas Drenim keep the small settlement going off this single vein.",
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionEastmarch\")",
+        "content": "Goldenrock Mine is the corundum mine at Darkwater Crossing. Sondas Drenim, Hrefna and Tormir are found there.",
         "display_name": "Goldenrock Mine",
         "emotion": "",
-        "importance": 0.6,
+        "importance": 0.52,
         "knowledge_key": "dungeon.eastmarch.goldenrock_mine",
         "location": "",
         "tags": [
           "Goldenrock Mine",
-          "corundum mine",
+          "corundum",
           "Darkwater Crossing",
-          "Eastmarch",
-          "Verner",
-          "Sondas"
+          "Sondas Drenim",
+          "Hrefna",
+          "Tormir"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"TownWindhelmFaction\") or is_in_faction(actorUUID, \"GuardFactionWindhelm\")",
-        "content": "Stony Creek Cave is a small bandit den south of Windhelm — a few raiders preying on the road between Eastmarch and the Rift.",
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionEastmarch\")",
+        "content": "Stony Creek Cave lies north of Shor's Stone and is a bandit camp, rigged with explosive gas traps. A passage in it leads on to Kagrenzel.",
         "display_name": "Stony Creek Cave",
         "emotion": "",
-        "importance": 0.55,
+        "importance": 0.49,
         "knowledge_key": "dungeon.eastmarch.stony_creek_cave",
         "location": "",
         "tags": [
           "Stony Creek Cave",
-          "cave",
-          "Eastmarch",
           "bandits",
-          "Boulderfall border"
+          "Kagrenzel",
+          "moonstone",
+          "Shor's Stone"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"TownWindhelmFaction\") or is_in_faction(actorUUID, \"GuardFactionWindhelm\")",
-        "content": "Steamcrag Camp is a giant encampment south of Windhelm in Eastmarch, with mammoths grazing on the slopes around the hot springs. The giants don't trouble travelers who don't trouble them.",
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionEastmarch\")",
+        "content": "Steamcrag Camp is a giant camp south of Kynesgrove, on the way toward Darkwater Crossing.",
         "display_name": "Steamcrag Camp",
         "emotion": "",
-        "importance": 0.55,
+        "importance": 0.49,
         "knowledge_key": "dungeon.eastmarch.steamcrag_camp",
         "location": "",
         "tags": [
           "Steamcrag Camp",
+          "giants",
           "giant camp",
-          "Eastmarch",
-          "hot springs",
-          "mammoths"
+          "Kynesgrove"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"TownWindhelmFaction\") or is_in_faction(actorUUID, \"GuardFactionWindhelm\")",
-        "content": "Refugees' Rest is a memorial stone on the eastern road — marks where Dunmer refugees from the Red Year gathered after fleeing Morrowind, and where many of them died before reaching Windhelm.",
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionEastmarch\")",
+        "content": "Refugees' Rest is a den east of Windhelm where wild animals have made their home.",
         "display_name": "Refugees' Rest",
         "emotion": "",
-        "importance": 0.55,
+        "importance": 0.49,
         "knowledge_key": "dungeon.eastmarch.refugees_rest",
         "location": "",
         "tags": [
           "Refugees' Rest",
-          "Eastmarch",
-          "Dunmer",
-          "memorial",
-          "Red Year"
-        ],
-        "type": "KNOWLEDGE"
-      },
-      {
-        "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"TownWindhelmFaction\") or is_in_faction(actorUUID, \"GuardFactionWindhelm\")",
-        "content": "Kynesgrove is the small settlement south of Windhelm built around the inn and the steam vents. The dragon mound above it is where Alduin first resurrected Sahloknir.",
-        "display_name": "Kynesgrove - Sahloknir's Mound",
-        "emotion": "",
-        "importance": 0.85,
-        "knowledge_key": "dungeon.eastmarch.kynesgrove",
-        "location": "",
-        "tags": [
+          "animal den",
           "Kynesgrove",
-          "dragon mound",
-          "Sahloknir",
-          "Alduin",
-          "Iddra",
-          "Roggi"
-        ],
-        "type": "KNOWLEDGE"
-      },
-      {
-        "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"TownWindhelmFaction\") or is_in_faction(actorUUID, \"GuardFactionWindhelm\")",
-        "content": "Witchmist Grove is a small wooded hollow east of Windhelm — a single hagraven called Moira lives in the cottage at its center, and few of the local children believe she's safe.",
-        "display_name": "Witchmist Grove",
-        "emotion": "",
-        "importance": 0.65,
-        "knowledge_key": "dungeon.eastmarch.witchmist_grove",
-        "location": "",
-        "tags": [
-          "Witchmist Grove",
-          "Eastmarch",
-          "hagraven",
-          "Moira",
+          "wolves",
           "cave"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"TownWindhelmFaction\") or is_in_faction(actorUUID, \"GuardFactionWindhelm\")",
-        "content": "Eldergleam Sanctuary lies in eastern Eastmarch — a small valley around the Eldergleam tree itself, sacred to Kynareth. The priestess Danica of Whiterun seeks a sapling from it to revive the Gildergreen.",
-        "display_name": "Eldergleam Sanctuary",
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionEastmarch\")",
+        "content": "Kynesgrove is a mining village of Eastmarch, south of Windhelm, with the Braidwood Inn kept by Iddra. Kjeld's family and Dravynea the Stoneweaver live there and work Steamscorch Mine. An old dragon burial mound, Bonestrewn Crest, lies to the south.",
+        "display_name": "Kynesgrove",
         "emotion": "",
-        "importance": 0.75,
-        "knowledge_key": "dungeon.eastmarch.eldergleam_sanctuary",
+        "importance": 0.63,
+        "knowledge_key": "dungeon.eastmarch.kynesgrove",
         "location": "",
         "tags": [
-          "Eldergleam Sanctuary",
-          "sacred grove",
-          "Eldergleam",
-          "Maurice Jondrelle",
-          "Gildergreen",
-          "Nettlebane"
+          "Kynesgrove",
+          "Braidwood Inn",
+          "Iddra",
+          "Kjeld",
+          "Dravynea",
+          "Bonestrewn Crest"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"TownWindhelmFaction\") or is_in_faction(actorUUID, \"GuardFactionWindhelm\")",
-        "content": "Gallows Rock is a stone fortress in eastern Eastmarch — Silver Hand stronghold led by Krev the Skinner, where they bring captured werewolves to torture and kill.",
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionEastmarch\")",
+        "content": "Witchmist Grove lies south of Kynesgrove and is a hagraven's nest, a place to be avoided.",
+        "display_name": "Witchmist Grove",
+        "emotion": "",
+        "importance": 0.54,
+        "knowledge_key": "dungeon.eastmarch.witchmist_grove",
+        "location": "",
+        "tags": [
+          "Witchmist Grove",
+          "hagraven",
+          "Kynesgrove",
+          "nest"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionEastmarch\")",
+        "content": "Eldergleam Sanctuary lies north of Darkwater Crossing, southwest of Kynesgrove. Travelers know it by name as a hidden grove in the wild country.",
+        "display_name": "Eldergleam Sanctuary",
+        "emotion": "",
+        "importance": 0.59,
+        "knowledge_key": "dungeon.eastmarch.eldergleam_sanctuary",
+        "location": "",
+        "tags": [
+          "Eldergleam Sanctuary",
+          "Eldergleam",
+          "grove",
+          "Darkwater Crossing",
+          "Kynesgrove"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionEastmarch\")",
+        "content": "Gallows Rock is an old fort southwest of Windhelm, west of Kynesgrove, held by an armed band who call themselves the Silver Hand.",
         "display_name": "Gallows Rock",
         "emotion": "",
-        "importance": 0.75,
+        "importance": 0.59,
         "knowledge_key": "dungeon.eastmarch.gallows_rock",
         "location": "",
         "tags": [
           "Gallows Rock",
           "Silver Hand",
-          "Eastmarch",
+          "werewolf",
           "fort",
-          "werewolf hunters",
-          "Krev the Skinner"
+          "Kynesgrove"
         ],
         "type": "KNOWLEDGE"
       },
       {
         "always_inject": false,
-        "condition_expr": "is_in_faction(actorUUID, \"TownWindhelmFaction\") or is_in_faction(actorUUID, \"GuardFactionWindhelm\")",
-        "content": "Darkwater Crossing is the small Stormcloak-aligned mining settlement in southern Eastmarch — also the place Ulfric and his soldiers were once captured by the Imperials before Helgen.",
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionEastmarch\")",
+        "content": "Darkwater Crossing is a small mining settlement in southern Eastmarch, south of Kynesgrove, built around Goldenrock Mine. Sondas Drenim is one of the miners there.",
         "display_name": "Darkwater Crossing",
         "emotion": "",
-        "importance": 0.55,
+        "importance": 0.49,
         "knowledge_key": "dungeon.eastmarch.darkwater_crossing",
         "location": "",
         "tags": [
           "Darkwater Crossing",
-          "settlement",
-          "Eastmarch",
-          "Stormcloak",
-          "Sondas",
-          "Annekke"
+          "Goldenrock Mine",
+          "Sondas Drenim",
+          "settlement"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionEastmarch\")",
+        "content": "Morvunskar is a half-ruined fort a short way southwest of Windhelm that mages and necromancers have taken over.",
+        "display_name": "Morvunskar",
+        "emotion": "",
+        "importance": 0.56,
+        "knowledge_key": "dungeon.eastmarch.morvunskar",
+        "location": "",
+        "tags": [
+          "Morvunskar",
+          "fort",
+          "Naris the Wicked",
+          "Misty Grove",
+          "necromancers",
+          "Kynesgrove"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionEastmarch\")",
+        "content": "Lost Knife Hideout is a bandit-held cave west of Darkwater Crossing. Corundum and gold veins show in its walls, and bears and sabre cats are known to wander in.",
+        "display_name": "Lost Knife Hideout",
+        "emotion": "",
+        "importance": 0.54,
+        "knowledge_key": "dungeon.eastmarch.lost_knife_hideout",
+        "location": "",
+        "tags": [
+          "Lost Knife Hideout",
+          "bandits",
+          "cave",
+          "Darkwater Crossing",
+          "Ivarstead"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionEastmarch\")",
+        "content": "Bonestrewn Crest is a dragon lair south of Kynesgrove, northeast of Darkwater Crossing.",
+        "display_name": "Bonestrewn Crest",
+        "emotion": "",
+        "importance": 0.56,
+        "knowledge_key": "dungeon.eastmarch.bonestrewn_crest",
+        "location": "",
+        "tags": [
+          "Bonestrewn Crest",
+          "dragon",
+          "dragon lair",
+          "Kynesgrove"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionEastmarch\")",
+        "content": "The Abandoned Prison is an old fort northwest of Darkwater Crossing, now home to ghosts and skeletons.",
+        "display_name": "Abandoned Prison",
+        "emotion": "",
+        "importance": 0.49,
+        "knowledge_key": "dungeon.eastmarch.abandoned_prison",
+        "location": "",
+        "tags": [
+          "Abandoned Prison",
+          "fort",
+          "ghosts",
+          "Darkwater Crossing"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionEastmarch\")",
+        "content": "Broken Limb Camp is a giant camp northwest of Darkwater Crossing.",
+        "display_name": "Broken Limb Camp",
+        "emotion": "",
+        "importance": 0.47,
+        "knowledge_key": "dungeon.eastmarch.broken_limb_camp",
+        "location": "",
+        "tags": [
+          "Broken Limb Camp",
+          "giants",
+          "giant camp",
+          "Darkwater Crossing"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionEastmarch\")",
+        "content": "Cradlecrush Rock is a giant camp northwest of Darkwater Crossing, west of Kynesgrove.",
+        "display_name": "Cradlecrush Rock",
+        "emotion": "",
+        "importance": 0.47,
+        "knowledge_key": "dungeon.eastmarch.cradlecrush_rock",
+        "location": "",
+        "tags": [
+          "Cradlecrush Rock",
+          "giants",
+          "giant camp",
+          "Kynesgrove"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionEastmarch\")",
+        "content": "Cragslane Cavern lies north of Shor's Stone and is a bandit den where men drink and gamble on pit wolves, with a bouncer on the door.",
+        "display_name": "Cragslane Cavern",
+        "emotion": "",
+        "importance": 0.49,
+        "knowledge_key": "dungeon.eastmarch.cragslane_cavern",
+        "location": "",
+        "tags": [
+          "Cragslane Cavern",
+          "bandits",
+          "Shor's Stone",
+          "cavern"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionEastmarch\")",
+        "content": "Kagrenzel is a Falmer hive northeast of Shor's Stone, reached through a passage from Stony Creek Cave.",
+        "display_name": "Kagrenzel",
+        "emotion": "",
+        "importance": 0.52,
+        "knowledge_key": "dungeon.eastmarch.kagrenzel",
+        "location": "",
+        "tags": [
+          "Kagrenzel",
+          "Falmer",
+          "hive",
+          "Stony Creek Cave"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionEastmarch\")",
+        "content": "Snapleg Cave lies south of Darkwater Crossing and is said to be a hagraven's nest.",
+        "display_name": "Snapleg Cave",
+        "emotion": "",
+        "importance": 0.49,
+        "knowledge_key": "dungeon.eastmarch.snapleg_cave",
+        "location": "",
+        "tags": [
+          "Snapleg Cave",
+          "hagraven",
+          "Darkwater Crossing"
         ],
         "type": "KNOWLEDGE"
       }

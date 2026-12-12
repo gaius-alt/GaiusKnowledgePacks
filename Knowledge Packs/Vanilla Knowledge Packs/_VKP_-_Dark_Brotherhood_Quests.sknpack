@@ -1,0 +1,1070 @@
+{
+  "skyrimnet_knowledge_pack": {
+    "author": "_gaius",
+    "description": "The Dark Brotherhood in Skyrim, from Cicero's broken wagon and the Falkreath Sanctuary's contracts to the Emperor's murder, and the path where the Sanctuary is destroyed instead. Most of it is known only to the Family, their clients and the Penitus Oculatus, while townsfolk and guards learn only the public killings and their aftermath.",
+    "entry_count": 60,
+    "exported_at": "2026-12-10T01:25:07Z",
+    "format_version": 2,
+    "name": "_VKP - Dark Brotherhood Quests",
+    "npc_groups": [],
+    "version": "1.0.0",
+    "entries": [
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownLoreiusFarmFaction\") or actorName == \"Roadside Guard\" or actorName == \"Pale Hold Guard\"",
+        "content": "{% if get_quest_stage(\"DB01Misc\", false) < 200 %}A strange little man in jester's motley who calls himself Cicero is stuck on the road beside Loreius Farm, north of Whiterun. A wheel has broken off his wagon, which carries a large box he says is the coffin of his dead mother, bound for a new crypt. He keeps asking Vantus Loreius to fix the wheel, and Loreius refuses; he thinks the man is mad and that the box could hold anything, war contraband or skooma.{% else %}A strange little jester named Cicero was stuck for a time on the road beside Loreius Farm, north of Whiterun, with a broken wagon wheel and a large coffin he said held his dead mother. Vantus Loreius wanted nothing to do with him, and the matter has since been settled one way or another.{% endif %}",
+        "display_name": "Delayed Burial",
+        "emotion": "",
+        "importance": 0.58,
+        "knowledge_key": "quest.dark_brotherhood.delayed_burial",
+        "location": "",
+        "tags": [
+          "Cicero",
+          "Loreius Farm",
+          "Vantus Loreius",
+          "jester",
+          "coffin",
+          "wagon wheel"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Cicero\"",
+        "content": "{% if get_quest_stage(\"DB01Misc\", false) < 200 %}Cicero is the Keeper of the Night Mother, and the coffin on his broken wagon beside Loreius Farm holds her body. Her crypt in Bravil was desecrated, so he is taking her to the last Sanctuary of the Dark Brotherhood in Skyrim; to strangers he says only that it holds his dead mother. The farmer Vantus Loreius will not lend his tools to fix the wheel.{% else %}Cicero, Keeper of the Night Mother, was stranded with her coffin beside Loreius Farm when a wagon wheel broke, telling strangers it held his dead mother. The farmer Vantus Loreius refused him again and again before the matter was settled and Cicero could carry her on to the Dark Brotherhood's Sanctuary.{% endif %}",
+        "display_name": "Delayed Burial - The Keeper's Burden",
+        "emotion": "",
+        "importance": 0.62,
+        "knowledge_key": "quest.dark_brotherhood.delayed_burial",
+        "location": "",
+        "tags": [
+          "Cicero",
+          "Night Mother",
+          "Keeper",
+          "coffin",
+          "Loreius Farm"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Fultheim the Fearless\" or actorName == \"Alea Quintus\" or actorName == \"Vasha\"",
+        "content": "Fultheim the Fearless, a Nord sellsword, Alea Quintus, a Nord woman raising six children alone, and Vasha, a Khajiit who calls himself an obtainer of goods and taker of lives, were each seized and now kneel hooded and bound in an abandoned shack. None of them knows who took them or why, though each admits to having made enemies.",
+        "display_name": "With Friends Like These... - The Captives",
+        "emotion": "",
+        "importance": 0.58,
+        "knowledge_key": "quest.dark_brotherhood.with_friends_like_these",
+        "location": "",
+        "tags": [
+          "captives",
+          "abandoned shack",
+          "Fultheim",
+          "Alea Quintus",
+          "Vasha"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Astrid\" and get_quest_stage(\"DB02\", false) >= 10 and get_quest_stage(\"DB02\", false) < 50",
+        "content": "{% if get_quest_stage(\"DB02\", false) < 40 %}Astrid had {{ playerName }} carried off to an abandoned shack. By killing Grelod the Kind at the Riften orphanage, {{ playerName }} stole a kill the Dark Brotherhood had been called to make, and Astrid means that debt to be repaid: {{ playerName }} must kill one of three hooded captives she has taken, Fultheim the Fearless, Alea Quintus or Vasha.{% else %}{{ playerName }} killed one of the hooded captives in the abandoned shack, repaying the kill stolen from the Dark Brotherhood when Grelod the Kind died. Astrid has given the passphrase to the Sanctuary in the southern Pine Forest, \"Silence, my Brother,\" and waits there to welcome {{ playerName }} into the Family.{% endif %}",
+        "display_name": "With Friends Like These... - Astrid's Test",
+        "emotion": "",
+        "importance": 0.68,
+        "knowledge_key": "quest.dark_brotherhood.with_friends_like_these",
+        "location": "",
+        "tags": [
+          "Astrid",
+          "Grelod the Kind",
+          "abandoned shack",
+          "captives",
+          "Dark Brotherhood"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(actorName == \"Astrid\" or actorName == \"Arnbjorn\" or actorName == \"Nazir\" or actorName == \"Babette\" or actorName == \"Festus Krex\" or actorName == \"Gabriella\" or actorName == \"Veezara\") and get_quest_stage(\"DB02\", false) >= 50 and get_quest_stage(\"DB02\", false) < 220",
+        "content": "{% if get_quest_stage(\"DB02\", false) < 200 %}Astrid has brought a new recruit to the Sanctuary: {{ playerName }}, who killed Grelod the Kind at the Riften orphanage and so stole a kill the Brotherhood had been called to make. To repay the debt, Astrid made {{ playerName }} kill one of three hooded captives in an abandoned shack before giving the passphrase to the Sanctuary.{% else %}{{ playerName }} is the newest member of the Family, welcomed into the Sanctuary by Astrid. {{ playerName }} first came to her notice by killing Grelod the Kind at the Riften orphanage, a kill the Brotherhood had been called to make, and repaid that debt by killing one of three hooded captives in an abandoned shack.{% endif %}",
+        "display_name": "With Friends Like These...",
+        "emotion": "",
+        "importance": 0.61,
+        "knowledge_key": "quest.dark_brotherhood.with_friends_like_these",
+        "location": "",
+        "tags": [
+          "Astrid",
+          "Family",
+          "Sanctuary",
+          "new recruit",
+          "Grelod the Kind"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Nazir\" and get_quest_stage(\"DBSideContract01\", false) >= 10",
+        "content": "{% if get_quest_stage(\"DBSideContract01\", false) < 20 %}Nazir has given {{ playerName }} a contract on Narfi, a hapless beggar living in some ruins just outside the village of Ivarstead. Nazir calls it easy work.{% elif get_quest_stage(\"DBSideContract01\", false) < 200 %}Narfi, the beggar of the ruins outside Ivarstead whom the Sanctuary had a contract on, is dead. Nazir is waiting for {{ playerName }} to come and collect the payment.{% else %}Narfi, the beggar of the ruins outside Ivarstead whom the Sanctuary had a contract on, is dead. Nazir has paid {{ playerName }} for the job.{% endif %}",
+        "display_name": "Contract: Kill Narfi",
+        "emotion": "",
+        "importance": 0.59,
+        "knowledge_key": "quest.dark_brotherhood.contract_narfi",
+        "location": "",
+        "tags": [
+          "Nazir",
+          "Narfi",
+          "contract",
+          "Dark Brotherhood"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"TownIvarsteadFaction\")) and get_quest_stage(\"DBSideContract01\", false) >= 20",
+        "content": "Narfi, the poor beggar who lived alone in the ruins just outside Ivarstead, is dead.",
+        "display_name": "Contract: Kill Narfi - Found Dead",
+        "emotion": "",
+        "importance": 0.53,
+        "knowledge_key": "quest.dark_brotherhood.contract_narfi",
+        "location": "",
+        "tags": [
+          "Narfi",
+          "Ivarstead",
+          "beggar",
+          "death"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Nazir\" and get_quest_stage(\"DBSideContract02\", false) >= 10",
+        "content": "{% if get_quest_stage(\"DBSideContract02\", false) < 20 %}Nazir has given {{ playerName }} a contract on Ennodius Papius, once the miller at Anga's Mill, who now lives in the woods just outside it as a paranoid recluse convinced someone is out to get him. Nazir notes that he is right.{% elif get_quest_stage(\"DBSideContract02\", false) < 200 %}Ennodius Papius, the paranoid former miller of Anga's Mill whom the Sanctuary had a contract on, is dead. Nazir is waiting for {{ playerName }} to come and collect the payment.{% else %}Ennodius Papius, the paranoid former miller of Anga's Mill whom the Sanctuary had a contract on, is dead. Nazir has paid {{ playerName }} for the job.{% endif %}",
+        "display_name": "Contract: Kill Ennodius Papius",
+        "emotion": "",
+        "importance": 0.59,
+        "knowledge_key": "quest.dark_brotherhood.contract_ennodius_papius",
+        "location": "",
+        "tags": [
+          "Nazir",
+          "Ennodius Papius",
+          "contract",
+          "Dark Brotherhood"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"TownAngasMillFaction\")) and get_quest_stage(\"DBSideContract02\", false) >= 20",
+        "content": "Ennodius Papius, who was once the miller at Anga's Mill and lately lived alone in the woods nearby, is dead.",
+        "display_name": "Contract: Kill Ennodius Papius - Found Dead",
+        "emotion": "",
+        "importance": 0.56,
+        "knowledge_key": "quest.dark_brotherhood.contract_ennodius_papius",
+        "location": "",
+        "tags": [
+          "Ennodius Papius",
+          "Anga's Mill",
+          "miller",
+          "death"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Nazir\" and get_quest_stage(\"DBSideContract03\", false) >= 10",
+        "content": "{% if get_quest_stage(\"DBSideContract03\", false) < 20 %}Nazir has given {{ playerName }} a contract on Beitild, a mine boss in Dawnstar. She separated from her husband several months ago and the two now run competing mines; Nazir calls her angry, desperate and a fighter.{% elif get_quest_stage(\"DBSideContract03\", false) < 200 %}Beitild, the Dawnstar mine boss whom the Sanctuary had a contract on, is dead. Nazir is waiting for {{ playerName }} to come and collect the payment.{% else %}Beitild, the Dawnstar mine boss whom the Sanctuary had a contract on, is dead. Nazir has paid {{ playerName }} for the job.{% endif %}",
+        "display_name": "Contract: Kill Beitild",
+        "emotion": "",
+        "importance": 0.59,
+        "knowledge_key": "quest.dark_brotherhood.contract_beitild",
+        "location": "",
+        "tags": [
+          "Nazir",
+          "Beitild",
+          "contract",
+          "Dark Brotherhood"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "((is_in_faction(actorUUID, \"TownDawnstarFaction\") or is_in_faction(actorUUID, \"GuardFactionDawnstar\") or actorName == \"Erandur\" or actorName == \"Silus Vesuius\")) and get_quest_stage(\"DBSideContract03\", false) >= 20",
+        "content": "Beitild, who ran the Iron-Breaker Mine in Dawnstar, is dead.",
+        "display_name": "Contract: Kill Beitild - Found Dead",
+        "emotion": "",
+        "importance": 0.49,
+        "knowledge_key": "quest.dark_brotherhood.contract_beitild",
+        "location": "",
+        "tags": [
+          "Beitild",
+          "Dawnstar",
+          "Iron-Breaker Mine",
+          "death"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Nazir\" and get_quest_stage(\"DBSideContract04\", false) >= 10",
+        "content": "{% if get_quest_stage(\"DBSideContract04\", false) < 20 %}Nazir has given {{ playerName }} a contract on Hern of Half-Moon Mill, a vampire who has blended into human society for years. He is never far from his companion Hert, also a vampire; the contract is for Hern alone, but Nazir warns that Hert will have to be faced too.{% elif get_quest_stage(\"DBSideContract04\", false) < 200 %}Hern, the vampire of Half-Moon Mill whom the Sanctuary had a contract on, is dead. Nazir is waiting for {{ playerName }} to come and collect the payment.{% else %}Hern, the vampire of Half-Moon Mill whom the Sanctuary had a contract on, is dead. Nazir has paid {{ playerName }} for the job.{% endif %}",
+        "display_name": "Contract: Kill Hern",
+        "emotion": "",
+        "importance": 0.59,
+        "knowledge_key": "quest.dark_brotherhood.contract_hern",
+        "location": "",
+        "tags": [
+          "Nazir",
+          "Hern",
+          "contract",
+          "Dark Brotherhood"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"TownHalfMoonMillFaction\")) and get_quest_stage(\"DBSideContract04\", false) >= 20",
+        "content": "Hern, who lived and worked at Half-Moon Mill with Hert, is dead.",
+        "display_name": "Contract: Kill Hern - Found Dead",
+        "emotion": "",
+        "importance": 0.56,
+        "knowledge_key": "quest.dark_brotherhood.contract_hern",
+        "location": "",
+        "tags": [
+          "Hern",
+          "Hert",
+          "Half-Moon Mill",
+          "death"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(actorName == \"Nazir\" or actorName == \"Astrid\") and get_quest_stage(\"DBSideContract05\", false) >= 10",
+        "content": "{% if get_quest_stage(\"DBSideContract05\", false) < 20 %}Nazir has given {{ playerName }} a contract on Lurbuk, an Orc bard in Morthal and by all accounts the worst bard in Skyrim. So many people sought his death that Astrid had to hold a lottery to choose the client.{% elif get_quest_stage(\"DBSideContract05\", false) < 200 %}Lurbuk, the Orc bard of Morthal whom the Sanctuary had a contract on, is dead. Nazir is waiting for {{ playerName }} to come and collect the payment.{% else %}Lurbuk, the Orc bard of Morthal whom the Sanctuary had a contract on, is dead. Nazir has paid {{ playerName }} for the job.{% endif %}",
+        "display_name": "Contract: Kill Lurbuk",
+        "emotion": "",
+        "importance": 0.59,
+        "knowledge_key": "quest.dark_brotherhood.contract_lurbuk",
+        "location": "",
+        "tags": [
+          "Nazir",
+          "Lurbuk",
+          "contract",
+          "Dark Brotherhood"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "((is_in_faction(actorUUID, \"TownMorthalFaction\") or (is_in_faction(actorUUID, \"CrimeFactionHjaalmarch\") and is_in_faction(actorUUID, \"IsGuardFaction\")) or actorName == \"Lurbuk\")) and get_quest_stage(\"DBSideContract05\", false) >= 20",
+        "content": "Lurbuk, the Orc bard of Morthal, is dead.",
+        "display_name": "Contract: Kill Lurbuk - Found Dead",
+        "emotion": "",
+        "importance": 0.53,
+        "knowledge_key": "quest.dark_brotherhood.contract_lurbuk",
+        "location": "",
+        "tags": [
+          "Lurbuk",
+          "Morthal",
+          "bard",
+          "death"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Nazir\" and get_quest_stage(\"DBSideContract06\", false) >= 10",
+        "content": "{% if get_quest_stage(\"DBSideContract06\", false) < 20 %}Nazir has given {{ playerName }} a contract on Deekus, an Argonian layabout who scavenges a shipwreck on the northern coast. Nazir expects him to run if threatened, or swim.{% elif get_quest_stage(\"DBSideContract06\", false) < 200 %}Deekus, the Argonian shipwreck scavenger of the northern coast whom the Sanctuary had a contract on, is dead. Nazir is waiting for {{ playerName }} to come and collect the payment.{% else %}Deekus, the Argonian shipwreck scavenger of the northern coast whom the Sanctuary had a contract on, is dead. Nazir has paid {{ playerName }} for the job.{% endif %}",
+        "display_name": "Contract: Kill Deekus",
+        "emotion": "",
+        "importance": 0.59,
+        "knowledge_key": "quest.dark_brotherhood.contract_deekus",
+        "location": "",
+        "tags": [
+          "Nazir",
+          "Deekus",
+          "contract",
+          "Dark Brotherhood"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Nazir\" and get_quest_stage(\"DBSideContract07\", false) >= 10",
+        "content": "{% if get_quest_stage(\"DBSideContract07\", false) < 20 %}Nazir has given {{ playerName }} a contract on Ma'randru-jo, a Khajiit merchant and accomplished wizard who travels with the caravans and is hard to track down.{% elif get_quest_stage(\"DBSideContract07\", false) < 200 %}Ma'randru-jo, the Khajiit caravan wizard whom the Sanctuary had a contract on, is dead. Nazir is waiting for {{ playerName }} to come and collect the payment.{% else %}Ma'randru-jo, the Khajiit caravan wizard whom the Sanctuary had a contract on, is dead. Nazir has paid {{ playerName }} for the job.{% endif %}",
+        "display_name": "Contract: Kill Ma'randru-jo",
+        "emotion": "",
+        "importance": 0.59,
+        "knowledge_key": "quest.dark_brotherhood.contract_marandrujo",
+        "location": "",
+        "tags": [
+          "Nazir",
+          "Ma'randru-jo",
+          "contract",
+          "Dark Brotherhood"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Nazir\" and get_quest_stage(\"DBSideContract08\", false) >= 10",
+        "content": "{% if get_quest_stage(\"DBSideContract08\", false) < 20 %}Nazir has given {{ playerName }} a contract on Anoriath, a Wood Elf who runs a stall in Whiterun and goes out to hunt on the plains beyond the city, where Nazir says no one would witness a killing.{% elif get_quest_stage(\"DBSideContract08\", false) < 200 %}Anoriath, the Whiterun hunter whom the Sanctuary had a contract on, is dead. Nazir is waiting for {{ playerName }} to come and collect the payment.{% else %}Anoriath, the Whiterun hunter whom the Sanctuary had a contract on, is dead. Nazir has paid {{ playerName }} for the job.{% endif %}",
+        "display_name": "Contract: Kill Anoriath",
+        "emotion": "",
+        "importance": 0.59,
+        "knowledge_key": "quest.dark_brotherhood.contract_anoriath",
+        "location": "",
+        "tags": [
+          "Nazir",
+          "Anoriath",
+          "contract",
+          "Dark Brotherhood"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "((is_in_faction(actorUUID, \"TownWhiterunFaction\") or is_in_faction(actorUUID, \"GuardFactionWhiterun\") or actorName == \"Jenassa\" or actorName == \"Bjorlam\")) and get_quest_stage(\"DBSideContract08\", false) >= 20",
+        "content": "Anoriath, the Wood Elf hunter who kept a stall in the Whiterun market, is dead.",
+        "display_name": "Contract: Kill Anoriath - Found Dead",
+        "emotion": "",
+        "importance": 0.49,
+        "knowledge_key": "quest.dark_brotherhood.contract_anoriath",
+        "location": "",
+        "tags": [
+          "Anoriath",
+          "Whiterun",
+          "hunter",
+          "death"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Nazir\" and get_quest_stage(\"DBSideContract09\", false) >= 10",
+        "content": "{% if get_quest_stage(\"DBSideContract09\", false) < 20 %}Nazir has given {{ playerName }} a contract on Agnis, an old, feeble maid who serves in Fort Greymoor. Nazir says the hard part is not the woman but getting into the fort, held by whichever side of the war has it.{% elif get_quest_stage(\"DBSideContract09\", false) < 200 %}Agnis, the old servant of Fort Greymoor whom the Sanctuary had a contract on, is dead. Nazir is waiting for {{ playerName }} to come and collect the payment.{% else %}Agnis, the old servant of Fort Greymoor whom the Sanctuary had a contract on, is dead. Nazir has paid {{ playerName }} for the job.{% endif %}",
+        "display_name": "Contract: Kill Agnis",
+        "emotion": "",
+        "importance": 0.59,
+        "knowledge_key": "quest.dark_brotherhood.contract_agnis",
+        "location": "",
+        "tags": [
+          "Nazir",
+          "Agnis",
+          "contract",
+          "Dark Brotherhood"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Nazir\" and get_quest_stage(\"DBSideContract10\", false) >= 10",
+        "content": "{% if get_quest_stage(\"DBSideContract10\", false) < 20 %}Nazir has given {{ playerName }} a contract on Maluril, a rogue Dark Elf mage researching Dwarven artifacts in the ruin of Mzinchaleft, and warns that he is very dangerous.{% elif get_quest_stage(\"DBSideContract10\", false) < 200 %}Maluril, the Dark Elf mage of Mzinchaleft whom the Sanctuary had a contract on, is dead. Nazir is waiting for {{ playerName }} to come and collect the payment.{% else %}Maluril, the Dark Elf mage of Mzinchaleft whom the Sanctuary had a contract on, is dead. Nazir has paid {{ playerName }} for the job.{% endif %}",
+        "display_name": "Contract: Kill Maluril",
+        "emotion": "",
+        "importance": 0.59,
+        "knowledge_key": "quest.dark_brotherhood.contract_maluril",
+        "location": "",
+        "tags": [
+          "Nazir",
+          "Maluril",
+          "contract",
+          "Dark Brotherhood"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Nazir\" and get_quest_stage(\"DBSideContract11\", false) >= 10",
+        "content": "{% if get_quest_stage(\"DBSideContract11\", false) < 20 %}Nazir has given {{ playerName }} a contract on Helvard, the housecarl of Falkreath and bodyguard to the Jarl.{% elif get_quest_stage(\"DBSideContract11\", false) < 200 %}Helvard, the housecarl of Falkreath whom the Sanctuary had a contract on, is dead, which Nazir expects to throw a branch into Falkreath's well-oiled political machine. Nazir is waiting for {{ playerName }} to come and collect the payment.{% else %}Helvard, the housecarl of Falkreath whom the Sanctuary had a contract on, is dead, which Nazir expects to throw a branch into Falkreath's well-oiled political machine. Nazir has paid {{ playerName }} for the job.{% endif %}",
+        "display_name": "Contract: Kill Helvard",
+        "emotion": "",
+        "importance": 0.59,
+        "knowledge_key": "quest.dark_brotherhood.contract_helvard",
+        "location": "",
+        "tags": [
+          "Nazir",
+          "Helvard",
+          "contract",
+          "Dark Brotherhood"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "((is_in_faction(actorUUID, \"TownFalkreathFaction\") or is_in_faction(actorUUID, \"GuardFactionFalkreath\")) or actorName == \"Siddgeir\") and get_quest_stage(\"DBSideContract11\", false) >= 20",
+        "content": "Helvard, housecarl to the Jarl of Falkreath, is dead.",
+        "display_name": "Contract: Kill Helvard - Found Dead",
+        "emotion": "",
+        "importance": 0.53,
+        "knowledge_key": "quest.dark_brotherhood.contract_helvard",
+        "location": "",
+        "tags": [
+          "Helvard",
+          "Falkreath",
+          "housecarl",
+          "death"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Nazir\" and get_quest_stage(\"DBSideContract12\", false) >= 10",
+        "content": "{% if get_quest_stage(\"DBSideContract12\", false) < 20 %}Nazir has given {{ playerName }} his final and most challenging contract: Safia, captain of the pirate ship Red Wave, a ruthless woman deadly with a blade, with a loyal and bloodthirsty crew. The ship sails the northern coast and is sometimes not in Skyrim at all.{% elif get_quest_stage(\"DBSideContract12\", false) < 200 %}Safia, captain of the pirate ship Red Wave, Nazir's final contract, is dead. Nazir is waiting for {{ playerName }} to come and collect the payment.{% else %}Safia, captain of the pirate ship Red Wave, Nazir's final contract, is dead. Nazir has paid {{ playerName }} for the job.{% endif %}",
+        "display_name": "Contract: Kill Safia",
+        "emotion": "",
+        "importance": 0.59,
+        "knowledge_key": "quest.dark_brotherhood.contract_safia",
+        "location": "",
+        "tags": [
+          "Nazir",
+          "Safia",
+          "contract",
+          "Dark Brotherhood"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"ShipsRedWaveFaction\")) and get_quest_stage(\"DBSideContract12\", false) >= 20",
+        "content": "Safia, captain of the Red Wave, is dead.",
+        "display_name": "Contract: Kill Safia - Found Dead",
+        "emotion": "",
+        "importance": 0.56,
+        "knowledge_key": "quest.dark_brotherhood.contract_safia",
+        "location": "",
+        "tags": [
+          "Safia",
+          "Red Wave",
+          "pirate captain",
+          "death"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(actorName == \"Astrid\" or actorName == \"Arnbjorn\" or actorName == \"Nazir\" or actorName == \"Babette\" or actorName == \"Festus Krex\" or actorName == \"Gabriella\" or actorName == \"Veezara\") and get_quest_stage(\"DB03\", false) >= 10",
+        "content": "{% if get_quest_stage(\"DB03\", false) < 40 %}Cicero, Keeper of the Night Mother, has brought her coffin to the Sanctuary. Astrid has given {{ playerName }} a contract from Muiri, an assistant at the Hag's Cure in Markarth who performed the Black Sacrament. The target is Alain Dufont, a bandit leader at Raldbthar, and Muiri will pay more if Nilsine Shatter-Shield of Windhelm dies as well.{% else %}{{ playerName }} carried out Muiri's contract, killing the bandit leader Alain Dufont for the Hag's Cure assistant of Markarth who had performed the Black Sacrament. The Night Mother and her Keeper, Cicero, now dwell in the Sanctuary.{% endif %}",
+        "display_name": "Mourning Never Comes",
+        "emotion": "",
+        "importance": 0.61,
+        "knowledge_key": "quest.dark_brotherhood.mourning_never_comes",
+        "location": "",
+        "tags": [
+          "Muiri",
+          "Alain Dufont",
+          "Black Sacrament",
+          "Night Mother",
+          "Cicero"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Muiri\"",
+        "content": "{% if get_quest_stage(\"DB03\", false) < 10 %}Muiri has secretly performed the Black Sacrament to call the Dark Brotherhood. She wants Alain Dufont dead: he used her and ruined her name with the Shatter-Shields of Windhelm, a family who had treated her like a daughter and now refuse to believe her innocent.{% elif get_quest_stage(\"DB03\", false) < 40 %}Muiri performed the Black Sacrament, and the Dark Brotherhood answered: {{ playerName }} came to her and took the contract on Alain Dufont, the bandit leader who used her and ruined her name with the Shatter-Shields of Windhelm. She has offered more if Nilsine Shatter-Shield dies too.{% else %}Muiri performed the Black Sacrament to have Alain Dufont killed, and {{ playerName }}, sent by the Dark Brotherhood, has done it. She is grateful to have that problem resolved.{% endif %}",
+        "display_name": "Mourning Never Comes - Muiri's Sacrament",
+        "emotion": "",
+        "importance": 0.68,
+        "knowledge_key": "quest.dark_brotherhood.mourning_never_comes",
+        "location": "",
+        "tags": [
+          "Muiri",
+          "Black Sacrament",
+          "Alain Dufont",
+          "Shatter-Shield",
+          "Markarth"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(actorName == \"Astrid\" or actorName == \"Arnbjorn\" or actorName == \"Nazir\" or actorName == \"Babette\" or actorName == \"Festus Krex\" or actorName == \"Gabriella\" or actorName == \"Veezara\") and get_quest_stage(\"DB04\", false) >= 50",
+        "content": "{{ playerName }} hid inside the Night Mother's coffin to spy on Cicero for Astrid, and came out saying the Night Mother herself had spoken, naming {{ playerName }} the Listener and ordering a meeting with one Amaund Motierre at Volunruud. Some in the Family wonder whether {{ playerName }} is truly the Listener or just hearing voices, and Astrid holds that she still leads this Family.",
+        "display_name": "Whispers in the Dark",
+        "emotion": "",
+        "importance": 0.61,
+        "knowledge_key": "quest.dark_brotherhood.whispers_in_the_dark",
+        "location": "",
+        "tags": [
+          "Listener",
+          "Night Mother",
+          "Astrid",
+          "Cicero",
+          "Volunruud"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Astrid\" and get_quest_stage(\"DB04\", false) >= 10 and get_quest_stage(\"DB04\", false) < 50",
+        "content": "Since he arrived, Astrid has found Cicero erratic and truly mad, and he has taken to locking himself in the Night Mother's chamber, talking with someone in hushed, frantic tones. She fears the Keeper means to claim rule of the Sanctuary, and has sent {{ playerName }} to hide inside the Night Mother's coffin and listen in.",
+        "display_name": "Whispers in the Dark - Astrid's Suspicion",
+        "emotion": "",
+        "importance": 0.68,
+        "knowledge_key": "quest.dark_brotherhood.whispers_in_the_dark",
+        "location": "",
+        "tags": [
+          "Astrid",
+          "Cicero",
+          "Night Mother",
+          "coffin",
+          "Sanctuary"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Cicero\" and get_quest_stage(\"DB03\", false) >= 10",
+        "content": "{% if get_quest_stage(\"DB04\", false) < 50 %}Cicero has brought the Night Mother to the Dark Brotherhood's Sanctuary in Falkreath hold, the only one left in Skyrim. She speaks only to a Listener, and there has been none for a long time; Cicero prays one will come to hear her. Astrid leads this Sanctuary by her own rules, not the old ways, which troubles the Keeper greatly.{% else %}The Night Mother has spoken to {{ playerName }}, and Cicero rejoices that the Listener has come at last. He had hoped to be the Listener himself, but is content to remain the Keeper, and holds that the Family must now follow the Night Mother's voice through the Listener, not Astrid.{% endif %}",
+        "display_name": "Whispers in the Dark - The Keeper",
+        "emotion": "",
+        "importance": 0.69,
+        "knowledge_key": "quest.dark_brotherhood.whispers_in_the_dark",
+        "location": "",
+        "tags": [
+          "Cicero",
+          "Keeper",
+          "Listener",
+          "Night Mother",
+          "Astrid"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(actorName == \"Astrid\" or actorName == \"Arnbjorn\" or actorName == \"Nazir\" or actorName == \"Babette\" or actorName == \"Festus Krex\" or actorName == \"Gabriella\" or actorName == \"Veezara\") and get_quest_stage(\"DB04a\", false) >= 10",
+        "content": "{% if get_quest_stage(\"DB04a\", false) < 20 %}Astrid has agreed to let {{ playerName }} go to Volunruud, the crypt the Night Mother named, to hear what Amaund Motierre wants. Listener or not, Astrid says, she is still the one who leads this Family.{% elif get_quest_stage(\"DB04a\", false) < 200 %}At Volunruud, Amaund Motierre asked the Dark Brotherhood to kill several people on the way to its true target, the Emperor of Tamriel himself. He sent a sealed letter of instructions and a valuable amulet, and Astrid had {{ playerName }} take the amulet to the fence Delvin Mallory in Riften.{% else %}Amaund Motierre, a member of the Emperor's Elder Council, has hired the Dark Brotherhood to kill several people, all leading to the true target, Emperor Titus Mede II. Astrid has accepted the contract and planned each killing; Delvin Mallory paid for Motierre's amulet with a letter of credit good for Astrid alone.{% endif %}",
+        "display_name": "The Silence Has Been Broken",
+        "emotion": "",
+        "importance": 0.65,
+        "knowledge_key": "quest.dark_brotherhood.silence_has_been_broken",
+        "location": "",
+        "tags": [
+          "Amaund Motierre",
+          "Emperor",
+          "Volunruud",
+          "Astrid",
+          "Delvin Mallory"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"DBAmaundMotierreFaction\")",
+        "content": "{% if get_quest_stage(\"DB11\", false) >= 60 %}Emperor Titus Mede II is dead, killed aboard his ship the Katariah as Amaund Motierre contracted, and Motierre has left the Dark Brotherhood's payment in an urn at Volunruud.{% elif get_quest_stage(\"DB11\", false) >= 40 %}Emperor Titus Mede II is dead, killed aboard his ship the Katariah, just as Amaund Motierre contracted with the Dark Brotherhood. Motierre waits at the Bannered Mare in Whiterun to settle the payment.{% elif get_quest_stage(\"DB11\", false) >= 10 %}Amaund Motierre waits at the Bannered Mare in Whiterun with his servant Rexus. He heard the Dark Brotherhood's Sanctuary was destroyed, a betrayal he lays at Commander Maro's feet, yet he still wants the true Emperor dead. Titus Mede II is aboard his ship, the Katariah, moored in the Solitude inlet, and will not stay in Skyrim long.{% elif get_quest_stage(\"DB04a\", false) >= 15 %}Amaund Motierre, a Breton of the Emperor's Elder Council, has hired the Dark Brotherhood, meeting its assassin {{ playerName }} in the crypt of Volunruud. The contract calls for several killings that open the way to Emperor Titus Mede II; his servant Rexus, with the family since Amaund was a child, handed over a sealed letter of instructions and a valuable amulet. If anyone learned of it, Motierre says, his corpse would swing over Solitude for a decade.{% else %}Amaund Motierre, a Breton of an old and powerful family of Cyrodiil, has performed the Black Sacrament and waits with his servant Rexus in the crypt of Volunruud for the Dark Brotherhood to answer. He means to offer the most important work it has had in centuries: a series of killings leading to Emperor Titus Mede II himself.{% endif %}",
+        "display_name": "The Silence Has Been Broken - Motierre's Contract",
+        "emotion": "",
+        "importance": 0.69,
+        "knowledge_key": "quest.dark_brotherhood.silence_has_been_broken",
+        "location": "",
+        "tags": [
+          "Amaund Motierre",
+          "Rexus",
+          "Emperor Titus Mede II",
+          "Volunruud",
+          "Elder Council"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Delvin Mallory\" and get_quest_stage(\"DB04a\", false) >= 40",
+        "content": "Delvin Mallory has an old history with the Dark Brotherhood and a standing arrangement with its leader Astrid. {{ playerName }} came to him on Brotherhood business with an amulet of the Emperor's Elder Council, worth a small fortune, and he bought it for a letter of credit that only Astrid can use. He did not ask where it came from and did not want to know.",
+        "display_name": "The Silence Has Been Broken - Delvin's Arrangement",
+        "emotion": "",
+        "importance": 0.64,
+        "knowledge_key": "quest.dark_brotherhood.silence_has_been_broken",
+        "location": "",
+        "tags": [
+          "Delvin Mallory",
+          "Astrid",
+          "Elder Council amulet",
+          "letter of credit",
+          "Dark Brotherhood"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(actorName == \"Asgeir Snow-Shod\" or actorName == \"Alexia Vici\" or actorName == \"Vivienne Onis\" or actorName == \"Noster Eagle-Eye\" or actorName == \"Elisif the Fair\" or actorName == \"Rorlund\" or actorName == \"Pantea Ateia\" or actorName == \"Vulwulf Snow-Shod\" or actorName == \"Nura Snow-Shod\" or actorName == \"Bryling\" or actorName == \"Erikur\" or actorName == \"Lodi\" or actorName == \"Kayd\") and get_quest_stage(\"DB05\", false) >= 10",
+        "content": "{% if get_quest_stage(\"DB05\", false) < 20 %}Vittoria Vici, the Emperor's cousin, is marrying Asgeir Snow-Shod of Riften, and the reception at the Temple of the Divines in Solitude is open to the whole city. The Emperor himself is said to be too busy to attend, to the annoyance of Vittoria's mother, Alexia.{% else %}Vittoria Vici, the Emperor's cousin, was murdered during her own wedding reception at the Temple of the Divines in Solitude, and the killer escaped. Asgeir Snow-Shod lost his bride on their wedding day, and his father Vulwulf loudly claims the Empire killed her so the Stormcloaks would be blamed.{% endif %}",
+        "display_name": "Bound Until Death - The Wedding Guests",
+        "emotion": "",
+        "importance": 0.64,
+        "knowledge_key": "quest.dark_brotherhood.bound_until_death",
+        "location": "",
+        "tags": [
+          "Vittoria Vici",
+          "Asgeir Snow-Shod",
+          "wedding",
+          "Temple of the Divines",
+          "Solitude"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(actorName == \"Astrid\" or actorName == \"Arnbjorn\" or actorName == \"Nazir\" or actorName == \"Babette\" or actorName == \"Festus Krex\" or actorName == \"Gabriella\" or actorName == \"Veezara\") and get_quest_stage(\"DB05\", false) >= 10",
+        "content": "{% if get_quest_stage(\"DB05\", false) < 20 %}The first killing of Amaund Motierre's contract falls to {{ playerName }}: Vittoria Vici, the Emperor's cousin, must die at her public wedding reception at the Temple of the Divines in Solitude, ideally while she addresses the crowd.{% else %}{{ playerName }} killed Vittoria Vici, the Emperor's cousin, at her own wedding reception in Solitude, the first of the killings Amaund Motierre paid for. The news is everywhere, folk take it for part of the war, and the Emperor will now be forced to come to Skyrim.{% endif %}",
+        "display_name": "Bound Until Death - The Family's Contract",
+        "emotion": "",
+        "importance": 0.65,
+        "knowledge_key": "quest.dark_brotherhood.bound_until_death",
+        "location": "",
+        "tags": [
+          "Vittoria Vici",
+          "Amaund Motierre",
+          "Emperor",
+          "wedding",
+          "Solitude"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"IsGuardFaction\") or is_in_faction(actorUUID, \"PenitusOculatusFaction\") or is_in_faction(actorUUID, \"TownDragonBridgeFaction\")) and get_quest_stage(\"DB06\", false) >= 200",
+        "content": "Gaius Maro of the Penitus Oculatus, son of Commander Maro, was found murdered with a letter on his body showing he had plotted with the Stormcloaks to have the Emperor assassinated during his coming visit to Skyrim. Guards across Skyrim pass it on quietly: the plot is taken as uncovered, and its ringleader was one of the Emperor's own elite guard.",
+        "display_name": "Breaching Security",
+        "emotion": "",
+        "importance": 0.45,
+        "knowledge_key": "quest.dark_brotherhood.breaching_security",
+        "location": "",
+        "tags": [
+          "Gaius Maro",
+          "Commander Maro",
+          "Penitus Oculatus",
+          "Emperor",
+          "plot"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(actorName == \"Faida\" or actorName == \"Commander Maro\" or actorName == \"Gaius Maro\") and get_quest_stage(\"DB06\", false) >= 10",
+        "content": "{% if get_quest_stage(\"DB06\", false) < 20 %}Gaius Maro of the Penitus Oculatus, Commander Maro's son, is setting out from the outpost at Dragon Bridge to inspect the security of each city in Skyrim ahead of the Emperor's visit. His father warned him to stay alert, and Faida, the innkeeper of the Four Shields Tavern, who loves him, made him promise to come back to her.{% elif get_quest_stage(\"DB06\", false) < 200 %}Gaius Maro, Commander Maro's son, has been murdered while on his rounds of the cities, and Faida, who waited for him at the Four Shields Tavern in Dragon Bridge, will never see him come back.{% else %}Gaius Maro, Commander Maro's son, was found murdered on his rounds with a letter on his body that seemed to show he had plotted with the Stormcloaks to have the Emperor killed. His father is shamed and the family name ruined, and Faida, who waited for him at the Four Shields Tavern in Dragon Bridge, will never see him come back.{% endif %}",
+        "display_name": "Breaching Security - Gaius Maro's Farewell",
+        "emotion": "",
+        "importance": 0.67,
+        "knowledge_key": "quest.dark_brotherhood.breaching_security",
+        "location": "",
+        "tags": [
+          "Gaius Maro",
+          "Faida",
+          "Commander Maro",
+          "Dragon Bridge",
+          "Four Shields Tavern"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(actorName == \"Astrid\" or actorName == \"Arnbjorn\" or actorName == \"Nazir\" or actorName == \"Babette\" or actorName == \"Festus Krex\" or actorName == \"Gabriella\" or actorName == \"Veezara\") and get_quest_stage(\"DB06\", false) >= 10",
+        "content": "{% if get_quest_stage(\"DB06\", false) < 20 %}Astrid and Gabriella have devised a plan to break Commander Maro, who handles the Emperor's security in Skyrim. {{ playerName }} is to kill his son Gaius Maro of the Penitus Oculatus while Gaius inspects the cities, and plant a false letter on the body tying him to a Stormcloak plot against the Emperor. Grief and shame should cripple the commander, and the Emperor will think the only plot against him has been foiled.{% elif get_quest_stage(\"DB06\", false) < 200 %}{{ playerName }} has killed Gaius Maro of the Penitus Oculatus, as Astrid and Gabriella planned, and the false letter tying him to a Stormcloak plot against the Emperor is to be left on his body.{% else %}{{ playerName }} killed Gaius Maro of the Penitus Oculatus and planted a false letter on his body tying him to a Stormcloak plot against the Emperor, as Astrid and Gabriella planned. Commander Maro is disgraced, his security plans are in disarray, and the Emperor believes the plot against him was foiled.{% endif %}",
+        "display_name": "Breaching Security - The Frame",
+        "emotion": "",
+        "importance": 0.68,
+        "knowledge_key": "quest.dark_brotherhood.breaching_security",
+        "location": "",
+        "tags": [
+          "Gaius Maro",
+          "Commander Maro",
+          "Gabriella",
+          "Astrid",
+          "false letter"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(actorName == \"Astrid\" or actorName == \"Arnbjorn\" or actorName == \"Nazir\" or actorName == \"Babette\" or actorName == \"Festus Krex\" or actorName == \"Gabriella\" or actorName == \"Veezara\") and get_quest_stage(\"DB07\", false) >= 15",
+        "content": "{% if get_quest_stage(\"DB07\", false) < 200 %}Cicero went berserk in the Sanctuary: ranting that the Night Mother was the true leader and Astrid a pretender, he wounded Veezara, tried to kill Astrid, and fled with Arnbjorn in pursuit. Astrid has sent {{ playerName }} to find the jester and kill him.{% else %}Cicero went berserk in the Sanctuary, wounding Veezara and trying to kill Astrid before he fled. Arnbjorn tracked him to the old Dawnstar Sanctuary, and {{ playerName }} went in after him and came back reporting the jester dead. As far as Astrid is concerned, the matter is closed.{% endif %}",
+        "display_name": "The Cure for Madness",
+        "emotion": "",
+        "importance": 0.63,
+        "knowledge_key": "quest.dark_brotherhood.cure_for_madness",
+        "location": "",
+        "tags": [
+          "Cicero",
+          "Astrid",
+          "Veezara",
+          "Arnbjorn",
+          "Dawnstar Sanctuary"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Cicero\" and get_quest_stage(\"DB07\", false) >= 15",
+        "content": "{% if get_quest_stage(\"DB07\", false) < 200 %}Cicero attacked Astrid, the pretender who mocks the Night Mother, wounding Veezara when he got in the way, and fled to the old Dawnstar Sanctuary, trading deep cuts with Arnbjorn as the werewolf ran him down. He expects the Listener, {{ playerName }}, to come for him, and means to beg the Listener to spare him and tell Astrid he is dead.{% elif get_quest_stage(\"DB11\", false) >= 200 %}Cicero fled to the old Dawnstar Sanctuary after attacking Astrid, and there the Listener, {{ playerName }}, found him and let him live. With Astrid gone, he has rejoined the Family at Dawnstar, serving the Night Mother and the Listener who spared him.{% else %}Cicero fled to the old Dawnstar Sanctuary after attacking Astrid, and there the Listener, {{ playerName }}, found him and let him live, telling Astrid he was dead. He keeps to the Dawnstar Sanctuary, devoted to the Night Mother and to the Listener who spared him.{% endif %}",
+        "display_name": "The Cure for Madness - Cicero's Flight",
+        "emotion": "",
+        "importance": 0.7,
+        "knowledge_key": "quest.dark_brotherhood.cure_for_madness",
+        "location": "",
+        "tags": [
+          "Cicero",
+          "Listener",
+          "Dawnstar Sanctuary",
+          "Astrid",
+          "Arnbjorn"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(actorName == \"Astrid\" or actorName == \"Arnbjorn\" or actorName == \"Nazir\" or actorName == \"Babette\" or actorName == \"Festus Krex\" or actorName == \"Gabriella\" or actorName == \"Veezara\") and get_quest_stage(\"DB08\", false) >= 4",
+        "content": "{% if get_quest_stage(\"DB08\", false) < 10 %}Next in Amaund Motierre's contract is the Gourmet, the famous chef brought to Skyrim months ago to cook for the Emperor. Festus Krex has found a signed copy of the Gourmet's cookbook pointing to Anton Virane, the cook at the keep in Markarth, and has sent {{ playerName }} to learn from Virane who and where the Gourmet is, and then to kill him.{% elif get_quest_stage(\"DB08\", false) < 200 %}The Gourmet is an Orc named Balagog gro-Nolob, lodging at the Nightgate Inn. {{ playerName }} is to kill him and take his Writ of Passage so a Dark Brotherhood assassin can stand in his place at the Emperor's feast, and to hide the body if possible.{% else %}{{ playerName }} killed the Gourmet, the Orc Balagog gro-Nolob, at the Nightgate Inn and took his Writ of Passage, and Anton Virane of Markarth, who knew the Gourmet's secret, is dead too. The way to the Emperor's table is open.{% endif %}",
+        "display_name": "Recipe for Disaster",
+        "emotion": "",
+        "importance": 0.65,
+        "knowledge_key": "quest.dark_brotherhood.recipe_for_disaster",
+        "location": "",
+        "tags": [
+          "Gourmet",
+          "Festus Krex",
+          "Anton Virane",
+          "Balagog gro-Nolob",
+          "Writ of Passage"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Balagog gro-Nolob\" or actorName == \"Anton Virane\"",
+        "content": "Balagog gro-Nolob is secretly the Gourmet, the celebrated chef whose cookbook is known across the Empire. He was brought to Skyrim months ago to cook for the Emperor on a visit that was then canceled, and he stays on, paid up for months at the Nightgate Inn, keeping to himself and telling folk he is a writer. His friend Anton Virane, the cook at the keep in Markarth, knows his secret.",
+        "display_name": "Recipe for Disaster - The Gourmet's Secret",
+        "emotion": "",
+        "importance": 0.64,
+        "knowledge_key": "quest.dark_brotherhood.recipe_for_disaster",
+        "location": "",
+        "tags": [
+          "Gourmet",
+          "Balagog gro-Nolob",
+          "Anton Virane",
+          "Nightgate Inn",
+          "cookbook"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"NightgateInnFaction\") and get_quest_stage(\"DB08\", false) >= 20",
+        "content": "Balagog gro-Nolob, the well-spoken Orc who had paid for months of lodging at the Nightgate Inn and said he was a writer, is gone from the inn.",
+        "display_name": "Recipe for Disaster - The Nightgate Lodger",
+        "emotion": "",
+        "importance": 0.56,
+        "knowledge_key": "quest.dark_brotherhood.recipe_for_disaster",
+        "location": "",
+        "tags": [
+          "Balagog gro-Nolob",
+          "Nightgate Inn",
+          "Hadring",
+          "lodger"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(actorName == \"Astrid\" or actorName == \"Arnbjorn\" or actorName == \"Nazir\" or actorName == \"Babette\" or actorName == \"Festus Krex\" or actorName == \"Gabriella\" or actorName == \"Veezara\") and get_quest_stage(\"DB09\", false) >= 5",
+        "content": "{% if get_quest_stage(\"DB09\", false) < 70 %}Every killing leading up to Amaund Motierre's true target is done. Astrid has sent {{ playerName }} to Castle Dour in Solitude with the Gourmet's Writ of Passage, to show it to Commander Maro, cook the Emperor's feast in the Gourmet's place, and kill Emperor Titus Mede II.{% else %}At Castle Dour, {{ playerName }} killed the man at the Emperor's feast, but it was a trap: he was only the Emperor's double, and someone in the Family had betrayed the plan to Commander Maro.{% endif %}",
+        "display_name": "To Kill an Empire - The Family's Contract",
+        "emotion": "",
+        "importance": 0.66,
+        "knowledge_key": "quest.dark_brotherhood.to_kill_an_empire",
+        "location": "",
+        "tags": [
+          "Emperor Titus Mede II",
+          "Castle Dour",
+          "Gourmet",
+          "Commander Maro",
+          "trap"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Commander Maro\" and get_quest_stage(\"DB09\", false) >= 10",
+        "content": "{% if get_quest_stage(\"DB11\", false) >= 40 %}Emperor Titus Mede II was murdered aboard his ship, the Katariah, in the Solitude inlet, on Commander Maro's watch, after Maro's men had burned the Dark Brotherhood's Sanctuary. Maro had meant to resign as soon as the Emperor set sail.{% elif get_quest_stage(\"DB11\", false) >= 15 %}Commander Maro's men stormed the Dark Brotherhood's Sanctuary and burned it. He keeps watch on the Solitude docks while the Emperor's ship, the Katariah, lies in the inlet; once it sails he means to resign, and the Penitus Oculatus outpost at Dragon Bridge is to be shut by the end of the month.{% elif get_quest_stage(\"DB09\", false) >= 70 %}Commander Maro's trap at Castle Dour worked only in part: {{ playerName }}, the assassin Astrid of the Dark Brotherhood handed over to him, killed the Emperor's double as planned but escaped the tower. Maro broke his promise to leave the Brotherhood alone and sent his men to put their Sanctuary to the sword, for he holds them all to blame for his son's death.{% else %}Commander Maro of the Penitus Oculatus has made a secret bargain with Astrid, leader of the Dark Brotherhood in Skyrim: she gives him {{ playerName }}, who will come to Castle Dour posing as the Gourmet to kill the Emperor, and he leaves the Brotherhood alone. The man at the feast will be only the Emperor's double, and Maro holds the whole Brotherhood to blame for his son Gaius's death.{% endif %}",
+        "display_name": "To Kill an Empire - Maro's Trap",
+        "emotion": "",
+        "importance": 0.72,
+        "knowledge_key": "quest.dark_brotherhood.to_kill_an_empire",
+        "location": "",
+        "tags": [
+          "Commander Maro",
+          "Astrid",
+          "decoy",
+          "Penitus Oculatus",
+          "Castle Dour"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Astrid\" and get_quest_stage(\"DB09\", false) >= 5",
+        "content": "{% if get_quest_stage(\"DB10\", false) >= 60 %}Astrid lies burned and dying in the ruined Sanctuary. She has confessed to {{ playerName }} that she betrayed the Listener to Commander Maro, who promised to leave the Brotherhood alone and then broke his word, and she has asked to be killed as her last contract.{% elif get_quest_stage(\"DB09\", false) >= 70 %}Astrid gave {{ playerName }} up to Commander Maro in exchange for his promise to leave the Dark Brotherhood alone forever, but Maro broke his word, and his men are attacking the Sanctuary.{% else %}Astrid has secretly gone to Commander Maro of the Penitus Oculatus and offered him {{ playerName }}: she is sending the Listener to Castle Dour as the Gourmet, and in exchange Maro has promised to leave the Dark Brotherhood alone forever. She wants things as they were before Cicero, the Night Mother and the Listener came.{% endif %}",
+        "display_name": "To Kill an Empire - Astrid's Bargain",
+        "emotion": "",
+        "importance": 0.73,
+        "knowledge_key": "quest.dark_brotherhood.to_kill_an_empire",
+        "location": "",
+        "tags": [
+          "Astrid",
+          "betrayal",
+          "Commander Maro",
+          "Listener",
+          "Sanctuary"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(actorName == \"Nazir\" or actorName == \"Babette\") and get_quest_stage(\"DB10\", false) >= 10",
+        "content": "{% if get_quest_stage(\"DB10\", false) < 60 %}The Penitus Oculatus have stormed the Sanctuary and set it ablaze, and most of the Family has been cut down. The Emperor {{ playerName }} was sent to kill at Castle Dour was only a double; someone set the Family up.{% elif get_quest_stage(\"DB10\", false) < 80 %}The Penitus Oculatus burned the Sanctuary and killed most of the Family; Nazir, Babette and the Listener, {{ playerName }}, got out alive. Astrid was found burned and dying, and confessed that she betrayed {{ playerName }} to Commander Maro, who promised to leave the Brotherhood alone and then broke his word.{% else %}The Penitus Oculatus burned the Sanctuary, and Arnbjorn, Festus Krex, Gabriella and Veezara are dead. Astrid confessed to betraying {{ playerName }} to Commander Maro, and the Listener ended her life at her own asking. Nazir and Babette are what remains of the Family, with {{ playerName }} as their Listener.{% endif %}",
+        "display_name": "Death Incarnate - The Survivors",
+        "emotion": "",
+        "importance": 0.72,
+        "knowledge_key": "quest.dark_brotherhood.death_incarnate",
+        "location": "",
+        "tags": [
+          "Nazir",
+          "Babette",
+          "Astrid",
+          "Penitus Oculatus",
+          "betrayal"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(actorName == \"Nazir\" or actorName == \"Babette\" or actorName == \"Dark Brotherhood Initiate\") and get_quest_stage(\"DB11\", false) >= 5",
+        "content": "{% if get_quest_stage(\"DB11\", false) < 40 %}The Night Mother has spoken to {{ playerName }} again: the true Emperor must still die, and the contract with Amaund Motierre must be completed. Motierre waits at the Bannered Mare in Whiterun to say where the Emperor is, and Nazir means to take Babette to the old Sanctuary near Dawnstar.{% elif get_quest_stage(\"DB11\", false) < 200 %}{{ playerName }} has killed Emperor Titus Mede II aboard his ship, the Katariah, in the Solitude inlet, fulfilling Amaund Motierre's contract. Nazir and Babette are making a new home in the old Dawnstar Sanctuary.{% else %}The Dark Brotherhood of Skyrim lives on in the old Sanctuary near Dawnstar, with {{ playerName }} as its Listener and leader and the Night Mother in her new resting place. {{ playerName }} killed Emperor Titus Mede II aboard his ship in the Solitude inlet, and the Brotherhood will once more be feared and respected.{% endif %}",
+        "display_name": "Hail Sithis! - The Listener's Family",
+        "emotion": "",
+        "importance": 0.74,
+        "knowledge_key": "quest.dark_brotherhood.hail_sithis",
+        "location": "",
+        "tags": [
+          "Listener",
+          "Emperor Titus Mede II",
+          "Dawnstar Sanctuary",
+          "Nazir",
+          "Babette"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"PenitusOculatusFaction\") and get_quest_stage(\"DBDestroy\", false) >= 200",
+        "content": "On Commander Maro's commission, {{ playerName }} entered the Dark Brotherhood's hidden Sanctuary and killed every assassin inside, after first slaying Astrid, their leader. The Penitus Oculatus counts it a great blow against the Brotherhood.",
+        "display_name": "Destroy the Dark Brotherhood!",
+        "emotion": "",
+        "importance": 0.64,
+        "knowledge_key": "quest.dark_brotherhood.destroy_the_dark_brotherhood",
+        "location": "",
+        "tags": [
+          "Dark Brotherhood",
+          "Commander Maro",
+          "Penitus Oculatus",
+          "Astrid",
+          "Sanctuary"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Commander Maro\" and get_quest_stage(\"DBDestroy\", false) >= 30",
+        "content": "{% if get_quest_stage(\"DBDestroy\", false) < 40 %}Commander Maro has long watched the Dark Brotherhood's movements, waiting for the time to strike. Now {{ playerName }} has killed Astrid, their leader, and Maro has given {{ playerName }} the passphrase his agents learned, \"Silence, my Brother,\" with orders to kill every assassin in the Sanctuary.{% elif get_quest_stage(\"DBDestroy\", false) < 200 %}{{ playerName }} has killed every assassin in the Dark Brotherhood's Sanctuary, as Commander Maro asked, after first killing Astrid, their leader. Maro has yet to pay what he promised.{% else %}With the help of {{ playerName }}, who killed Astrid and then every assassin in her Sanctuary, Commander Maro has struck a blow against the Dark Brotherhood that will not soon be forgotten. He paid {{ playerName }} handsomely and means to make sure the Emperor himself hears of it.{% endif %}",
+        "display_name": "Destroy the Dark Brotherhood! - Maro's Chance",
+        "emotion": "",
+        "importance": 0.72,
+        "knowledge_key": "quest.dark_brotherhood.destroy_the_dark_brotherhood",
+        "location": "",
+        "tags": [
+          "Commander Maro",
+          "Astrid",
+          "Dark Brotherhood",
+          "passphrase",
+          "Sanctuary"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"IsGuardFaction\") and get_quest_stage(\"DBDestroy\", false) >= 200",
+        "content": "All the guards of Skyrim are talking about {{ playerName }}, who went into the Dark Brotherhood's Sanctuary and wiped the assassins out. Many guards count {{ playerName }} a hero for it, and a few claim they would have done it themselves.",
+        "display_name": "Destroy the Dark Brotherhood! - Guard Talk",
+        "emotion": "",
+        "importance": 0.45,
+        "knowledge_key": "quest.dark_brotherhood.destroy_the_dark_brotherhood",
+        "location": "",
+        "tags": [
+          "guards",
+          "Dark Brotherhood",
+          "Sanctuary",
+          "hero"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"IsGuardFaction\") and get_quest_stage(\"DB10\", false) >= 60",
+        "content": "{% if get_quest_stage(\"DB11\", false) < 200 %}Word among the guards of Skyrim is that the Dark Brotherhood has been destroyed, wiped off the face of Tamriel. Some of them know {{ playerName }} for one of its assassins, and suspect the talk of its extinction has been exaggerated.{% elif get_quest_stage(\"DBrecurring\", false) < 20 %}Some say the Dark Brotherhood is back and stronger than ever, and has made Dawnstar its home. Some guards suspect {{ playerName }} is mixed up in it.{% else %}Some say the Dark Brotherhood is back and stronger than ever, and has made Dawnstar its home. The guards have been talking about {{ playerName }}, saying {{ playerName }} is the one behind it, though most think it wiser not to say so aloud.{% endif %}",
+        "display_name": "The Dark Brotherhood Forever - Guard Talk",
+        "emotion": "",
+        "importance": 0.45,
+        "knowledge_key": "quest.dark_brotherhood.dark_brotherhood_forever",
+        "location": "",
+        "tags": [
+          "guards",
+          "Dark Brotherhood",
+          "rumor",
+          "assassin"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(actorName == \"Nervous Patron\" or actorName == \"Wary Outlaw\" or actorName == \"Corrupt Agent\" or actorName == \"Scheming Servant\" or actorName == \"Desperate Gambler\" or actorName == \"Blasphemous Priest\" or actorName == \"Dishonored Skald\" or actorName == \"Indolent Farmer\" or actorName == \"Griefstricken Chef\" or actorName == \"Unemployed Laborer\") and get_quest_stage(\"DBrecurring\", false) >= 20",
+        "content": "{% if get_quest_stage(\"DBrecurring\", false) < 30 %}He performed the Black Sacrament, praying for someone to die, and the Dark Brotherhood has answered: its assassin is coming to take his gold and hear the name. He would rather no one ever knew.{% else %}He performed the Black Sacrament and has paid the Dark Brotherhood's assassin, {{ playerName }}, to kill the one he wants dead. As far as he is concerned, the meeting never took place.{% endif %}",
+        "display_name": "The Dark Brotherhood Forever - The Client",
+        "emotion": "",
+        "importance": 0.6,
+        "knowledge_key": "quest.dark_brotherhood.dark_brotherhood_forever",
+        "location": "",
+        "tags": [
+          "Black Sacrament",
+          "client",
+          "Dark Brotherhood",
+          "secret"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(actorName == \"Nazir\" or actorName == \"Babette\" or actorName == \"Cicero\" or actorName == \"Dark Brotherhood Initiate\") and get_quest_stage(\"DBrecurring\", false) >= 10",
+        "content": "{{ playerName }} is now the Listener and leader of the Dark Brotherhood in Skyrim. When someone performs the Black Sacrament, the Night Mother speaks to the Listener alone, naming the client and where to meet; the Listener takes the client's gold and carries out the killing.",
+        "display_name": "The Dark Brotherhood Forever",
+        "emotion": "",
+        "importance": 0.66,
+        "knowledge_key": "quest.dark_brotherhood.dark_brotherhood_forever",
+        "location": "",
+        "tags": [
+          "Listener",
+          "Night Mother",
+          "Black Sacrament",
+          "Dark Brotherhood",
+          "contracts"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"TownDawnstarFaction\") or is_in_faction(actorUUID, \"GuardFactionDawnstar\") or actorName == \"Erandur\" or actorName == \"Silus Vesuius\")",
+        "content": "{% if get_quest_stage(\"DB11\", false) < 200 %}Everyone in Dawnstar knows of the Black Door in the cliffs on the shore just north of town, and knows never to go near it. Being close to it chills folk to the bone.{% else %}Everyone in Dawnstar knows of the Black Door in the cliffs on the shore just north of town, and to stay away from it. Lately shadowy figures have been seen coming and going through it, and folk pray the gods have mercy.{% endif %}",
+        "display_name": "Where You Hang Your Enemy's Head... - The Black Door",
+        "emotion": "",
+        "importance": 0.52,
+        "knowledge_key": "quest.dark_brotherhood.where_you_hang_your_enemys_head",
+        "location": "",
+        "tags": [
+          "Black Door",
+          "Dawnstar",
+          "shore",
+          "rumor"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Delvin Mallory\" and get_quest_stage(\"DB11\", false) >= 200",
+        "content": "{% if get_quest_stage(\"DarkBrotherhoodSanctuaryRepair\", false) < 200 %}Delvin Mallory does business with the Dark Brotherhood, and {{ playerName }}, who now leads it from the old Dawnstar Sanctuary, can hire his people to refit the place for a steep price: a master bedroom, a secret entrance through a sewer grate on the outskirts of Dawnstar, a torture chamber, a poisoner's nook and new banners.{% else %}Delvin Mallory's people have refitted the old Dawnstar Sanctuary for the Dark Brotherhood and {{ playerName }}, its leader, as far as his means allow.{% endif %}",
+        "display_name": "Where You Hang Your Enemy's Head... - Delvin's Refit",
+        "emotion": "",
+        "importance": 0.64,
+        "knowledge_key": "quest.dark_brotherhood.where_you_hang_your_enemys_head",
+        "location": "",
+        "tags": [
+          "Delvin Mallory",
+          "Dawnstar Sanctuary",
+          "refit",
+          "Dark Brotherhood"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(actorName == \"Nazir\" or actorName == \"Babette\" or actorName == \"Cicero\" or actorName == \"Dark Brotherhood Initiate\") and get_quest_stage(\"DarkBrotherhoodSanctuaryRepair\", false) >= 200",
+        "content": "The old Dawnstar Sanctuary, the Family's new home, has been repaired and refitted through Delvin Mallory of Riften, paid for by the Listener, {{ playerName }}.",
+        "display_name": "Where You Hang Your Enemy's Head...",
+        "emotion": "",
+        "importance": 0.66,
+        "knowledge_key": "quest.dark_brotherhood.where_you_hang_your_enemys_head",
+        "location": "",
+        "tags": [
+          "Dawnstar Sanctuary",
+          "Delvin Mallory",
+          "Listener",
+          "Family"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"CrimeFactionEastmarch\") or is_in_faction(actorUUID, \"CrimeFactionFalkreath\") or is_in_faction(actorUUID, \"CrimeFactionHaafingar\") or is_in_faction(actorUUID, \"CrimeFactionHjaalmarch\") or is_in_faction(actorUUID, \"CrimeFactionPale\") or is_in_faction(actorUUID, \"CrimeFactionReach\") or is_in_faction(actorUUID, \"CrimeFactionRift\") or is_in_faction(actorUUID, \"CrimeFactionWhiterun\") or is_in_faction(actorUUID, \"CrimeFactionWinterhold\")) and (get_quest_stage(\"DB05\", false) >= 200 or get_quest_stage(\"DB10\", false) >= 60)",
+        "content": "{% if get_quest_stage(\"DB11\", false) >= 200 %}Emperor Titus Mede II has been murdered aboard his own ship, the Katariah, moored off Solitude, while on a visit to Skyrim, and people speak of dark times. Before that an attempt at Castle Dour had killed only his double, and his cousin Vittoria Vici was murdered at her wedding in Solitude.{% elif get_quest_stage(\"DB10\", false) >= 60 %}The Penitus Oculatus, the Emperor's own guard, stormed the hidden Sanctuary of the Dark Brotherhood and burned it, and word is the Brotherhood has been wiped out. Someone made an attempt on Emperor Titus Mede II at a feast in Castle Dour in Solitude, but the man killed was only his double. The true Emperor lives.{% elif get_quest_stage(\"DB09\", false) >= 200 %}Someone made an attempt on Emperor Titus Mede II at a feast in Castle Dour in Solitude, but the man killed was only his double. The true Emperor lives. Not long before, Vittoria Vici, the Emperor's cousin, was murdered at her own wedding reception at the Temple of the Divines in Solitude.{% else %}Vittoria Vici, the Emperor's cousin, was murdered at her own wedding reception at the Temple of the Divines in Solitude. The killer got away, and many take it for part of the war.{% endif %}",
+        "display_name": "News of the Emperor's Murder",
+        "emotion": "",
+        "importance": 0.45,
+        "knowledge_key": "news.dark_brotherhood",
+        "location": "",
+        "tags": [
+          "Emperor Titus Mede II",
+          "Vittoria Vici",
+          "Katariah",
+          "assassination",
+          "Dark Brotherhood",
+          "Solitude"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "((is_in_faction(actorUUID, \"TownSolitudeFaction\") or is_in_faction(actorUUID, \"GuardFactionSolitude\") or actorName == \"Thaer\") or is_in_faction(actorUUID, \"PenitusOculatusFaction\")) and (get_quest_stage(\"DB05\", false) >= 20 or get_quest_stage(\"DB10\", false) >= 60)",
+        "content": "{% if get_quest_stage(\"DB11\", false) >= 40 %}Emperor Titus Mede II has been murdered aboard his own ship, the Katariah, moored off Solitude, while on a visit to Skyrim, and people speak of dark times. Before that an attempt at Castle Dour had killed only his double, and his cousin Vittoria Vici was murdered at her wedding in Solitude.{% elif get_quest_stage(\"DB10\", false) >= 60 %}The Penitus Oculatus, the Emperor's own guard, stormed the hidden Sanctuary of the Dark Brotherhood and burned it, and word is the Brotherhood has been wiped out. Someone made an attempt on Emperor Titus Mede II at a feast in Castle Dour in Solitude, but the man killed was only his double. The true Emperor lives.{% elif get_quest_stage(\"DB09\", false) >= 70 %}Someone made an attempt on Emperor Titus Mede II at a feast in Castle Dour in Solitude, but the man killed was only his double. The true Emperor lives. Not long before, Vittoria Vici, the Emperor's cousin, was murdered at her own wedding reception at the Temple of the Divines in Solitude.{% else %}Vittoria Vici, the Emperor's cousin, was murdered at her own wedding reception at the Temple of the Divines in Solitude. The killer got away, and many take it for part of the war.{% endif %}",
+        "display_name": "News of the Emperor's Murder - Solitude",
+        "emotion": "",
+        "importance": 0.46,
+        "knowledge_key": "news.dark_brotherhood",
+        "location": "",
+        "tags": [
+          "Emperor Titus Mede II",
+          "Vittoria Vici",
+          "Katariah",
+          "Castle Dour",
+          "Temple of the Divines",
+          "Solitude"
+        ],
+        "type": "KNOWLEDGE"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"GuardFactionSolitude\")) and (get_quest_stage(\"DB05\", false) >= 20 or get_quest_stage(\"DB10\", false) >= 60)",
+        "content": "{% if get_quest_stage(\"DB11\", false) >= 40 %}Emperor Titus Mede II has been murdered aboard his own ship, the Katariah, moored off Solitude, while on a visit to Skyrim, and Solitude's guards say it was the Dark Brotherhood and that there was nothing they could do. Before that an attempt at Castle Dour had killed only his double, and his cousin Vittoria Vici was murdered at her wedding in Solitude.{% elif get_quest_stage(\"DB10\", false) >= 60 %}The Penitus Oculatus, the Emperor's own guard, stormed the hidden Sanctuary of the Dark Brotherhood and burned it, and word is the Brotherhood has been wiped out. Someone made an attempt on Emperor Titus Mede II at a feast in Castle Dour in Solitude, but the man killed was only his double. The true Emperor lives.{% elif get_quest_stage(\"DB09\", false) >= 70 %}Someone made an attempt on Emperor Titus Mede II at a feast in Castle Dour in Solitude, but the man killed was only his double. The true Emperor lives.{% if get_quest_stage(\"DB09\", false) >= 200 %} Some of Solitude's guards remember {{ playerName }} going into the Emperor's Tower just before.{% endif %} Not long before, Vittoria Vici, the Emperor's cousin, was murdered at her own wedding reception at the Temple of the Divines in Solitude.{% else %}Vittoria Vici, the Emperor's cousin, was murdered at her own wedding reception at the Temple of the Divines in Solitude. The killer got away, and many take it for part of the war.{% endif %}",
+        "display_name": "News of the Emperor's Murder - Solitude Guards",
+        "emotion": "",
+        "importance": 0.49,
+        "knowledge_key": "news.dark_brotherhood",
+        "location": "",
+        "tags": [
+          "Emperor Titus Mede II",
+          "Katariah",
+          "Emperor's Tower",
+          "Solitude guards",
+          "Dark Brotherhood"
+        ],
+        "type": "KNOWLEDGE"
+      }
+    ]
+  }
+}
